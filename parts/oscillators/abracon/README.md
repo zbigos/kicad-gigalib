@@ -70,7 +70,7 @@ python parts/oscillators/abracon/mark_models.py --mhz 12   # copies with OSCILLA
 **Footprints:** pin 1 is bottom left, as in Abracon's top view. The pin 1 triangle sits outside the courtyard. AK2 and
 AK2A share a footprint, and so do AX3 and AK3A: the drawings are the same.
 
-**3D models** are drawn from the datasheet dimensions. The lid is scaled off the drawing. There is no solder model:
+**3D models** are drawn from the datasheet dimensions, at the maximum height Abracon allows. The lid is scaled off the drawing. There is no solder model:
 the terminals are underneath.
 
 ## What was checked
@@ -92,6 +92,8 @@ the terminals are underneath.
 - **AX5 and AX7 numbers ending in `C` are left out.** They are most of the distributor stock, but Abracon's ordering
   code has no `C`, and DigiKey lists AX7DBF1-156.2500C as obsolete. Ask Abracon before designing in an AX7.
 - **AK1B** is listed as "In Stock Soon" on Abracon's product page.
+- **Heights are maximums,** in the 3D models and in the Size field. The nominal is 0.05 mm less on the MEMS parts and
+  0.10 mm less on ClearClock. Abracon gives only the maximum for ASE and ASD.
 - **The enable code differs:** "enable on pin 2" is `2` on AK2 but `3` on AK2A, AK3A, AX3, AK5 and AK7.
 - **AX5 and AX7, pins 7 and 8:** factory use, don't connect them. Abracon doesn't require them to be soldered.
 - **Supply current** of the ClearClock parts is given by Abracon at one supply voltage and frequency only, which the

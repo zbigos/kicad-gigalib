@@ -3,7 +3,7 @@
 	(generator "gigalib")
 	(generator_version "1.0")
 	(layer "F.Cu")
-	(descr "Abracon AK7 oscillator, 7.0 x 5.0 mm, 1.8 mm high, Abracon recommended land pattern")
+	(descr "Abracon AK7 oscillator, 7.0 x 5.0 mm, 1.9 mm high max, Abracon recommended land pattern")
 	(tags "clock oscillator XO SMD Abracon AK7")
 	(attr smd)
 	(property "Reference" "REF**" (at 0 -4.15 0) (layer "F.SilkS") (uuid "41fdd384-3a5d-5898-9cf9-78ae98cf9cf3")

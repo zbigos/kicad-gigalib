@@ -1,4 +1,5 @@
 # Abracon four-pad ceramic crystals. All dimensions in mm.
+# height: the MAXIMUM Abracon allows, so that the 3D model never looks lower than the part can be.
 # body, term_*, pad_*: page 2 of each series' datasheet, "Outline drawing" and "Recommended land pattern".
 # pad_gap_*, term_gap_*: free gap BETWEEN the pads, as Abracon prints it.
 # lid_*, corner_r: not dimensioned; scaled off the drawing, 3D model only.
@@ -21,20 +22,20 @@ lid_inset_y = 0.15
 lid_r = 0.25
 corner_r = 0.2
 
-[ABM81]                     # same drawing, 0.65 +-0.05 high
+[ABM81]                     # same drawing
 copy = "ABM8"
-height = 0.65
+height = 0.70               # 0.65 +-0.05
 lid_t = 0.20
 
-[ABM82]                     # same drawing, 0.60 +-0.10 high
+[ABM82]                     # same drawing
 copy = "ABM8"
-height = 0.60
+height = 0.70               # 0.60 +-0.10
 lid_t = 0.18
 
 [ABM10]                     # ABM10.pdf
 body_l = 2.5
 body_w = 2.0
-height = 0.50               # +0.2 / -0.1: can be 0.70 high
+height = 0.70               # 0.50 +0.2 / -0.1
 pad_l = 0.9
 pad_w = 0.8
 pad_gap_x = 0.75
@@ -49,8 +50,9 @@ lid_inset_y = 0.08
 lid_r = 0.15
 corner_r = 0.12
 
-[ABM10-166]                 # ABM10-166-12.000MHz.pdf, revised 06/21/2016, page 2: same body, larger land, 0.50 max
+[ABM10-166]                 # ABM10-166-12.000MHz.pdf, revised 06/21/2016, page 2: same body, larger land
 copy = "ABM10"
+height = 0.50               # maximum; no nominal given
 pad_l = 1.15
 pad_w = 1.0
 pad_gap_x = 0.6

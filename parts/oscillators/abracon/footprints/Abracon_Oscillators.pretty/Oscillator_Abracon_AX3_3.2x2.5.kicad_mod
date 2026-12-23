@@ -3,7 +3,7 @@
 	(generator "gigalib")
 	(generator_version "1.0")
 	(layer "F.Cu")
-	(descr "Abracon AX3 oscillator, 3.2 x 2.5 mm, 1.0 mm high, Abracon recommended land pattern")
+	(descr "Abracon AX3 oscillator, 3.2 x 2.5 mm, 1.1 mm high max, Abracon recommended land pattern")
 	(tags "clock oscillator XO SMD Abracon AX3")
 	(attr smd)
 	(property "Reference" "REF**" (at 0 -2.4 0) (layer "F.SilkS") (uuid "32ad7248-8320-5ad4-bae0-469e91522e1a")

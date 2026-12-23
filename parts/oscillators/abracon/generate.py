@@ -226,7 +226,7 @@ def main() -> None:
         (fpdir / f"{name}.kicad_mod").write_text(c.footprint(
             name, P[k], f"{a.model_root.rstrip('/')}/{LIB}.3dshapes",
             f"Abracon {k} oscillator, {g.num(P[k]['body_l'], 1)} x {g.num(P[k]['body_w'], 1)} mm, "
-            f"{g.num(P[k]['height'], 1)} mm high, Abracon recommended land pattern",
+            f"{g.num(P[k]['height'], 1)} mm high max, Abracon recommended land pattern",
             f"clock oscillator XO SMD Abracon {k}"))
     (a.out / "symbols").mkdir(parents=True, exist_ok=True)
     (a.out / "symbols" / f"{LIB}.kicad_sym").write_text(

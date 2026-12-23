@@ -2,12 +2,12 @@
 
 258 orderable part numbers.
 
-| Series | Size | Frequencies in the library | Parts |
+| Series | Size (maximum height) | Frequencies in the library | Parts |
 |---|---|---|---|
 | ABM8 | 3.2 x 2.5 x 0.8 mm | 12 to 114.285 MHz | 199 |
-| ABM81 | 3.2 x 2.5 x 0.65 mm | 12 and 27.12 MHz | 2 |
-| ABM82 | 3.2 x 2.5 x 0.6 mm | 25 and 40 MHz | 2 |
-| ABM10 | 2.5 x 2.0 x 0.5 mm | 16 to 48 MHz | 54 |
+| ABM81 | 3.2 x 2.5 x 0.7 mm | 12 and 27.12 MHz | 2 |
+| ABM82 | 3.2 x 2.5 x 0.7 mm | 25 and 40 MHz | 2 |
+| ABM10 | 2.5 x 2.0 x 0.7 mm | 16 to 48 MHz | 54 |
 | ABM10-166 | 2.5 x 2.0 x 0.5 mm, own land pattern | 12 MHz | 1 |
 
 ABM8-272-T3 (12 MHz, 10 pF, 50 Ω) has its own Abracon drawing and is included.
@@ -56,7 +56,7 @@ stops the script.
 
 **Footprints:** pin 1 is bottom left, as in Abracon's top view. The pin 1 triangle sits outside the courtyard.
 
-**3D models** are drawn from the datasheet dimensions, at the maximum height where Abracon gives no nominal one. The
+**3D models** are drawn from the datasheet dimensions, at the maximum height Abracon allows. The
 lid is scaled off the drawing. There is no solder model: the terminals are underneath.
 
 ## What was checked
@@ -71,7 +71,8 @@ lid is scaled off the drawing. There is no solder model: the terminals are under
 ## Check before use
 
 - **The part list is a snapshot of distributor stock,** not Abracon's full range, and some parts may be missing.
-- **ABM10 can be 0.7 mm high:** Abracon gives 0.5 +0.2/-0.1 mm.
+- **Heights are maximums,** in the 3D models and in the Size field. Nominal: ABM81 0.65 mm, ABM82 0.60 mm, ABM10
+  0.50 mm. Abracon gives only the maximum for ABM8 and ABM10-166.
 - **ABM10-166 needs its own footprint.** Its land is larger than that of the other ABM10.
 - **From 64 MHz up ABM8 is a 3rd overtone crystal** and needs an oscillator circuit made for that. See the Mode field.
 - **Chamfered pad:** it can be on pin 1, 2, 3 or 4, depending on the series and lot. It doesn't mark pin 1.

@@ -3,7 +3,7 @@
 	(generator "gigalib")
 	(generator_version "1.0")
 	(layer "F.Cu")
-	(descr "Abracon ASFLMB oscillator, 5.0 x 3.2 mm, 0.85 mm high, Abracon recommended land pattern")
+	(descr "Abracon ASFLMB oscillator, 5.0 x 3.2 mm, 0.9 mm high max, Abracon recommended land pattern")
 	(tags "clock oscillator XO SMD Abracon ASFLMB")
 	(attr smd)
 	(property "Reference" "REF**" (at 0 -2.75 0) (layer "F.SilkS") (uuid "b99cd401-7ac2-5f66-91af-f17fc92341b9")

@@ -3,7 +3,7 @@
 	(generator "gigalib")
 	(generator_version "1.0")
 	(layer "F.Cu")
-	(descr "Abracon ABM8 crystal, 3.2 x 2.5 mm, 0.8 mm high, Abracon recommended land pattern")
+	(descr "Abracon ABM8 crystal, 3.2 x 2.5 mm, 0.8 mm high max, Abracon recommended land pattern")
 	(tags "crystal quartz SMD Abracon ABM8")
 	(attr smd)
 	(property "Reference" "REF**" (at 0 -2.45 0) (layer "F.SilkS") (uuid "6cce2546-b886-5613-a685-4a36a9484b74")
