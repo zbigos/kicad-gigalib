@@ -39,8 +39,10 @@ def rounded(shape, r):
         return shape
 
 
-def write(shapes, dst: Path) -> None:
+def write(shapes, dst: Path, compact: bool = False) -> None:
     """Write [(shape, (r, g, b)), ...] as one coloured STEP assembly.
+
+    compact leaves out the curves repeated in surface coordinates: same shape, half the size.
 
     A fourth value is an opacity (alpha), for see-through parts.
     """
@@ -57,6 +59,7 @@ def write(shapes, dst: Path) -> None:
         st.AddComponent(asm, lab, TopLoc_Location())
     st.UpdateAssemblies()
     Interface_Static.SetCVal_s("write.step.schema", "AP214IS")
+    Interface_Static.SetIVal_s("write.surfacecurve.mode", 0 if compact else 1)
     w = STEPCAFControl_Writer()
     w.SetColorMode(True)
     w.Transfer(doc, STEPControl_AsIs)
