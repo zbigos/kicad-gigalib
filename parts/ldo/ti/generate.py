@@ -17,7 +17,6 @@ from __future__ import annotations
 
 import argparse
 import csv
-import itertools
 import json
 import math
 import sys
@@ -128,7 +127,7 @@ def side(name: str, typ: str, neg: bool) -> str:
 
 # pin-name boxes, used to size the body so that no two names meet (mm)
 CHAR_W, TEXT_H, INSET = 1.2, 1.3, 0.5
-SIDE_GAP, GAP = 1.0, 0.3       # names side by side read as one word sooner than stacked ones
+SIDE_GAP, GAP, CORNER_GAP = 1.0, 0.7, 0.3    # side by side (reads as one word), stacked, corner to corner
 
 
 def text_len(name: str) -> float:
@@ -142,30 +141,42 @@ def meet(a: tuple, b: tuple) -> bool:
         return dx < SIDE_GAP
     if dx <= 0:
         return dy < GAP
-    return math.hypot(dx, dy) < GAP
+    return math.hypot(dx, dy) < CORNER_GAP
 
 
-def fit_body(left: list, right: list, bottom: list, bot: float) -> tuple[float, list]:
-    """Narrowest body, and x of each bottom pin, where no two pin names meet.
-    left and right are (name, y), bottom is names."""
+def side_box(name: str, y: float, edge: float, inward: int) -> tuple:
+    x0, x1 = sorted((edge + inward * INSET, edge + inward * (INSET + text_len(name))))
+    return (x0, y - TEXT_H / 2, x1, y + TEXT_H / 2)
+
+
+def fit_body(half_w: float, min_rows: int, left: list, right: list, bottom: list) -> tuple[float, float, list, list]:
+    """Lowest body of the given half width where no two pin names meet; a body is never widened
+    for the bottom names. left is (name, row), right is names top to bottom, bottom is names.
+    Returns top, bottom edge, the row of each right pin and the x of each bottom pin."""
     G = 2.54
     n = len(bottom)
-    for k in range(2, 20):
-        half_w = k * G
-        sides = ([(-half_w + INSET, y - TEXT_H / 2, -half_w + INSET + text_len(t), y + TEXT_H / 2) for t, y in left]
-                 + [(half_w - INSET - text_len(t), y - TEXT_H / 2, half_w - INSET, y + TEXT_H / 2) for t, y in right])
-        if any(meet(a, b) for i, a in enumerate(sides) for b in sides[i + 1:]):
-            continue
-        cols = [i * G for i in range(1 - k, k)]
-        choices = list(itertools.combinations(cols, n))
-        # centred first, then as close to 5.08 mm apart as it goes, then left of centre
-        choices.sort(key=lambda c: (abs(sum(c)) / max(n, 1),
-                                    sum(abs(q - p - 2 * G) for p, q in zip(c, c[1:])), sum(c)))
-        for xs in choices:
+    # a right name that would meet the left name in its row moves one row down
+    taken = {row: name for name, row in left}
+    right_rows, row = [], 0
+    for name in right:
+        row += 1
+        while row in taken and meet(side_box(taken[row], 0, -half_w, 1), side_box(name, 0, half_w, -1)):
+            row += 1
+        right_rows.append(row)
+    rows = max([r for _, r in left] + right_rows + [min_rows])
+    xs = [(i - (n - 1) / 2) * 2 * G for i in range(n)]       # centred, 5.08 mm apart
+    for total in range(rows, rows + 8):
+        top = math.ceil(total / 2) * G
+        bot = top - (total + 1) * G
+        # the NR pin goes to the bottom row, or stays in its own if a bottom name is in the way
+        lowest = [total if t.startswith("NR") else r for t, r in zip(right, right_rows)]
+        for at in (lowest, right_rows):
+            sides = ([side_box(t, top - r * G, -half_w, 1) for t, r in left]
+                     + [side_box(t, top - r * G, half_w, -1) for t, r in zip(right, at)])
             boxes = [(x - TEXT_H / 2, bot + INSET, x + TEXT_H / 2, bot + INSET + text_len(t))
                      for x, t in zip(xs, bottom)]
             if not any(meet(a, b) for a in boxes for b in sides):
-                return half_w, list(xs)
+                return top, bot, at, xs
     raise ValueError("pin names do not fit")
 
 
@@ -196,15 +207,22 @@ def base_symbol(name: str, pins: list[dict]) -> str:
     # negative regulators keep their unconnected pins hidden (TPS7A33 has 12)
     nc = [] if neg else groups["NC"]
     hidden_nc = groups["NC"] if neg else []
-    has_nr = any(x[0]["name"].startswith("NR") for x in R)
-    rows = max(len(L) + (len(nc) and len(nc) + 1), len(R), 3 if has_nr else 2)
-    top = math.ceil(rows / 2) * G
-    bot = top - (rows + 1) * G
+    plain = lambda grps: max([len(x[0]["name"].replace("~{", "").replace("}", "")) for x in grps] + [0])
+    if neg:
+        half_w = max(math.ceil(((plain(L) + plain(R[:2])) * 1.1 + 2.0) / 2 / G) * G, 2 * G)
+    else:
+        lw = max([len(x[0]["name"]) for x in L] + [0])
+        rw = max([len(x[0]["name"]) for x in R] + [0])
+        half_w = max(math.ceil(((lw + rw) * 0.7 + 2.5) / 2 / G) * G, math.ceil(len(B) * G / 2 / G + 0.5) * G, 2 * G)
+    # height cannot help a single name that is longer than the body (SENSE/FB)
+    longest = max(text_len(x[0]["name"]) for x in L + R)
+    half_w = max(half_w, math.ceil((longest + 2 * INSET) / 2 / G) * G)
+    left = [(x[0]["name"], i + 1) for i, x in enumerate(L)] + [(p["name"], len(L) + 2 + i) for i, p in enumerate(nc)]
+    min_rows = 3 if neg or any(x[0]["name"].startswith("NR") for x in R) else 2
+    top, bot, right_rows, xs = fit_body(half_w, min_rows, left, [x[0]["name"] for x in R], [x[0]["name"] for x in B])
     left_at = [top - G * (i + 1) for i in range(len(L))]
     nc_at = [top - G * (len(L) + 2 + i) for i in range(len(nc))]
-    right_at = [bot + G if x[0]["name"].startswith("NR") else top - G * (i + 1) for i, x in enumerate(R)]
-    half_w, xs = fit_body([(x[0]["name"], y) for x, y in zip(L, left_at)] + [(p["name"], y) for p, y in zip(nc, nc_at)],
-                          [(x[0]["name"], y) for x, y in zip(R, right_at)], [x[0]["name"] for x in B], bot)
+    right_at = [top - G * r for r in right_rows]
     POS[name] = (top + 1.27 + G * 0.5, bot - 2 * G)
     out = [f"\t(symbol {g.q(name)}\n\t\t(exclude_from_sim no) (in_bom yes) (on_board yes)\n",
            g.symbol_property("Reference", "U", 0, top + 1.27 + G * 0.5, hidden=False),
