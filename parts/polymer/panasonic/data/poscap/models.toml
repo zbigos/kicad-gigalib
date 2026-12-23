@@ -1,0 +1,33 @@
+# Panasonic's own STEP models for POSCAP (https://industrial.panasonic.com/ww/downloads/cad-download, zips DS_POS_<CASE>*.zip, fetched 2026-12-18).
+# Copied (ASCII names, zip names were ASCII) to vendor_step/poscap/<CASE>.stp (the D* files are *.STEP in the zips, STEP AP214/AP203; B-sizes are Autodesk-generated AP214).
+# Measured with OpenCascade (STEPControl_Reader + BRepBndLib), coordinates as in the file (mm). height = extent along the UP axis. NOTE the files are NOT normalised: origin is not the body centre
+# for B2, and the up axis / flip differs per model:
+#   B1S : bbox X[-1.400,1.400] Y[-0.100,1.000] Z[-1.750,1.750] size 2.800x1.100x3.500. Terminal axis Z. UP = +Y (board plane Y=-0.100: thin 0.1 mm face-down terminal feet Z 0.95..1.75 / -1.75..-0.95, body Y 0..1.0).
+#   B2  : bbox X[-15.157,-12.357] Y[1.602,3.502] Z[-1.750,1.750] size 2.800x1.900x3.500 (centre X=-13.757, NOT at origin!). Terminal axis Z. UP = +Y (board plane Y=1.602, L-shaped terminals).
+#   B2S : bbox X[-1.400,1.400] Y[-1.900,0.100] Z[-1.750,1.750] size 2.800x2.000x3.500. Terminal axis Z. UP = -Y (upside down: board plane Y=+0.100, face-down feet). Height 2.0 vs 1.9 nominal (+0.1 tol).
+#   D2E : bbox X[-2.150,2.150] Y[-0.854,0.950] Z[-3.650,3.650] size 4.301x1.804x7.300. Terminal axis Z. UP = -Y (feet at Y=+0.950 = board plane, wrap up the ends).
+#   D3L : bbox X[-2.150,2.150] Y[-1.235,1.570] Z[-3.650,3.650] size 4.301x2.805x7.300. Terminal axis Z. UP = -Y (board plane Y=+1.570).
+#   D4  : bbox X[-2.150,2.150] Y[-1.804,2.000] Z[-3.650,3.650] size 4.301x3.804x7.300. Terminal axis Z. UP = -Y (board plane Y=+2.000).
+#   D2  : bbox X[-2.150,2.150] Y[-0.904,1.000] Z[-3.650,3.650] size 4.301x1.904x7.300. Terminal axis Z. UP = -Y (board plane Y=+1.000).
+#   D15 : bbox X[-2.150,2.150] Y[-0.505,0.900] Z[-3.650,3.650] size 4.301x1.405x7.300. Terminal axis Z. UP = -Y (board plane Y=+0.900).
+#   D15S: bbox X[-2.150,2.150] Y[0.050,1.450] Z[-3.700,3.700] size 4.300x1.400x7.400. Terminal axis Z. UP = +Y (board plane Y=0.050, terminal feet Y 0.05..0.15, body from 0.10).
+#   D2S : bbox X[-3.650,3.650] Y[-0.050,1.850] Z[-2.150,2.150] size 7.300x1.900x4.300. Terminal axis X (!). UP = +Y (board plane Y=-0.050).
+# ANODE SIDE: the models carry NO polarity marking (no dot, bevel or colour; bodies are single-colour, white/grey-coloured terminals). Checked by mirroring the body about the mid-plane perpendicular to the terminal axis and
+#   boolean-subtracting: B1S/B2/B2S/D2E bodies are exactly mirror-symmetric; D15S/D2S differ only by two diagonal 0.6x0.6 mm, 0.02 mm-high pads on the top (point-symmetric, not polarity).
+#   Only D15S has a usable cue: its terminals are unequal (+Z terminal foot 1.14 mm vs -Z 1.51 mm, matching datasheet S1(+ side)=1.1 / S2(- side)=1.4) -> anode (+) at +Z in the file. All others: orientation is
+#   visually irrelevant (symmetric); the other models' terminals differ only by ~0.04 mm in foot length (D2E: +Z foot 1.18 vs -Z 1.14), D2S terminals 1.02 (-X) vs 0.86 (+X) although the datasheet gives S1=S2=1.0 -> not conclusive.
+#   CHECK: add a dot/'+' marking in the generator on the anode end (-X after normalisation) if a visible polarity mark is wanted; for D15S flip so +Z -> -X, for the rest any flip.
+# models.toml unit: height in mm = extent along UP axis as measured above. Note D15 height 1.405 vs 1.4 nominal, D3L 2.805 vs 2.8 (model rounding).
+# Panasonic also offers B1, B1G, B15G, D12, D15E zips (not needed: no active part uses these size codes).
+
+[models]
+B1S  = { src = "B1S", height = 1.1 }
+B2S  = { src = "B2S", height = 2.0 }
+B2   = { src = "B2", height = 1.9 }
+D2E  = { src = "D2E", height = 1.804 }
+D3L  = { src = "D3L", height = 2.805 }
+D4   = { src = "D4", height = 3.804 }
+D2   = { src = "D2", height = 1.904 }
+D15  = { src = "D15", height = 1.405 }
+D15S = { src = "D15S", height = 1.4 }
+D2S  = { src = "D2S", height = 1.9 }

@@ -1,0 +1,13 @@
+# Panasonic SP-Cap (conductive polymer aluminum, molded chip) series LR
+# Source table: ABE0000C51 "Characteristics list" (Characteristics list), datasheet revision 29-May-26; https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ABE0000C51.pdf
+# Conditions: ripple current: 100 kHz / +45 C (mA rms); ESR: 100 kHz / +20 C, max (mOhm); tolerance +/-20 % (120 Hz / +20 C); tan_delta = series spec limit (<= 0.06 at 120 Hz / +20 C), not a per-part value; leakage_uA = 0.1*C*V (uA, 2 min) as in the datasheet spec and the Panasonic model list; endurance_h: +105 C 2000 h (rated voltage)
+# voltage_V / capacitance_uF decoded from the MPN and cross-checked with the table cells and the Panasonic model list (industrial.panasonic.com/ww/products/pt/sp-cap/models); H_mm = datasheet H (nominal; SR/LR: 1.0 max)
+# NRFND parts omitted. Status "active" = listed active or New on the Panasonic model list (fetched 2026-12-18).
+# CHECK: model list shows ESR 6 mOhm / 7500 mA for EEFLR0G121R and EEFLR0J680R; datasheet table and part-number explanation (R = 9 mOhm at 4-6.3 V) say 9 / 6300 -> datasheet used.
+mpn,series,voltage_V,capacitance_uF,tolerance,package,L_mm,W_mm,H_mm,esr_mohm,esr_freq_Hz,ripple_mA,ripple_freq_Hz,ripple_temp_C,leakage_uA,tan_delta,endurance_h,temp_range,status
+EEFLR0D221R,LR,2.0,220,+/-20%,7343-1.0-3T,7.3,4.3,1.0,6.0,100000,7500,100000,45,44.0,0.06,2000,-55 to 105,active
+EEFLR0D221R4,LR,2.0,220,+/-20%,7343-1.0-3T,7.3,4.3,1.0,4.5,100000,8500,100000,45,44.0,0.06,2000,-55 to 105,active
+EEFLR0E181R,LR,2.5,180,+/-20%,7343-1.0-3T,7.3,4.3,1.0,6.0,100000,7500,100000,45,45.0,0.06,2000,-55 to 105,active
+EEFLR0E181R4,LR,2.5,180,+/-20%,7343-1.0-3T,7.3,4.3,1.0,4.5,100000,8500,100000,45,45.0,0.06,2000,-55 to 105,active
+EEFLR0G121R,LR,4.0,120,+/-20%,7343-1.0-3T,7.3,4.3,1.0,9.0,100000,6300,100000,45,48.0,0.06,2000,-55 to 105,active
+EEFLR0J680R,LR,6.3,68,+/-20%,7343-1.0-3T,7.3,4.3,1.0,9.0,100000,6300,100000,45,42.8,0.06,2000,-55 to 105,active

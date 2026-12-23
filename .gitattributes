@@ -1,5 +1,6 @@
 *               text=auto eol=lf
 *.pdf           binary
+*.stp           -text -diff
 *.step          text eol=lf linguist-generated -diff
 *.kicad_sym     linguist-generated
 *.kicad_mod     linguist-generated

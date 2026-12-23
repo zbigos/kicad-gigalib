@@ -8,6 +8,8 @@ and 3D model filled in.
 |---|---|---|---|---|
 | [MLCC](parts/mlcc/murata/) | Murata | GRM, GRT, GCM, GJM, GQM, GCJ, GRJ; 008004 to 2220 | 22,259 | 290 |
 | [Resistors](parts/resistors/panasonic/) | Panasonic | ERJ thick film: general, precision, anti-sulfur, current sense, wide terminal; 01005 to 2512 | 18,213 | 26 |
+| [Can capacitors](parts/electrolytic/panasonic/) | Panasonic | Aluminium FK, FN, TG and polymer hybrid Z series, incl. anti-vibration; 4 to 18 mm | 1,176 | 31 |
+| [Polymer capacitors](parts/polymer/panasonic/) | Panasonic | POSCAP (tantalum) and SP-Cap (aluminium), 2- and 3-terminal | 426 | 20 |
 | [Spacers](parts/spacers/wurth/) | Wurth Elektronik | WA-SMST and WA-SMSA SMT spacers, through hole and M3 / M4 | 158 | 85 |
 
 Each vendor folder has a README on what is in it, where the data came from, how
@@ -24,6 +26,8 @@ parts/<type>/<vendor>/
     data/               everything read off the vendor's documents
     data/generated/     lists written by generate.py for make_models.py
     datasheets/         the documents themselves
+    vendor_step/        the vendor's own 3D models, where there are any
+    mark_models.py      marked copies of the 3D models, on demand (not for MLCCs)
     symbols/            *.kicad_sym   (generated)
     footprints/         *.pretty      (generated)
     3dmodels/           *.3dshapes    (generated)
@@ -39,14 +43,14 @@ KiCad 8 or newer.
 2. **Preferences → Configure Paths**: add `GIGALIB_DIR`, pointing at the
    repository root. The footprints find their 3D models through it.
 3. **Preferences → Manage Footprint Libraries**: add the `.pretty` folders. Keep
-   the folder name as nickname (`Murata_MLCC`, `Panasonic_Resistors`), because
+   the folder name as nickname (for example `Murata_MLCC`), because
    the symbols refer to them by it.
 4. **Preferences → Manage Symbol Libraries**: add the `.kicad_sym` files you
    want, or use the database library below to get everything at once.
 
 ### Database library
 
-Instead of 62 symbol libraries, you can have one searchable table per part type:
+Instead of 68 symbol libraries, you can have one searchable table per part type:
 
 ```sh
 python tools/make_db.py          # writes database/ (not in git)
@@ -75,6 +79,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). AI agents: [AGENTS.md](AGENTS.md).
 
 ## Vendor documents
 
-The files in `datasheets/` are the vendors' own and stay under their terms. They
+The files in `datasheets/` and `vendor_step/` are the vendors' own and stay under their terms. They
 are here so that every value can be traced to the revision it was read from.
 This project is not affiliated with or endorsed by the vendors.

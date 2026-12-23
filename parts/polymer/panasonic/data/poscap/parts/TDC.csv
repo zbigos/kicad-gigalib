@@ -1,0 +1,25 @@
+# Panasonic POSCAP TDC (125 C guaranteed high voltage 16-35 V; B2/D2/D3L), conductive polymer tantalum solid capacitors, SMD molded chip, polarized
+# Source table: datasheet https://industrial.panasonic.com/cdbs/www-data/pdf/AAA8000/AAA8000C83.pdf rev 31-Oct-25 -- Characteristics list (TDC series); part list/status cross-read from industrial.panasonic.com POSCAP model list (fetched 2026-12-18)
+# Conditions: capacitance tolerance +/-20 % (120 Hz/+20 C); ESR = max at esr_freq_Hz/+20 C; ripple_mA = rated ripple current (mA rms) at ripple_freq_Hz and ripple_temp_C (45 C for TPx/TCx, 105 C for TQx/TDC); tan_delta max at 120 Hz/+20 C; leakage_uA max after 5 min at rated V
+# NRFND (not recommended for new design) parts are excluded. endurance_h = guaranteed life at endurance_temp_C (last column; 85 C rated parts exist in TPE/TPB) with rated voltage applied. temp_range = category temperature range in C (min..max)
+mpn,series,voltage_V,capacitance_uF,tolerance,case,L_mm,W_mm,H_mm,esr_mohm,esr_freq_Hz,ripple_mA,ripple_freq_Hz,ripple_temp_C,leakage_uA,tan_delta,endurance_h,temp_range,status,endurance_temp_C
+16TDC33MB2,TDC,16,33,+/-20%,B2,3.5,2.8,1.9,90,100000,1000,100000,105,158.4,0.1,1000,-55..125,Active,125
+16TDC47MBD2,TDC,16,47,+/-20%,D2,7.3,4.3,1.9,70,100000,1250,100000,105,75.2,0.1,1000,-55..125,Active,125
+16TDC47MD2,TDC,16,47,+/-20%,D2,7.3,4.3,1.9,55,100000,1450,100000,105,75.2,0.1,1000,-55..125,Active,125
+16TDC68MD2,TDC,16,68,+/-20%,D2,7.3,4.3,1.9,50,100000,1500,100000,105,108.8,0.1,1000,-55..125,Active,125
+16TDC100MD2,TDC,16,100,+/-20%,D2,7.3,4.3,1.9,50,100000,1800,100000,105,160,0.1,1000,-55..125,Active,125
+16TDC150MD3,TDC,16,150,+/-20%,D3L,7.3,4.3,2.8,50,100000,1800,100000,105,240,0.1,1000,-55..125,Active,125
+16TDC220MD3,TDC,16,220,+/-20%,D3L,7.3,4.3,2.8,50,100000,1750,100000,105,352,0.1,1000,-55..125,Active,125
+20TDC22MB2,TDC,20,22,+/-20%,B2,3.5,2.8,1.9,90,100000,1000,100000,105,132,0.1,1000,-55..125,Active,125
+20TDC33MD2,TDC,20,33,+/-20%,D2,7.3,4.3,1.9,60,100000,1400,100000,105,66,0.1,1000,-55..125,Active,125
+20TDC47MD2,TDC,20,47,+/-20%,D2,7.3,4.3,1.9,55,100000,1450,100000,105,94,0.1,1000,-55..125,Active,125
+20TDC100MD3,TDC,20,100,+/-20%,D3L,7.3,4.3,2.8,55,100000,1700,100000,105,200,0.1,1000,-55..125,Active,125
+25TDC15MB,TDC,25,15,+/-20%,B2,3.5,2.8,1.9,100,100000,900,100000,105,112.5,0.1,1000,-55..125,Active,125
+25TDC15MD2,TDC,25,15,+/-20%,D2,7.3,4.3,1.9,90,100000,1000,100000,105,37.5,0.1,1000,-55..125,Active,125
+25TDC22MD2,TDC,25,22,+/-20%,D2,7.3,4.3,1.9,60,100000,1400,100000,105,55,0.1,1000,-55..125,Active,125
+25TDC33MD2,TDC,25,33,+/-20%,D2,7.3,4.3,1.9,60,100000,1400,100000,105,82.5,0.1,1000,-55..125,Active,125
+25TDC68MD3,TDC,25,68,+/-20%,D3L,7.3,4.3,2.8,70,100000,1400,100000,105,170,0.1,1000,-55..125,Active,125
+25TDC100MD3,TDC,25,100,+/-20%,D3L,7.3,4.3,2.8,60,100000,1600,100000,105,250,0.1,1000,-55..125,Active,125
+35TDC10MD2,TDC,35,10,+/-20%,D2,7.3,4.3,1.9,180,100000,820,100000,105,35,0.1,1000,-55..125,Active,125
+35TDC15MD2,TDC,35,15,+/-20%,D2,7.3,4.3,1.9,150,100000,900,100000,105,52.5,0.1,1000,-55..125,Active,125
+35TDC22MD2,TDC,35,22,+/-20%,D2,7.3,4.3,1.9,150,100000,900,100000,105,77,0.1,1000,-55..125,Active,125

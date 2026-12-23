@@ -1,0 +1,461 @@
+# Panasonic SMD conductive polymer HYBRID aluminum electrolytic (V-chip) packages, one [packages."<id>"] per case size + variant.
+# Sources: the 15 SMD hybrid series delivery specifications (see series.toml; dimension tables + vibration-proof dimension tables read from each PDF) and
+# Panasonic "Mounting specification / Land (Pad) pattern" page of DMD0000COL4.pdf ("Soldering specifications/ Packaging Specifications", rev 30-Jan-26) -- the individual hybrid
+# datasheets have NO land pattern page; the land tables only exist in that shared document.
+# Comparison with the aluminium file (alu_packages.toml): standard dimension tables for C/D/D8/F/G are IDENTICAL to the aluminium D5x5.8 / D6.3x5.8 / D6.3x7.7 / D8x10.2 / D10x10.2;
+#   standard land a/b/c for C,D,D8,F,G are IDENTICAL; vibration-proof lands for F and G are IDENTICAL; vibration-proof land for D/D8 DIFFERS slightly (E 0.95 / F 0.65 here vs 1.0 / 0.7 in
+#   the aluminium file; here F+D+E = B = 3.6, so the alu 'CHECK' inconsistency does not occur). NEW vs aluminium: sizes G12 (10x12.5) and G16 (10x16.5) with their -AV variants
+#   (ZS/ZSU/ZU/ZUU: G12+G16, ZL: G16 only). 
+# Package ids reuse the aluminium naming (D5x5.8 ...); they have the same geometry as the aluminium ones except D6.3x5.8-AV / D6.3x7.7-AV (land E/F) -> keep hybrid footprints in their own library.
+# Hybrid datasheets also print G12/G16 with H = 11.0+/-0.2 (height_H_max below = 11.2), terminal W = 1.2+/-0.2, I = 3.2, P = 4.6 (no K value).
+#
+# ID scheme: D<dia>x<standard length>[-AV]. The -AV suffix is the anti-vibration (vibration-proof, 30 G) variant: its real can length is length_nom (e.g. 10.5 for D8x10.2-AV).
+#
+# GEOMETRY CONVENTION (KiCad-style, origin = can centre, mm):
+#   terminal axis along X, pad "1" = ANODE (+) at -X (left), pad "2" = CATHODE (-) at +X (right). Y = across the terminals. pad w = X size, pad h = Y size.
+#   Datasheet drawings show the terminal axis vertical with (-) at the TOP and (+) at the BOTTOM; this file maps bottom(+) -> -X, top(-) -> +X.
+# POLARITY: black marking band (with "-" sign) on the can top at the CATHODE side; seat plate chamfered at the two corners on the ANODE (+) side.
+# STANDARD LAND: a = gap between the two pads, b = pad length along the terminal axis, c = pad width across => pad_span = a + 2b; pad centres at x = -/+ (a+b)/2.
+# VIBRATION-PROOF LAND (cross/plus-shaped pad per polarity; letters A..H of the datasheet table, same definition as in alu_packages.toml):
+#   A gap between pads; B pad length along axis (centre stem); C overall width across (arm span); D arm length along axis; E arm inner edge to inner end of stem;
+#   F pad outer end to arms' outer edge; G arm overhang each side of the stem; H stem width. Arm rects carry the same pad number as the stem (one net per polarity).
+
+[packages."D5x5.8"]
+case_code = "C"
+anti_vibration = false
+used_by_series = ["ZA", "ZC", "ZK", "ZKU", "ZL"]
+dia = 5
+length_nom = 5.8   # can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 5.3
+plate_B = 5.3
+height_H_max = 6.5   # overall extent along terminal axis, max
+term_I = 2.2   # terminal length, reference
+term_W = 0.65
+term_W_tol = "+/-0.1"
+term_P = 1.5   # gap between terminal inner ends
+term_K = 0.35   # tip protrusion beyond plate
+term_K_tol = "+0.15/-0.20"
+land_a = 1.5   # gap between pads
+land_b = 2.8   # pad length (along axis)
+land_c = 1.6   # pad width (across)
+pad_span = 7.1   # a + 2b
+pad_l = 2.8
+pad_w = 1.6
+pads = [{num="1",x=-2.15,y=0,w=2.8,h=1.6},{num="2",x=2.15,y=0,w=2.8,h=1.6}]
+seat_plate_chamfer = 1.1   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 0.5   # radius of the two cathode corners, same source
+
+[packages."D6.3x5.8"]
+case_code = "D"
+anti_vibration = false
+used_by_series = ["ZA", "ZC", "ZK", "ZKU", "ZL"]
+dia = 6.3
+length_nom = 5.8   # can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 6.6
+plate_B = 6.6
+height_H_max = 7.8   # overall extent along terminal axis, max
+term_I = 2.6   # terminal length, reference
+term_W = 0.65
+term_W_tol = "+/-0.1"
+term_P = 1.8   # gap between terminal inner ends
+term_K = 0.35   # tip protrusion beyond plate
+term_K_tol = "+0.15/-0.20"
+land_a = 1.8   # gap between pads
+land_b = 3.2   # pad length (along axis)
+land_c = 1.6   # pad width (across)
+pad_span = 8.2   # a + 2b
+pad_l = 3.2
+pad_w = 1.6
+pads = [{num="1",x=-2.5,y=0,w=3.2,h=1.6},{num="2",x=2.5,y=0,w=3.2,h=1.6}]
+seat_plate_chamfer = 1.4   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 0.8   # radius of the two cathode corners, same source
+
+[packages."D6.3x5.8-AV"]
+case_code = "D"
+anti_vibration = true
+used_by_series = ["ZA", "ZC", "ZK", "ZKU", "ZL"]
+dia = 6.3
+length_nom = 6.1   # vibration-proof can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 6.6
+plate_B = 6.6
+height_H_max = 7.8   # overall extent along terminal axis, max
+plate_F = "0 to +0.15"   # side-view dimension F as printed (tolerance only; meaning not stated in datasheet) CHECK
+term_I = 2.4   # reference
+term_W = 0.65
+term_W_tol = "+/-0.1"
+term_P = 2.2   # gap between main terminals (reference)
+term_K = 0.35
+term_K_tol = "+0.15/-0.20"
+support_R = 1.1   # supportive terminal length along the axis
+support_R_tol = "+/-0.2"
+support_T = 1.05   # supportive terminal width across, measured outward from the edge of the main terminal
+support_T_tol = "+/-0.2"
+support_S = 3.3   # reference: distance between the two supportive-terminal pairs along the axis
+land_A = 1.2
+land_B = 3.6
+land_C = 3.2
+land_D = 2
+land_E = 0.95
+land_F = 0.65
+land_G = 1
+land_H = 1.2
+pad_span = 8.4   # 2B + A, outer edge to outer edge along the axis
+pad_l = 3.6   # B
+pad_w = 3.2   # C (cross arm span); stem width is H = 1.2
+pads = [
+  {num="1",x=-2.4,y=0,w=3.6,h=1.2},   # stem
+  {num="1",x=-2.55,y=0,w=2,h=3.2},   # arm
+  {num="2",x=2.4,y=0,w=3.6,h=1.2},   # stem
+  {num="2",x=2.55,y=0,w=2,h=3.2},   # arm
+]
+pad1_polygon = [[-4.2,-0.6], [-3.55,-0.6], [-3.55,-1.6], [-1.55,-1.6], [-1.55,-0.6], [-0.6,-0.6], [-0.6,0.6], [-1.55,0.6], [-1.55,1.6], [-3.55,1.6], [-3.55,0.6], [-4.2,0.6]]   # cross outline, one copper polygon
+pad2_polygon = [[4.2,-0.6], [3.55,-0.6], [3.55,-1.6], [1.55,-1.6], [1.55,-0.6], [0.6,-0.6], [0.6,0.6], [1.55,0.6], [1.55,1.6], [3.55,1.6], [3.55,0.6], [4.2,0.6]]   # cross outline, one copper polygon
+seat_plate_chamfer = 1.0   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 0.5   # radius of the two cathode corners, same source
+
+[packages."D6.3x7.7"]
+case_code = "D8"
+anti_vibration = false
+used_by_series = ["ZA", "ZC", "ZK", "ZKU", "ZL"]
+dia = 6.3
+length_nom = 7.7   # can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 6.6
+plate_B = 6.6
+height_H_max = 7.8   # overall extent along terminal axis, max
+term_I = 2.6   # terminal length, reference
+term_W = 0.65
+term_W_tol = "+/-0.1"
+term_P = 1.8   # gap between terminal inner ends
+term_K = 0.35   # tip protrusion beyond plate
+term_K_tol = "+0.15/-0.20"
+land_a = 1.8   # gap between pads
+land_b = 3.2   # pad length (along axis)
+land_c = 1.6   # pad width (across)
+pad_span = 8.2   # a + 2b
+pad_l = 3.2
+pad_w = 1.6
+pads = [{num="1",x=-2.5,y=0,w=3.2,h=1.6},{num="2",x=2.5,y=0,w=3.2,h=1.6}]
+seat_plate_chamfer = 1.4   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 0.8   # radius of the two cathode corners, same source
+
+[packages."D6.3x7.7-AV"]
+case_code = "D8"
+anti_vibration = true
+used_by_series = ["ZA", "ZC", "ZK", "ZKU", "ZL"]
+dia = 6.3
+length_nom = 8   # vibration-proof can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 6.6
+plate_B = 6.6
+height_H_max = 7.8   # overall extent along terminal axis, max
+plate_F = "0 to +0.15"   # side-view dimension F as printed (tolerance only; meaning not stated in datasheet) CHECK
+term_I = 2.4   # reference
+term_W = 0.65
+term_W_tol = "+/-0.1"
+term_P = 2.2   # gap between main terminals (reference)
+term_K = 0.35
+term_K_tol = "+0.15/-0.20"
+support_R = 1.1   # supportive terminal length along the axis
+support_R_tol = "+/-0.2"
+support_T = 1.05   # supportive terminal width across, measured outward from the edge of the main terminal
+support_T_tol = "+/-0.2"
+support_S = 3.3   # reference: distance between the two supportive-terminal pairs along the axis
+land_A = 1.2
+land_B = 3.6
+land_C = 3.2
+land_D = 2
+land_E = 0.95
+land_F = 0.65
+land_G = 1
+land_H = 1.2
+pad_span = 8.4   # 2B + A, outer edge to outer edge along the axis
+pad_l = 3.6   # B
+pad_w = 3.2   # C (cross arm span); stem width is H = 1.2
+pads = [
+  {num="1",x=-2.4,y=0,w=3.6,h=1.2},   # stem
+  {num="1",x=-2.55,y=0,w=2,h=3.2},   # arm
+  {num="2",x=2.4,y=0,w=3.6,h=1.2},   # stem
+  {num="2",x=2.55,y=0,w=2,h=3.2},   # arm
+]
+pad1_polygon = [[-4.2,-0.6], [-3.55,-0.6], [-3.55,-1.6], [-1.55,-1.6], [-1.55,-0.6], [-0.6,-0.6], [-0.6,0.6], [-1.55,0.6], [-1.55,1.6], [-3.55,1.6], [-3.55,0.6], [-4.2,0.6]]   # cross outline, one copper polygon
+pad2_polygon = [[4.2,-0.6], [3.55,-0.6], [3.55,-1.6], [1.55,-1.6], [1.55,-0.6], [0.6,-0.6], [0.6,0.6], [1.55,0.6], [1.55,1.6], [3.55,1.6], [3.55,0.6], [4.2,0.6]]   # cross outline, one copper polygon
+seat_plate_chamfer = 1.0   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 0.5   # radius of the two cathode corners, same source
+
+[packages."D8x10.2"]
+case_code = "F"
+anti_vibration = false
+used_by_series = ["ZA", "ZC", "ZE", "ZF", "ZK", "ZKU", "ZL", "ZT", "ZTU", "ZV", "ZVU"]
+dia = 8
+length_nom = 10.2   # can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 8.3
+plate_B = 8.3
+height_H_max = 10   # overall extent along terminal axis, max
+term_I = 3.4   # terminal length, reference
+term_W = 0.9
+term_W_tol = "+/-0.2"
+term_P = 3.1   # gap between terminal inner ends
+term_K = 0.7   # tip protrusion beyond plate
+term_K_tol = "+/-0.2"
+land_a = 3.1   # gap between pads
+land_b = 4   # pad length (along axis)
+land_c = 2   # pad width (across)
+pad_span = 11.1   # a + 2b
+pad_l = 4
+pad_w = 2
+pads = [{num="1",x=-3.55,y=0,w=4,h=2},{num="2",x=3.55,y=0,w=4,h=2}]
+seat_plate_chamfer = 1.8   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 1.0   # radius of the two cathode corners, same source
+
+[packages."D8x10.2-AV"]
+case_code = "F"
+anti_vibration = true
+used_by_series = ["ZA", "ZC", "ZE", "ZF", "ZK", "ZKU", "ZL", "ZT", "ZTU", "ZV", "ZVU"]
+dia = 8
+length_nom = 10.5   # vibration-proof can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 8.3
+plate_B = 8.3
+height_H_max = 10   # overall extent along terminal axis, max
+plate_F = "0 to +0.15"   # side-view dimension F as printed (tolerance only; meaning not stated in datasheet) CHECK
+term_I = 3.4   # reference
+term_W = 1.2
+term_W_tol = "+/-0.2"
+term_P = 3.1   # gap between main terminals (reference)
+term_K = 0.7
+term_K_tol = "+/-0.2"
+support_R = 0.7   # supportive terminal length along the axis
+support_R_tol = "+/-0.2"
+support_T = 1.3   # supportive terminal width across, measured outward from the edge of the main terminal
+support_T_tol = "+/-0.2"
+support_S = 5.3   # reference: distance between the two supportive-terminal pairs along the axis
+land_A = 2.7
+land_B = 4
+land_C = 4.7
+land_D = 1.3
+land_E = 1
+land_F = 1.7
+land_G = 1.1
+land_H = 2.5
+pad_span = 10.7   # 2B + A, outer edge to outer edge along the axis
+pad_l = 4   # B
+pad_w = 4.7   # C (cross arm span); stem width is H = 2.5
+pads = [
+  {num="1",x=-3.35,y=0,w=4,h=2.5},   # stem
+  {num="1",x=-3,y=0,w=1.3,h=4.7},   # arm
+  {num="2",x=3.35,y=0,w=4,h=2.5},   # stem
+  {num="2",x=3,y=0,w=1.3,h=4.7},   # arm
+]
+pad1_polygon = [[-5.35,-1.25], [-3.65,-1.25], [-3.65,-2.35], [-2.35,-2.35], [-2.35,-1.25], [-1.35,-1.25], [-1.35,1.25], [-2.35,1.25], [-2.35,2.35], [-3.65,2.35], [-3.65,1.25], [-5.35,1.25]]   # cross outline, one copper polygon
+pad2_polygon = [[5.35,-1.25], [3.65,-1.25], [3.65,-2.35], [2.35,-2.35], [2.35,-1.25], [1.35,-1.25], [1.35,1.25], [2.35,1.25], [2.35,2.35], [3.65,2.35], [3.65,1.25], [5.35,1.25]]   # cross outline, one copper polygon
+seat_plate_chamfer = 1.5   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 1.0   # radius of the two cathode corners, same source
+
+[packages."D10x10.2"]
+case_code = "G"
+anti_vibration = false
+used_by_series = ["ZA", "ZC", "ZE", "ZF", "ZK", "ZKU", "ZL", "ZT", "ZTU", "ZV", "ZVU"]
+dia = 10
+length_nom = 10.2   # can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 10.3
+plate_B = 10.3
+height_H_max = 12   # overall extent along terminal axis, max
+term_I = 3.5   # terminal length, reference
+term_W = 0.9
+term_W_tol = "+/-0.2"
+term_P = 4.6   # gap between terminal inner ends
+term_K = 0.7   # tip protrusion beyond plate
+term_K_tol = "+/-0.2"
+land_a = 4.6   # gap between pads
+land_b = 4.1   # pad length (along axis)
+land_c = 2   # pad width (across)
+pad_span = 12.8   # a + 2b
+pad_l = 4.1
+pad_w = 2
+pads = [{num="1",x=-4.35,y=0,w=4.1,h=2},{num="2",x=4.35,y=0,w=4.1,h=2}]
+seat_plate_chamfer = 2.2   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 1.0   # radius of the two cathode corners, same source
+
+[packages."D10x10.2-AV"]
+case_code = "G"
+anti_vibration = true
+used_by_series = ["ZA", "ZC", "ZE", "ZF", "ZK", "ZKU", "ZL", "ZT", "ZTU", "ZV", "ZVU"]
+dia = 10
+length_nom = 10.5   # vibration-proof can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 10.3
+plate_B = 10.3
+height_H_max = 12   # overall extent along terminal axis, max
+plate_F = "0 to +0.15"   # side-view dimension F as printed (tolerance only; meaning not stated in datasheet) CHECK
+term_I = 3.5   # reference
+term_W = 1.2
+term_W_tol = "+/-0.2"
+term_P = 4.6   # gap between main terminals (reference)
+term_K = 0.7
+term_K_tol = "+/-0.2"
+support_R = 0.7   # supportive terminal length along the axis
+support_R_tol = "+/-0.2"
+support_T = 1.3   # supportive terminal width across, measured outward from the edge of the main terminal
+support_T_tol = "+/-0.2"
+support_S = 6.9   # reference: distance between the two supportive-terminal pairs along the axis
+land_A = 3.9
+land_B = 4.4
+land_C = 4.7
+land_D = 1.3
+land_E = 1.2
+land_F = 1.9
+land_G = 1.1
+land_H = 2.5
+pad_span = 12.7   # 2B + A, outer edge to outer edge along the axis
+pad_l = 4.4   # B
+pad_w = 4.7   # C (cross arm span); stem width is H = 2.5
+pads = [
+  {num="1",x=-4.15,y=0,w=4.4,h=2.5},   # stem
+  {num="1",x=-3.8,y=0,w=1.3,h=4.7},   # arm
+  {num="2",x=4.15,y=0,w=4.4,h=2.5},   # stem
+  {num="2",x=3.8,y=0,w=1.3,h=4.7},   # arm
+]
+pad1_polygon = [[-6.35,-1.25], [-4.45,-1.25], [-4.45,-2.35], [-3.15,-2.35], [-3.15,-1.25], [-1.95,-1.25], [-1.95,1.25], [-3.15,1.25], [-3.15,2.35], [-4.45,2.35], [-4.45,1.25], [-6.35,1.25]]   # cross outline, one copper polygon
+pad2_polygon = [[6.35,-1.25], [4.45,-1.25], [4.45,-2.35], [3.15,-2.35], [3.15,-1.25], [1.95,-1.25], [1.95,1.25], [3.15,1.25], [3.15,2.35], [4.45,2.35], [4.45,1.25], [6.35,1.25]]   # cross outline, one copper polygon
+seat_plate_chamfer = 1.8   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 1.0   # radius of the two cathode corners, same source
+
+[packages."D10x12.5"]
+case_code = "G12"
+anti_vibration = false
+used_by_series = ["ZS", "ZSU", "ZU", "ZUU"]
+dia = 10
+length_nom = 12.5   # can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 10.3
+plate_B = 10.3
+height_H_max = 11.2   # overall extent along terminal axis, max  (G12/G16: printed as 11.0+/-0.2)
+term_I = 3.2   # terminal length, reference
+term_W = 1.2
+term_W_tol = "+/-0.2"
+term_P = 4.6   # gap between terminal inner ends
+# term_K: not dimensioned for G12/G16 in the datasheet
+land_a = 4.6   # gap between pads
+land_b = 4.1   # pad length (along axis)
+land_c = 2   # pad width (across)
+pad_span = 12.8   # a + 2b
+pad_l = 4.1
+pad_w = 2
+pads = [{num="1",x=-4.35,y=0,w=4.1,h=2},{num="2",x=4.35,y=0,w=4.1,h=2}]
+seat_plate_chamfer = 2.2   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 1.0   # radius of the two cathode corners, same source
+
+[packages."D10x12.5-AV"]
+case_code = "G12"
+anti_vibration = true
+used_by_series = ["ZS", "ZSU", "ZU", "ZUU"]
+dia = 10
+length_nom = 12.8   # vibration-proof can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 10.3
+plate_B = 10.3
+height_H_max = 11.2   # overall extent along terminal axis, max  (G12/G16: printed as 11.0+/-0.2)
+plate_F = "0 to +0.15"   # side-view dimension F as printed (tolerance only; meaning not stated in datasheet) CHECK
+term_I = 3.2   # reference
+term_W = 1.2
+term_W_tol = "+/-0.2"
+term_P = 4.6   # gap between main terminals (reference)
+support_R = 0.7   # supportive terminal length along the axis
+support_R_tol = "+/-0.2"
+support_T = 1.3   # supportive terminal width across, measured outward from the edge of the main terminal
+support_T_tol = "+/-0.2"
+support_S = 6.9   # reference: distance between the two supportive-terminal pairs along the axis
+land_A = 3.9
+land_B = 4.4
+land_C = 4.7
+land_D = 1.3
+land_E = 1.2
+land_F = 1.9
+land_G = 1.1
+land_H = 2.5
+pad_span = 12.7   # 2B + A, outer edge to outer edge along the axis
+pad_l = 4.4   # B
+pad_w = 4.7   # C (cross arm span); stem width is H = 2.5
+pads = [
+  {num="1",x=-4.15,y=0,w=4.4,h=2.5},   # stem
+  {num="1",x=-3.8,y=0,w=1.3,h=4.7},   # arm
+  {num="2",x=4.15,y=0,w=4.4,h=2.5},   # stem
+  {num="2",x=3.8,y=0,w=1.3,h=4.7},   # arm
+]
+pad1_polygon = [[-6.35,-1.25], [-4.45,-1.25], [-4.45,-2.35], [-3.15,-2.35], [-3.15,-1.25], [-1.95,-1.25], [-1.95,1.25], [-3.15,1.25], [-3.15,2.35], [-4.45,2.35], [-4.45,1.25], [-6.35,1.25]]   # cross outline, one copper polygon
+pad2_polygon = [[6.35,-1.25], [4.45,-1.25], [4.45,-2.35], [3.15,-2.35], [3.15,-1.25], [1.95,-1.25], [1.95,1.25], [3.15,1.25], [3.15,2.35], [4.45,2.35], [4.45,1.25], [6.35,1.25]]   # cross outline, one copper polygon
+seat_plate_chamfer = 1.8   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 1.0   # radius of the two cathode corners, same source
+
+[packages."D10x16.5"]
+case_code = "G16"
+anti_vibration = false
+used_by_series = ["ZL", "ZS", "ZSU", "ZU", "ZUU"]
+dia = 10
+length_nom = 16.5   # can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 10.3
+plate_B = 10.3
+height_H_max = 11.2   # overall extent along terminal axis, max  (G12/G16: printed as 11.0+/-0.2)
+term_I = 3.2   # terminal length, reference
+term_W = 1.2
+term_W_tol = "+/-0.2"
+term_P = 4.6   # gap between terminal inner ends
+# term_K: not dimensioned for G12/G16 in the datasheet
+land_a = 4.6   # gap between pads
+land_b = 4.1   # pad length (along axis)
+land_c = 2   # pad width (across)
+pad_span = 12.8   # a + 2b
+pad_l = 4.1
+pad_w = 2
+pads = [{num="1",x=-4.35,y=0,w=4.1,h=2},{num="2",x=4.35,y=0,w=4.1,h=2}]
+seat_plate_chamfer = 2.2   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 1.0   # radius of the two cathode corners, same source
+
+[packages."D10x16.5-AV"]
+case_code = "G16"
+anti_vibration = true
+used_by_series = ["ZL", "ZS", "ZSU", "ZU", "ZUU"]
+dia = 10
+length_nom = 16.8   # vibration-proof can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 10.3
+plate_B = 10.3
+height_H_max = 11.2   # overall extent along terminal axis, max  (G12/G16: printed as 11.0+/-0.2)
+plate_F = "0 to +0.15"   # side-view dimension F as printed (tolerance only; meaning not stated in datasheet) CHECK
+term_I = 3.2   # reference
+term_W = 1.2
+term_W_tol = "+/-0.2"
+term_P = 4.6   # gap between main terminals (reference)
+support_R = 0.7   # supportive terminal length along the axis
+support_R_tol = "+/-0.2"
+support_T = 1.3   # supportive terminal width across, measured outward from the edge of the main terminal
+support_T_tol = "+/-0.2"
+support_S = 6.9   # reference: distance between the two supportive-terminal pairs along the axis
+land_A = 3.9
+land_B = 4.4
+land_C = 4.7
+land_D = 1.3
+land_E = 1.2
+land_F = 1.9
+land_G = 1.1
+land_H = 2.5
+pad_span = 12.7   # 2B + A, outer edge to outer edge along the axis
+pad_l = 4.4   # B
+pad_w = 4.7   # C (cross arm span); stem width is H = 2.5
+pads = [
+  {num="1",x=-4.15,y=0,w=4.4,h=2.5},   # stem
+  {num="1",x=-3.8,y=0,w=1.3,h=4.7},   # arm
+  {num="2",x=4.15,y=0,w=4.4,h=2.5},   # stem
+  {num="2",x=3.8,y=0,w=1.3,h=4.7},   # arm
+]
+pad1_polygon = [[-6.35,-1.25], [-4.45,-1.25], [-4.45,-2.35], [-3.15,-2.35], [-3.15,-1.25], [-1.95,-1.25], [-1.95,1.25], [-3.15,1.25], [-3.15,2.35], [-4.45,2.35], [-4.45,1.25], [-6.35,1.25]]   # cross outline, one copper polygon
+pad2_polygon = [[6.35,-1.25], [4.45,-1.25], [4.45,-2.35], [3.15,-2.35], [3.15,-1.25], [1.95,-1.25], [1.95,1.25], [3.15,1.25], [3.15,2.35], [4.45,2.35], [4.45,1.25], [6.35,1.25]]   # cross outline, one copper polygon
+seat_plate_chamfer = 1.8   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 1.0   # radius of the two cathode corners, same source

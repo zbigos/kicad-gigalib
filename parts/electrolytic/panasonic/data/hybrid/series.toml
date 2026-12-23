@@ -1,0 +1,416 @@
+# Panasonic SMD conductive polymer hybrid aluminum electrolytic capacitors (V-chip), series data. Parts live in parts/<series>.csv, packages in packages.toml.
+# Fetched 2026-12-18 from https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/<doc>.pdf (Panasonic delivery specification per series; PDF text extracted with pdftotext -layout;
+# the characteristics tables and dimension tables were machine-parsed and the MPN counts match the product-site model counts of the lineup: 368 SMD part numbers in 15 series).
+# Status: the product site (https://industrial.panasonic.com/ww/products/pt/hybrid-aluminum/models) lists all 458 hybrid part numbers as "Active" (0 New, 0 NRFND); no datasheet marks
+# any SMD hybrid series NRND/discontinued -> nothing was skipped. Radial lead types (ZA-A, ZC-A, ZE-A, ZF-A, ZK-A, ZKU-A, ZS-A, ZSU-A, ZT-A) are not included.
+# All series state "AEC-Q200 compliant" in their Features list -> grade = "Automotive". All are "High temperature lead-free reflow" types -> reflow = "high-temp".
+# Land patterns are NOT in the series datasheets: they are taken from "Soldering specifications / Packaging Specifications" https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/DMD0000COL4.pdf (rev 30-Jan-26).
+# ripple_mA in the CSVs = ripple at the series' highest-temperature endurance condition (temp_C); the second condition printed in the datasheet is in ripple_alt_* columns.
+# CHECK: the lineup page lists ZUU "10x12.5, 10x16.6" and ZL "5x5.8~10x16.5" - the tables/datasheets use 16.5 mm (G16); 16.6 is a typo on the lineup page.
+# CHECK: ZTU/ZUU/ZVU/ZSU datasheet Features do not all repeat "vibration-proof available upon request", but their tables print V part numbers -> included (av_mpn_source = datasheet).
+# CHECK: ZC datasheet has "Endurance 2: 125 C 3000 h" ripple values for some F/G rows (higher than the 4000 h value) -> in ripple_alt_*.
+
+[series.ZA]
+name = "ZA"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/ABA0000C1221.pdf"
+datasheet_rev = "01-Sep-25"
+temp_C = 105   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 10000   # base value at temp_C; per-row value in CSV
+reflow = "high-temp"
+grade = "Automotive"   # AEC-Q200 compliant (Features list)
+voltage_range = "25-80 V"
+capacitance_range = "10-330 uF"
+parts_csv = "parts/ZA.csv"
+part_count_standard = 35
+part_count_anti_vibration = 30
+case_codes = ["C", "D", "D8", "F", "G"]
+packages = ["D10x10.2", "D10x10.2-AV", "D5x5.8", "D6.3x5.8", "D6.3x5.8-AV", "D6.3x7.7", "D6.3x7.7-AV", "D8x10.2", "D8x10.2-AV"]
+anti_vibration_source = "datasheet columns 'Vibration-proof product' (part number V) per row"
+notes = "105 C / 10000 h, 25-80 V. Hybrid (conductive polymer + electrolyte). ESR 100 kHz/20 C."
+mpn_rules = """
+Example: EEHZA1E220R / vibration-proof EEHZA1E470V
+Structure: EEH + series (ZA ... ZVU) + voltage code + capacitance code + [special code] + tape code
+Voltage code: 1E=25 V, 1V=35 V, 1H=50 V, 1J=63 V, 1K=80 V (if the part number would exceed 12 characters the leading "1" is omitted; take MPNs verbatim from the CSV).
+Capacitance code (3 chars): two significant digits + multiplier exponent in uF (471 = 470 uF, 101 = 100 uF, 122 = 1200 uF).
+Special code (between capacitance code and tape code): X = D8 size (6.3 x 7.7) (ZA, ZC, ZK, ZKU, ZL); U = the larger-capacitance 'U' variants, which print the base two-letter series code plus U (ZKU -> EEHZK...U, ZSU -> EEHZS...U, ZTU -> EEHZT...U, ZUU -> EEHZU...U, ZVU -> EEHZV...U).
+Last letter = tape code: R = 12 mm tape (size C), P = 16/24 mm tape. ANTI-VIBRATION: replace this last letter with V (vibration-proof, 30 G).
+"""
+
+[series.ZC]
+name = "ZC"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/ABA0000C1234.pdf"
+datasheet_rev = "01-Sep-25"
+temp_C = 125   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 4000   # base value at temp_C; per-row value in CSV
+reflow = "high-temp"
+grade = "Automotive"   # AEC-Q200 compliant (Features list)
+voltage_range = "25-80 V"
+capacitance_range = "10-330 uF"
+parts_csv = "parts/ZC.csv"
+part_count_standard = 35
+part_count_anti_vibration = 30
+case_codes = ["C", "D", "D8", "F", "G"]
+packages = ["D10x10.2", "D10x10.2-AV", "D5x5.8", "D6.3x5.8", "D6.3x5.8-AV", "D6.3x7.7", "D6.3x7.7-AV", "D8x10.2", "D8x10.2-AV"]
+anti_vibration_source = "datasheet columns 'Vibration-proof product' (part number V) per row"
+notes = "125 C / 4000 h, 25-80 V. Hybrid (conductive polymer + electrolyte). ESR 100 kHz/20 C."
+mpn_rules = """
+Example: EEHZC1E220R / vibration-proof EEHZC1E470V
+Structure: EEH + series (ZA ... ZVU) + voltage code + capacitance code + [special code] + tape code
+Voltage code: 1E=25 V, 1V=35 V, 1H=50 V, 1J=63 V, 1K=80 V (if the part number would exceed 12 characters the leading "1" is omitted; take MPNs verbatim from the CSV).
+Capacitance code (3 chars): two significant digits + multiplier exponent in uF (471 = 470 uF, 101 = 100 uF, 122 = 1200 uF).
+Special code (between capacitance code and tape code): X = D8 size (6.3 x 7.7) (ZA, ZC, ZK, ZKU, ZL); U = the larger-capacitance 'U' variants, which print the base two-letter series code plus U (ZKU -> EEHZK...U, ZSU -> EEHZS...U, ZTU -> EEHZT...U, ZUU -> EEHZU...U, ZVU -> EEHZV...U).
+Last letter = tape code: R = 12 mm tape (size C), P = 16/24 mm tape. ANTI-VIBRATION: replace this last letter with V (vibration-proof, 30 G).
+"""
+
+[series.ZK]
+name = "ZK"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/ABA0000C1229.pdf"
+datasheet_rev = "01-Sep-25"
+temp_C = 125   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 4000   # base value at temp_C; per-row value in CSV
+reflow = "high-temp"
+grade = "Automotive"   # AEC-Q200 compliant (Features list)
+voltage_range = "25-35 V"
+capacitance_range = "33-470 uF"
+parts_csv = "parts/ZK.csv"
+part_count_standard = 11
+part_count_anti_vibration = 9
+case_codes = ["C", "D", "D8", "F", "G"]
+packages = ["D10x10.2", "D10x10.2-AV", "D5x5.8", "D6.3x5.8", "D6.3x5.8-AV", "D6.3x7.7", "D6.3x7.7-AV", "D8x10.2", "D8x10.2-AV"]
+anti_vibration_source = "datasheet columns 'Vibration-proof product' (part number V) per row"
+notes = "125 C / 4000 h, higher C and ripple than ZC. Hybrid (conductive polymer + electrolyte). ESR 100 kHz/20 C."
+mpn_rules = """
+Example: EEHZK1E470R / vibration-proof EEHZK1E680V
+Structure: EEH + series (ZA ... ZVU) + voltage code + capacitance code + [special code] + tape code
+Voltage code: 1E=25 V, 1V=35 V, 1H=50 V, 1J=63 V, 1K=80 V (if the part number would exceed 12 characters the leading "1" is omitted; take MPNs verbatim from the CSV).
+Capacitance code (3 chars): two significant digits + multiplier exponent in uF (471 = 470 uF, 101 = 100 uF, 122 = 1200 uF).
+Special code (between capacitance code and tape code): X = D8 size (6.3 x 7.7) (ZA, ZC, ZK, ZKU, ZL); U = the larger-capacitance 'U' variants, which print the base two-letter series code plus U (ZKU -> EEHZK...U, ZSU -> EEHZS...U, ZTU -> EEHZT...U, ZUU -> EEHZU...U, ZVU -> EEHZV...U).
+Last letter = tape code: R = 12 mm tape (size C), P = 16/24 mm tape. ANTI-VIBRATION: replace this last letter with V (vibration-proof, 30 G).
+"""
+
+[series.ZKU]
+name = "ZKU"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/RDD0000C1248.pdf"
+datasheet_rev = "01-Sep-25"
+temp_C = 125   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 4000   # base value at temp_C; per-row value in CSV
+reflow = "high-temp"
+grade = "Automotive"   # AEC-Q200 compliant (Features list)
+voltage_range = "25-35 V"
+capacitance_range = "39-560 uF"
+parts_csv = "parts/ZKU.csv"
+part_count_standard = 10
+part_count_anti_vibration = 8
+case_codes = ["C", "D", "D8", "F", "G"]
+packages = ["D10x10.2", "D10x10.2-AV", "D5x5.8", "D6.3x5.8", "D6.3x5.8-AV", "D6.3x7.7", "D6.3x7.7-AV", "D8x10.2", "D8x10.2-AV"]
+anti_vibration_source = "datasheet columns 'Vibration-proof product' (part number V) per row"
+notes = "125 C / 4000 h, higher C than ZK. Hybrid (conductive polymer + electrolyte). ESR 100 kHz/20 C."
+mpn_rules = """
+Example: EEHZK1E560UR / vibration-proof EEHZK1E101UV
+Structure: EEH + series (ZA ... ZVU) + voltage code + capacitance code + [special code] + tape code
+Voltage code: 1E=25 V, 1V=35 V, 1H=50 V, 1J=63 V, 1K=80 V (if the part number would exceed 12 characters the leading "1" is omitted; take MPNs verbatim from the CSV).
+Capacitance code (3 chars): two significant digits + multiplier exponent in uF (471 = 470 uF, 101 = 100 uF, 122 = 1200 uF).
+Special code (between capacitance code and tape code): X = D8 size (6.3 x 7.7) (ZA, ZC, ZK, ZKU, ZL); U = the larger-capacitance 'U' variants, which print the base two-letter series code plus U (ZKU -> EEHZK...U, ZSU -> EEHZS...U, ZTU -> EEHZT...U, ZUU -> EEHZU...U, ZVU -> EEHZV...U).
+Last letter = tape code: R = 12 mm tape (size C), P = 16/24 mm tape. ANTI-VIBRATION: replace this last letter with V (vibration-proof, 30 G).
+"""
+
+[series.ZS]
+name = "ZS"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/RDD0000C1244.pdf"
+datasheet_rev = "11-May-26"
+temp_C = 135   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 4000   # base value at temp_C; per-row value in CSV
+reflow = "high-temp"
+grade = "Automotive"   # AEC-Q200 compliant (Features list)
+voltage_range = "25-80 V"
+capacitance_range = "82-560 uF"
+parts_csv = "parts/ZS.csv"
+part_count_standard = 9
+part_count_anti_vibration = 9
+case_codes = ["G12", "G16"]
+packages = ["D10x12.5", "D10x12.5-AV", "D10x16.5", "D10x16.5-AV"]
+anti_vibration_source = "datasheet columns 'Vibration-proof product' (part number V) per row"
+notes = "135 C / 4000 h, 10x12.5 and 10x16.5, high ripple and capacitance. Hybrid (conductive polymer + electrolyte). ESR 100 kHz/20 C."
+mpn_rules = """
+Example: EEHZS1E471P / vibration-proof EEHZS1E471V
+Structure: EEH + series (ZA ... ZVU) + voltage code + capacitance code + [special code] + tape code
+Voltage code: 1E=25 V, 1V=35 V, 1H=50 V, 1J=63 V, 1K=80 V (if the part number would exceed 12 characters the leading "1" is omitted; take MPNs verbatim from the CSV).
+Capacitance code (3 chars): two significant digits + multiplier exponent in uF (471 = 470 uF, 101 = 100 uF, 122 = 1200 uF).
+Special code (between capacitance code and tape code): X = D8 size (6.3 x 7.7) (ZA, ZC, ZK, ZKU, ZL); U = the larger-capacitance 'U' variants, which print the base two-letter series code plus U (ZKU -> EEHZK...U, ZSU -> EEHZS...U, ZTU -> EEHZT...U, ZUU -> EEHZU...U, ZVU -> EEHZV...U).
+Last letter = tape code: R = 12 mm tape (size C), P = 16/24 mm tape. ANTI-VIBRATION: replace this last letter with V (vibration-proof, 30 G).
+"""
+
+[series.ZSU]
+name = "ZSU"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/ast-ind-156941.pdf"
+datasheet_rev = "11-May-26"
+temp_C = 135   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 4000   # base value at temp_C; per-row value in CSV
+reflow = "high-temp"
+grade = "Automotive"   # AEC-Q200 compliant (Features list)
+voltage_range = "25-80 V"
+capacitance_range = "100-1000 uF"
+parts_csv = "parts/ZSU.csv"
+part_count_standard = 9
+part_count_anti_vibration = 9
+case_codes = ["G12", "G16"]
+packages = ["D10x12.5", "D10x12.5-AV", "D10x16.5", "D10x16.5-AV"]
+anti_vibration_source = "datasheet columns 'Vibration-proof product' (part number V) per row"
+notes = "135 C / 4000 h, 10x12.5 and 10x16.5, larger C than ZS. Hybrid (conductive polymer + electrolyte). ESR 100 kHz/20 C."
+mpn_rules = """
+Example: EEHZS1E681UP / vibration-proof EEHZS1E681UV
+Structure: EEH + series (ZA ... ZVU) + voltage code + capacitance code + [special code] + tape code
+Voltage code: 1E=25 V, 1V=35 V, 1H=50 V, 1J=63 V, 1K=80 V (if the part number would exceed 12 characters the leading "1" is omitted; take MPNs verbatim from the CSV).
+Capacitance code (3 chars): two significant digits + multiplier exponent in uF (471 = 470 uF, 101 = 100 uF, 122 = 1200 uF).
+Special code (between capacitance code and tape code): X = D8 size (6.3 x 7.7) (ZA, ZC, ZK, ZKU, ZL); U = the larger-capacitance 'U' variants, which print the base two-letter series code plus U (ZKU -> EEHZK...U, ZSU -> EEHZS...U, ZTU -> EEHZT...U, ZUU -> EEHZU...U, ZVU -> EEHZV...U).
+Last letter = tape code: R = 12 mm tape (size C), P = 16/24 mm tape. ANTI-VIBRATION: replace this last letter with V (vibration-proof, 30 G).
+"""
+
+[series.ZE]
+name = "ZE"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/ABA0000C1236.pdf"
+datasheet_rev = "01-Sep-25"
+temp_C = 145   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 2000   # base value at temp_C; per-row value in CSV
+reflow = "high-temp"
+grade = "Automotive"   # AEC-Q200 compliant (Features list)
+voltage_range = "25-63 V"
+capacitance_range = "33-330 uF"
+parts_csv = "parts/ZE.csv"
+part_count_standard = 9
+part_count_anti_vibration = 9
+case_codes = ["F", "G"]
+packages = ["D10x10.2", "D10x10.2-AV", "D8x10.2", "D8x10.2-AV"]
+anti_vibration_source = "datasheet columns 'Vibration-proof product' (part number V) per row"
+notes = "145 C / 2000 h (135 C / 4000 h). Hybrid (conductive polymer + electrolyte). ESR 100 kHz/20 C."
+mpn_rules = """
+Example: EEHZE1E221P / vibration-proof EEHZE1E221V
+Structure: EEH + series (ZA ... ZVU) + voltage code + capacitance code + [special code] + tape code
+Voltage code: 1E=25 V, 1V=35 V, 1H=50 V, 1J=63 V, 1K=80 V (if the part number would exceed 12 characters the leading "1" is omitted; take MPNs verbatim from the CSV).
+Capacitance code (3 chars): two significant digits + multiplier exponent in uF (471 = 470 uF, 101 = 100 uF, 122 = 1200 uF).
+Special code (between capacitance code and tape code): X = D8 size (6.3 x 7.7) (ZA, ZC, ZK, ZKU, ZL); U = the larger-capacitance 'U' variants, which print the base two-letter series code plus U (ZKU -> EEHZK...U, ZSU -> EEHZS...U, ZTU -> EEHZT...U, ZUU -> EEHZU...U, ZVU -> EEHZV...U).
+Last letter = tape code: R = 12 mm tape (size C), P = 16/24 mm tape. ANTI-VIBRATION: replace this last letter with V (vibration-proof, 30 G).
+"""
+
+[series.ZF]
+name = "ZF"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/RDD0000C1252.pdf"
+datasheet_rev = "01-Sep-25"
+temp_C = 150   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 1000   # base value at temp_C; per-row value in CSV
+reflow = "high-temp"
+grade = "Automotive"   # AEC-Q200 compliant (Features list)
+voltage_range = "25-63 V"
+capacitance_range = "33-270 uF"
+parts_csv = "parts/ZF.csv"
+part_count_standard = 8
+part_count_anti_vibration = 8
+case_codes = ["F", "G"]
+packages = ["D10x10.2", "D10x10.2-AV", "D8x10.2", "D8x10.2-AV"]
+anti_vibration_source = "datasheet columns 'Vibration-proof product' (part number V) per row"
+notes = "150 C / 1000 h. Hybrid (conductive polymer + electrolyte). ESR 100 kHz/20 C."
+mpn_rules = """
+Example: EEHZF1E151P / vibration-proof EEHZF1E151V
+Structure: EEH + series (ZA ... ZVU) + voltage code + capacitance code + [special code] + tape code
+Voltage code: 1E=25 V, 1V=35 V, 1H=50 V, 1J=63 V, 1K=80 V (if the part number would exceed 12 characters the leading "1" is omitted; take MPNs verbatim from the CSV).
+Capacitance code (3 chars): two significant digits + multiplier exponent in uF (471 = 470 uF, 101 = 100 uF, 122 = 1200 uF).
+Special code (between capacitance code and tape code): X = D8 size (6.3 x 7.7) (ZA, ZC, ZK, ZKU, ZL); U = the larger-capacitance 'U' variants, which print the base two-letter series code plus U (ZKU -> EEHZK...U, ZSU -> EEHZS...U, ZTU -> EEHZT...U, ZUU -> EEHZU...U, ZVU -> EEHZV...U).
+Last letter = tape code: R = 12 mm tape (size C), P = 16/24 mm tape. ANTI-VIBRATION: replace this last letter with V (vibration-proof, 30 G).
+"""
+
+[series.ZT]
+name = "ZT"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/ast-ind-139043.pdf"
+datasheet_rev = "01-Sep-25"
+temp_C = 135   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 4000   # base value at temp_C; per-row value in CSV
+reflow = "high-temp"
+grade = "Automotive"   # AEC-Q200 compliant (Features list)
+voltage_range = "25-63 V"
+capacitance_range = "33-330 uF"
+parts_csv = "parts/ZT.csv"
+part_count_standard = 12
+part_count_anti_vibration = 12
+case_codes = ["F", "G"]
+packages = ["D10x10.2", "D10x10.2-AV", "D8x10.2", "D8x10.2-AV"]
+anti_vibration_source = "datasheet columns 'Vibration-proof product' (part number V) per row"
+notes = "135 C / 4000 h, high ripple. Hybrid (conductive polymer + electrolyte). ESR 100 kHz/20 C."
+mpn_rules = """
+Example: EEHZT1E221P / vibration-proof EEHZT1E221V
+Structure: EEH + series (ZA ... ZVU) + voltage code + capacitance code + [special code] + tape code
+Voltage code: 1E=25 V, 1V=35 V, 1H=50 V, 1J=63 V, 1K=80 V (if the part number would exceed 12 characters the leading "1" is omitted; take MPNs verbatim from the CSV).
+Capacitance code (3 chars): two significant digits + multiplier exponent in uF (471 = 470 uF, 101 = 100 uF, 122 = 1200 uF).
+Special code (between capacitance code and tape code): X = D8 size (6.3 x 7.7) (ZA, ZC, ZK, ZKU, ZL); U = the larger-capacitance 'U' variants, which print the base two-letter series code plus U (ZKU -> EEHZK...U, ZSU -> EEHZS...U, ZTU -> EEHZT...U, ZUU -> EEHZU...U, ZVU -> EEHZV...U).
+Last letter = tape code: R = 12 mm tape (size C), P = 16/24 mm tape. ANTI-VIBRATION: replace this last letter with V (vibration-proof, 30 G).
+"""
+
+[series.ZTU]
+name = "ZTU"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/ast-ind-266305.pdf"
+datasheet_rev = "01-Sep-25"
+temp_C = 135   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 4000   # base value at temp_C; per-row value in CSV
+reflow = "high-temp"
+grade = "Automotive"   # AEC-Q200 compliant (Features list)
+voltage_range = "25-35 V"
+capacitance_range = "220-560 uF"
+parts_csv = "parts/ZTU.csv"
+part_count_standard = 4
+part_count_anti_vibration = 4
+case_codes = ["F", "G"]
+packages = ["D10x10.2", "D10x10.2-AV", "D8x10.2", "D8x10.2-AV"]
+anti_vibration_source = "datasheet columns 'Vibration-proof product' (part number V) per row"
+notes = "135 C / 4000 h, larger C than ZT. Hybrid (conductive polymer + electrolyte). ESR 100 kHz/20 C."
+mpn_rules = """
+Example: EEHZT1E331UP / vibration-proof EEHZT1E331UV
+Structure: EEH + series (ZA ... ZVU) + voltage code + capacitance code + [special code] + tape code
+Voltage code: 1E=25 V, 1V=35 V, 1H=50 V, 1J=63 V, 1K=80 V (if the part number would exceed 12 characters the leading "1" is omitted; take MPNs verbatim from the CSV).
+Capacitance code (3 chars): two significant digits + multiplier exponent in uF (471 = 470 uF, 101 = 100 uF, 122 = 1200 uF).
+Special code (between capacitance code and tape code): X = D8 size (6.3 x 7.7) (ZA, ZC, ZK, ZKU, ZL); U = the larger-capacitance 'U' variants, which print the base two-letter series code plus U (ZKU -> EEHZK...U, ZSU -> EEHZS...U, ZTU -> EEHZT...U, ZUU -> EEHZU...U, ZVU -> EEHZV...U).
+Last letter = tape code: R = 12 mm tape (size C), P = 16/24 mm tape. ANTI-VIBRATION: replace this last letter with V (vibration-proof, 30 G).
+"""
+
+[series.ZU]
+name = "ZU"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/ast-ind-156944.pdf"
+datasheet_rev = "01-Sep-25"
+temp_C = 135   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 4000   # base value at temp_C; per-row value in CSV
+reflow = "high-temp"
+grade = "Automotive"   # AEC-Q200 compliant (Features list)
+voltage_range = "25-63 V"
+capacitance_range = "100-560 uF"
+parts_csv = "parts/ZU.csv"
+part_count_standard = 8
+part_count_anti_vibration = 8
+case_codes = ["G12", "G16"]
+packages = ["D10x12.5", "D10x12.5-AV", "D10x16.5", "D10x16.5-AV"]
+anti_vibration_source = "datasheet columns 'Vibration-proof product' (part number V) per row"
+notes = "135 C / 4000 h, 10x12.5 and 10x16.5, high ripple (vs ZS). Hybrid (conductive polymer + electrolyte). ESR 100 kHz/20 C."
+mpn_rules = """
+Example: EEHZU1E471P / vibration-proof EEHZU1E471V
+Structure: EEH + series (ZA ... ZVU) + voltage code + capacitance code + [special code] + tape code
+Voltage code: 1E=25 V, 1V=35 V, 1H=50 V, 1J=63 V, 1K=80 V (if the part number would exceed 12 characters the leading "1" is omitted; take MPNs verbatim from the CSV).
+Capacitance code (3 chars): two significant digits + multiplier exponent in uF (471 = 470 uF, 101 = 100 uF, 122 = 1200 uF).
+Special code (between capacitance code and tape code): X = D8 size (6.3 x 7.7) (ZA, ZC, ZK, ZKU, ZL); U = the larger-capacitance 'U' variants, which print the base two-letter series code plus U (ZKU -> EEHZK...U, ZSU -> EEHZS...U, ZTU -> EEHZT...U, ZUU -> EEHZU...U, ZVU -> EEHZV...U).
+Last letter = tape code: R = 12 mm tape (size C), P = 16/24 mm tape. ANTI-VIBRATION: replace this last letter with V (vibration-proof, 30 G).
+"""
+
+[series.ZUU]
+name = "ZUU"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/ast-ind-280898.pdf"
+datasheet_rev = "01-Sep-25"
+temp_C = 135   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 4000   # base value at temp_C; per-row value in CSV
+reflow = "high-temp"
+grade = "Automotive"   # AEC-Q200 compliant (Features list)
+voltage_range = "25-63 V"
+capacitance_range = "120-1000 uF"
+parts_csv = "parts/ZUU.csv"
+part_count_standard = 8
+part_count_anti_vibration = 8
+case_codes = ["G12", "G16"]
+packages = ["D10x12.5", "D10x12.5-AV", "D10x16.5", "D10x16.5-AV"]
+anti_vibration_source = "datasheet columns 'Vibration-proof product' (part number V) per row"
+notes = "135 C / 4000 h, 10x12.5 and 10x16.5, larger C than ZU. Hybrid (conductive polymer + electrolyte). ESR 100 kHz/20 C."
+mpn_rules = """
+Example: EEHZU1E681UP / vibration-proof EEHZU1E681UV
+Structure: EEH + series (ZA ... ZVU) + voltage code + capacitance code + [special code] + tape code
+Voltage code: 1E=25 V, 1V=35 V, 1H=50 V, 1J=63 V, 1K=80 V (if the part number would exceed 12 characters the leading "1" is omitted; take MPNs verbatim from the CSV).
+Capacitance code (3 chars): two significant digits + multiplier exponent in uF (471 = 470 uF, 101 = 100 uF, 122 = 1200 uF).
+Special code (between capacitance code and tape code): X = D8 size (6.3 x 7.7) (ZA, ZC, ZK, ZKU, ZL); U = the larger-capacitance 'U' variants, which print the base two-letter series code plus U (ZKU -> EEHZK...U, ZSU -> EEHZS...U, ZTU -> EEHZT...U, ZUU -> EEHZU...U, ZVU -> EEHZV...U).
+Last letter = tape code: R = 12 mm tape (size C), P = 16/24 mm tape. ANTI-VIBRATION: replace this last letter with V (vibration-proof, 30 G).
+"""
+
+[series.ZV]
+name = "ZV"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/ast-ind-299941.pdf"
+datasheet_rev = "01-Sep-25"
+temp_C = 135   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 4000   # base value at temp_C; per-row value in CSV
+reflow = "high-temp"
+grade = "Automotive"   # AEC-Q200 compliant (Features list)
+voltage_range = "25-63 V"
+capacitance_range = "33-330 uF"
+parts_csv = "parts/ZV.csv"
+part_count_standard = 12
+part_count_anti_vibration = 12
+case_codes = ["F", "G"]
+packages = ["D10x10.2", "D10x10.2-AV", "D8x10.2", "D8x10.2-AV"]
+anti_vibration_source = "datasheet columns 'Vibration-proof product' (part number V) per row"
+notes = "135 C / 4000 h, low ESR (vs ZT). Hybrid (conductive polymer + electrolyte). ESR 100 kHz/20 C."
+mpn_rules = """
+Example: EEHZV1E221P / vibration-proof EEHZV1E221V
+Structure: EEH + series (ZA ... ZVU) + voltage code + capacitance code + [special code] + tape code
+Voltage code: 1E=25 V, 1V=35 V, 1H=50 V, 1J=63 V, 1K=80 V (if the part number would exceed 12 characters the leading "1" is omitted; take MPNs verbatim from the CSV).
+Capacitance code (3 chars): two significant digits + multiplier exponent in uF (471 = 470 uF, 101 = 100 uF, 122 = 1200 uF).
+Special code (between capacitance code and tape code): X = D8 size (6.3 x 7.7) (ZA, ZC, ZK, ZKU, ZL); U = the larger-capacitance 'U' variants, which print the base two-letter series code plus U (ZKU -> EEHZK...U, ZSU -> EEHZS...U, ZTU -> EEHZT...U, ZUU -> EEHZU...U, ZVU -> EEHZV...U).
+Last letter = tape code: R = 12 mm tape (size C), P = 16/24 mm tape. ANTI-VIBRATION: replace this last letter with V (vibration-proof, 30 G).
+"""
+
+[series.ZVU]
+name = "ZVU"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/ast-ind-365184.pdf"
+datasheet_rev = "01-Sep-25"
+temp_C = 135   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 4000   # base value at temp_C; per-row value in CSV
+reflow = "high-temp"
+grade = "Automotive"   # AEC-Q200 compliant (Features list)
+voltage_range = "25-63 V"
+capacitance_range = "56-560 uF"
+parts_csv = "parts/ZVU.csv"
+part_count_standard = 8
+part_count_anti_vibration = 8
+case_codes = ["F", "G"]
+packages = ["D10x10.2", "D10x10.2-AV", "D8x10.2", "D8x10.2-AV"]
+anti_vibration_source = "datasheet columns 'Vibration-proof product' (part number V) per row"
+notes = "135 C / 4000 h, larger C than ZV. Hybrid (conductive polymer + electrolyte). ESR 100 kHz/20 C."
+mpn_rules = """
+Example: EEHZV1E331UP / vibration-proof EEHZV1E331UV
+Structure: EEH + series (ZA ... ZVU) + voltage code + capacitance code + [special code] + tape code
+Voltage code: 1E=25 V, 1V=35 V, 1H=50 V, 1J=63 V, 1K=80 V (if the part number would exceed 12 characters the leading "1" is omitted; take MPNs verbatim from the CSV).
+Capacitance code (3 chars): two significant digits + multiplier exponent in uF (471 = 470 uF, 101 = 100 uF, 122 = 1200 uF).
+Special code (between capacitance code and tape code): X = D8 size (6.3 x 7.7) (ZA, ZC, ZK, ZKU, ZL); U = the larger-capacitance 'U' variants, which print the base two-letter series code plus U (ZKU -> EEHZK...U, ZSU -> EEHZS...U, ZTU -> EEHZT...U, ZUU -> EEHZU...U, ZVU -> EEHZV...U).
+Last letter = tape code: R = 12 mm tape (size C), P = 16/24 mm tape. ANTI-VIBRATION: replace this last letter with V (vibration-proof, 30 G).
+"""
+
+[series.ZL]
+name = "ZL"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/ast-ind-303928.pdf"
+datasheet_rev = "11-May-26"
+temp_C = 135   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 4000   # base value at temp_C; per-row value in CSV (ZL: 2000 h for C/D/D8)
+reflow = "high-temp"
+grade = "Automotive"   # AEC-Q200 compliant (Features list)
+voltage_range = "25-63 V"
+capacitance_range = "47-1200 uF"
+parts_csv = "parts/ZL.csv"
+part_count_standard = 14
+part_count_anti_vibration = 12
+case_codes = ["C", "D", "D8", "F", "G", "G16"]
+packages = ["D10x10.2", "D10x10.2-AV", "D10x16.5", "D10x16.5-AV", "D5x5.8", "D6.3x5.8", "D6.3x5.8-AV", "D6.3x7.7", "D6.3x7.7-AV", "D8x10.2", "D8x10.2-AV"]
+anti_vibration_source = "datasheet columns 'Vibration-proof product' (part number V) per row"
+notes = "135 C / 4000 h (2000 h for C,D,D8), 5x5.8 to 10x16.5, high capacitance and low ESR. Hybrid (conductive polymer + electrolyte). ESR 100 kHz/20 C."
+mpn_rules = """
+Example: EEHZL1E820R / vibration-proof EEHZL1E151V
+Structure: EEH + series (ZA ... ZVU) + voltage code + capacitance code + [special code] + tape code
+Voltage code: 1E=25 V, 1V=35 V, 1H=50 V, 1J=63 V, 1K=80 V (if the part number would exceed 12 characters the leading "1" is omitted; take MPNs verbatim from the CSV).
+Capacitance code (3 chars): two significant digits + multiplier exponent in uF (471 = 470 uF, 101 = 100 uF, 122 = 1200 uF).
+Special code (between capacitance code and tape code): X = D8 size (6.3 x 7.7) (ZA, ZC, ZK, ZKU, ZL); U = the larger-capacitance 'U' variants, which print the base two-letter series code plus U (ZKU -> EEHZK...U, ZSU -> EEHZS...U, ZTU -> EEHZT...U, ZUU -> EEHZU...U, ZVU -> EEHZV...U).
+Last letter = tape code: R = 12 mm tape (size C), P = 16/24 mm tape. ANTI-VIBRATION: replace this last letter with V (vibration-proof, 30 G).
+"""

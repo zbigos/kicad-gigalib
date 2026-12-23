@@ -1,0 +1,177 @@
+# Panasonic SMD aluminum electrolytic capacitors (V-chip), series data. Parts live in parts/<series>.csv, packages in packages.toml.
+# Fetched 2026-12-17 from https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/<doc>.pdf (PDF text extracted with pdftotext -layout; the datasheets' own
+# vibration-proof dimension/land pages were also read visually from page renders).
+# All wanted series state "AEC-Q200 compliant" in their Features list -> grade = "Automotive".
+# Anti-vibration (30 G) handling: per-part flag anti_vibration=true in the CSVs (separate rows with the V-suffix MPN, shorter/longer can length and package id ending in -AV).
+# HA (ABA0000C1148, ABA0000C1151) is left out: Panasonic marks it "not recommended for new design".
+# Not covered: Halogen-free twins of these series (separate datasheets, e.g. RDE0000C1275 FK[HF], RDE0000C1266 FN[HF]) and FKS/FT/FP/TK/TP etc.
+# CHECK: the lineup page also shows FK "ABA0000C1183" (Chinese-language FK datasheet) and ABA0000C776 (Japanese) - not used; English C1181 is the same series.
+
+[series.FK]
+name = "FK"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1181.pdf"
+datasheet_rev = "10-Feb-26"
+temp_C = 105   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 2000   # base value; per-row value in CSV
+reflow = "standard"
+grade = "Automotive"   # AEC-Q200 compliant (Features list)
+voltage_range = "6.3-100 V"
+capacitance_range = "3.3-6800 uF"
+parts_csv = "parts/FK.csv"
+part_count_standard = 144
+part_count_anti_vibration = 122
+case_codes = ["B", "C", "D", "D8", "E", "F", "G", "H13", "J16", "K16"]
+packages = ["D10x10.2", "D10x10.2-AV", "D12.5x13.5", "D12.5x13.5-AV", "D16x16.5", "D16x16.5-AV", "D18x16.5", "D18x16.5-AV", "D4x5.8", "D5x5.8", "D6.3x5.8", "D6.3x5.8-AV", "D6.3x7.7", "D6.3x7.7-AV", "D8x10.2", "D8x10.2-AV", "D8x6.2", "D8x6.2-AV"]
+anti_vibration_source = "datasheet column 'Vibration-proof product'; available for dia >= 6.3 (cases D..K16)"
+notes = "Standard lead-free reflow FK; includes medium-size EEV parts (H13/J16/K16). Endurance 2000 h (5000 h for >= dia 12.5 mm and for suffix G parts). Series has a 'Vibration-proof product (30 G) available upon request (dia 6.3 and up)'."
+mpn_rules = """
+Example: EEEFK1V101P (35 V 100 uF, 8x10.2, standard) / EEEFK1V101V (vibration-proof)
+Structure: EEE|EEV + series (FK) + voltage code + capacitance code + [special code(s)] + tape code
+Prefix EEE for diameter up to 10 mm, EEV for 12.5 mm and larger (medium-size cans); for FK/FN/HA HT parts the medium-size prefix is EEE in ABA0000C1178 (e.g. EEEFK0J332AQ).
+Voltage code (2 chars after the series letters): 0J=6.3 V, 1A=10, 1C=16, 1E=25, 1V=35, 1H=50, 1J=63, 1K=80, 2A=100. When the full part number would exceed 12 characters the leading "0"/"1" is dropped (0J->J, 1A->A, 1C->C, 1E->E, 1V->V, 1H->H, 1K->K), e.g. EEEFKJ470UAR = 6.3 V 47 uF; take MPNs verbatim from the CSV.
+Capacitance code (3 chars): two significant digits + multiplier exponent in uF (470 = 47 uF, 101 = 100 uF, 332 = 3300 uF); R = decimal point (4R7 = 4.7 uF).
+Special code (letters between capacitance code and tape code, may be combined): U (and W for HA) = miniaturized product (one size smaller; size code printed in parentheses), X = D8 size (6.3 x 7.7), G = 5000 h endurance (FK 8x10.2 / 10x10.2), A = high-temperature lead-free reflow.
+Last letter = tape/packaging code: R = 12 mm tape (dia 4-8 mm small), P = 16/24 mm tape, Q = 32 mm, M = 44 mm. ANTI-VIBRATION: replace this last letter with V (vibration-proof, 30 G), e.g. EEEFK1V101P -> EEEFK1V101V.
+"""
+
+[series."FK-HT"]
+name = "FK-HT"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1175.pdf"
+datasheet_rev = "01-Sep-25"
+temp_C = 105   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 2000   # base value; per-row value in CSV
+reflow = "high-temp"
+grade = "Automotive"   # AEC-Q200 compliant (Features list)
+voltage_range = "6.3-35 V"
+capacitance_range = "4.7-1500 uF"
+parts_csv = "parts/FK-HT.csv"
+part_count_standard = 58
+part_count_anti_vibration = 40
+case_codes = ["B", "C", "D", "D8", "E", "F", "G"]
+packages = ["D10x10.2", "D10x10.2-AV", "D4x5.8", "D5x5.8", "D6.3x5.8", "D6.3x5.8-AV", "D6.3x7.7", "D6.3x7.7-AV", "D8x10.2", "D8x10.2-AV", "D8x6.2", "D8x6.2-AV"]
+anti_vibration_source = "datasheet column; dia >= 6.3"
+notes = "High-temperature lead-free reflow FK (suffix A), 6.3-35 V, sizes up to 10x10.2."
+mpn_rules = """
+Example: EEEFK0J220AR / vibration-proof EEEFK0J101AV
+Structure: EEE|EEV + series (FK) + voltage code + capacitance code + [special code(s)] + tape code
+Prefix EEE for diameter up to 10 mm, EEV for 12.5 mm and larger (medium-size cans); for FK/FN/HA HT parts the medium-size prefix is EEE in ABA0000C1178 (e.g. EEEFK0J332AQ).
+Voltage code (2 chars after the series letters): 0J=6.3 V, 1A=10, 1C=16, 1E=25, 1V=35, 1H=50, 1J=63, 1K=80, 2A=100. When the full part number would exceed 12 characters the leading "0"/"1" is dropped (0J->J, 1A->A, 1C->C, 1E->E, 1V->V, 1H->H, 1K->K), e.g. EEEFKJ470UAR = 6.3 V 47 uF; take MPNs verbatim from the CSV.
+Capacitance code (3 chars): two significant digits + multiplier exponent in uF (470 = 47 uF, 101 = 100 uF, 332 = 3300 uF); R = decimal point (4R7 = 4.7 uF).
+Special code (letters between capacitance code and tape code, may be combined): U (and W for HA) = miniaturized product (one size smaller; size code printed in parentheses), X = D8 size (6.3 x 7.7), G = 5000 h endurance (FK 8x10.2 / 10x10.2), A = high-temperature lead-free reflow.
+Last letter = tape/packaging code: R = 12 mm tape (dia 4-8 mm small), P = 16/24 mm tape, Q = 32 mm, M = 44 mm. ANTI-VIBRATION: replace this last letter with V (vibration-proof, 30 G), e.g. EEEFK1V101P -> EEEFK1V101V.
+"""
+
+[series."FK-MS-HT"]
+name = "FK-MS-HT"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1178.pdf"
+datasheet_rev = "01-Sep-25"
+temp_C = 105   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 5000   # base value; per-row value in CSV
+reflow = "high-temp"
+grade = "Automotive"   # AEC-Q200 compliant (Features list)
+voltage_range = "6.3-100 V"
+capacitance_range = "47-6800 uF"
+parts_csv = "parts/FK-MS-HT.csv"
+part_count_standard = 37
+part_count_anti_vibration = 37
+case_codes = ["H13", "J16", "K16"]
+packages = ["D12.5x13.5", "D12.5x13.5-AV", "D16x16.5", "D16x16.5-AV", "D18x16.5", "D18x16.5-AV"]
+anti_vibration_source = "datasheet column; all rows"
+notes = "FK Medium-size, high-temperature lead-free reflow (suffix A), dia 12.5/16/18, endurance 5000 h. Leakage rule is 0.01CV only (no 3 uA floor)."
+mpn_rules = """
+Example: EEEFK0J332AQ / EEEFK0J332AV
+Structure: EEE|EEV + series (FK) + voltage code + capacitance code + [special code(s)] + tape code
+Prefix EEE for diameter up to 10 mm, EEV for 12.5 mm and larger (medium-size cans); for FK/FN/HA HT parts the medium-size prefix is EEE in ABA0000C1178 (e.g. EEEFK0J332AQ).
+Voltage code (2 chars after the series letters): 0J=6.3 V, 1A=10, 1C=16, 1E=25, 1V=35, 1H=50, 1J=63, 1K=80, 2A=100. When the full part number would exceed 12 characters the leading "0"/"1" is dropped (0J->J, 1A->A, 1C->C, 1E->E, 1V->V, 1H->H, 1K->K), e.g. EEEFKJ470UAR = 6.3 V 47 uF; take MPNs verbatim from the CSV.
+Capacitance code (3 chars): two significant digits + multiplier exponent in uF (470 = 47 uF, 101 = 100 uF, 332 = 3300 uF); R = decimal point (4R7 = 4.7 uF).
+Special code (letters between capacitance code and tape code, may be combined): U (and W for HA) = miniaturized product (one size smaller; size code printed in parentheses), X = D8 size (6.3 x 7.7), G = 5000 h endurance (FK 8x10.2 / 10x10.2), A = high-temperature lead-free reflow.
+Last letter = tape/packaging code: R = 12 mm tape (dia 4-8 mm small), P = 16/24 mm tape, Q = 32 mm, M = 44 mm. ANTI-VIBRATION: replace this last letter with V (vibration-proof, 30 G), e.g. EEEFK1V101P -> EEEFK1V101V.
+"""
+
+[series.FN]
+name = "FN"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/RDE0000C1259.pdf"
+datasheet_rev = "01-Sep-25"
+temp_C = 105   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 2000   # base value; per-row value in CSV
+reflow = "high-temp"
+grade = "Automotive"   # AEC-Q200 compliant (Features list)
+voltage_range = "6.3-50 V"
+capacitance_range = "10-1800 uF"
+parts_csv = "parts/FN.csv"
+part_count_standard = 90
+part_count_anti_vibration = 56
+case_codes = ["B", "C", "D", "D8", "F", "G"]
+packages = ["D10x10.2", "D10x10.2-AV", "D4x5.8", "D5x5.8", "D6.3x5.8", "D6.3x5.8-AV", "D6.3x7.7", "D6.3x7.7-AV", "D8x10.2", "D8x10.2-AV"]
+anti_vibration_source = "datasheet column; dia >= 6.3"
+notes = "FN 6.3-50 V table (high-temperature lead-free reflow). FN has ESR (not impedance) in the table."
+mpn_rules = """
+Example: EEEFN0J221P / EEEFN0J221V
+Structure: EEE|EEV + series (FN) + voltage code + capacitance code + [special code(s)] + tape code
+Prefix EEE for diameter up to 10 mm, EEV for 12.5 mm and larger (medium-size cans); for FK/FN/HA HT parts the medium-size prefix is EEE in ABA0000C1178 (e.g. EEEFK0J332AQ).
+Voltage code (2 chars after the series letters): 0J=6.3 V, 1A=10, 1C=16, 1E=25, 1V=35, 1H=50, 1J=63, 1K=80, 2A=100. When the full part number would exceed 12 characters the leading "0"/"1" is dropped (0J->J, 1A->A, 1C->C, 1E->E, 1V->V, 1H->H, 1K->K), e.g. EEEFKJ470UAR = 6.3 V 47 uF; take MPNs verbatim from the CSV.
+Capacitance code (3 chars): two significant digits + multiplier exponent in uF (470 = 47 uF, 101 = 100 uF, 332 = 3300 uF); R = decimal point (4R7 = 4.7 uF).
+Special code (letters between capacitance code and tape code, may be combined): U (and W for HA) = miniaturized product (one size smaller; size code printed in parentheses), X = D8 size (6.3 x 7.7), G = 5000 h endurance (FK 8x10.2 / 10x10.2), A = high-temperature lead-free reflow.
+Last letter = tape/packaging code: R = 12 mm tape (dia 4-8 mm small), P = 16/24 mm tape, Q = 32 mm, M = 44 mm. ANTI-VIBRATION: replace this last letter with V (vibration-proof, 30 G), e.g. EEEFK1V101P -> EEEFK1V101V.
+"""
+
+[series."FN-HV"]
+name = "FN-HV"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/RDE0000C1259.pdf"
+datasheet_rev = "01-Sep-25"
+temp_C = 105   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 2000   # base value; per-row value in CSV
+reflow = "standard"
+grade = "Automotive"   # AEC-Q200 compliant (Features list)
+voltage_range = "63-100 V"
+capacitance_range = "10-1800 uF"
+parts_csv = "parts/FN-HV.csv"
+part_count_standard = 17
+part_count_anti_vibration = 17
+case_codes = ["D", "D8", "F", "G"]
+packages = ["D10x10.2", "D10x10.2-AV", "D6.3x5.8", "D6.3x5.8-AV", "D6.3x7.7", "D6.3x7.7-AV", "D8x10.2", "D8x10.2-AV"]
+anti_vibration_source = "datasheet column; dia >= 6.3"
+notes = "FN 63-100 V table of the same datasheet (STANDARD lead-free reflow, not high-temperature)."
+mpn_rules = """
+Example: see CSV (63-100 V rows)
+Structure: EEE|EEV + series (FN) + voltage code + capacitance code + [special code(s)] + tape code
+Prefix EEE for diameter up to 10 mm, EEV for 12.5 mm and larger (medium-size cans); for FK/FN/HA HT parts the medium-size prefix is EEE in ABA0000C1178 (e.g. EEEFK0J332AQ).
+Voltage code (2 chars after the series letters): 0J=6.3 V, 1A=10, 1C=16, 1E=25, 1V=35, 1H=50, 1J=63, 1K=80, 2A=100. When the full part number would exceed 12 characters the leading "0"/"1" is dropped (0J->J, 1A->A, 1C->C, 1E->E, 1V->V, 1H->H, 1K->K), e.g. EEEFKJ470UAR = 6.3 V 47 uF; take MPNs verbatim from the CSV.
+Capacitance code (3 chars): two significant digits + multiplier exponent in uF (470 = 47 uF, 101 = 100 uF, 332 = 3300 uF); R = decimal point (4R7 = 4.7 uF).
+Special code (letters between capacitance code and tape code, may be combined): U (and W for HA) = miniaturized product (one size smaller; size code printed in parentheses), X = D8 size (6.3 x 7.7), G = 5000 h endurance (FK 8x10.2 / 10x10.2), A = high-temperature lead-free reflow.
+Last letter = tape/packaging code: R = 12 mm tape (dia 4-8 mm small), P = 16/24 mm tape, Q = 32 mm, M = 44 mm. ANTI-VIBRATION: replace this last letter with V (vibration-proof, 30 G), e.g. EEEFK1V101P -> EEEFK1V101V.
+"""
+
+[series.TG]
+name = "TG"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1187.pdf"
+datasheet_rev = "01-Sep-25"
+temp_C = 125   # category upper temperature (lower: -40)
+temp_min_C = -40
+endurance_h = 1000   # base value; per-row value in CSV
+reflow = "standard"
+grade = "Automotive"   # AEC-Q200 compliant (Features list)
+voltage_range = "10-100 V"
+capacitance_range = "10-4700 uF"
+parts_csv = "parts/TG.csv"
+part_count_standard = 95
+part_count_anti_vibration = 95
+case_codes = ["E", "F", "G", "H13", "J16", "K16"]
+packages = ["D10x10.2", "D10x10.2-AV", "D12.5x13.5", "D12.5x13.5-AV", "D16x16.5", "D16x16.5-AV", "D18x16.5", "D18x16.5-AV", "D8x10.2", "D8x10.2-AV", "D8x6.2", "D8x6.2-AV"]
+anti_vibration_source = "NO vibration column in the table: rule printed under the table = put V instead of the last P/Q/M; V parts in the CSV are DERIVED (av_mpn_source=derived)"
+notes = "TG, 125 C category, 10-100 V; includes medium-size EEV parts (H13/J16/K16). Endurance 125 C: 1000 h for 8x6.2, 2000 h for 8x10.2 and larger. Table has ESR (100 kHz/20 C) and ripple at 100 kHz/125 C. Datasheet has no separate HT-reflow variant (reflow column (2)/(3))."
+mpn_rules = """
+Example: EEETG1A221UP (10 V 220 uF miniaturized 8x6.2), EEVTG1A102Q (12.5 mm)
+Structure: EEE|EEV + series (TG) + voltage code + capacitance code + [special code(s)] + tape code
+Prefix: EEE for dia 8-10 mm, EEV for dia >= 12.5 mm (TG datasheet note).
+Voltage code (2 chars after the series letters): 0J=6.3 V, 1A=10, 1C=16, 1E=25, 1V=35, 1H=50, 1J=63, 1K=80, 2A=100. When the full part number would exceed 12 characters the leading "0"/"1" is dropped (0J->J, 1A->A, 1C->C, 1E->E, 1V->V, 1H->H, 1K->K), e.g. EEEFKJ470UAR = 6.3 V 47 uF; take MPNs verbatim from the CSV.
+Capacitance code (3 chars): two significant digits + multiplier exponent in uF (470 = 47 uF, 101 = 100 uF, 332 = 3300 uF); R = decimal point (4R7 = 4.7 uF).
+Special code (letters between capacitance code and tape code, may be combined): U (and W for HA) = miniaturized product (one size smaller; size code printed in parentheses), X = D8 size (6.3 x 7.7), G = 5000 h endurance (FK 8x10.2 / 10x10.2), A = high-temperature lead-free reflow.
+Last letter = tape/packaging code: R = 12 mm tape (dia 4-8 mm small), P = 16/24 mm tape, Q = 32 mm, M = 44 mm. ANTI-VIBRATION: replace this last letter with V (vibration-proof, 30 G), e.g. EEEFK1V101P -> EEEFK1V101V.
+"""
+

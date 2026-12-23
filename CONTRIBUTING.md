@@ -34,12 +34,14 @@ the standard library. The rest needs:
 ## Adding a vendor or part type
 
 1. Create `parts/<type>/<vendor>/` with the layout shown in the
-   [README](README.md#layout). The two existing folders are the templates.
+   [README](README.md#layout). The existing folders are the templates.
 2. Put the vendor's documents in `datasheets/` and what you read from them in
    `data/` (TOML for packages and series, CSV for long part lists).
 3. Write `generate.py`. `common/kicad.py` has the file writers and the silk and
-   courtyard geometry; `common/chip.py` draws any two-terminal chip.
-4. Write `make_models.py`. Prefer the vendor's STEP model where you can get one.
+   courtyard geometry; `common/chip.py` draws any two-terminal chip;
+   `common/polarized.py` has the polarized-capacitor symbol.
+4. Write `make_models.py`. Prefer the vendor's STEP model where you can get one
+   (`common/vendor_step.py` turns it to KiCad's axes).
    Otherwise draw the part from its dimensions with `common/step.py`.
    `common/solder.py` makes the solder models.
 5. A new part type also needs an entry in `tools/parts_mcp/categories.toml` and
@@ -74,7 +76,8 @@ Put these in the description of every PR that adds or changes parts:
 **Footprints**
 - Copper is the manufacturer's recommended land pattern. Where they give a
   range, use the midpoint.
-- Silkscreen stays 0.2 mm from copper. Courtyard is 0.25 mm around body and pads.
+- Silkscreen stays 0.2 mm from copper. Courtyard is 0.25 mm around body and pads,
+  and does not grow for a "+" or pin-1 mark.
 - `F.Fab` shows the real body outline.
 
 **Data**
