@@ -217,10 +217,10 @@ def base_symbol(name: str, pins: list[dict]) -> str:
     top, bot, right_rows, xs = fit_body(half_w, min_rows, left, [x[0]["name"] for x in R], [x[0]["name"] for x in B])
     left_at = [top - G * (i + 1) for i in range(len(L))]
     right_at = [top - G * r for r in right_rows]
-    POS[name] = (top + 1.27 + G * 0.5, bot - 2 * G)
+    POS[name] = (top + 3 * G, top + 2 * G)         # all text above: wires leave below, at GND
     out = [f"\t(symbol {g.q(name)}\n\t\t(exclude_from_sim no) (in_bom yes) (on_board yes)\n",
-           g.symbol_property("Reference", "U", 0, top + 1.27 + G * 0.5, hidden=False),
-           g.symbol_property("Value", name, 0, bot - 2 * G, hidden=False),
+           g.symbol_property("Reference", "U", 0, POS[name][0], hidden=False),
+           g.symbol_property("Value", name, 0, POS[name][1], hidden=False),
            g.symbol_property("Footprint", "", 0, 0),
            g.symbol_property("Datasheet", "~", 0, 0),
            g.symbol_property("Description", "Negative linear regulator (LDO)" if neg else "Linear regulator (LDO)", 0, 0),
