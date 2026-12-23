@@ -37,7 +37,8 @@ parts/<type>/<vendor>/
     footprints/         *.pretty      (generated)
     3dmodels/           *.3dshapes    (generated)
 common/                 code shared by the vendor scripts
-tools/                  footprint checks, database library, parts search (MCP)
+tools/                  footprint checks, renders, database library, parts search (MCP)
+docs/                   renders and how to make them
 ```
 
 ## Install in KiCad

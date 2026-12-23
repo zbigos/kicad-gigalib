@@ -1,0 +1,415 @@
+# What each picture in docs/renders shows. See docs/rendering.md.
+#
+# rows   = rows of parts from back to front, big parts at the back
+#          "footprint", or "footprint @ part number" to print the part's marking on it
+# gap    = mm between parts and rows
+# margin = mm of board around them
+
+[all]
+gap = 2
+margin = 2
+rows = [
+  [
+    "L_Vishay_IHTH-1125KZ_10uH",
+    "L_Vishay_IHLP-8787MZ",
+    "L_Vishay_IHTH-0750IZ_4.7uH",
+    "CP_Panasonic_D16x16.5 @ EEVFK1C332M",
+    "L_Vishay_IHLP-6767GZ",
+  ],
+  [
+    "CP_Panasonic_Hybrid_D10x16.5_AntiVibration @ EEHZS1H271UV",
+    "L_Vishay_IHLP-5050FD",
+    "L_Vishay_IHLE-5050FH",
+    "CP_Panasonic_D10x10.2 @ EEEFK1C681P",
+    "L_Vishay_IHLP-4040DZ",
+    "CP_Panasonic_D8x10.2 @ EEEFK1V101P",
+    "L_Vishay_IHLE-4040DD",
+    "TO-263-3_TI_KTT0003B",
+    "Spacer_Wurth_D4.5_L8",
+    "Spacer_Wurth_M4_L9",
+  ],
+  [
+    "Spacer_Wurth_M3_L12",
+    "L_Vishay_IHLP-3232DZ",
+    "CP_Panasonic_Hybrid_D6.3x7.7 @ EEHZA1E101XP",
+    "CP_Panasonic_POSCAP_D4 @ 2R5TPE1500MF",
+    "L_Vishay_IHLE-2525CD",
+    "CP_Panasonic_POSCAP_D2E @ 6TPE150MI",
+    "Spacer_Wurth_D3.3_L5",
+    "CP_Panasonic_SPCap_7343-1.9-3T @ EEFLX0D471R4",
+    "TO-252-3_TI_NDP0003B",
+    "L_Vishay_IHLP-2525CZ",
+    "CP_Panasonic_D4x5.8 @ EEEFK0J220R",
+    "CP_Panasonic_POSCAP_D3L @ 4TPE470MCL",
+    "Spacer_Wurth_D2.7_L1.5",
+    "SOT-223-4_TI_DCY0004A",
+    "L_Vishay_IHLP-2020BZ",
+    "C_Murata_2220_5750Metric_T2_U2J",
+  ],
+  [
+    "R_Panasonic_ERJ-2512 @ ERJU1TD45R3U",
+    "R_Panasonic_ERJ-1812 @ ERJU12D42R2U",
+    "C_Murata_1812_4532Metric_T2_X7R",
+    "R_Panasonic_ERJ-2010 @ ERJU1DD7321U",
+    "C_Murata_1210_3225Metric_T2.5_X7U",
+    "R_Panasonic_ERJ-1225-WT @ ERJA1BJ1R6U",
+    "C_Murata_1210_3225Metric_T2.5_U2J",
+    "R_Panasonic_ERJ-1210 @ ERJU14D4701U",
+    "CP_Panasonic_POSCAP_B2 @ ETCE330M9GB",
+    "C_Murata_1210_3225Metric_T2_X7R",
+    "R_Panasonic_ERJ-1206 @ ERJU08D4751V",
+    "VQFN-20-5x5_TI_RGW0020A",
+    "R_Panasonic_ERJ-1020-WT @ ERJB1AJ101U",
+    "C_Murata_1206_3216Metric_T0.85_CH",
+    "C_Murata_1206_3216Metric_T1.15_X8L",
+    "HVSSOP-8-PowerPAD_TI_DGN0008G",
+    "L_Vishay_IHLP-1616BZ",
+    "L_Vishay_IHLP-1212BZ",
+  ],
+  [
+    "D_Wurth_1206_Red",
+    "D_Wurth_1206_SuperRed",
+    "D_Wurth_1206_Amber",
+    "D_Wurth_1206_Yellow",
+    "D_Wurth_1206_BrightGreen",
+    "D_Wurth_1206_Green",
+    "D_Wurth_1206_Blue",
+    "R_Panasonic_ERJ-0805 @ ERJ6ENF2701V",
+    "R_Panasonic_ERJ-0805 @ ERJ6RQG3R3V",
+    "C_Murata_0805_2012Metric_T0.85_X6S_Tol0.15",
+    "C_Murata_0805_2012Metric_T0.85_X5R_Tol0.2",
+    "C_Murata_0805_2012Metric_T0.85_X7R_Tol0.15",
+    "C_Murata_0805_2012Metric_T0.85_X7R",
+    "C_Murata_0805_2012Metric_T0.85_HIGHQ_X8G_GQM",
+    "SOT-23-5_TI_DBV0005A",
+    "R_Panasonic_ERJ-1206-BW",
+    "R_Panasonic_ERJ-0805-LW",
+    "R_Panasonic_ERJ-0612-WT @ ERJB2BF4R3V",
+    "SOT-23-3_TI_DBZ0003A",
+    "D_Wurth_0603_Red",
+    "D_Wurth_0603_SuperRed",
+    "D_Wurth_0603_Amber",
+    "D_Wurth_0603_Yellow",
+    "D_Wurth_0603_BrightGreen",
+    "D_Wurth_0603_Green",
+    "WSON-6-2x2_TI_DRV0006A",
+    "X2SON-4_TI_DQN0004A",
+    "C_Murata_0603_1608Metric_T0.7_HIGHQ_Tol0.15",
+    "C_Murata_0201_0603Metric_T0.3_X7T_Tol0.09",
+    "C_Murata_0603_1608Metric_T0.8_X8M_Tol0.2",
+    "C_Murata_0201_0603Metric_T0.3_X6S_Tol0.09",
+  ],
+]
+
+[leds]
+gap = 0.8
+margin = 0.8
+rows = [
+  [
+    "D_Wurth_1206_Red",
+    "D_Wurth_1206_SuperRed",
+    "D_Wurth_1206_Amber",
+    "D_Wurth_1206_Yellow",
+    "D_Wurth_1206_BrightGreen",
+    "D_Wurth_1206_Green",
+    "D_Wurth_1206_Blue",
+  ],
+  [
+    "D_Wurth_0805_Red",
+    "D_Wurth_0805_SuperRed",
+    "D_Wurth_0805_Amber",
+    "D_Wurth_0805_Yellow",
+    "D_Wurth_0805_BrightGreen",
+    "D_Wurth_0805_Green",
+    "D_Wurth_0805_Blue",
+  ],
+  [
+    "D_Wurth_0603_Red",
+    "D_Wurth_0603_SuperRed",
+    "D_Wurth_0603_Amber",
+    "D_Wurth_0603_Yellow",
+    "D_Wurth_0603_BrightGreen",
+    "D_Wurth_0603_Green",
+    "D_Wurth_0603_Blue",
+  ],
+  [
+    "D_Wurth_0402_Red",
+    "D_Wurth_0402_SuperRed",
+    "D_Wurth_0402_Amber",
+    "D_Wurth_0402_Yellow",
+    "D_Wurth_0402_BrightGreen",
+    "D_Wurth_0402_Green",
+    "D_Wurth_0402_Blue",
+  ],
+]
+
+[mlcc]
+gap = 0.7
+margin = 1
+rows = [
+  [
+    "C_Murata_2220_5750Metric_T2_U2J",
+    "C_Murata_2220_5750Metric_T2_X7R",
+    "C_Murata_1812_4532Metric_T2_X7R",
+    "C_Murata_1812_4532Metric_T1.5_U2J",
+  ],
+  [
+    "C_Murata_1808_4520Metric_T1_U2J",
+    "C_Murata_1210_3225Metric_T2.5_X7U",
+    "C_Murata_1210_3225Metric_T2.5_U2J",
+    "C_Murata_1210_3225Metric_T2_X7R",
+    "C_Murata_1210_3225Metric_T2_X8L",
+    "C_Murata_1210_3225Metric_T2.5_X7S",
+  ],
+  [
+    "C_Murata_1206_3216Metric_T0.85_CH",
+    "C_Murata_1206_3216Metric_T1.15_X8L",
+    "C_Murata_1206_3216Metric_T1_C0G",
+    "C_Murata_1206_3216Metric_T1.15_UJ",
+    "C_Murata_1206_3216Metric_T1.25_X7R",
+    "C_Murata_1206_3216Metric_T1.6_X6T",
+  ],
+  [
+    "C_Murata_0805_2012Metric_T0.85_X6S_Tol0.15",
+    "C_Murata_0805_2012Metric_T0.85_X5R_Tol0.2",
+    "C_Murata_0805_2012Metric_T0.85_X7R_Tol0.15",
+    "C_Murata_0805_2012Metric_T0.85_X7R",
+    "C_Murata_0805_2012Metric_T0.85_HIGHQ_X8G_GQM",
+    "C_Murata_0805_2012Metric_T1.25_X8L_Tol0.15",
+    "C_Murata_0805_2012Metric_T0.6_CH",
+    "C_Murata_0805_2012Metric_T0.85_X5R",
+  ],
+  [
+    "C_Murata_0603_1608Metric_T0.7_HIGHQ_Tol0.15",
+    "C_Murata_0201_0603Metric_T0.3_X7T_Tol0.09",
+    "C_Murata_0603_1608Metric_T0.8_X8M_Tol0.2",
+    "C_Murata_0201_0603Metric_T0.3_X6S_Tol0.09",
+    "C_Murata_0603_1608Metric_T0.6_X5R_Tol0.2",
+    "C_Murata_0603_1608Metric_T0.8_X7R_Tol0.15",
+    "C_Murata_0201_0603Metric_T0.095_X7T",
+    "C_Murata_0201_0603Metric_T0.2_X6T_Tol0.09",
+    "C_Murata_0201_0603Metric_T0.3_X5T_Tol0.09",
+  ],
+  [
+    "C_Murata_0402_1005Metric_T0.3_X6T",
+    "C_Murata_0402_1005Metric_T0.8_X7T_Tol0.2",
+    "C_Murata_0402_1005Metric_T0.5_UJ",
+    "C_Murata_01005_0402Metric_T0.2_HIGHQ_X8G",
+    "C_Murata_01005_0402Metric_T0.135_X7T",
+    "C_Murata_01005_0402Metric_T0.2_CH",
+    "C_Murata_0402_1005Metric_T0.3_X5R",
+    "C_Murata_0402_1005Metric_T0.5_HIGHQ_X8G",
+    "C_Murata_0402_1005Metric_T0.5_B",
+    "C_Murata_0402_1005Metric_T0.5_X6T",
+    "C_Murata_0201_0603Metric_T0.3_X7T_Tol0.09",
+    "C_Murata_0201_0603Metric_T0.3_X5R_Tol0.05",
+    "C_Murata_0201_0603Metric_T0.3_CJ",
+    "C_Murata_0201_0603Metric_T0.3_CH",
+    "C_Murata_01005_0402Metric_T0.135_X7T",
+    "C_Murata_01005_0402Metric_T0.2_X5R",
+    "C_Murata_01005_0402Metric_T0.135_X5R",
+    "C_Murata_008004_0201Metric_T0.125_X5R",
+    "C_Murata_008004_0201Metric_T0.125_X6S",
+  ],
+]
+
+[resistors]
+gap = 0.9
+margin = 1
+rows = [
+  [
+    "R_Panasonic_ERJ-1225-WT @ ERJA1BJ1R6U",
+    "R_Panasonic_ERJ-2512 @ ERJU1TD45R3U",
+    "R_Panasonic_ERJ-2512 @ ERJU1TF7501U",
+  ],
+  [
+    "R_Panasonic_ERJ-1020-WT @ ERJB1AJ101U",
+    "R_Panasonic_ERJ-1812 @ ERJU12D42R2U",
+    "R_Panasonic_ERJ-2010 @ ERJU1DD7321U",
+  ],
+  [
+    "R_Panasonic_ERJ-1210 @ ERJU14D4701U",
+    "R_Panasonic_ERJ-1206-BW",
+    "R_Panasonic_ERJ-0612-WT @ ERJB2BF4R3V",
+    "R_Panasonic_ERJ-1206-CW-B",
+  ],
+  [
+    "R_Panasonic_ERJ-1206 @ ERJU08D4751V",
+    "R_Panasonic_ERJ-1206 @ ERJU08F18R7V",
+    "R_Panasonic_ERJ-0805-CW-A",
+    "R_Panasonic_ERJ-0805-LW",
+  ],
+  [
+    "R_Panasonic_ERJ-0508-WT @ ERJB3BF1R3V",
+    "R_Panasonic_ERJ-0805 @ ERJ6ENF2701V",
+    "R_Panasonic_ERJ-0805 @ ERJ6RQG3R3V",
+    "R_Panasonic_ERJ-0603-BW",
+    "R_Panasonic_ERJ-0603",
+    "R_Panasonic_ERJ-0603",
+  ],
+  [
+    "R_Panasonic_ERJ-0402",
+    "R_Panasonic_ERJ-0402",
+    "R_Panasonic_ERJ-0402-LW",
+    "R_Panasonic_ERJ-0201",
+    "R_Panasonic_ERJ-0201",
+    "R_Panasonic_ERJ-01005",
+    "R_Panasonic_ERJ-01005",
+  ],
+]
+
+[cans]
+gap = 2.2
+margin = 2
+rows = [
+  [
+    "CP_Panasonic_D18x16.5 @ EEVTG1A332M",
+    "CP_Panasonic_D16x16.5 @ EEVFK1C332M",
+  ],
+  [
+    "CP_Panasonic_D16x16.5_AntiVibration @ EEEFK1H561AV",
+    "CP_Panasonic_D12.5x13.5_AntiVibration @ EEEFK1J221AV",
+    "CP_Panasonic_Hybrid_D10x12.5 @ EEHZU1E471P",
+  ],
+  [
+    "CP_Panasonic_D10x10.2 @ EEEFK1C681P",
+    "CP_Panasonic_Hybrid_D10x16.5_AntiVibration @ EEHZS1H271UV",
+    "CP_Panasonic_D8x10.2 @ EEEFK1V101P",
+    "CP_Panasonic_D8x10.2_AntiVibration @ EEEFN0J681V",
+  ],
+  [
+    "CP_Panasonic_D8x6.2 @ EEEFK1E101AP",
+    "CP_Panasonic_D6.3x5.8_AntiVibration @ EEEFK1C680AV",
+    "CP_Panasonic_Hybrid_D6.3x7.7 @ EEHZA1E101XP",
+    "CP_Panasonic_D6.3x7.7 @ EEEFKV680XAP",
+    "CP_Panasonic_Hybrid_D5x5.8 @ EEHZC1V220R",
+    "CP_Panasonic_D4x5.8 @ EEEFK0J220R",
+  ],
+  [
+    "CP_Panasonic_D4x5.8 @ EEEFK0J220R",
+  ],
+]
+
+[polymer]
+gap = 1.6
+margin = 1.6
+rows = [
+  [
+    "CP_Panasonic_SPCap_7343-1.9-3T @ EEFLX0D471R4",
+    "CP_Panasonic_SPCap_7343-1.0-3T @ EEFLR0E181R4",
+    "CP_Panasonic_SPCap_7343-2.8 @ EEFGY0E681R",
+    "CP_Panasonic_SPCap_7343-1.9 @ EEFSX0D331E4",
+  ],
+  [
+    "CP_Panasonic_SPCap_7343-1.9 @ EEFKX0E331RE",
+    "CP_Panasonic_SPCap_7343-1.0 @ EEFSR0E181R4",
+    "CP_Panasonic_POSCAP_D4 @ 2R5TPE1500MF",
+    "CP_Panasonic_POSCAP_D2 @ 10TPC100MT",
+  ],
+  [
+    "CP_Panasonic_POSCAP_D15 @ 20TQC47MYFT",
+    "CP_Panasonic_POSCAP_D3L @ 4TPE470MCL",
+    "CP_Panasonic_POSCAP_D2E @ 6TPE150MI",
+    "CP_Panasonic_POSCAP_D2S @ 35TQS68ME2",
+  ],
+  [
+    "CP_Panasonic_POSCAP_D15S @ 35TQT56M",
+    "CP_Panasonic_POSCAP_B2 @ ETCE330M9GB",
+    "CP_Panasonic_POSCAP_B1S @ 4TPS220MUD",
+  ],
+]
+
+[inductors]
+gap = 3
+margin = 3
+rows = [
+  [
+    "L_Vishay_IHTH-1500TZ_100uH",
+    "L_Vishay_IHTH-1500MZ_0.47uH",
+    "L_Vishay_IHTH-1125KZ_10uH",
+  ],
+  [
+    "L_Vishay_IHLP-8787MZ",
+    "L_Vishay_IHLP-7575GZ",
+    "L_Vishay_IHTH-0750IZ_4.7uH",
+    "L_Vishay_IHLP-6767DZ",
+    "L_Vishay_IHLP-6767GZ",
+  ],
+  [
+    "L_Vishay_IHLE-5050FH",
+    "L_Vishay_IHLP-5050FD",
+    "L_Vishay_IHLP-5050CE",
+    "L_Vishay_IHLE-4040DD",
+    "L_Vishay_IHLP-4040DZ_W4.7",
+    "L_Vishay_IHLP-4040ED",
+    "L_Vishay_IHLP-4040DZ",
+    "L_Vishay_IHLE-3232DD",
+  ],
+  [
+    "L_Vishay_IHLP-3232DZ",
+    "L_Vishay_IHLE-2525CD",
+    "L_Vishay_IHLP-2525EZ",
+    "L_Vishay_IHLP-2525CZ",
+    "L_Vishay_IHLE-2020CD",
+    "L_Vishay_IHLP-2020BZ",
+    "L_Vishay_IHLP-1616BZ",
+    "L_Vishay_IHLP-1212BZ",
+    "L_Vishay_IHLP-1212ABEZ",
+    "L_Vishay_IHLP-1210BZEZ",
+    "L_Vishay_IHLP-1008ABEZ",
+    "L_Vishay_IHLP-0806AB",
+  ],
+]
+
+[ldos]
+gap = 1.5
+margin = 1.2
+rows = [
+  [
+    "TO-263-3_TI_KTT0003B",
+    "TO-252-3_TI_NDP0003B",
+    "TO-252-3_TI_KVU0003A",
+  ],
+  [
+    "SOT-223-4_TI_DCY0004A",
+    "VQFN-20-5x5_TI_RGW0020A",
+    "HVSSOP-8-PowerPAD_TI_DGN0008G",
+    "SOT-23-5_TI_DBV0005A",
+    "SOT-23-3_TI_DBZ0003A",
+  ],
+  [
+    "WSON-6-2x2_TI_DRV0006A",
+    "X2SON-4_TI_DQN0004A",
+    "DSBGA-4_TI_YCJ0004-C02",
+    "DSBGA-4_TI_YCK0004-C01",
+  ],
+]
+
+[spacers]
+gap = 2
+margin = 2
+rows = [
+  [
+    "Spacer_Wurth_M4_L9",
+    "Spacer_Wurth_M4_L3",
+    "Spacer_Wurth_D4.5_L8",
+  ],
+  [
+    "Spacer_Wurth_D4.5_L2",
+    "Spacer_Wurth_M3_L12",
+    "Spacer_Wurth_M3_L6",
+    "Spacer_Wurth_M3_L3",
+  ],
+  [
+    "Spacer_Wurth_D3.3_L11",
+    "Spacer_Wurth_D3.3_L5",
+    "Spacer_Wurth_D3.3_L2",
+    "Spacer_Wurth_D2.7_L7",
+  ],
+  [
+    "Spacer_Wurth_D2.7_L3",
+    "Spacer_Wurth_D2.7_L1.5",
+    "Spacer_Wurth_D2.25_L4.5",
+    "Spacer_Wurth_D2.25_L1.5",
+  ],
+]
