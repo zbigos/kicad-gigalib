@@ -1,0 +1,35 @@
+# Panasonic EEH-ZL SMD conductive polymer hybrid aluminum electrolytic (V-chip), series "ZL"
+# Source table: Panasonic delivery specification ast-ind-303928.pdf "ZL series" (surface mount type), Characteristics list; datasheet revision 11-May-26
+# ripple current: 100 kHz at the series' highest category temperature condition (mA rms), see ripple_alt_* for the second endurance condition printed in the datasheet; ESR: 100 kHz / +20 C (mOhm in the datasheet, converted to ohm); tan_delta: 120 Hz / +20 C; capacitance tolerance +/-20 % (120 Hz/+20 C)
+# leakage_uA_or_rule = computed limit in uA = 0.01*C*V (datasheet: I <= 0.01 CV, 2 min after reaching rated voltage, 20 C; no 3 uA floor is stated for hybrids)
+# datasheet column is "ESR" -> esr_ohm; impedance_ohm empty
+# anti_vibration=true rows are the vibration-proof (30 G) part numbers printed in the table (last letter V replaces P); len_mm for them = vibration-proof can length (see hybrid_packages.toml)
+# reflow_profile left empty (hybrid datasheets have one generic reflow page, DMD0000COL4.pdf: size C/D/D8 vs F/G/G12/G16); min_pack_qty = Min. packaging q'ty (pcs) of the taped part
+# av_mpn_source: "datasheet" = vibration-proof MPN printed in the table; miniaturized always false (no miniaturized concept in hybrid tables)
+mpn,voltage_V,capacitance_uF,case_code,dia_mm,len_mm,ripple_mA,ripple_freq_Hz,impedance_ohm,esr_ohm,impedance_freq_Hz,tan_delta,leakage_uA_or_rule,endurance_h,anti_vibration,package,reflow_profile,min_pack_qty,miniaturized,av_mpn_source,ripple_alt_mA,ripple_alt_temp_C,ripple_alt_endurance_h
+EEHZL1E820R,25,82,C,5,5.8,600,100000,,0.058,100000,0.14,20.5,2000,false,D5x5.8,,1000,false,,1000,125,4000
+EEHZL1E151P,25,150,D,6.3,5.8,800,100000,,0.038,100000,0.14,37.5,2000,false,D6.3x5.8,,1000,false,,1500,125,4000
+EEHZL1E151V,25,150,D,6.3,6.1,800,100000,,0.038,100000,0.14,37.5,2000,true,D6.3x5.8-AV,,1000,false,datasheet,1500,125,4000
+EEHZL1E221XP,25,220,D8,6.3,7.7,1000,100000,,0.024,100000,0.14,55,2000,false,D6.3x7.7,,900,false,,2000,125,4000
+EEHZL1E221XV,25,220,D8,6.3,8,1000,100000,,0.024,100000,0.14,55,2000,true,D6.3x7.7-AV,,900,false,datasheet,2000,125,4000
+EEHZL1E471P,25,470,F,8,10.2,2000,100000,,0.018,100000,0.14,117.5,4000,false,D8x10.2,,500,false,,3000,125,4000
+EEHZL1E471V,25,470,F,8,10.5,2000,100000,,0.018,100000,0.14,117.5,4000,true,D8x10.2-AV,,500,false,datasheet,3000,125,4000
+EEHZL1E681P,25,680,G,10,10.2,2300,100000,,0.014,100000,0.14,170,4000,false,D10x10.2,,500,false,,3400,125,4000
+EEHZL1E681V,25,680,G,10,10.5,2300,100000,,0.014,100000,0.14,170,4000,true,D10x10.2-AV,,500,false,datasheet,3400,125,4000
+EEHZL1E122P,25,1200,G16,10,16.5,3800,100000,,0.01,100000,0.14,300,4000,false,D10x16.5,,250,false,,5500,125,4000
+EEHZL1E122V,25,1200,G16,10,16.8,3800,100000,,0.01,100000,0.14,300,4000,true,D10x16.5-AV,,250,false,datasheet,5500,125,4000
+EEHZL1V470R,35,47,C,5,5.8,550,100000,,0.06,100000,0.12,16.45,2000,false,D5x5.8,,1000,false,,900,125,4000
+EEHZL1V820P,35,82,D,6.3,5.8,700,100000,,0.04,100000,0.12,28.7,2000,false,D6.3x5.8,,1000,false,,1400,125,4000
+EEHZL1V820V,35,82,D,6.3,6.1,700,100000,,0.04,100000,0.12,28.7,2000,true,D6.3x5.8-AV,,1000,false,datasheet,1400,125,4000
+EEHZL1V151XP,35,150,D8,6.3,7.7,900,100000,,0.026,100000,0.12,52.5,2000,false,D6.3x7.7,,900,false,,1900,125,4000
+EEHZL1V151XV,35,150,D8,6.3,8,900,100000,,0.026,100000,0.12,52.5,2000,true,D6.3x7.7-AV,,900,false,datasheet,1900,125,4000
+EEHZL1V271P,35,270,F,8,10.2,1900,100000,,0.02,100000,0.12,94.5,4000,false,D8x10.2,,500,false,,2900,125,4000
+EEHZL1V271V,35,270,F,8,10.5,1900,100000,,0.02,100000,0.12,94.5,4000,true,D8x10.2-AV,,500,false,datasheet,2900,125,4000
+EEHZL1V471P,35,470,G,10,10.2,2200,100000,,0.016,100000,0.12,164.5,4000,false,D10x10.2,,500,false,,3300,125,4000
+EEHZL1V471V,35,470,G,10,10.5,2200,100000,,0.016,100000,0.12,164.5,4000,true,D10x10.2-AV,,500,false,datasheet,3300,125,4000
+EEHZL1V821P,35,820,G16,10,16.5,3500,100000,,0.011,100000,0.12,287,4000,false,D10x16.5,,250,false,,5200,125,4000
+EEHZL1V821V,35,820,G16,10,16.8,3500,100000,,0.011,100000,0.12,287,4000,true,D10x16.5-AV,,250,false,datasheet,5200,125,4000
+EEHZL1H331P,50,330,G16,10,16.5,3300,100000,,0.012,100000,0.1,165,4000,false,D10x16.5,,250,false,,5000,125,4000
+EEHZL1H331V,50,330,G16,10,16.8,3300,100000,,0.012,100000,0.1,165,4000,true,D10x16.5-AV,,250,false,datasheet,5000,125,4000
+EEHZL1J221P,63,220,G16,10,16.5,3300,100000,,0.012,100000,0.08,138.6,4000,false,D10x16.5,,250,false,,5000,125,4000
+EEHZL1J221V,63,220,G16,10,16.8,3300,100000,,0.012,100000,0.08,138.6,4000,true,D10x16.5-AV,,250,false,datasheet,5000,125,4000

@@ -1,0 +1,28 @@
+# Panasonic's own STEP models (industrial.panasonic.com CAD download,
+# "DS_Alumi_all" zip, fetched 2026-12-18), one per footprint package.
+# Source files: vendor_step/<src>.stp (Panasonic size code; "-V" =
+# vibration-proof). They are Y-up with the + terminal at +X: normalised with
+# common/vendor_step.py (Z-up, turned 180 deg so + is at -X like pad 1,
+# bottom on the board). height = model height after normalising, mm.
+
+# pin1 = direction of the + terminal in the raw file, "+X" unless given: the two G files
+# (10 x 10.2 mm) are the other way round from all the others.
+[models]
+"D4x5.8"        = { src = "B",     height = 5.8 }
+"D5x5.8"        = { src = "C",     height = 5.8 }
+"D6.3x5.8"      = { src = "D",     height = 5.8 }
+"D6.3x5.8-AV"   = { src = "D-V",   height = 6.1 }
+"D6.3x7.7"      = { src = "D8",    height = 7.7 }
+"D6.3x7.7-AV"   = { src = "D8-V",  height = 8.0 }
+"D8x6.2"        = { src = "E",     height = 6.2 }
+"D8x6.2-AV"     = { src = "E-V",   height = 6.5 }
+"D8x10.2"       = { src = "F",     height = 10.2 }
+"D8x10.2-AV"    = { src = "F-V",   height = 10.5 }
+"D10x10.2"      = { src = "G",     height = 10.2, pin1 = "-X" }
+"D10x10.2-AV"   = { src = "G-V",   height = 10.5, pin1 = "-X" }
+"D12.5x13.5"    = { src = "H13",   height = 13.5 }
+"D12.5x13.5-AV" = { src = "H13-V", height = 13.8 }
+"D16x16.5"      = { src = "J16",   height = 16.5 }
+"D16x16.5-AV"   = { src = "J16-V", height = 16.8 }
+"D18x16.5"      = { src = "K16",   height = 16.5 }
+"D18x16.5-AV"   = { src = "K16-V", height = 16.8 }

@@ -1,0 +1,694 @@
+# Panasonic SMD aluminum electrolytic (V-chip) packages, one [packages."<id>"] per case size + variant.
+# Sources: Panasonic datasheets ABA0000C1181 (FK, 10-Feb-26), ABA0000C1175/C1178 (FK HT / medium HT), RDE0000C1259 (FN), ABA0000C1187 (TG),
+# all 01-Sep-25 except FK. (HA, ABA0000C1148/C1151, was compared too but is not in the library.) The Dimensions, "Dimensions (Vibration-proof products)" and "Land / Pad pattern" tables were
+# compared programmatically across all 7 datasheets: land tables (standard and vibration-proof) and vibration-proof dimension tables are IDENTICAL in all of them;
+# standard dimension tables are identical except HA's B/C/D can length (5.4 mm instead of 5.8).
+#
+# ID scheme: D<dia>x<standard length>[-AV]. The -AV suffix is the anti-vibration (vibration-proof, 30 G) variant: its real can length is length_nom (e.g. 10.5 for D8x10.2-AV).
+#
+# GEOMETRY CONVENTION used below (KiCad-style, origin = can centre, mm):
+#   terminal axis along X, pad "1" = ANODE (+) at -X (left), pad "2" = CATHODE (-) at +X (right). Y = across the terminals. pad w = X size, pad h = Y size.
+#   Datasheet drawings show the terminal axis vertical with (-) at the TOP and (+) at the BOTTOM; this file maps bottom(+) -> -X, top(-) -> +X.
+# POLARITY: black marking band (with "-" sign) on the can top at the CATHODE side; seat plate is chamfered at the two corners on the ANODE (+) side
+#   (the cathode-side corners are only slightly rounded). Terminal at the chamfered end = anode (+).
+# STANDARD DIMENSION LETTERS (datasheet "Dimensions", seat plate = base):
+#   dia = D (can diameter, +/-0.5); L = can height above PCB incl. seat plate (nominal, tolerance in length_tol);
+#   A,B = seat plate size (printed as one value "A, B": square, A across the terminals, B along the terminal axis, +/-0.2);
+#   H = "H max." overall extent along the terminal axis (terminal tip to tip incl. tolerance);
+#   I = terminal length (reference value); W = terminal width; P = gap between the inner ends of the two terminals (== land gap a for B..G);
+#   K = how far the terminal tip protrudes beyond the seat plate edge.
+# STANDARD LAND (datasheet "Land / Pad pattern", "Table of board land size vs. capacitor size"):
+#   a = gap between the two pads (inner edge to inner edge, "Land space" is the hatched pad), b = pad length along the terminal axis, c = pad width across.
+#   => pad_span (outer edge to outer edge) = a + 2b; pad centres at x = -/+ (a+b)/2.
+# VIBRATION-PROOF LAND (cross/plus-shaped pad, one per polarity; letters A..H of the datasheet table):
+#   A = gap between the two pads; B = pad length along the axis (length of the centre stem); C = overall width across (span of the cross arms);
+#   D = length of the cross arms along the axis; E = distance from the arms' inner edge to the inner end of the stem; F = distance from the pad's OUTER end to the arms' outer edge;
+#   G = arm overhang on each side of the stem (C = H + 2G); H = width of the centre stem across the axis.
+#   Pad per polarity = stem rect (B x H) + arm rect (D x C) unioned. The datasheet hatches it as ONE continuous copper area -> one net per polarity.
+#   The arms sit under the two "supportive terminals" (mechanical only, 30 G hold-down); the arm rects are listed with the SAME pad number as the stem
+#   (num "1"/"2"); if the KiCad library wants separate mechanical pads, change those two to "MP".
+# CHECK: seat plate chamfer size is NOT dimensioned in the datasheets; values below are estimated from the drawing scale.
+
+[packages."D4x5.8"]
+case_code = "B"
+anti_vibration = false
+used_by_series = ["FK", "FK-HT", "FN"]
+dia = 4
+length_nom = 5.8   # can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 4.3
+plate_B = 4.3
+height_H_max = 5.5   # overall extent along terminal axis, max
+term_I = 1.8   # terminal length, reference
+term_W = 0.65
+term_W_tol = "+/-0.1"
+term_P = 1   # gap between terminal inner ends
+term_K = 0.35   # tip protrusion beyond plate
+term_K_tol = "+0.15/-0.20"
+land_a = 1   # gap between pads
+land_b = 2.5   # pad length (along axis)
+land_c = 1.6   # pad width (across)
+pad_span = 6   # a + 2b
+pad_l = 2.5
+pad_w = 1.6
+pads = [{num="1",x=-1.75,y=0,w=2.5,h=1.6},{num="2",x=1.75,y=0,w=2.5,h=1.6}]
+seat_plate_chamfer_estimated = 0.9   # CHECK: estimated from drawing, 45 deg, at the two anode(-X) corners
+
+[packages."D5x5.8"]
+case_code = "C"
+anti_vibration = false
+used_by_series = ["FK", "FK-HT", "FN"]
+dia = 5
+length_nom = 5.8   # can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 5.3
+plate_B = 5.3
+height_H_max = 6.5   # overall extent along terminal axis, max
+term_I = 2.2   # terminal length, reference
+term_W = 0.65
+term_W_tol = "+/-0.1"
+term_P = 1.5   # gap between terminal inner ends
+term_K = 0.35   # tip protrusion beyond plate
+term_K_tol = "+0.15/-0.20"
+land_a = 1.5   # gap between pads
+land_b = 2.8   # pad length (along axis)
+land_c = 1.6   # pad width (across)
+pad_span = 7.1   # a + 2b
+pad_l = 2.8
+pad_w = 1.6
+pads = [{num="1",x=-2.15,y=0,w=2.8,h=1.6},{num="2",x=2.15,y=0,w=2.8,h=1.6}]
+seat_plate_chamfer_estimated = 0.9   # CHECK: estimated from drawing, 45 deg, at the two anode(-X) corners
+
+[packages."D6.3x5.8"]
+case_code = "D"
+anti_vibration = false
+used_by_series = ["FK", "FK-HT", "FN", "FN-HV"]
+dia = 6.3
+length_nom = 5.8   # can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 6.6
+plate_B = 6.6
+height_H_max = 7.8   # overall extent along terminal axis, max
+term_I = 2.6   # terminal length, reference
+term_W = 0.65
+term_W_tol = "+/-0.1"
+term_P = 1.8   # gap between terminal inner ends
+term_K = 0.35   # tip protrusion beyond plate
+term_K_tol = "+0.15/-0.20"
+land_a = 1.8   # gap between pads
+land_b = 3.2   # pad length (along axis)
+land_c = 1.6   # pad width (across)
+pad_span = 8.2   # a + 2b
+pad_l = 3.2
+pad_w = 1.6
+pads = [{num="1",x=-2.5,y=0,w=3.2,h=1.6},{num="2",x=2.5,y=0,w=3.2,h=1.6}]
+seat_plate_chamfer_estimated = 1.2   # CHECK: estimated from drawing, 45 deg, at the two anode(-X) corners
+
+[packages."D6.3x7.7"]
+case_code = "D8"
+anti_vibration = false
+used_by_series = ["FK", "FK-HT", "FN", "FN-HV"]
+dia = 6.3
+length_nom = 7.7   # can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 6.6
+plate_B = 6.6
+height_H_max = 7.8   # overall extent along terminal axis, max
+term_I = 2.6   # terminal length, reference
+term_W = 0.65
+term_W_tol = "+/-0.1"
+term_P = 1.8   # gap between terminal inner ends
+term_K = 0.35   # tip protrusion beyond plate
+term_K_tol = "+0.15/-0.20"
+land_a = 1.8   # gap between pads
+land_b = 3.2   # pad length (along axis)
+land_c = 1.6   # pad width (across)
+pad_span = 8.2   # a + 2b
+pad_l = 3.2
+pad_w = 1.6
+pads = [{num="1",x=-2.5,y=0,w=3.2,h=1.6},{num="2",x=2.5,y=0,w=3.2,h=1.6}]
+seat_plate_chamfer_estimated = 1.2   # CHECK: estimated from drawing, 45 deg, at the two anode(-X) corners
+
+[packages."D8x6.2"]
+case_code = "E"
+anti_vibration = false
+used_by_series = ["FK", "FK-HT", "TG"]
+dia = 8
+length_nom = 6.2   # can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 8.3
+plate_B = 8.3
+height_H_max = 9.5   # overall extent along terminal axis, max
+term_I = 3.4   # terminal length, reference
+term_W = 0.65
+term_W_tol = "+/-0.1"
+term_P = 2.2   # gap between terminal inner ends
+term_K = 0.35   # tip protrusion beyond plate
+term_K_tol = "+0.15/-0.20"
+land_a = 2.2   # gap between pads
+land_b = 4   # pad length (along axis)
+land_c = 1.6   # pad width (across)
+pad_span = 10.2   # a + 2b
+pad_l = 4
+pad_w = 1.6
+pads = [{num="1",x=-3.1,y=0,w=4,h=1.6},{num="2",x=3.1,y=0,w=4,h=1.6}]
+seat_plate_chamfer_estimated = 1.5   # CHECK: estimated from drawing, 45 deg, at the two anode(-X) corners
+
+[packages."D8x10.2"]
+case_code = "F"
+anti_vibration = false
+used_by_series = ["FK", "FK-HT", "FN", "FN-HV", "TG"]
+dia = 8
+length_nom = 10.2   # can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 8.3
+plate_B = 8.3
+height_H_max = 10   # overall extent along terminal axis, max
+term_I = 3.4   # terminal length, reference
+term_W = 0.9
+term_W_tol = "+/-0.2"
+term_P = 3.1   # gap between terminal inner ends
+term_K = 0.7   # tip protrusion beyond plate
+term_K_tol = "+/-0.2"
+land_a = 3.1   # gap between pads
+land_b = 4   # pad length (along axis)
+land_c = 2   # pad width (across)
+pad_span = 11.1   # a + 2b
+pad_l = 4
+pad_w = 2
+pads = [{num="1",x=-3.55,y=0,w=4,h=2},{num="2",x=3.55,y=0,w=4,h=2}]
+seat_plate_chamfer_estimated = 1.5   # CHECK: estimated from drawing, 45 deg, at the two anode(-X) corners
+
+[packages."D10x10.2"]
+case_code = "G"
+anti_vibration = false
+used_by_series = ["FK", "FK-HT", "FN", "FN-HV", "TG"]
+dia = 10
+length_nom = 10.2   # can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 10.3
+plate_B = 10.3
+height_H_max = 12   # overall extent along terminal axis, max
+term_I = 3.5   # terminal length, reference
+term_W = 0.9
+term_W_tol = "+/-0.2"
+term_P = 4.6   # gap between terminal inner ends
+term_K = 0.7   # tip protrusion beyond plate
+term_K_tol = "+/-0.2"
+land_a = 4.6   # gap between pads
+land_b = 4.1   # pad length (along axis)
+land_c = 2   # pad width (across)
+pad_span = 12.8   # a + 2b
+pad_l = 4.1
+pad_w = 2
+pads = [{num="1",x=-4.35,y=0,w=4.1,h=2},{num="2",x=4.35,y=0,w=4.1,h=2}]
+seat_plate_chamfer_estimated = 1.5   # CHECK: estimated from drawing, 45 deg, at the two anode(-X) corners
+
+[packages."D12.5x13.5"]
+case_code = "H13"
+anti_vibration = false
+used_by_series = ["FK", "FK-MS-HT", "TG"]
+dia = 12.5
+length_nom = 13.5   # can height incl. seat plate
+length_tol = "+/-0.5"
+plate_A = 13.5
+plate_B = 13.5
+height_H_max = 15   # overall extent along terminal axis, max
+term_I = 4.7   # terminal length, reference
+term_W = 0.9
+term_W_tol = "+/-0.3"
+term_P = 4.4   # gap between terminal inner ends
+term_K = 0.7   # tip protrusion beyond plate
+term_K_tol = "+/-0.3"
+land_a = 3.9   # gap between pads
+land_b = 6.2   # pad length (along axis)
+land_c = 2   # pad width (across)
+pad_span = 16.3   # a + 2b
+pad_l = 6.2
+pad_w = 2
+pads = [{num="1",x=-5.05,y=0,w=6.2,h=2},{num="2",x=5.05,y=0,w=6.2,h=2}]
+seat_plate_chamfer_estimated = 1.5   # CHECK: estimated from drawing, 45 deg, at the two anode(-X) corners
+
+[packages."D16x16.5"]
+case_code = "J16"
+anti_vibration = false
+used_by_series = ["FK", "FK-MS-HT", "TG"]
+dia = 16
+length_nom = 16.5   # can height incl. seat plate
+length_tol = "+/-0.5"
+plate_A = 17
+plate_B = 17
+height_H_max = 19   # overall extent along terminal axis, max
+term_I = 5.5   # terminal length, reference
+term_W = 1.2
+term_W_tol = "+/-0.3"
+term_P = 6.7   # gap between terminal inner ends
+term_K = 0.7   # tip protrusion beyond plate
+term_K_tol = "+/-0.3"
+land_a = 6   # gap between pads
+land_b = 6.9   # pad length (along axis)
+land_c = 2.5   # pad width (across)
+pad_span = 19.8   # a + 2b
+pad_l = 6.9
+pad_w = 2.5
+pads = [{num="1",x=-6.45,y=0,w=6.9,h=2.5},{num="2",x=6.45,y=0,w=6.9,h=2.5}]
+seat_plate_chamfer_estimated = 1.5   # CHECK: estimated from drawing, 45 deg, at the two anode(-X) corners
+
+[packages."D18x16.5"]
+case_code = "K16"
+anti_vibration = false
+used_by_series = ["FK", "FK-MS-HT", "TG"]
+dia = 18
+length_nom = 16.5   # can height incl. seat plate
+length_tol = "+/-0.5"
+plate_A = 19
+plate_B = 19
+height_H_max = 21   # overall extent along terminal axis, max
+term_I = 6.7   # terminal length, reference
+term_W = 1.2
+term_W_tol = "+/-0.3"
+term_P = 6.7   # gap between terminal inner ends
+term_K = 0.7   # tip protrusion beyond plate
+term_K_tol = "+/-0.3"
+land_a = 6   # gap between pads
+land_b = 7.9   # pad length (along axis)
+land_c = 2.5   # pad width (across)
+pad_span = 21.8   # a + 2b
+pad_l = 7.9
+pad_w = 2.5
+pads = [{num="1",x=-6.95,y=0,w=7.9,h=2.5},{num="2",x=6.95,y=0,w=7.9,h=2.5}]
+seat_plate_chamfer_estimated = 1.5   # CHECK: estimated from drawing, 45 deg, at the two anode(-X) corners
+
+[packages."D18x21.5"]
+case_code = "K21"
+anti_vibration = false
+used_by_series = []  # no MPN of the wanted series uses this size (dimension rows exist in the datasheets)
+dia = 18
+length_nom = 21.5   # can height incl. seat plate
+length_tol = "+/-0.5"
+plate_A = 19
+plate_B = 19
+height_H_max = 21   # overall extent along terminal axis, max
+term_I = 6.7   # terminal length, reference
+term_W = 1.2
+term_W_tol = "+/-0.3"
+term_P = 6.7   # gap between terminal inner ends
+term_K = 0.7   # tip protrusion beyond plate
+term_K_tol = "+/-0.3"
+land_a = 6   # gap between pads
+land_b = 7.9   # pad length (along axis)
+land_c = 2.5   # pad width (across)
+pad_span = 21.8   # a + 2b
+pad_l = 7.9
+pad_w = 2.5
+pads = [{num="1",x=-6.95,y=0,w=7.9,h=2.5},{num="2",x=6.95,y=0,w=7.9,h=2.5}]
+seat_plate_chamfer_estimated = 1.5   # CHECK: estimated from drawing, 45 deg, at the two anode(-X) corners
+
+[packages."D6.3x5.8-AV"]
+case_code = "D"
+anti_vibration = true
+used_by_series = ["FK", "FK-HT", "FN", "FN-HV"]
+dia = 6.3
+length_nom = 6.1   # vibration-proof can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 6.6
+plate_B = 6.6
+height_H_max = 7.8
+plate_F = "0 to +0.15"   # side-view dimension F as printed (tolerance only; meaning not stated in datasheet) CHECK
+term_I = 2.4   # reference
+term_W = 0.65
+term_W_tol = "+/-0.1"
+term_P = 2.2   # gap between main terminals (reference)
+term_K = 0.35
+term_K_tol = "+0.15/-0.20"
+support_R = 1.1   # supportive terminal length along the axis
+support_R_tol = "+/-0.2"
+support_T = 1.05   # supportive terminal width across, measured outward from the edge of the main terminal
+support_T_tol = "+/-0.2"
+support_S = 3.3   # reference: distance between the two supportive-terminal pairs along the axis
+land_A = 1.2
+land_B = 3.6
+land_C = 3.2
+land_D = 2
+land_E = 1
+land_F = 0.7
+land_G = 1
+land_H = 1.2
+# CHECK: datasheet F+D+E = 3.7 differs from B = 3.6
+pad_span = 8.4   # 2B + A, outer edge to outer edge along the axis
+pad_l = 3.6   # B
+pad_w = 3.2   # C (cross arm span); stem width is H = 1.2
+pads = [
+  {num="1",x=-2.4,y=0,w=3.6,h=1.2},   # stem
+  {num="1",x=-2.5,y=0,w=2,h=3.2},   # arm
+  {num="2",x=2.4,y=0,w=3.6,h=1.2},   # stem
+  {num="2",x=2.5,y=0,w=2,h=3.2},   # arm
+]
+pad1_polygon = [[-4.2,-0.6], [-3.5,-0.6], [-3.5,-1.6], [-1.5,-1.6], [-1.5,-0.6], [-0.6,-0.6], [-0.6,0.6], [-1.5,0.6], [-1.5,1.6], [-3.5,1.6], [-3.5,0.6], [-4.2,0.6]]   # cross outline, one copper polygon
+pad2_polygon = [[4.2,-0.6], [3.5,-0.6], [3.5,-1.6], [1.5,-1.6], [1.5,-0.6], [0.6,-0.6], [0.6,0.6], [1.5,0.6], [1.5,1.6], [3.5,1.6], [3.5,0.6], [4.2,0.6]]   # cross outline, one copper polygon
+seat_plate_chamfer_estimated = 1.2   # CHECK: estimated from drawing, at the two anode(-X) corners
+
+[packages."D6.3x7.7-AV"]
+case_code = "D8"
+anti_vibration = true
+used_by_series = ["FK", "FK-HT", "FN", "FN-HV"]
+dia = 6.3
+length_nom = 8   # vibration-proof can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 6.6
+plate_B = 6.6
+height_H_max = 7.8
+plate_F = "0 to +0.15"   # side-view dimension F as printed (tolerance only; meaning not stated in datasheet) CHECK
+term_I = 2.4   # reference
+term_W = 0.65
+term_W_tol = "+/-0.1"
+term_P = 2.2   # gap between main terminals (reference)
+term_K = 0.35
+term_K_tol = "+0.15/-0.20"
+support_R = 1.1   # supportive terminal length along the axis
+support_R_tol = "+/-0.2"
+support_T = 1.05   # supportive terminal width across, measured outward from the edge of the main terminal
+support_T_tol = "+/-0.2"
+support_S = 3.3   # reference: distance between the two supportive-terminal pairs along the axis
+land_A = 1.2
+land_B = 3.6
+land_C = 3.2
+land_D = 2
+land_E = 1
+land_F = 0.7
+land_G = 1
+land_H = 1.2
+# CHECK: datasheet F+D+E = 3.7 differs from B = 3.6
+pad_span = 8.4   # 2B + A, outer edge to outer edge along the axis
+pad_l = 3.6   # B
+pad_w = 3.2   # C (cross arm span); stem width is H = 1.2
+pads = [
+  {num="1",x=-2.4,y=0,w=3.6,h=1.2},   # stem
+  {num="1",x=-2.5,y=0,w=2,h=3.2},   # arm
+  {num="2",x=2.4,y=0,w=3.6,h=1.2},   # stem
+  {num="2",x=2.5,y=0,w=2,h=3.2},   # arm
+]
+pad1_polygon = [[-4.2,-0.6], [-3.5,-0.6], [-3.5,-1.6], [-1.5,-1.6], [-1.5,-0.6], [-0.6,-0.6], [-0.6,0.6], [-1.5,0.6], [-1.5,1.6], [-3.5,1.6], [-3.5,0.6], [-4.2,0.6]]   # cross outline, one copper polygon
+pad2_polygon = [[4.2,-0.6], [3.5,-0.6], [3.5,-1.6], [1.5,-1.6], [1.5,-0.6], [0.6,-0.6], [0.6,0.6], [1.5,0.6], [1.5,1.6], [3.5,1.6], [3.5,0.6], [4.2,0.6]]   # cross outline, one copper polygon
+seat_plate_chamfer_estimated = 1.2   # CHECK: estimated from drawing, at the two anode(-X) corners
+
+[packages."D8x6.2-AV"]
+case_code = "E"
+anti_vibration = true
+used_by_series = ["FK", "FK-HT", "TG"]
+dia = 8
+length_nom = 6.5   # vibration-proof can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 8.3
+plate_B = 8.3
+height_H_max = 9.5
+plate_F = "0 to +0.15"   # side-view dimension F as printed (tolerance only; meaning not stated in datasheet) CHECK
+term_I = 3.4   # reference
+term_W = 0.7
+term_W_tol = "+/-0.1"
+term_P = 2.2   # gap between main terminals (reference)
+term_K = 0.35
+term_K_tol = "+0.15/-0.20"
+support_R = 0.7   # supportive terminal length along the axis
+support_R_tol = "+/-0.2"
+support_T = 1.7   # supportive terminal width across, measured outward from the edge of the main terminal
+support_T_tol = "+/-0.2"
+support_S = 5.3   # reference: distance between the two supportive-terminal pairs along the axis
+land_A = 1.8
+land_B = 4.2
+land_C = 5
+land_D = 1.3
+land_E = 1.5
+land_F = 1.4
+land_G = 1.5
+land_H = 2
+pad_span = 10.2   # 2B + A, outer edge to outer edge along the axis
+pad_l = 4.2   # B
+pad_w = 5   # C (cross arm span); stem width is H = 2
+pads = [
+  {num="1",x=-3,y=0,w=4.2,h=2},   # stem
+  {num="1",x=-3.05,y=0,w=1.3,h=5},   # arm
+  {num="2",x=3,y=0,w=4.2,h=2},   # stem
+  {num="2",x=3.05,y=0,w=1.3,h=5},   # arm
+]
+pad1_polygon = [[-5.1,-1], [-3.7,-1], [-3.7,-2.5], [-2.4,-2.5], [-2.4,-1], [-0.9,-1], [-0.9,1], [-2.4,1], [-2.4,2.5], [-3.7,2.5], [-3.7,1], [-5.1,1]]   # cross outline, one copper polygon
+pad2_polygon = [[5.1,-1], [3.7,-1], [3.7,-2.5], [2.4,-2.5], [2.4,-1], [0.9,-1], [0.9,1], [2.4,1], [2.4,2.5], [3.7,2.5], [3.7,1], [5.1,1]]   # cross outline, one copper polygon
+seat_plate_chamfer_estimated = 1.5   # CHECK: estimated from drawing, at the two anode(-X) corners
+
+[packages."D8x10.2-AV"]
+case_code = "F"
+anti_vibration = true
+used_by_series = ["FK", "FK-HT", "FN", "FN-HV", "TG"]
+dia = 8
+length_nom = 10.5   # vibration-proof can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 8.3
+plate_B = 8.3
+height_H_max = 10
+plate_F = "0 to +0.15"   # side-view dimension F as printed (tolerance only; meaning not stated in datasheet) CHECK
+term_I = 3.4   # reference
+term_W = 1.2
+term_W_tol = "+/-0.2"
+term_P = 3.1   # gap between main terminals (reference)
+term_K = 0.7
+term_K_tol = "+/-0.2"
+support_R = 0.7   # supportive terminal length along the axis
+support_R_tol = "+/-0.2"
+support_T = 1.3   # supportive terminal width across, measured outward from the edge of the main terminal
+support_T_tol = "+/-0.2"
+support_S = 5.3   # reference: distance between the two supportive-terminal pairs along the axis
+land_A = 2.7
+land_B = 4
+land_C = 4.7
+land_D = 1.3
+land_E = 1
+land_F = 1.7
+land_G = 1.1
+land_H = 2.5
+pad_span = 10.7   # 2B + A, outer edge to outer edge along the axis
+pad_l = 4   # B
+pad_w = 4.7   # C (cross arm span); stem width is H = 2.5
+pads = [
+  {num="1",x=-3.35,y=0,w=4,h=2.5},   # stem
+  {num="1",x=-3,y=0,w=1.3,h=4.7},   # arm
+  {num="2",x=3.35,y=0,w=4,h=2.5},   # stem
+  {num="2",x=3,y=0,w=1.3,h=4.7},   # arm
+]
+pad1_polygon = [[-5.35,-1.25], [-3.65,-1.25], [-3.65,-2.35], [-2.35,-2.35], [-2.35,-1.25], [-1.35,-1.25], [-1.35,1.25], [-2.35,1.25], [-2.35,2.35], [-3.65,2.35], [-3.65,1.25], [-5.35,1.25]]   # cross outline, one copper polygon
+pad2_polygon = [[5.35,-1.25], [3.65,-1.25], [3.65,-2.35], [2.35,-2.35], [2.35,-1.25], [1.35,-1.25], [1.35,1.25], [2.35,1.25], [2.35,2.35], [3.65,2.35], [3.65,1.25], [5.35,1.25]]   # cross outline, one copper polygon
+seat_plate_chamfer_estimated = 1.5   # CHECK: estimated from drawing, at the two anode(-X) corners
+
+[packages."D10x10.2-AV"]
+case_code = "G"
+anti_vibration = true
+used_by_series = ["FK", "FK-HT", "FN", "FN-HV", "TG"]
+dia = 10
+length_nom = 10.5   # vibration-proof can height incl. seat plate
+length_tol = "+/-0.3"
+plate_A = 10.3
+plate_B = 10.3
+height_H_max = 12
+plate_F = "0 to +0.15"   # side-view dimension F as printed (tolerance only; meaning not stated in datasheet) CHECK
+term_I = 3.5   # reference
+term_W = 1.2
+term_W_tol = "+/-0.2"
+term_P = 4.6   # gap between main terminals (reference)
+term_K = 0.7
+term_K_tol = "+/-0.2"
+support_R = 0.7   # supportive terminal length along the axis
+support_R_tol = "+/-0.2"
+support_T = 1.3   # supportive terminal width across, measured outward from the edge of the main terminal
+support_T_tol = "+/-0.2"
+support_S = 6.9   # reference: distance between the two supportive-terminal pairs along the axis
+land_A = 3.9
+land_B = 4.4
+land_C = 4.7
+land_D = 1.3
+land_E = 1.2
+land_F = 1.9
+land_G = 1.1
+land_H = 2.5
+pad_span = 12.7   # 2B + A, outer edge to outer edge along the axis
+pad_l = 4.4   # B
+pad_w = 4.7   # C (cross arm span); stem width is H = 2.5
+pads = [
+  {num="1",x=-4.15,y=0,w=4.4,h=2.5},   # stem
+  {num="1",x=-3.8,y=0,w=1.3,h=4.7},   # arm
+  {num="2",x=4.15,y=0,w=4.4,h=2.5},   # stem
+  {num="2",x=3.8,y=0,w=1.3,h=4.7},   # arm
+]
+pad1_polygon = [[-6.35,-1.25], [-4.45,-1.25], [-4.45,-2.35], [-3.15,-2.35], [-3.15,-1.25], [-1.95,-1.25], [-1.95,1.25], [-3.15,1.25], [-3.15,2.35], [-4.45,2.35], [-4.45,1.25], [-6.35,1.25]]   # cross outline, one copper polygon
+pad2_polygon = [[6.35,-1.25], [4.45,-1.25], [4.45,-2.35], [3.15,-2.35], [3.15,-1.25], [1.95,-1.25], [1.95,1.25], [3.15,1.25], [3.15,2.35], [4.45,2.35], [4.45,1.25], [6.35,1.25]]   # cross outline, one copper polygon
+seat_plate_chamfer_estimated = 1.5   # CHECK: estimated from drawing, at the two anode(-X) corners
+
+[packages."D12.5x13.5-AV"]
+case_code = "H13"
+anti_vibration = true
+used_by_series = ["FK", "FK-MS-HT", "TG"]
+dia = 12.5
+length_nom = 13.8   # vibration-proof can height incl. seat plate
+length_tol = "+/-0.5"
+plate_A = 13.5
+plate_B = 13.5
+height_H_max = 15
+plate_F = "-0.1 to +0.15"   # side-view dimension F as printed (tolerance only; meaning not stated in datasheet) CHECK
+term_I = 4.7   # reference
+term_W = 1.2
+term_W_tol = "+/-0.2"
+term_P = 4.4   # gap between main terminals (reference)
+term_K = 0.7
+term_K_tol = "+/-0.3"
+support_R = 2.2   # supportive terminal length along the axis
+support_R_tol = "+/-0.2"
+support_T = 2.4   # supportive terminal width across, measured outward from the edge of the main terminal
+support_T_tol = "+/-0.2"
+support_S = 7.1   # reference: distance between the two supportive-terminal pairs along the axis
+land_A = 3.9
+land_B = 6.2
+land_C = 6.9
+land_D = 2.8
+land_E = 1.3
+land_F = 2.1
+land_G = 2.2
+land_H = 2.5
+pad_span = 16.3   # 2B + A, outer edge to outer edge along the axis
+pad_l = 6.2   # B
+pad_w = 6.9   # C (cross arm span); stem width is H = 2.5
+pads = [
+  {num="1",x=-5.05,y=0,w=6.2,h=2.5},   # stem
+  {num="1",x=-4.65,y=0,w=2.8,h=6.9},   # arm
+  {num="2",x=5.05,y=0,w=6.2,h=2.5},   # stem
+  {num="2",x=4.65,y=0,w=2.8,h=6.9},   # arm
+]
+pad1_polygon = [[-8.15,-1.25], [-6.05,-1.25], [-6.05,-3.45], [-3.25,-3.45], [-3.25,-1.25], [-1.95,-1.25], [-1.95,1.25], [-3.25,1.25], [-3.25,3.45], [-6.05,3.45], [-6.05,1.25], [-8.15,1.25]]   # cross outline, one copper polygon
+pad2_polygon = [[8.15,-1.25], [6.05,-1.25], [6.05,-3.45], [3.25,-3.45], [3.25,-1.25], [1.95,-1.25], [1.95,1.25], [3.25,1.25], [3.25,3.45], [6.05,3.45], [6.05,1.25], [8.15,1.25]]   # cross outline, one copper polygon
+seat_plate_chamfer_estimated = 1.5   # CHECK: estimated from drawing, at the two anode(-X) corners
+
+[packages."D16x16.5-AV"]
+case_code = "J16"
+anti_vibration = true
+used_by_series = ["FK", "FK-MS-HT", "TG"]
+dia = 16
+length_nom = 16.8   # vibration-proof can height incl. seat plate
+length_tol = "+/-0.5"
+plate_A = 17
+plate_B = 17
+height_H_max = 19
+plate_F = "-0.1 to +0.15"   # side-view dimension F as printed (tolerance only; meaning not stated in datasheet) CHECK
+term_I = 5.5   # reference
+term_W = 1.4
+term_W_tol = "+/-0.2"
+term_P = 6.7   # gap between main terminals (reference)
+term_K = 0.7
+term_K_tol = "+/-0.3"
+support_R = 3   # supportive terminal length along the axis
+support_R_tol = "+/-0.2"
+support_T = 1.9   # supportive terminal width across, measured outward from the edge of the main terminal
+support_T_tol = "+/-0.2"
+support_S = 9   # reference: distance between the two supportive-terminal pairs along the axis
+land_A = 5.8
+land_B = 7
+land_C = 6.2
+land_D = 3.6
+land_E = 1.3
+land_F = 2.1
+land_G = 1.7
+land_H = 2.8
+pad_span = 19.8   # 2B + A, outer edge to outer edge along the axis
+pad_l = 7   # B
+pad_w = 6.2   # C (cross arm span); stem width is H = 2.8
+pads = [
+  {num="1",x=-6.4,y=0,w=7,h=2.8},   # stem
+  {num="1",x=-6,y=0,w=3.6,h=6.2},   # arm
+  {num="2",x=6.4,y=0,w=7,h=2.8},   # stem
+  {num="2",x=6,y=0,w=3.6,h=6.2},   # arm
+]
+pad1_polygon = [[-9.9,-1.4], [-7.8,-1.4], [-7.8,-3.1], [-4.2,-3.1], [-4.2,-1.4], [-2.9,-1.4], [-2.9,1.4], [-4.2,1.4], [-4.2,3.1], [-7.8,3.1], [-7.8,1.4], [-9.9,1.4]]   # cross outline, one copper polygon
+pad2_polygon = [[9.9,-1.4], [7.8,-1.4], [7.8,-3.1], [4.2,-3.1], [4.2,-1.4], [2.9,-1.4], [2.9,1.4], [4.2,1.4], [4.2,3.1], [7.8,3.1], [7.8,1.4], [9.9,1.4]]   # cross outline, one copper polygon
+seat_plate_chamfer_estimated = 1.5   # CHECK: estimated from drawing, at the two anode(-X) corners
+
+[packages."D18x16.5-AV"]
+case_code = "K16"
+anti_vibration = true
+used_by_series = ["FK", "FK-MS-HT", "TG"]
+dia = 18
+length_nom = 16.8   # vibration-proof can height incl. seat plate
+length_tol = "+/-0.5"
+plate_A = 19
+plate_B = 19
+height_H_max = 21
+plate_F = "-0.1 to +0.15"   # side-view dimension F as printed (tolerance only; meaning not stated in datasheet) CHECK
+term_I = 6.7   # reference
+term_W = 1.4
+term_W_tol = "+/-0.2"
+term_P = 6.7   # gap between main terminals (reference)
+term_K = 0.7
+term_K_tol = "+/-0.3"
+support_R = 3   # supportive terminal length along the axis
+support_R_tol = "+/-0.2"
+support_T = 1.9   # supportive terminal width across, measured outward from the edge of the main terminal
+support_T_tol = "+/-0.2"
+support_S = 11   # reference: distance between the two supportive-terminal pairs along the axis
+land_A = 5.8
+land_B = 8
+land_C = 6.2
+land_D = 3.6
+land_E = 2.3
+land_F = 2.1
+land_G = 1.7
+land_H = 2.8
+pad_span = 21.8   # 2B + A, outer edge to outer edge along the axis
+pad_l = 8   # B
+pad_w = 6.2   # C (cross arm span); stem width is H = 2.8
+pads = [
+  {num="1",x=-6.9,y=0,w=8,h=2.8},   # stem
+  {num="1",x=-7,y=0,w=3.6,h=6.2},   # arm
+  {num="2",x=6.9,y=0,w=8,h=2.8},   # stem
+  {num="2",x=7,y=0,w=3.6,h=6.2},   # arm
+]
+pad1_polygon = [[-10.9,-1.4], [-8.8,-1.4], [-8.8,-3.1], [-5.2,-3.1], [-5.2,-1.4], [-2.9,-1.4], [-2.9,1.4], [-5.2,1.4], [-5.2,3.1], [-8.8,3.1], [-8.8,1.4], [-10.9,1.4]]   # cross outline, one copper polygon
+pad2_polygon = [[10.9,-1.4], [8.8,-1.4], [8.8,-3.1], [5.2,-3.1], [5.2,-1.4], [2.9,-1.4], [2.9,1.4], [5.2,1.4], [5.2,3.1], [8.8,3.1], [8.8,1.4], [10.9,1.4]]   # cross outline, one copper polygon
+seat_plate_chamfer_estimated = 1.5   # CHECK: estimated from drawing, at the two anode(-X) corners
+
+[packages."D18x21.5-AV"]
+case_code = "K21"
+anti_vibration = true
+used_by_series = []  # no MPN of the wanted series uses this size (dimension rows exist in the datasheets)
+dia = 18
+length_nom = 21.8   # vibration-proof can height incl. seat plate
+length_tol = "+/-0.5"
+plate_A = 19
+plate_B = 19
+height_H_max = 21
+plate_F = "-0.1 to +0.15"   # side-view dimension F as printed (tolerance only; meaning not stated in datasheet) CHECK
+term_I = 6.7   # reference
+term_W = 1.4
+term_W_tol = "+/-0.2"
+term_P = 6.7   # gap between main terminals (reference)
+term_K = 0.7
+term_K_tol = "+/-0.3"
+support_R = 3   # supportive terminal length along the axis
+support_R_tol = "+/-0.2"
+support_T = 1.9   # supportive terminal width across, measured outward from the edge of the main terminal
+support_T_tol = "+/-0.2"
+support_S = 11   # reference: distance between the two supportive-terminal pairs along the axis
+land_A = 5.8
+land_B = 8
+land_C = 6.2
+land_D = 3.6
+land_E = 2.3
+land_F = 2.1
+land_G = 1.7
+land_H = 2.8
+pad_span = 21.8   # 2B + A, outer edge to outer edge along the axis
+pad_l = 8   # B
+pad_w = 6.2   # C (cross arm span); stem width is H = 2.8
+pads = [
+  {num="1",x=-6.9,y=0,w=8,h=2.8},   # stem
+  {num="1",x=-7,y=0,w=3.6,h=6.2},   # arm
+  {num="2",x=6.9,y=0,w=8,h=2.8},   # stem
+  {num="2",x=7,y=0,w=3.6,h=6.2},   # arm
+]
+pad1_polygon = [[-10.9,-1.4], [-8.8,-1.4], [-8.8,-3.1], [-5.2,-3.1], [-5.2,-1.4], [-2.9,-1.4], [-2.9,1.4], [-5.2,1.4], [-5.2,3.1], [-8.8,3.1], [-8.8,1.4], [-10.9,1.4]]   # cross outline, one copper polygon
+pad2_polygon = [[10.9,-1.4], [8.8,-1.4], [8.8,-3.1], [5.2,-3.1], [5.2,-1.4], [2.9,-1.4], [2.9,1.4], [5.2,1.4], [5.2,3.1], [8.8,3.1], [8.8,1.4], [10.9,1.4]]   # cross outline, one copper polygon
+seat_plate_chamfer_estimated = 1.5   # CHECK: estimated from drawing, at the two anode(-X) corners

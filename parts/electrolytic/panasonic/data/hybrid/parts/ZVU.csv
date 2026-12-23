@@ -1,0 +1,25 @@
+# Panasonic EEH-ZVU SMD conductive polymer hybrid aluminum electrolytic (V-chip), series "ZVU"
+# Source table: Panasonic delivery specification ast-ind-365184.pdf "ZVU series" (surface mount type), Characteristics list; datasheet revision 01-Sep-25
+# ripple current: 100 kHz at the series' highest category temperature condition (mA rms), see ripple_alt_* for the second endurance condition printed in the datasheet; ESR: 100 kHz / +20 C (mOhm in the datasheet, converted to ohm); tan_delta: 120 Hz / +20 C; capacitance tolerance +/-20 % (120 Hz/+20 C)
+# leakage_uA_or_rule = computed limit in uA = 0.01*C*V (datasheet: I <= 0.01 CV, 2 min after reaching rated voltage, 20 C; no 3 uA floor is stated for hybrids)
+# datasheet column is "ESR" -> esr_ohm; impedance_ohm empty
+# anti_vibration=true rows are the vibration-proof (30 G) part numbers printed in the table (last letter V replaces P); len_mm for them = vibration-proof can length (see hybrid_packages.toml)
+# reflow_profile left empty (hybrid datasheets have one generic reflow page, DMD0000COL4.pdf: size C/D/D8 vs F/G/G12/G16); min_pack_qty = Min. packaging q'ty (pcs) of the taped part
+# av_mpn_source: "datasheet" = vibration-proof MPN printed in the table; miniaturized always false (no miniaturized concept in hybrid tables)
+mpn,voltage_V,capacitance_uF,case_code,dia_mm,len_mm,ripple_mA,ripple_freq_Hz,impedance_ohm,esr_ohm,impedance_freq_Hz,tan_delta,leakage_uA_or_rule,endurance_h,anti_vibration,package,reflow_profile,min_pack_qty,miniaturized,av_mpn_source,ripple_alt_mA,ripple_alt_temp_C,ripple_alt_endurance_h
+EEHZV1E331UP,25,330,F,8,10.2,2900,100000,,0.016,100000,0.14,82.5,4000,false,D8x10.2,,500,false,,3900,125,4000
+EEHZV1E331UV,25,330,F,8,10.5,2900,100000,,0.016,100000,0.14,82.5,4000,true,D8x10.2-AV,,500,false,datasheet,3900,125,4000
+EEHZV1E561UP,25,560,G,10,10.2,3400,100000,,0.012,100000,0.14,140,4000,false,D10x10.2,,500,false,,4600,125,4000
+EEHZV1E561UV,25,560,G,10,10.5,3400,100000,,0.012,100000,0.14,140,4000,true,D10x10.2-AV,,500,false,datasheet,4600,125,4000
+EEHZV1V221UP,35,220,F,8,10.2,2900,100000,,0.016,100000,0.12,77,4000,false,D8x10.2,,500,false,,3900,125,4000
+EEHZV1V221UV,35,220,F,8,10.5,2900,100000,,0.016,100000,0.12,77,4000,true,D8x10.2-AV,,500,false,datasheet,3900,125,4000
+EEHZV1V391UP,35,390,G,10,10.2,3400,100000,,0.012,100000,0.12,136.5,4000,false,D10x10.2,,500,false,,4600,125,4000
+EEHZV1V391UV,35,390,G,10,10.5,3400,100000,,0.012,100000,0.12,136.5,4000,true,D10x10.2-AV,,500,false,datasheet,4600,125,4000
+EEHZV1H820UP,50,82,F,8,10.2,2500,100000,,0.019,100000,0.1,41,4000,false,D8x10.2,,500,false,,3600,125,4000
+EEHZV1H820UV,50,82,F,8,10.5,2500,100000,,0.019,100000,0.1,41,4000,true,D8x10.2-AV,,500,false,datasheet,3600,125,4000
+EEHZV1H151UP,50,150,G,10,10.2,3200,100000,,0.015,100000,0.1,75,4000,false,D10x10.2,,500,false,,4300,125,4000
+EEHZV1H151UV,50,150,G,10,10.5,3200,100000,,0.015,100000,0.1,75,4000,true,D10x10.2-AV,,500,false,datasheet,4300,125,4000
+EEHZV1J560UP,63,56,F,8,10.2,2300,100000,,0.022,100000,0.08,35.28,4000,false,D8x10.2,,500,false,,3300,125,4000
+EEHZV1J560UV,63,56,F,8,10.5,2300,100000,,0.022,100000,0.08,35.28,4000,true,D8x10.2-AV,,500,false,datasheet,3300,125,4000
+EEHZV1J101UP,63,100,G,10,10.2,3000,100000,,0.017,100000,0.08,63,4000,false,D10x10.2,,500,false,,4000,125,4000
+EEHZV1J101UV,63,100,G,10,10.5,3000,100000,,0.017,100000,0.08,63,4000,true,D10x10.2-AV,,500,false,datasheet,4000,125,4000
