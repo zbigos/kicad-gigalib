@@ -1,0 +1,70 @@
+# Contributing
+
+## Fixing a part
+
+The symbols, footprints and 3D models are generated, so don't edit them by hand.
+
+1. Find the value in `parts/<type>/<vendor>/data/`, or the rule in that
+   folder's `generate.py`.
+2. Fix it there. Name the document and page you took it from in a comment.
+3. Regenerate and check:
+
+   ```sh
+   python parts/<type>/<vendor>/generate.py
+   python parts/<type>/<vendor>/make_models.py    # builds missing models only
+   python tools/check_footprints.py               # must report 0 problems
+   git diff --stat
+   ```
+
+4. Look at the diff. Symbols and footprints regenerate byte for byte, so
+   anything you didn't mean to change is a bug.
+5. Commit the data change together with the regenerated files.
+
+## Setup
+
+Python 3.11 or newer. `generate.py`, `make_db.py` and the parts index use only
+the standard library. The rest needs:
+
+| For | Install |
+|---|---|
+| `make_models.py` | `pip install cadquery-ocp` |
+| `tools/check_footprints.py` | `pip install shapely` |
+| `tools/parts_mcp/server.py` | `pip install mcp` (2.x) |
+
+## Adding a vendor or part type
+
+1. Create `parts/<type>/<vendor>/` with the layout shown in the
+   [README](README.md#layout). The two existing folders are the templates.
+2. Put the vendor's documents in `datasheets/` and what you read from them in
+   `data/` (TOML for packages and series, CSV for long part lists).
+3. Write `generate.py`. `common/kicad.py` has the file writers and the silk and
+   courtyard geometry; `common/chip.py` draws any two-terminal chip.
+4. Write `make_models.py`. Prefer the vendor's STEP model where you can get one.
+   Otherwise draw the part from its dimensions with `common/step.py`.
+   `common/solder.py` makes the solder models.
+5. A new part type also needs an entry in `tools/parts_mcp/categories.toml` and
+   in `TABLES` in `tools/make_db.py`. Both already have entries for inductors,
+   polarized capacitors and LDOs, and `categories.toml` has them for MOSFETs and ICs.
+6. Write the folder's `README.md` with the same sections as the existing ones,
+   and add a row to the table in the main README.
+
+## Conventions
+
+**Symbols**
+- One symbol per orderable part number, extending one base symbol per vendor.
+  The base name's prefix sets the category: `R_`, `C_`, `L_`, `CP_`, `Q_`, `U_`.
+- `Value` is the part number. `Spec` is the short visible summary. Everything
+  else is a hidden field with its unit in the text (`25 V`, `10uF`).
+
+**Footprints**
+- Copper is the manufacturer's recommended land pattern. Where they give a
+  range, use the midpoint.
+- Silkscreen stays 0.2 mm from copper. Courtyard is 0.25 mm around body and pads.
+- `F.Fab` shows the real body outline.
+
+**Data**
+- Every number comes from a document in `datasheets/` or a named web source.
+- Mark guesses, conflicts and readings you're unsure of with `# CHECK:`, and
+  list the ones that matter in the vendor README under "Check before use".
+- Build part numbers from the datasheet's ordering code and compare some with
+  examples the vendor prints.

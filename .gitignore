@@ -1,0 +1,14 @@
+# generated on demand
+database/
+parts_index.sqlite
+parts_index.tmp
+
+# KiCad
+*-backups/
+fp-info-cache
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+.venv/

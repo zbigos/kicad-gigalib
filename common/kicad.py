@@ -1,0 +1,449 @@
+"""Shared KiCad writers and footprint geometry, used by every parts/*/*/generate.py.
+
+* s-expression helpers (q, f, line, fp_text, symbol_property) and
+  deterministic UUIDs (uid_scope / uid)
+* rounded-rectangle outlines with exact line/arc clipping (RRect, clip_path),
+  so silkscreen keeps its clearance to copper and courtyards follow the shape
+* multi_wrap_graphics: silk + Fab + courtyard for a body on its pads
+* with_solder: adds the solder model to a footprint and records its geometry
+  for common/solder.py
+
+Python 3.11+, standard library only.
+"""
+from __future__ import annotations
+
+import json
+import math
+import re
+import uuid
+from dataclasses import dataclass
+from pathlib import Path
+
+GENERATOR = "gigalib"
+SYM_VERSION = "20231120"  # KiCad 8 (opens in 8 and 9)
+FP_VERSION = "20240108"
+
+
+@dataclass(frozen=True)
+class Package:
+    name: str
+    body_l: float
+    body_w: float
+    height: float
+    pad_span: float = 0.0
+    pad_l: float = 0.0
+    pad_w: float = 0.0
+    model: str = ""
+    manufacturer: str = ""
+    pads: tuple = ()                 # explicit pads: ({num, x, y, w, h[, drill]}, ...)
+    tht: bool = False
+    shape: str = "rect"              # "round" for cylindrical bodies
+    model_scale: tuple[float, float, float] = (1.0, 1.0, 1.0)
+    pad_radius: float = 0.0          # > 0: roundrect pads
+    outline: float | tuple[float, float] | None = None  # set: "wrap" footprint style
+    outline_radius: float = 0.0
+    terminal_w: float = 0.0          # terminals poking out of the body ends
+    model_rotate: float = 0.0        # model rotation about Z (degrees)
+
+    @property
+    def footprint(self) -> str:
+        return f"L_{self.manufacturer}_{self.name}"
+
+    @property
+    def pad_x(self) -> float:
+        return self.pad_span / 2 - self.pad_l / 2
+
+    @property
+    def size_text(self) -> str:
+        def dim(v: float) -> str:  # 3.0, 3.3, 3.56, 5.18
+            return num(round(v, 2), 1)
+        return f"{dim(self.body_w)}x{dim(self.body_l)}x{dim(self.height)}"
+
+
+def num(v: float, min_decimals: int = 0) -> str:
+    """Shortest decimal text for v, with at least min_decimals decimals."""
+    s = f"{v:.3f}".rstrip("0").rstrip(".")
+    if min_decimals and "." not in s:
+        s += "." + "0" * min_decimals
+    return s
+
+
+def q(s: str) -> str:
+    return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
+
+
+def f(v: float) -> str:
+    return num(round(v, 4)) if v else "0"
+
+
+_uid_scope = ["", 0]
+
+
+def uid_scope(name: str) -> None:
+    """Start a new UUID sequence so regenerated files diff cleanly."""
+    _uid_scope[:] = [name, 0]
+
+
+def uid() -> str:
+    _uid_scope[1] += 1
+    return str(uuid.uuid5(uuid.NAMESPACE_URL, f"{GENERATOR}/{_uid_scope[0]}/{_uid_scope[1]}"))
+
+
+def symbol_property(key: str, value: str, x: float, y: float, hidden: bool = True) -> str:
+    hide = " hide" if hidden else ""
+    return (f'\t\t(property {q(key)} {q(value)}\n'
+            f'\t\t\t(at {f(x)} {f(y)} 0)\n'
+            f'\t\t\t(effects (font (size 1.27 1.27)){hide})\n'
+            f'\t\t)\n')
+
+
+FAB_W, CRT_W = 0.10, 0.05
+SILK_CLEAR = 0.2      # silk to pad copper
+CRT_MARGIN = 0.25     # courtyard around body and pads
+
+
+def line(x1, y1, x2, y2, layer, width) -> str:
+    return (f"\t(fp_line (start {f(x1)} {f(y1)}) (end {f(x2)} {f(y2)})\n"
+            f"\t\t(stroke (width {f(width)}) (type solid)) (layer {q(layer)}) (uuid {q(uid())}))\n")
+
+
+def fp_text(kind: str, value: str, y: float, layer: str, hidden: bool = False) -> str:
+    hide = " hide" if hidden else ""
+    if kind == "user":
+        return (f"\t(fp_text user {q(value)} (at 0 {f(y)} 0) (layer {q(layer)}) (uuid {q(uid())})\n"
+                f"\t\t(effects (font (size 0.8 0.8) (thickness 0.12))))\n")
+    return (f"\t(property {q(kind)} {q(value)} (at 0 {f(y)} 0) (layer {q(layer)}){hide} (uuid {q(uid())})\n"
+            f"\t\t(effects (font (size 1 1) (thickness 0.15))))\n")
+
+
+# A path is a list of ("line", p0, p1) and ("arc", p0, mid, p1) segments.
+Pt = tuple[float, float]
+Seg = tuple
+
+
+def chain(*pts_and_arcs) -> list[Seg]:
+    """Join points and arcs into a closed path; straight lines fill the gaps."""
+    segs, cur = [], None
+    items = list(pts_and_arcs)
+    first = items[0] if items[0][0] != "arc" else items[0][1]
+    for it in items + [first]:
+        start = it[1] if it[0] == "arc" else it
+        if cur is not None and math.dist(cur, start) > 1e-3:
+            segs.append(("line", cur, start))
+        if it[0] == "arc":
+            segs.append(it)
+            cur = it[3]
+        else:
+            cur = it
+    return merge_lines(segs)
+
+
+def merge_lines(segs: list[Seg]) -> list[Seg]:
+    """Join consecutive collinear lines (also across the path's start)."""
+    def collinear(a, b):
+        if math.dist(a[2], b[1]) > 1e-6:                  # must touch
+            return False
+        (x0, y0), (x1, y1), (x2, y2) = a[1], a[2], b[2]
+        cross = (x1 - x0) * (y2 - y1) - (y1 - y0) * (x2 - x1)
+        dot = (x1 - x0) * (x2 - x1) + (y1 - y0) * (y2 - y1)
+        return abs(cross) < 1e-6 and dot > 0
+    out: list[Seg] = []
+    for sg in segs:
+        if out and sg[0] == "line" and out[-1][0] == "line" and collinear(out[-1], sg):
+            out[-1] = ("line", out[-1][1], sg[2])
+        else:
+            out.append(sg)
+    while len(out) > 1 and out[0][0] == "line" and out[-1][0] == "line" and collinear(out[-1], out[0]):
+        out[0] = ("line", out[-1][1], out[0][2])
+        out.pop()
+    return out
+
+
+def draw(segs: list[Seg], layer: str, width: float) -> str:
+    out = []
+    for sg in segs:
+        if sg[0] == "line":
+            out.append(line(*sg[1], *sg[2], layer, width))
+        else:
+            (x0, y0), (xm, ym), (x1, y1) = sg[1:]
+            out.append(f"\t(fp_arc (start {f(x0)} {f(y0)}) (mid {f(xm)} {f(ym)}) (end {f(x1)} {f(y1)})\n"
+                       f"\t\t(stroke (width {f(width)}) (type solid)) (layer {q(layer)}) (uuid {q(uid())}))\n")
+    return "".join(out)
+
+
+# Silkscreen width scales with the body size (in 1/100 inch):
+# 0.15 mm on the smallest (0806) up to 1.0 mm on the largest (8787).
+SILK_W_RANGE = ((8, 0.15), (87, 1.0))
+
+
+def silk_width(pkg: Package) -> float:
+    code = round(max(pkg.body_l, pkg.body_w) / 0.254)       # body size in 1/100 inch
+    (c0, w0), (c1, w1) = SILK_W_RANGE
+    code = min(max(code, c0), c1)
+    return round(w0 + (code - c0) / (c1 - c0) * (w1 - w0), 2)
+
+
+@dataclass(frozen=True)
+class RRect:
+    cx: float
+    cy: float
+    hx: float          # half sizes
+    hy: float
+    r: float           # corner radius
+
+    def grow(self, d: float) -> "RRect":
+        return RRect(self.cx, self.cy, self.hx + d, self.hy + d, self.r + d)
+
+    def sdf(self, p: Pt) -> float:
+        """Signed distance: negative inside."""
+        qx = abs(p[0] - self.cx) - (self.hx - self.r)
+        qy = abs(p[1] - self.cy) - (self.hy - self.r)
+        return math.hypot(max(qx, 0), max(qy, 0)) + min(max(qx, qy), 0) - self.r
+
+    def prims(self) -> list:
+        cx, cy, hx, hy, r = self.cx, self.cy, self.hx, self.hy, self.r
+        x0, x1, y0, y1 = cx - hx, cx + hx, cy - hy, cy + hy
+        out = [
+            ("L", (cx, y0), (x1 - r, y0)),
+            ("A", (x1 - r, y0 + r), r, -90, 0),
+            ("L", (x1, y0 + r), (x1, y1 - r)),
+            ("A", (x1 - r, y1 - r), r, 0, 90),
+            ("L", (x1 - r, y1), (x0 + r, y1)),
+            ("A", (x0 + r, y1 - r), r, 90, 180),
+            ("L", (x0, y1 - r), (x0, y0 + r)),
+            ("A", (x0 + r, y0 + r), r, 180, 270),
+            ("L", (x0 + r, y0), (cx, y0)),
+        ]
+        return [pr for pr in out
+                if (pr[0] == "A" and pr[2] > 1e-9) or (pr[0] == "L" and math.dist(pr[1], pr[2]) > 1e-9)]
+
+
+def at(pr, t: float) -> Pt:
+    if pr[0] == "L":
+        (x0, y0), (x1, y1) = pr[1], pr[2]
+        return (x0 + (x1 - x0) * t, y0 + (y1 - y0) * t)
+    (cx, cy), r, a0, a1 = pr[1:]
+    a = math.radians(a0 + (a1 - a0) * t)
+    return (cx + r * math.cos(a), cy + r * math.sin(a))
+
+
+def piece(pr, t0: float, t1: float):
+    """Part of a primitive between parameters t0 and t1."""
+    if pr[0] == "L":
+        return ("L", at(pr, t0), at(pr, t1))
+    a0, a1 = pr[3], pr[4]
+    return ("A", pr[1], pr[2], a0 + (a1 - a0) * t0, a0 + (a1 - a0) * t1)
+
+
+def as_items(prims: list) -> list:
+    """Primitives -> the point/arc items understood by chain()."""
+    items = []
+    for pr in prims:
+        if pr[0] == "L":
+            items += [pr[1], pr[2]]
+        elif abs(math.radians(pr[4] - pr[3])) * pr[2] < 0.05:   # sliver of an arc
+            items += [at(pr, 0), at(pr, 1)]
+        else:
+            items.append(("arc", at(pr, 0), at(pr, 0.5), at(pr, 1)))
+    return items
+
+
+def outline_of(pkg: Package) -> tuple[float, float, float]:
+    """Body outline (x size, y size, corner radius): from the 3D model when
+    measured, else the datasheet body with a modest default radius."""
+    if pkg.outline:
+        ox, oy = pkg.outline if isinstance(pkg.outline, tuple) else (pkg.outline, pkg.outline)
+        return ox, oy, pkg.outline_radius
+    if pkg.shape == "round":
+        return pkg.body_l, pkg.body_w, min(pkg.body_l, pkg.body_w) / 2
+    r = round(min(1.0, max(0.08, 0.05 * min(pkg.body_l, pkg.body_w))), 2)
+    return pkg.body_l, pkg.body_w, r
+
+
+def pad_list(pkg: Package) -> list[dict]:
+    if pkg.pads:
+        return [dict(p) for p in pkg.pads]
+    return [{"num": "1", "x": -pkg.pad_x, "y": 0.0, "w": pkg.pad_l, "h": pkg.pad_w},
+            {"num": "2", "x": pkg.pad_x, "y": 0.0, "w": pkg.pad_l, "h": pkg.pad_w}]
+
+
+def pad_rrect(p: dict, pkg: Package) -> RRect:
+    if "drill" in p:                                   # THT pads are round/oval
+        r = min(p["w"], p["h"]) / 2
+    else:
+        r = pkg.pad_radius or round(0.126 * min(p["w"], p["h"]), 2)
+    return RRect(p["x"], p["y"], p["w"] / 2, p["h"] / 2, r)
+
+
+def clip_path(prims: list, keep, min_len: float = 0.05) -> list[Seg]:
+    """Pieces of a path where keep(point) > 0, as draw() segments."""
+    out = []
+    for pr in prims:
+        n = 600
+        ts = [k / n for k in range(n + 1)]
+        inside = [keep(at(pr, t)) > 0 for t in ts]
+        k = 0
+        while k <= n:
+            if not inside[k]:
+                k += 1
+                continue
+            j = k
+            while j + 1 <= n and inside[j + 1]:
+                j += 1
+
+            def edge(a, b):                            # bisect the keep boundary
+                lo, hi = a, b
+                for _ in range(50):
+                    mid = (lo + hi) / 2
+                    if (keep(at(pr, mid)) > 0) == (keep(at(pr, lo)) > 0):
+                        lo = mid
+                    else:
+                        hi = mid
+                return lo if keep(at(pr, lo)) > 0 else hi
+            t0 = ts[k] if k == 0 else edge(ts[k - 1], ts[k])
+            t1 = ts[j] if j == n else edge(ts[j + 1], ts[j])
+            if t1 - t0 > 1e-6:
+                pc = piece(pr, t0, t1)
+                if pc[0] == "L":
+                    if math.dist(pc[1], pc[2]) > min_len:
+                        out.append(("line", pc[1], pc[2]))
+                elif abs(math.radians(pc[4] - pc[3])) * pc[2] > min_len:
+                    out.append(("arc", at(pc, 0), at(pc, 0.5), at(pc, 1)))
+            k = j + 1
+    return merge_lines(out) if out else out
+
+
+def snap_ends(segs: list[Seg], tol: float = 0.002) -> list[Seg]:
+    """Make end points that are meant to coincide identical, so a closed
+    outline stays closed after rounding."""
+    pts: list[Pt] = []
+
+    def snap(p: Pt) -> Pt:
+        for q_ in pts:
+            if math.dist(p, q_) < tol:
+                return q_
+        pts.append(p)
+        return p
+    out = []
+    for sg in segs:
+        if sg[0] == "line":
+            out.append(("line", snap(sg[1]), snap(sg[2])))
+        else:
+            out.append(("arc", snap(sg[1]), sg[2], snap(sg[3])))
+    return out
+
+
+def order_loop(segs: list[Seg]) -> list[Seg]:
+    """Put snapped segments head to tail (flipping any that run backwards)."""
+    left, out = list(segs[1:]), [segs[0]]
+    while left:
+        end = out[-1][-1]
+        for k, sg in enumerate(left):
+            if sg[1] == end:
+                out.append(left.pop(k))
+                break
+            if sg[-1] == end:
+                out.append((sg[0], sg[-1], *reversed(sg[1:-1]), sg[1]) if sg[0] == "arc"
+                           else ("line", sg[2], sg[1]))
+                left.pop(k)
+                break
+        else:                                          # open: start a new run
+            out.append(left.pop(0))
+    return out
+
+
+def multi_wrap_graphics(pkg: Package, pin1: bool = True, extra_crt: tuple = (),
+                        body=None) -> tuple[str, float]:
+    """wrap_graphics for any pad list (three-terminal SER, through-hole):
+    silk on the body outline, wrapping round the inner side of every pad
+    that crosses the body edge; pin 1 marked with the double-width "C" round
+    its pad, or with the outward band when pad 1 is under the body;
+    courtyard = body and pads grown by CRT_MARGIN."""
+    if body is None:
+        ox, oy, r = outline_of(pkg)
+        body = RRect(0, 0, ox / 2, oy / 2, r)
+    plist = pad_list(pkg)
+    pads = [pad_rrect(p, pkg) for p in plist]
+    i1 = next((i for i, p in enumerate(plist) if str(p["num"]) == "1"), 0)
+    sw = silk_width(pkg)
+    clr = SILK_CLEAR + sw / 2
+    keep = [pd.grow(clr) for pd in pads]
+
+    def crosses(rr: RRect) -> bool:
+        ds = [body.sdf(at(pr, t)) for pr in rr.prims() for t in (0, 0.25, 0.5, 0.75, 1)]
+        return min(ds) < 0 < max(ds)
+
+    def off_others(pt, skip):
+        return min([k.sdf(pt) for j, k in enumerate(keep) if j != skip] or [1.0])
+
+    # ---- silkscreen
+    segs = clip_path(body.prims(), lambda pt: min(k.sdf(pt) for k in keep))
+    for i, k in enumerate(keep):
+        if crosses(k):
+            segs += clip_path(k.prims(), lambda pt, i=i: min(-body.sdf(pt), off_others(pt, i)))
+    if not pin1:                                       # non-polar part (resistor)
+        pass
+    elif crosses(keep[i1]):                            # thick "C" hugging pad 1
+        c = pads[i1].grow(SILK_CLEAR + 1.5 * sw)
+        segs += clip_path(c.prims(), lambda pt: min(-body.sdf(pt), off_others(pt, i1)))
+    else:                                              # band outside the body edge nearest pad 1
+        p1 = pads[i1]
+        ax = "x" if abs(p1.cx) / body.hx >= abs(p1.cy) / body.hy else "y"
+        s_ = (-1 if p1.cx <= 0 else 1) if ax == "x" else (-1 if p1.cy <= 0 else 1)
+        k_ = 0 if ax == "x" else 1
+        h = body.hx if ax == "x" else body.hy
+        lim = max(h - body.r, 0.6 * h)                 # straight edge, or a sector of a round body
+        inner = body.grow(-sw)                         # second line just inside the outline
+        lim = max(lim - sw, 0.6 * (h - sw))
+        segs += clip_path(inner.prims(),
+                          lambda pt: min(s_ * pt[k_] - lim, min(k.sdf(pt) for k in keep)))
+    silk = draw(merge_lines(segs), "F.SilkS", sw)
+
+    fab = draw(chain(*as_items(body.prims())), "F.Fab", FAB_W)
+
+    # ---- courtyard: outline of the union of body and pads, grown
+    m = CRT_MARGIN
+    base = body
+    bg, pg = base.grow(m), [pd.grow(m) for pd in [*pads, *extra_crt]]
+    # edges shared by two outlines go to the body (then to the lower-numbered pad)
+    eps = 1e-6
+    crt = clip_path(bg.prims(), lambda pt: min(g_.sdf(pt) for g_ in pg) + eps, min_len=0.005)
+    for i, g_ in enumerate(pg):
+        crt += clip_path(g_.prims(), lambda pt, i=i: min([bg.sdf(pt) - eps] + [h.sdf(pt) + (-eps if j < i else eps)
+                                                                             for j, h in enumerate(pg) if j != i]),
+                         min_len=0.005)
+    crt_txt = draw(order_loop(snap_ends(crt, tol=0.006)), "F.CrtYd", CRT_W)
+    ext = max([bg.hy + abs(bg.cy)] + [abs(g_.cy) + g_.hy for g_ in pg])
+    return fab + silk + crt_txt, ext
+
+
+SOLDER: dict[str, dict] = {}      # footprint name -> what common/solder.py needs
+_PAD_RE = re.compile(r'\(pad "[^"]*" smd \w+ \(at ([-\d.]+) ([-\d.]+)(?: [-\d.]+)?\) \(size ([\d.]+) ([\d.]+)\)')
+_FAB_RE = re.compile(r'\((?:start|end|mid|xy|center) ([-\d.]+) ([-\d.]+)\)')
+
+
+def with_solder(text: str, model_dir: str, fillet_h: float) -> str:
+    """Add the solder model (reflowed solder on each SMD pad, with a fillet
+    climbing the part's termination) as a second model of the footprint and
+    record its geometry for common/solder.py. fillet_h: fillet height at
+    the body edge."""
+    name = re.search(r'^\(footprint "([^"]+)"', text)[1]
+    pads = [tuple(map(float, m.groups())) for m in _PAD_RE.finditer(text)]
+    if not pads:
+        return text
+    fab = []
+    for blk in re.findall(r'\t\(fp_(?:line|arc|poly|circle|rect)[^\n]*\n[^\n]*\(layer "F\.Fab"\)', text):
+        fab += [tuple(map(float, m)) for m in _FAB_RE.findall(blk)]
+    if not fab:
+        return text
+    xs, ys = [p[0] for p in fab], [p[1] for p in fab]
+    lib = Path(model_dir.rstrip("/")).name
+    SOLDER[name] = {"lib": lib, "pads": pads, "body": [min(xs), min(ys), max(xs), max(ys)],
+                    "h": round(fillet_h, 4)}
+    model = (f"\t(model {q(model_dir.rstrip('/') + '/' + name + '_solder.step')}\n"
+             f"\t\t(offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))\n")
+    return text[: text.rstrip().rfind(")")] + model + ")\n"
+
+
+def write_solder_manifest(path: Path, names) -> None:
+    path.write_text(json.dumps({n: SOLDER[n] for n in sorted(names) if n in SOLDER}, indent=1))

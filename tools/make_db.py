@@ -1,0 +1,181 @@
+#!/usr/bin/env python3
+"""Build a KiCad database library from the generated symbol libraries.
+
+Reads every parts/*/*/symbols/*.kicad_sym, turns each part symbol's
+fields into a database row, and writes:
+
+    database/gigalib.sqlite     one table per part type (see TABLES);
+                                 types without parts are skipped
+    database/Gigalib_DB.kicad_sym     the generic symbols the rows point at
+    database/gigalib.kicad_dbl  the KiCad database library definition
+
+In KiCad you then add gigalib.kicad_dbl as a symbol library. Placing a
+part from it fills in every field (MPN, footprint, datasheet, ratings) from
+the row, the same as the per-part symbols do.
+
+Needs the SQLite ODBC driver (http://www.ch-werner.de/sqliteodbc/ on Windows,
+`apt install libsqliteodbc` / `brew install sqliteodbc` elsewhere).
+
+    python tools/make_db.py
+    python tools/make_db.py --driver "SQLite3 ODBC Driver"   # Windows driver name
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sqlite3
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DB_LIB = "Gigalib_DB"
+
+SYMBOL_RE = re.compile(r'^\t\(symbol "([^"]+)"\n(.*?)^\t\)\n', re.S | re.M)
+PROP_RE = re.compile(r'\(property "([^"]+)" "((?:[^"\\]|\\.)*)"')
+EXTENDS_RE = re.compile(r'\(extends "([^"]+)"\)')
+
+# table -> (base symbol name prefix, columns shown in the chooser, extra columns)
+TABLES = {
+    "Inductors": ("L_", ["Inductance", "Isat", "Iheat", "DCR typ", "Manufacturer"],
+                  ["Inductance", "Isat", "Iheat", "DCR typ", "DCR max", "SRF"]),
+    "Resistors": ("R_", ["Resistance", "Tolerance", "Power", "Case"],
+                  ["Resistance", "Tolerance", "Power", "TCR", "Voltage", "Case", "Max current", "AEC-Q200", "Status"]),
+    "Capacitors": ("C_", ["Capacitance", "Voltage", "Dielectric", "Size"],
+                   ["Capacitance", "Tolerance", "Voltage", "Dielectric", "Size", "Operating temperature",
+                    "Series", "AEC-Q200"]),
+    "PolarizedCapacitors": ("CP_", ["Capacitance", "Voltage", "Size", "ESR"],
+                            ["Capacitance", "Tolerance", "Voltage", "Size", "ESR", "Impedance",
+                             "Ripple current", "Endurance", "Leakage", "Anti-vibration", "AEC-Q200", "Status"]),
+    "Regulators": ("U_LDO_", ["Vout", "Iout", "Vin max", "Package"],
+                   ["Function", "Vout", "Vin min", "Vin max", "Iout", "Accuracy", "Dropout", "Iq", "Noise", "PSRR",
+                    "Package", "Pinout", "Operating temperature", "Series"]),
+}
+COMMON = ["MPN", "Symbol", "Footprint", "Value", "Spec", "Description", "Keywords",
+          "Datasheet", "Manufacturer"]
+NUMERIC = {"Inductance": "L_uH", "Resistance": "R_ohm", "Capacitance": "C_F"}   # sortable copies
+
+SI = {"p": 1e-12, "n": 1e-9, "u": 1e-6, "m": 1e-3, "": 1.0, "k": 1e3, "M": 1e6, "G": 1e9}
+
+
+def unescape(s: str) -> str:
+    return s.replace('\\"', '"').replace("\\\\", "\\")
+
+
+def si_value(text: str, unit: str) -> float | None:
+    m = re.match(r"\s*([0-9.]+)\s*([pnumkMG]?)" + unit, text)
+    if not m:
+        return None
+    return float(m[1]) * SI[m[2]]
+
+
+def read_symbols(path: Path) -> tuple[dict[str, str], list[dict]]:
+    """Base symbol blocks (by name) and the part symbols' properties."""
+    text = path.read_text()
+    bases, parts = {}, []
+    for name, body in SYMBOL_RE.findall(text):
+        ext = EXTENDS_RE.search(body)
+        if not ext:
+            bases[name] = f'\t(symbol "{name}"\n{body}\t)\n'
+            continue
+        props = {k: unescape(v) for k, v in PROP_RE.findall(body)}
+        props["_base"] = ext[1]
+        parts.append(props)
+    return bases, parts
+
+
+def table_for(base: str) -> str | None:
+    for t, (prefix, *_ ) in TABLES.items():
+        if base.startswith(prefix):
+            return t
+    return None
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description="Build the KiCad database library.")
+    ap.add_argument("--root", type=Path, default=ROOT, help="repository root")
+    ap.add_argument("--out", type=Path, default=ROOT / "database")
+    ap.add_argument("--driver", default="SQLite3", help="ODBC driver name on your system")
+    args = ap.parse_args()
+    args.out.mkdir(parents=True, exist_ok=True)
+
+    bases: dict[str, str] = {}
+    rows: dict[str, list[dict]] = {t: [] for t in TABLES}
+    for sym in sorted(args.root.glob("parts/*/*/symbols/*.kicad_sym")):
+        b, parts = read_symbols(sym)
+        bases.update(b)
+        for p in parts:
+            t = table_for(p["_base"])
+            if t:
+                rows[t].append(p)
+
+    # generic symbols the rows point at
+    (args.out / f"{DB_LIB}.kicad_sym").write_text(
+        '(kicad_symbol_lib\n\t(version "20231120")\n\t(generator "gigalib")\n'
+        '\t(generator_version "1.0")\n' + "".join(bases[k] for k in sorted(bases)) + ")\n")
+
+    dbfile = args.out / "gigalib.sqlite"
+    dbfile.unlink(missing_ok=True)
+    con = sqlite3.connect(dbfile)
+    dbl_libs = []
+    for table, (_, chooser, extra) in TABLES.items():
+        if not rows[table]:
+            continue
+        cols = COMMON + [c for c in extra if c not in COMMON]
+        num = [NUMERIC[c] for c in extra if c in NUMERIC]
+        coldefs = ", ".join(f'"{c}" TEXT' for c in cols) + "".join(f', "{n}" REAL' for n in num)
+        con.execute(f'CREATE TABLE "{table}" ({coldefs}, PRIMARY KEY ("MPN"))')
+        for p in rows[table]:
+            rec = {c: p.get(c, "") for c in cols}
+            rec["Symbol"] = f"{DB_LIB}:{p['_base']}"
+            rec["Keywords"] = p.get("ki_keywords", "")
+            for c, n in NUMERIC.items():
+                if n in num:
+                    rec[n] = si_value(p.get(c, ""), {"Inductance": "H", "Resistance": "Ohm", "Capacitance": "F"}[c])
+                    if n == "R_ohm" and rec[n] is None and "jumper" in p.get(c, ""):
+                        rec[n] = 0.0
+            keys = list(rec)
+            con.execute(f'INSERT INTO "{table}" ({", ".join(chr(34) + k + chr(34) for k in keys)}) '
+                        f'VALUES ({", ".join("?" * len(keys))})', [rec[k] for k in keys])
+        order = {"Inductors": "L_uH", "Resistors": "R_ohm", "Regulators": "MPN"}.get(table, "C_F")
+        con.execute(f'CREATE INDEX "{table}_order" ON "{table}" ("{order}")')
+
+        def field(col, visible=False, chooser_col=False, name=None):
+            return {"column": col, "name": name or col, "visible_on_add": visible,
+                    "visible_in_chooser": chooser_col, "show_name": False,
+                    "inherit_properties": True}
+        fields = [field("Value", visible=True), field("Spec", visible=True, chooser_col=True),
+                  field("MPN"), field("Manufacturer", chooser_col="Manufacturer" in chooser),
+                  field("Datasheet", name="Datasheet")]
+        fields += [field(c, chooser_col=c in chooser) for c in extra]
+        dbl_libs.append({
+            "name": table,
+            "table": table,
+            "key": "MPN",
+            "symbols": "Symbol",
+            "footprints": "Footprint",
+            "fields": fields,
+            "properties": {"description": "Description", "keywords": "Keywords"},
+        })
+        print(f"{table}: {len(rows[table])} rows")
+    con.commit()
+    con.close()
+
+    dbl = {
+        "meta": {"version": 0},
+        "name": "gigalib (database)",
+        "description": "All gigalib parts",
+        "source": {
+            "type": "odbc",
+            "dsn": "",
+            "username": "",
+            "password": "",
+            "timeout_seconds": 2,
+            "connection_string": f"Driver={{{args.driver}}};Database=${{CWD}}/gigalib.sqlite",
+        },
+        "libraries": dbl_libs,
+    }
+    (args.out / "gigalib.kicad_dbl").write_text(json.dumps(dbl, indent=2) + "\n")
+
+
+if __name__ == "__main__":
+    main()

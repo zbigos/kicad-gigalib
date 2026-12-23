@@ -1,0 +1,58 @@
+"""STEP helpers for the 3D model builders (pip install cadquery-ocp)."""
+from __future__ import annotations
+
+from pathlib import Path
+
+from OCP.BRepFilletAPI import BRepFilletAPI_MakeFillet
+from OCP.BRepPrimAPI import BRepPrimAPI_MakeBox
+from OCP.gp import gp_Pnt
+from OCP.Interface import Interface_Static
+from OCP.Quantity import Quantity_Color, Quantity_TOC_RGB
+from OCP.STEPCAFControl import STEPCAFControl_Writer
+from OCP.STEPControl import STEPControl_AsIs
+from OCP.TCollection import TCollection_ExtendedString
+from OCP.TDocStd import TDocStd_Document
+from OCP.TopAbs import TopAbs_EDGE
+from OCP.TopExp import TopExp_Explorer
+from OCP.TopLoc import TopLoc_Location
+from OCP.TopoDS import TopoDS
+from OCP.XCAFDoc import XCAFDoc_ColorSurf, XCAFDoc_DocumentTool
+
+
+def box(x0, y0, z0, x1, y1, z1):
+    return BRepPrimAPI_MakeBox(gp_Pnt(x0, y0, z0), gp_Pnt(x1, y1, z1)).Shape()
+
+
+def rounded(shape, r):
+    """shape with every edge filleted by r (unchanged if that fails)."""
+    if r <= 1e-4:
+        return shape
+    try:
+        fil = BRepFilletAPI_MakeFillet(shape)
+        e = TopExp_Explorer(shape, TopAbs_EDGE)
+        while e.More():
+            fil.Add(r, TopoDS.Edge_s(e.Current()) if hasattr(TopoDS, "Edge_s") else TopoDS.Edge(e.Current()))
+            e.Next()
+        fil.Build()
+        return fil.Shape() if fil.IsDone() else shape
+    except Exception:
+        return shape
+
+
+def write(shapes, dst: Path) -> None:
+    """Write [(shape, (r, g, b)), ...] as one coloured STEP assembly."""
+    doc = TDocStd_Document(TCollection_ExtendedString("XmlOcaf"))
+    st = XCAFDoc_DocumentTool.ShapeTool_s(doc.Main())
+    ct = XCAFDoc_DocumentTool.ColorTool_s(doc.Main())
+    asm = st.NewShape()
+    for shp, rgb in shapes:
+        lab = st.AddShape(shp, False)
+        ct.SetColor(lab, Quantity_Color(*rgb, Quantity_TOC_RGB), XCAFDoc_ColorSurf)
+        st.AddComponent(asm, lab, TopLoc_Location())
+    st.UpdateAssemblies()
+    Interface_Static.SetCVal_s("write.step.schema", "AP214IS")
+    w = STEPCAFControl_Writer()
+    w.SetColorMode(True)
+    w.Transfer(doc, STEPControl_AsIs)
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    w.Write(str(dst))
