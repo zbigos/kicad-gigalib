@@ -48,6 +48,21 @@ the standard library. The rest needs:
 6. Write the folder's `README.md` with the same sections as the existing ones,
    and add a row to the table in the main README.
 
+## What the pull request (MR) must contain
+
+Put these in the description of every PR that adds or changes parts:
+
+- **Part counts**: parts and footprints per series, and the totals before and after.
+- **Production status**: say whether every part is recommended for new designs, and
+  which document or page you checked. Name any series the vendor marks as NRND/NRFND,
+  discontinued or obsolete, and confirm that it was left out.
+- **Renders**: a couple of images each of
+  - the footprints on their own (copper, silkscreen, courtyard)
+  - the 3D parts sitting on their footprints
+
+  Pick the smallest, the largest and anything unusual. Attach the images to the PR;
+  don't commit them.
+
 ## Conventions
 
 **Symbols**
