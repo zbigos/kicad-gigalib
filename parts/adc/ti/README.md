@@ -13,11 +13,22 @@ python parts/adc/ti/make_models.py
 | `datasheets/ads1299.pdf` (SBAS499C) | pin-out, ratings, part numbers, package outline (MTQF006A) |
 | `datasheets/pm0064a.pdf` (4215162/A) | pad size and position |
 
+## Symbol units
+
+| Unit | Contents |
+|---|---|
+| A | analog inputs, SRB1, SRB2 |
+| B | power and ground |
+| C | bias amplifier, reference, VCAP decoupling |
+| D | SPI, control, clock, GPIO; NC pins (hidden) |
+
+Power pins are not stacked: the datasheet asks for decoupling at them.
+
 ## Check before use
 
 - **Land pattern:** the datasheet has none for PAG. The pads are TI's example layout for
   PM0064A (LQFP-64), which has the same body size, pitch, lead span, width and foot.
 - **4 and 6 channel symbols:** pins for the missing channels are named `NA_IN..`.
   Connect unused analog inputs to AVDD (datasheet 10.1.1).
-- **Pins to leave open:** 27, 29 and 64. **RESV1 (31)** goes to DGND.
+- **Pins to leave open:** 27, 29 and 64 (hidden on unit D). **RESV1 (31)** goes to DGND.
 - **3D model** is drawn from the outline drawing, not a TI file. No solder model.

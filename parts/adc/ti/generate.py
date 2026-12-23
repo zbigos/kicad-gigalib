@@ -31,8 +31,7 @@ _s.loader.exec_module(ti)
 LIB = "TI_ADC"
 FPLIB = "TI_ADC_Packages"
 G = 2.54
-HALF_W, TOP = 17.78, 45.72
-BOT = -TOP
+HALF_W, TOP = 15.24, 27.94       # units share width and top edge, so the shared fields fit all four
 
 
 def pads_of(p: dict) -> list:
@@ -75,64 +74,81 @@ def footprint(p: dict, model_dir: str) -> str:
 I, O, B, PW, PV, NC = "input", "output", "bidirectional", "power_in", "passive", "no_connect"
 
 
-def columns(channels: int) -> dict:
-    """Pins per side as (number, name, type); None leaves a gap."""
+def units(channels: int) -> list:
+    """The four units as (label, {side: pins}); a pin is (number, name, type), None leaves a gap."""
     inputs = []
     for ch in range(1, 9):
         for pol, num in (("P", 18 - 2 * ch), ("N", 17 - 2 * ch)):
             used = ch <= channels
             inputs.append((num, f"IN{ch}{pol}" if used else f"NA_IN{ch}{pol}", I if used else PV))
-    left = inputs + [None, (17, "SRB1", B), (18, "SRB2", B), None,
-                     (62, "BIASIN", I), (61, "BIASINV", B), (60, "BIASREF", I), (63, "BIASOUT", O), None,
-                     (24, "VREFP", B), (25, "VREFN", I), (28, "VCAP1", PV), (30, "VCAP2", PV),
-                     (55, "VCAP3", PV), (26, "VCAP4", PV)]
-    right = [(39, "~{CS}", I), (40, "SCLK", I), (34, "DIN", I), (43, "DOUT", O), (47, "~{DRDY}", O),
-             (41, "DAISY_IN", I), None, (38, "START", I), (36, "~{RESET}", I), (35, "~{PWDN}", I), None,
-             (37, "CLK", I), (52, "CLKSEL", I), None,
-             (42, "GPIO1", B), (44, "GPIO2", B), (45, "GPIO3", B), (46, "GPIO4", B), None,
-             (31, "RESV1", PV), (64, "RESERVED", NC), (27, "NC", NC), (29, "NC", NC)]
-    top = [(19, "AVDD", PW), (21, "AVDD", PW), (22, "AVDD", PW), (56, "AVDD", PW), (59, "AVDD", PW),
-           (54, "AVDD1", PW), None, (48, "DVDD", PW), (50, "DVDD", PW)]
-    bottom = [(20, "AVSS", PW), (23, "AVSS", PW), (32, "AVSS", PW), (57, "AVSS", PW), (58, "AVSS", PW),
-              (53, "AVSS1", PW), None, (33, "DGND", PW), (49, "DGND", PW), (51, "DGND", PW)]
-    return {"L": left, "R": right, "T": top, "B": bottom}
+    a = {"L": inputs + [None, (17, "SRB1", B), (18, "SRB2", B)]}
+    b = {"T": [(19, "AVDD", PW), (21, "AVDD", PW), (22, "AVDD", PW), (56, "AVDD", PW), (59, "AVDD", PW),
+               (54, "AVDD1", PW), None, (48, "DVDD", PW), (50, "DVDD", PW)],
+         "B": [(20, "AVSS", PW), (23, "AVSS", PW), (32, "AVSS", PW), (57, "AVSS", PW), (58, "AVSS", PW),
+               (53, "AVSS1", PW), None, (33, "DGND", PW), (49, "DGND", PW), (51, "DGND", PW)]}
+    c = {"L": [(60, "BIASREF", I), (62, "BIASIN", I), (61, "BIASINV", B), None,
+               (24, "VREFP", B), (25, "VREFN", I)],
+         "R": [(63, "BIASOUT", O), None, None, None,
+               (28, "VCAP1", PV), (30, "VCAP2", PV), (55, "VCAP3", PV), (26, "VCAP4", PV)]}
+    d = {"L": [(39, "~{CS}", I), (40, "SCLK", I), (34, "DIN", I), (41, "DAISY_IN", I), None,
+               (38, "START", I), (36, "~{RESET}", I), (35, "~{PWDN}", I), None,
+               (37, "CLK", I), (52, "CLKSEL", I), None, (31, "RESV1", PV)],
+         "R": [(43, "DOUT", O), (47, "~{DRDY}", O), None,
+               (42, "GPIO1", B), (44, "GPIO2", B), (45, "GPIO3", B), (46, "GPIO4", B), None,
+               (64, "RESERVED", NC), (27, "NC", NC), (29, "NC", NC)]}
+    return [("Analog inputs", a), ("Power", b), ("Bias and reference", c), ("Digital", d)]
 
 
 def pin(num, name, typ, x, y, rot) -> str:
-    return (f"\t\t\t(pin {typ} line (at {g.f(x)} {g.f(y)} {rot}) (length 2.54)\n"
+    hide = " hide" if typ == NC else ""           # KLC S4.6: not-connected pins are hidden
+    return (f"\t\t\t(pin {typ} line (at {g.f(x)} {g.f(y)} {rot}) (length 2.54){hide}\n"
             f"\t\t\t\t(name {g.q(name)} (effects (font (size 1.27 1.27))))\n"
             f"\t\t\t\t(number {g.q(str(num))} (effects (font (size 1.27 1.27))))\n\t\t\t)\n")
 
 
+def field(key: str, value: str, y: float) -> str:
+    """Visible field above the box, clear of the top pins."""
+    return (f"\t\t(property {g.q(key)} {g.q(value)}\n\t\t\t(at {g.f(-HALF_W)} {g.f(y)} 0)\n"
+            "\t\t\t(effects (font (size 1.27 1.27)) (justify left))\n\t\t)\n")
+
+
 def base_symbol(name: str, channels: int) -> str:
     g.uid_scope(name)
-    col = columns(channels)
     out = [f"\t(symbol {g.q(name)}\n\t\t(exclude_from_sim no) (in_bom yes) (on_board yes)\n",
-           g.symbol_property("Reference", "U", -HALF_W, TOP + 2.54, hidden=False),
-           g.symbol_property("Value", name, -HALF_W, BOT - 2.54, hidden=False),
+           field("Reference", "U", TOP + 8.89),
+           field("Value", name, TOP + 6.35),
            g.symbol_property("Footprint", "", 0, 0),
            g.symbol_property("Datasheet", "~", 0, 0),
            g.symbol_property("Description", "EEG / biopotential ADC", 0, 0),
-           f"\t\t(symbol {g.q(name + '_0_1')}\n"
-           f"\t\t\t(rectangle (start {g.f(-HALF_W)} {g.f(TOP)}) (end {g.f(HALF_W)} {g.f(BOT)})\n"
-           "\t\t\t\t(stroke (width 0.254) (type default)) (fill (type background)))\n\t\t)\n",
-           f"\t\t(symbol {g.q(name + '_1_1')}\n"]
-    for side, x, rot in (("L", -HALF_W - G, 0), ("R", HALF_W + G, 180)):
-        for i, p in enumerate(col[side]):
-            if p:
-                out.append(pin(*p, x, TOP - (4 + i) * G, rot))
-    for side, y, rot in (("T", TOP + G, 270), ("B", BOT - G, 90)):
-        n = len(col[side])
-        for i, p in enumerate(col[side]):
-            if p:
-                out.append(pin(*p, round((i - n // 2) * G, 4), y, rot))
-    return "".join(out) + "\t\t)\n\t)\n"
+           g.symbol_property("ki_fp_filters", "TQFP*64*PAG*", 0, 0)]
+    for u, (label, col) in enumerate(units(channels), 1):
+        power = "T" in col
+        rows = 11 if power else max(len(v) for v in col.values())
+        bot = TOP - (rows + 3) * G
+        out.append(f"\t\t(symbol {g.q(f'{name}_{u}_1')}\n"
+                   f"\t\t\t(rectangle (start {g.f(-HALF_W)} {g.f(TOP)}) (end {g.f(HALF_W)} {g.f(bot)})\n"
+                   "\t\t\t\t(stroke (width 0.254) (type default)) (fill (type background)))\n")
+        # the power unit has pins top and bottom, so its label sits in the middle
+        ly = (TOP + bot) / 2 if power else TOP - G
+        out.append(f"\t\t\t(text {g.q(label)} (at 0 {g.f(ly)} 0)\n"
+                   "\t\t\t\t(effects (font (size 1.27 1.27))))\n")
+        for side, x, rot in (("L", -HALF_W - G, 0), ("R", HALF_W + G, 180)):
+            for i, p in enumerate(col.get(side, [])):
+                if p:
+                    out.append(pin(*p, x, TOP - (3 + i) * G, rot))
+        for side, y, rot in (("T", TOP + G, 270), ("B", bot - G, 90)):
+            row = col.get(side, [])
+            for i, p in enumerate(row):
+                if p:
+                    out.append(pin(*p, round((i - len(row) // 2) * G, 4), y, rot))
+        out.append("\t\t)\n")
+    return "".join(out) + "\t)\n"
 
 
 def part_symbol(mpn: str, channels: int, d: dict, fp: str) -> str:
     P = g.symbol_property
-    col = columns(channels)
-    pins = sorted((p for s in col.values() for p in s if p), key=lambda p: p[0])
+    pins = sorted((p for _, col in units(channels) for side in col.values() for p in side if p),
+                  key=lambda p: p[0])
     reel = "PAGR" in mpn
     fields = [("Manufacturer", "Texas Instruments"), ("MPN", mpn), ("Function", "EEG / biopotential ADC"),
               ("Pinout", " ".join(f"{n}:{nm.strip('~{}')}" for n, nm, _ in pins)),
@@ -143,14 +159,15 @@ def part_symbol(mpn: str, channels: int, d: dict, fp: str) -> str:
               ("Series", "ADS1299")]
     desc = f"{channels}-channel 24-bit ADC for EEG and biopotential measurements, SPI, TQFP-64"
     return (f"\t(symbol {g.q(mpn)}\n\t\t(extends {g.q(f'U_ADC_ADS1299_{channels}CH')})\n"
-            + P("Reference", "U", -HALF_W, TOP + 2.54, hidden=False)
-            + P("Value", mpn, -HALF_W, BOT - 2.54, hidden=False)
+            + field("Reference", "U", TOP + 8.89)
+            + field("Value", mpn, TOP + 6.35)
             + P("Footprint", f"{FPLIB}:{fp}", 0, 0)
             + P("Datasheet", d["datasheet_url"], 0, 0)
             + P("Description", desc, 0, 0)
-            + P("Spec", f"{channels}ch 24-bit EEG ADC", -HALF_W, BOT - 5.08, hidden=False)
+            + field("Spec", f"{channels}ch 24-bit EEG ADC", TOP + 3.81)
             + "".join(P(k, v, 0, 0) for k, v in fields)
             + P("ki_keywords", "ADC EEG ECG biopotential AFE TI ADS1299", 0, 0)
+            + P("ki_fp_filters", "TQFP*64*PAG*", 0, 0)
             + "\t)\n")
 
 
