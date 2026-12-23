@@ -29,9 +29,9 @@ datasheet link as fields. `Pinout` lists every pin and is what the parts search 
 |---|---|---|
 | `X_Abracon` | 1 EN, 2 GND, 3 OUT, 4 VDD | ASE, ASD, MEMS |
 | `X_Abracon_Diff6_OE1`, `_OE2` | OE on pin 1 or 2, the other NC; 3 GND, 4 OUT+, 5 OUT-, 6 VDD | AK1B, AK2, AK2A, AK3A, AX3, AK5, AK7 |
-| `X_Abracon_Diff8_OE1`, `_Low` | the same, and 7 and 8 NC; `_Low`: enable active low, drawn with a bubble | AX5, AX7 |
+| `X_Abracon_Diff8_OE1`, `_Low` | the same, and 7 and 8 NC; `_Low`: enable active low | AX5, AX7 |
 
-All have the 10.16 x 10.16 mm box of KiCad's own ASE symbol, and `X_Abracon` has the same pin positions. EN is the pin
+VDD, enable and GND are on the left, from top to bottom, the outputs on the right. EN is the pin
 Abracon calls Tri-State. **NC pins are hidden;** the Pinout field lists them.
 
 ### Part numbers

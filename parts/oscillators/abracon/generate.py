@@ -131,9 +131,9 @@ def footprint_name(package: str, P: dict) -> str:
     return f"Oscillator_Abracon_{package}_{g.num(P[package]['body_l'], 1)}x{g.num(P[package]['body_w'], 1)}"
 
 
-# Pins of every base symbol: number -> (name, type, side). Side NC: hidden.
-CMOS_PINS = {"1": ("EN", "input", "L"), "2": ("GND", "power_in", "B"), "3": ("OUT", "output", "R"), "4": ("VDD", "power_in", "T")}
-HALF = 5.08             # box 10.16 x 10.16 mm, as KiCad's own ASE symbol
+# Pins of every base symbol: number -> (name, type, place). Left side: VDD, enable, GND from top to bottom.
+CMOS_PINS = {"1": ("EN", "input", "L"), "2": ("GND", "power_in", "GND"), "3": ("OUT", "output", "R"), "4": ("VDD", "power_in", "VDD")}
+HX, HY = 7.62, 3.81     # half the box
 
 
 def pins_of(base: str) -> dict:
@@ -141,8 +141,8 @@ def pins_of(base: str) -> dict:
     if not m:
         return CMOS_PINS
     oe, nc = ("OE" if not m[3] else "~{OE}", "input", "L"), ("NC", "no_connect", "NC")
-    pins = {"1": oe if m[2] == "1" else nc, "2": oe if m[2] == "2" else nc, "3": ("GND", "power_in", "B"),
-            "4": ("OUT+", "output", "R"), "5": ("OUT-", "output", "R"), "6": ("VDD", "power_in", "T")}
+    pins = {"1": oe if m[2] == "1" else nc, "2": oe if m[2] == "2" else nc, "3": ("GND", "power_in", "GND"),
+            "4": ("OUT+", "output", "R"), "5": ("OUT-", "output", "R"), "6": ("VDD", "power_in", "VDD")}
     if m[1] == "8":
         pins |= {"7": nc, "8": nc}
     return pins
@@ -152,39 +152,28 @@ def pinout(base: str) -> str:
     return " ".join(f"{n}:{p[0]}" for n, p in pins_of(base).items())
 
 
-def supply_x(base: str) -> float:
-    """x of VDD and GND: off centre on the differential parts, to make room for the names OUT+ and OUT-."""
-    return 0.0 if base == BASE else -2.54
-
-
-def text_pos(base: str) -> tuple:
-    """Reference, Value, Spec."""
-    x = supply_x(base) + 1.27
-    return (x, HALF + 3.175), (x, HALF + 1.27), (x, -HALF - 1.27)
+TEXT_POS = (-HX, HY + 3.81), (-HX, HY + 1.905), (-HX, -HY - 1.27)       # Reference, Value, Spec
 
 
 def base_symbol(base: str) -> str:
     P = g.symbol_property
-    pos = text_pos(base)
+    pos = TEXT_POS
     diff = base != BASE
-    sx = supply_x(base)
-    x0, y0 = (1.778, 0.0) if diff else (3.048, 2.794)       # square wave, drawn as in KiCad's ASE symbol
+    # square wave, drawn as in KiCad's ASE symbol
     wave = [(-1.27, -1), (-1.016, -1), (-1.016, 1), (-0.508, 1), (-0.508, -1), (0, -1), (0, 1), (0.508, 1), (0.508, -1), (0.762, -1)]
-    pins = ""
+    left = {"VDD": 2.54, "L": 0.0, "GND": -2.54}
     out_y = iter((2.54, -2.54) if diff else (0.0,))
-    nc_at = iter(((-HALF, 2.54, 0), (-HALF, -2.54, 0), (HALF, 0, 180)))   # on the box edge, like KiCad's hidden NC pins
+    nc_x = iter((-2.54, 0.0, 2.54))                         # hidden, on the bottom edge of the box
+    pins = ""
     for n, (name, typ, side) in pins_of(base).items():
         if side == "NC":
-            pins += c.pin(n, name, typ, *next(nc_at), 2.54, hidden=True)
-        elif side in "TB":
-            pins += c.pin(n, name, typ, sx, HALF + 2.54 if side == "T" else -HALF - 2.54, 270 if side == "T" else 90, 2.54)
+            pins += c.pin(n, name, typ, next(nc_x), -HY, 90, 2.54, hidden=True)
         elif side == "R":
-            pins += c.pin(n, name, typ, HALF + 2.54, next(out_y), 180, 2.54)
+            pins += c.pin(n, name, typ, HX + 2.54, next(out_y), 180, 2.54)
         else:
-            low = name == "~{OE}"                           # active low: a bubble, an overline would run into VDD
-            pins += c.pin(n, "OE" if low else name, typ, -HALF - 2.54, 0, 0, 2.54, "inverted" if low else "line")
+            pins += c.pin(n, name, typ, -HX - 2.54, left[side], 0, 2.54)
     what = "differential clock oscillator" if diff else "CMOS clock oscillator"
-    return (f"\t(symbol {g.q(base)}\n\t\t(pin_names (offset 0.254))\n"
+    return (f"\t(symbol {g.q(base)}\n\t\t(pin_names (offset 0.508))\n"
             "\t\t(exclude_from_sim no) (in_bom yes) (on_board yes)\n"
             + c.text_property("Reference", "X", *pos[0]) + c.text_property("Value", base, *pos[1])
             + P("Footprint", "", 0, 0) + P("Datasheet", "~", 0, 0)
@@ -193,9 +182,9 @@ def base_symbol(base: str) -> str:
             + P("ki_keywords", "clock oscillator XO Abracon", 0, 0)
             + P("ki_fp_filters", "Oscillator_Abracon_*", 0, 0)
             + f"\t\t(symbol {g.q(base + '_0_1')}\n"
-              f"\t\t\t(rectangle (start {g.f(-HALF)} {g.f(HALF)}) (end {g.f(HALF)} {g.f(-HALF)})\n"
+              f"\t\t\t(rectangle (start {g.f(-HX)} {g.f(HY)}) (end {g.f(HX)} {g.f(-HY)})\n"
               "\t\t\t\t(stroke (width 0.254) (type default)) (fill (type background)))\n"
-              f"\t\t\t(polyline (pts {' '.join(f'(xy {g.f(x + x0)} {g.f(y * 0.762 + y0)})' for x, y in wave)})\n"
+              f"\t\t\t(polyline (pts {' '.join(f'(xy {g.f(x + 0.254)} {g.f(y * 0.762)})' for x, y in wave)})\n"
               "\t\t\t\t(stroke (width 0) (type default)) (fill (type none)))\n\t\t)\n"
             + f"\t\t(symbol {g.q(base + '_1_1')}\n{pins}\t\t)\n\t)\n")
 
@@ -215,7 +204,7 @@ def part_symbol(p: dict, P: dict) -> str:
              f"max {p['idd']}, {size} Abracon {p['series']}")
     kind = {"cmos": "", "mems": "", "diff": p["output"]}[p["kind"]]
     vdd = p["vdd"].replace(" to ", "-").replace(" ", "")
-    return c.part_symbol(p["mpn"], p["base"], "X", text_pos(p["base"]), f"{LIB}:{footprint_name(p['package'], P)}",
+    return c.part_symbol(p["mpn"], p["base"], "X", TEXT_POS, f"{LIB}:{footprint_name(p['package'], P)}",
                          p["datasheet"], descr, " ".join(x for x in (mhz.replace(" ", ""), vdd, kind) if x), fields,
                          " ".join(x for x in (f"clock oscillator XO {mhz.replace(' ', '')} {p['output']} Abracon {p['series']}",
                                               "MEMS" if p["kind"] == "mems" else "", p["also"]) if x))
