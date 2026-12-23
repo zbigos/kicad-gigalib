@@ -1,0 +1,402 @@
+manufacturer = "ISSI"
+prefix = "ISSI"
+symbol_lib = "ISSI_Flash"
+footprint_lib = "ISSI_Packages"
+quad = "Quad NOT enabled at factory (QE=0)"
+
+[packages.B]
+name = "SOIC-8-208mil_ISSI_B"
+package = "SOIC-8 208mil"
+drawing = "B"
+style = "gullwing"
+span = [7.7, 8.1]
+foot = [0.5, 0.9]
+b = [0.31, 0.51]
+body = [5.28, 5.28]
+pitch = 1.27
+z = [0.15, 2.16]
+t = 0.2
+lead_z = 1.15
+
+[packages.N]
+name = "SOIC-8-150mil_ISSI_N"
+package = "SOIC-8 150mil"
+drawing = "N"
+style = "gullwing"
+span = [5.8, 6.2]
+foot = [0.4, 1.27]
+b = [0.31, 0.51]
+body = [3.9, 4.9]
+pitch = 1.27
+z = [0.15, 1.75]
+t = 0.2
+lead_z = 0.9
+
+[packages.V]
+name = "VVSOP-8-150mil_ISSI_V"
+package = "VVSOP-8 150mil"
+drawing = "V"
+style = "gullwing"
+span = [5.8, 6.2]
+foot = [0.4, 1.27]
+b = [0.31, 0.51]
+body = [3.9, 4.9]
+pitch = 1.27
+z = [0.1, 0.88]
+t = 0.2
+lead_z = 0.45
+
+[packages.K]
+name = "WSON-8-6x5_ISSI_K"
+package = "WSON-8 6x5"
+drawing = "K"
+style = "nolead"
+span = [5.9, 6.1]
+foot = [0.5, 0.75]
+b = [0.35, 0.48]
+body = [6.0, 5.0]
+pitch = 1.27
+z = [0.02, 0.75]
+t = 0.2
+ep = [[0, 0, 3.4, 4.0]]   # x, y, w, h
+
+[packages.L]
+name = "WSON-8-8x6_ISSI_L"
+package = "WSON-8 8x6"
+drawing = "L"
+style = "nolead"
+span = [7.9, 8.1]
+foot = [0.45, 0.55]
+b = [0.35, 0.45]
+body = [8.0, 6.0]
+pitch = 1.27
+z = [0.02, 0.75]
+t = 0.2
+ep = [[0, 0, 4.7, 4.6]]   # x, y, w, h
+
+[packages.J]
+name = "WSON-8-8x6_ISSI_J"
+package = "WSON-8 8x6"
+drawing = "J"
+style = "nolead"
+span = [7.9, 8.1]
+foot = [0.45, 0.55]
+b = [0.35, 0.45]
+body = [8.0, 6.0]
+pitch = 1.27
+z = [0.02, 0.75]
+t = 0.2
+ep = [[0, 0, 3.4, 4.3]]   # x, y, w, h
+
+[packages.T]
+name = "USON-8-4x3_ISSI_T"
+package = "USON-8 4x3"
+drawing = "T"
+style = "nolead"
+span = [2.9, 3.1]
+foot = [0.55, 0.65]
+b = [0.25, 0.35]
+body = [3.0, 4.0]
+pitch = 0.8
+z = [0.02, 0.55]
+t = 0.15
+ep = [[0, -0.8, 0.2, 0.8], [0, 0.8, 0.2, 0.8]]   # x, y, w, h
+
+# L3 = 0.35 set 0.1 in on one side, L = 0.45 flush on the other: one land covers both
+[packages.U]
+name = "USON-8-2x3_ISSI_U"
+package = "USON-8 2x3"
+drawing = "U"
+style = "nolead"
+span = [2.9, 3.1]
+foot = [0.4, 0.5]
+b = [0.2, 0.3]
+body = [3.0, 2.0]
+pitch = 0.5
+z = [0.02, 0.55]
+t = 0.15
+ep = [[0, 0, 0.2, 1.6]]   # x, y, w, h
+
+[packages.E]
+name = "XSON-8-4x4_ISSI_E"
+package = "XSON-8 4x4"
+drawing = "E"
+style = "nolead"
+span = [3.9, 4.1]
+foot = [0.35, 0.45]
+b = [0.25, 0.35]
+body = [4.0, 4.0]
+pitch = 0.8
+z = [0.02, 0.45]
+t = 0.15
+ep = [[0, 0, 2.3, 3.0]]   # x, y, w, h
+
+[[series]]
+name = "IS25LP016D"
+mbit = 16
+datasheet_url = "~"
+vmin = "2.3 V"
+vmax = "3.75 V"
+temp = "-40 to +105 C"
+[series.parts]
+"IS25LP016D-JBLE" = "B"
+"IS25LP016D-JNLE" = "N"
+"IS25LP016D-JVLE" = "V"
+"IS25LP016D-JKLE" = "K"
+"IS25LP016D-JLLE" = "L"
+"IS25LP016D-JULE" = "U"
+"IS25LP016D-JTLE" = "T"
+
+[[series]]
+name = "IS25LP016D"
+mbit = 16
+datasheet_url = "~"
+vmin = "2.3 V"
+vmax = "3.75 V"
+temp = "-40 to +105 C"
+quad = "Quad enabled at factory (QE=1)"
+[series.parts]
+"IS25LP016D-QBLE" = "B"
+"IS25LP016D-QNLE" = "N"
+"IS25LP016D-QTLE" = "T"
+
+[[series]]
+name = "IS25LP032D"
+mbit = 32
+datasheet_url = "https://www.issi.com/WW/pdf/25LP-WP032D.pdf"
+vmin = "2.3 V"
+vmax = "3.6 V"
+temp = "-40 to +105 C"
+[series.parts]
+"IS25LP032D-JBLE" = "B"
+"IS25LP032D-JNLE" = "N"
+"IS25LP032D-JTLE" = "T"
+"IS25LP032D-JELE" = "E"
+"IS25LP032D-JKLE" = "K"
+
+[[series]]
+name = "IS25LP032D"
+mbit = 32
+datasheet_url = "https://www.issi.com/WW/pdf/25LP-WP032D.pdf"
+vmin = "2.3 V"
+vmax = "3.6 V"
+temp = "-40 to +105 C"
+quad = "Quad enabled at factory (QE=1)"
+[series.parts]
+"IS25LP032D-QBLE" = "B"
+"IS25LP032D-QNLE" = "N"
+
+[[series]]
+name = "IS25LP064D"
+mbit = 64
+datasheet_url = "~"
+vmin = "2.3 V"
+vmax = "3.6 V"
+temp = "-40 to +105 C"
+[series.parts]
+"IS25LP064D-JBLE" = "B"
+"IS25LP064D-JELE" = "E"
+"IS25LP064D-JKLE" = "K"
+"IS25LP064D-JLLE" = "L"
+"IS25LP064D-JJLE" = "J"
+
+[[series]]
+name = "IS25LP064D"
+mbit = 64
+datasheet_url = "~"
+vmin = "2.3 V"
+vmax = "3.6 V"
+temp = "-40 to +105 C"
+quad = "Quad enabled at factory (QE=1)"
+[series.parts]
+"IS25LP064D-QBLE" = "B"
+"IS25LP064D-QELE" = "E"
+"IS25LP064D-QKLE" = "K"
+"IS25LP064D-QLLE" = "L"
+"IS25LP064D-QJLE" = "J"
+
+[[series]]
+name = "IS25LP064D"
+mbit = 64
+datasheet_url = "~"
+vmin = "2.3 V"
+vmax = "3.6 V"
+temp = "-40 to +105 C"
+[series.parts]
+"IS25LP064D-BBLE" = "B"
+"IS25LP064D-BELE" = "E"
+"IS25LP064D-BKLE" = "K"
+"IS25LP064D-BLLE" = "L"
+"IS25LP064D-BJLE" = "J"
+
+[[series]]
+name = "IS25LP128F"
+mbit = 128
+datasheet_url = "https://www.issi.com/WW/pdf/25LP-WP128F.pdf"
+vmin = "2.3 V"
+vmax = "3.6 V"
+temp = "-40 to +105 C"
+[series.parts]
+"IS25LP128F-JBLE" = "B"
+"IS25LP128F-JKLE" = "K"
+"IS25LP128F-JLLE" = "L"
+
+[[series]]
+name = "IS25LP128F"
+mbit = 128
+datasheet_url = "https://www.issi.com/WW/pdf/25LP-WP128F.pdf"
+vmin = "2.3 V"
+vmax = "3.6 V"
+temp = "-40 to +105 C"
+quad = "Quad enabled at factory (QE=1)"
+[series.parts]
+"IS25LP128F-QBLE" = "B"
+"IS25LP128F-QKLE" = "K"
+"IS25LP128F-QLLE" = "L"
+
+[[series]]
+name = "IS25LP128F"
+mbit = 128
+datasheet_url = "https://www.issi.com/WW/pdf/25LP-WP128F.pdf"
+vmin = "2.3 V"
+vmax = "3.6 V"
+temp = "-40 to +105 C"
+[series.parts]
+"IS25LP128F-BBLE" = "B"
+"IS25LP128F-BKLE" = "K"
+"IS25LP128F-BLLE" = "L"
+
+# IS25WP, 1.8 V: same datasheets, pinout and packages as IS25LP
+[[series]]
+name = "IS25WP016D"
+mbit = 16
+datasheet_url = "~"
+vmin = "1.65 V"
+vmax = "1.95 V"
+temp = "-40 to +105 C"
+[series.parts]
+"IS25WP016D-JBLE" = "B"
+"IS25WP016D-JNLE" = "N"
+"IS25WP016D-JVLE" = "V"
+"IS25WP016D-JKLE" = "K"
+"IS25WP016D-JLLE" = "L"
+"IS25WP016D-JULE" = "U"
+"IS25WP016D-JTLE" = "T"
+
+[[series]]
+name = "IS25WP016D"
+mbit = 16
+datasheet_url = "~"
+vmin = "1.65 V"
+vmax = "1.95 V"
+temp = "-40 to +105 C"
+quad = "Quad enabled at factory (QE=1)"
+[series.parts]
+"IS25WP016D-QBLE" = "B"
+"IS25WP016D-QNLE" = "N"
+"IS25WP016D-QTLE" = "T"
+
+[[series]]
+name = "IS25WP032D"
+mbit = 32
+datasheet_url = "https://www.issi.com/WW/pdf/25LP-WP032D.pdf"
+vmin = "1.65 V"
+vmax = "1.95 V"
+temp = "-40 to +105 C"
+[series.parts]
+"IS25WP032D-JBLE" = "B"
+"IS25WP032D-JNLE" = "N"
+"IS25WP032D-JTLE" = "T"
+"IS25WP032D-JELE" = "E"
+"IS25WP032D-JKLE" = "K"
+
+[[series]]
+name = "IS25WP032D"
+mbit = 32
+datasheet_url = "https://www.issi.com/WW/pdf/25LP-WP032D.pdf"
+vmin = "1.65 V"
+vmax = "1.95 V"
+temp = "-40 to +105 C"
+quad = "Quad enabled at factory (QE=1)"
+[series.parts]
+"IS25WP032D-QBLE" = "B"
+"IS25WP032D-QNLE" = "N"
+
+[[series]]
+name = "IS25WP064D"
+mbit = 64
+datasheet_url = "~"
+vmin = "1.65 V"
+vmax = "1.95 V"
+temp = "-40 to +105 C"
+[series.parts]
+"IS25WP064D-JBLE" = "B"
+"IS25WP064D-JELE" = "E"
+"IS25WP064D-JKLE" = "K"
+"IS25WP064D-JLLE" = "L"
+"IS25WP064D-JJLE" = "J"
+
+[[series]]
+name = "IS25WP064D"
+mbit = 64
+datasheet_url = "~"
+vmin = "1.65 V"
+vmax = "1.95 V"
+temp = "-40 to +105 C"
+quad = "Quad enabled at factory (QE=1)"
+[series.parts]
+"IS25WP064D-QBLE" = "B"
+"IS25WP064D-QKLE" = "K"
+"IS25WP064D-QLLE" = "L"
+
+[[series]]
+name = "IS25WP064D"
+mbit = 64
+datasheet_url = "~"
+vmin = "1.65 V"
+vmax = "1.95 V"
+temp = "-40 to +105 C"
+[series.parts]
+"IS25WP064D-BBLE" = "B"
+"IS25WP064D-BELE" = "E"
+"IS25WP064D-BKLE" = "K"
+"IS25WP064D-BLLE" = "L"
+"IS25WP064D-BJLE" = "J"
+
+[[series]]
+name = "IS25WP128F"
+mbit = 128
+datasheet_url = "https://www.issi.com/WW/pdf/25LP-WP128F.pdf"
+vmin = "1.65 V"
+vmax = "1.95 V"
+temp = "-40 to +105 C"
+[series.parts]
+"IS25WP128F-JBLE" = "B"
+"IS25WP128F-JKLE" = "K"
+"IS25WP128F-JLLE" = "L"
+
+[[series]]
+name = "IS25WP128F"
+mbit = 128
+datasheet_url = "https://www.issi.com/WW/pdf/25LP-WP128F.pdf"
+vmin = "1.65 V"
+vmax = "1.95 V"
+temp = "-40 to +105 C"
+quad = "Quad enabled at factory (QE=1)"
+[series.parts]
+"IS25WP128F-QBLE" = "B"
+"IS25WP128F-QKLE" = "K"
+"IS25WP128F-QLLE" = "L"
+
+[[series]]
+name = "IS25WP128F"
+mbit = 128
+datasheet_url = "https://www.issi.com/WW/pdf/25LP-WP128F.pdf"
+vmin = "1.65 V"
+vmax = "1.95 V"
+temp = "-40 to +105 C"
+[series.parts]
+"IS25WP128F-BBLE" = "B"
+"IS25WP128F-BKLE" = "K"
+"IS25WP128F-BLLE" = "L"
+

@@ -1,0 +1,337 @@
+manufacturer = "Winbond"
+prefix = "Winbond"
+symbol_lib = "Winbond_Flash"
+footprint_lib = "Winbond_Packages"
+# IQ ordering option: ordering information section of each datasheet
+quad = "Quad enabled at factory (QE=1)"
+
+# W25Q16JV RevI 11.1-11.5; the SN, SS and ZP tables of the other densities match
+[packages.SN]
+z = [0.15, 1.6]
+t = 0.2
+lead_z = 0.85
+name = "SOIC-8-150mil_Winbond_SN"
+package = "SOIC-8 150mil"
+drawing = "SN"
+style = "gullwing"
+span = [5.8, 6.2]
+foot = [0.4, 1.27]
+b = [0.33, 0.51]
+body = [3.9, 4.85]
+pitch = 1.27
+
+[packages.SS]
+z = [0.15, 1.95]
+t = 0.2
+lead_z = 1.05
+name = "SOIC-8-208mil_Winbond_SS"
+package = "SOIC-8 208mil"
+drawing = "SS"
+style = "gullwing"
+span = [7.7, 8.1]
+foot = [0.5, 0.8]
+b = [0.35, 0.48]
+body = [5.28, 5.28]
+pitch = 1.27
+
+[packages.ZP]
+z = [0.02, 0.75]
+t = 0.2
+name = "WSON-8-6x5_Winbond_ZP"
+package = "WSON-8 6x5"
+drawing = "ZP"
+style = "nolead"
+span = [5.9, 6.1]
+foot = [0.55, 0.65]
+b = [0.35, 0.48]
+body = [6.0, 5.0]
+pitch = 1.27
+ep = [[0, 0, 3.4, 4.3]]   # x, y, w, h
+
+[packages.UX]
+z = [0.02, 0.55]
+t = 0.15
+name = "USON-8-2x3_Winbond_UX"
+package = "USON-8 2x3"
+drawing = "UX"
+style = "nolead"
+span = [2.9, 3.1]
+foot = [0.4, 0.5]
+b = [0.2, 0.3]
+body = [3.0, 2.0]
+pitch = 0.5
+ep = [[0, 0, 0.2, 1.6]]   # x, y, w, h
+
+# two exposed pads, each centred between two pins; both are pin 9
+[packages.UU]
+z = [0.02, 0.55]
+t = 0.15
+name = "USON-8-4x3_Winbond_UU"
+package = "USON-8 4x3"
+drawing = "UU"
+style = "nolead"
+span = [2.9, 3.1]
+foot = [0.55, 0.65]
+b = [0.25, 0.35]
+body = [3.0, 4.0]
+pitch = 0.8
+ep = [[0, -0.8, 0.2, 0.8], [0, 0.8, 0.2, 0.8]]   # x, y, w, h
+
+# RevI 12.1
+[packages.ZE]
+name = "WSON-8-8x6_Winbond_ZE"
+package = "WSON-8 8x6"
+drawing = "ZE"
+style = "nolead"
+span = [7.9, 8.1]
+foot = [0.45, 0.55]
+b = [0.35, 0.48]
+body = [8.0, 6.0]
+pitch = 1.27
+z = [0.02, 0.75]
+t = 0.2
+ep = [[0, 0, 3.4, 4.3]]   # x, y, w, h
+
+[packages.E]
+name = "WSON-8-8x6_Winbond_E"
+package = "WSON-8 8x6"
+drawing = "E"
+style = "nolead"
+span = [7.9, 8.1]
+foot = [0.45, 0.55]
+b = [0.35, 0.48]
+body = [8.0, 6.0]
+pitch = 1.27
+z = [0.02, 0.75]
+t = 0.2
+ep = [[0, 0, 4.65, 5.2]]   # x, y, w, h
+
+[packages.XG]
+name = "XSON-8-4x4_Winbond_XG"
+package = "XSON-8 4x4"
+drawing = "XG"
+style = "nolead"
+span = [3.9, 4.1]
+foot = [0.35, 0.45]
+b = [0.25, 0.35]
+body = [4.0, 4.0]
+pitch = 0.8
+z = [0.02, 0.45]
+t = 0.15
+ep = [[0, 0, 2.3, 3.0]]   # x, y, w, h
+
+[packages.XH]
+name = "XSON-8-2x3_Winbond_XH"
+package = "XSON-8 2x3"
+drawing = "XH"
+style = "nolead"
+span = [2.9, 3.1]
+foot = [0.4, 0.5]
+b = [0.2, 0.3]
+body = [3.0, 2.0]
+pitch = 0.5
+z = [0.02, 0.35]
+t = 0.127
+ep = [[0, 0, 0.2, 1.6]]   # x, y, w, h
+
+[[series]]
+name = "W25Q16JV"
+mbit = 16
+datasheet_url = "https://www.winbond.com/resource-files/W25Q16JV%20SPI%20RevI%2012242024%20Plus.pdf"
+[series.parts]
+W25Q16JVSNIQ = "SN"
+W25Q16JVSSIQ = "SS"
+W25Q16JVZPIQ = "ZP"
+W25Q16JVUXIQ = "UX"
+W25Q16JVUUIQ = "UU"
+
+# RevK 11.1
+[[series]]
+name = "W25Q32JV"
+mbit = 32
+datasheet_url = "https://www.winbond.com/resource-files/W25Q32JV%20RevK%2004272026%20Plus.pdf"
+[series.parts]
+W25Q32JVSNIQ = "SN"
+W25Q32JVSSIQ = "SS"
+W25Q32JVZPIQ = "ZP"
+
+# RevK 11.1
+[[series]]
+name = "W25Q64JV"
+mbit = 64
+datasheet_url = "https://www.winbond.com/resource-files/W25Q64JV%20RevK%2003102021%20Plus.pdf"
+[series.parts]
+W25Q64JVSSIQ = "SS"
+W25Q64JVZPIQ = "ZP"
+
+# RevH 11.1
+[[series]]
+name = "W25Q128JV"
+mbit = 128
+datasheet_url = "https://www.winbond.com/resource-files/W25Q128JV%20RevH%2003102021%20Plus.pdf"
+[series.parts]
+W25Q128JVSIQ = "SS"
+W25Q128JVPIQ = "ZP"
+
+
+# W25Q..JW, 1.8 V
+[[series]]
+name = "W25Q16JW"
+mbit = 16
+datasheet_url = "https://www.winbond.com/resource-files/W25Q16JW%20RevD%2001152020%20Plus.pdf"
+vmin = "1.65 V"
+vmax = "1.95 V"
+quad = "Quad enabled at factory (QE=1)"
+[series.parts]
+"W25Q16JWSNIQ" = "SN"
+"W25Q16JWSSIQ" = "SS"
+"W25Q16JWZPIQ" = "ZP"
+"W25Q16JWXHIQ" = "XH"
+
+[[series]]
+name = "W25Q16JW"
+mbit = 16
+datasheet_url = "https://www.winbond.com/resource-files/W25Q16JW%20RevD%2001152020%20Plus.pdf"
+vmin = "1.65 V"
+vmax = "1.95 V"
+quad = "Quad enabled at factory (QE=1)"
+temp = "-40 to +105 C"
+[series.parts]
+"W25Q16JWSNJQ" = "SN"
+"W25Q16JWSSJQ" = "SS"
+"W25Q16JWZPJQ" = "ZP"
+"W25Q16JWXHJQ" = "XH"
+
+[[series]]
+name = "W25Q16JW"
+mbit = 16
+datasheet_url = "https://www.winbond.com/resource-files/W25Q16JW%20RevD%2001152020%20Plus.pdf"
+vmin = "1.65 V"
+vmax = "1.95 V"
+quad = "Quad NOT enabled at factory (QE=0)"
+[series.parts]
+"W25Q16JWSNIM" = "SN"
+"W25Q16JWSSIM" = "SS"
+"W25Q16JWZPIM" = "ZP"
+"W25Q16JWXHIM" = "XH"
+
+[[series]]
+name = "W25Q32JW"
+mbit = 32
+datasheet_url = "https://www.winbond.com/resource-files/W25Q32JW%20SPI%20RevH%2003172020%20Plus.pdf"
+vmin = "1.7 V"
+vmax = "1.95 V"
+quad = "Quad enabled at factory (QE=1)"
+[series.parts]
+"W25Q32JWSNIQ" = "SN"
+"W25Q32JWSSIQ" = "SS"
+"W25Q32JWZPIQ" = "ZP"
+"W25Q32JWXGIQ" = "XG"
+"W25Q32JWUUIQ" = "UU"
+
+[[series]]
+name = "W25Q32JW"
+mbit = 32
+datasheet_url = "https://www.winbond.com/resource-files/W25Q32JW%20SPI%20RevH%2003172020%20Plus.pdf"
+vmin = "1.7 V"
+vmax = "1.95 V"
+quad = "Quad enabled at factory (QE=1)"
+temp = "-40 to +105 C"
+[series.parts]
+"W25Q32JWSNJQ" = "SN"
+"W25Q32JWSSJQ" = "SS"
+"W25Q32JWZPJQ" = "ZP"
+"W25Q32JWXGJQ" = "XG"
+"W25Q32JWUUJQ" = "UU"
+
+[[series]]
+name = "W25Q32JW"
+mbit = 32
+datasheet_url = "https://www.winbond.com/resource-files/W25Q32JW%20SPI%20RevH%2003172020%20Plus.pdf"
+vmin = "1.7 V"
+vmax = "1.95 V"
+quad = "Quad NOT enabled at factory (QE=0)"
+[series.parts]
+"W25Q32JWSNIM" = "SN"
+"W25Q32JWSSIM" = "SS"
+"W25Q32JWZPIM" = "ZP"
+"W25Q32JWXGIM" = "XG"
+"W25Q32JWUUIM" = "UU"
+
+[[series]]
+name = "W25Q64JW"
+mbit = 64
+datasheet_url = "https://www.winbond.com/resource-files/W25Q64JW%20RevE%2003102021%20Plus.pdf"
+vmin = "1.7 V"
+vmax = "1.95 V"
+quad = "Quad enabled at factory (QE=1)"
+[series.parts]
+"W25Q64JWSSIQ" = "SS"
+"W25Q64JWZPIQ" = "ZP"
+"W25Q64JWZEIQ" = "ZE"
+"W25Q64JWUUIQ" = "UU"
+"W25Q64JWXGIQ" = "XG"
+
+[[series]]
+name = "W25Q64JW"
+mbit = 64
+datasheet_url = "https://www.winbond.com/resource-files/W25Q64JW%20RevE%2003102021%20Plus.pdf"
+vmin = "1.7 V"
+vmax = "1.95 V"
+quad = "Quad enabled at factory (QE=1)"
+[series.parts]
+"W25Q64JWSSIN" = "SS"
+"W25Q64JWZPIN" = "ZP"
+
+[[series]]
+name = "W25Q64JW"
+mbit = 64
+datasheet_url = "https://www.winbond.com/resource-files/W25Q64JW%20RevE%2003102021%20Plus.pdf"
+vmin = "1.7 V"
+vmax = "1.95 V"
+quad = "Quad enabled at factory (QE=1)"
+temp = "-40 to +105 C"
+[series.parts]
+"W25Q64JWSSJQ" = "SS"
+"W25Q64JWZPJQ" = "ZP"
+"W25Q64JWZEJQ" = "ZE"
+"W25Q64JWUUJQ" = "UU"
+"W25Q64JWXGJQ" = "XG"
+
+[[series]]
+name = "W25Q64JW"
+mbit = 64
+datasheet_url = "https://www.winbond.com/resource-files/W25Q64JW%20RevE%2003102021%20Plus.pdf"
+vmin = "1.7 V"
+vmax = "1.95 V"
+quad = "Quad NOT enabled at factory (QE=0)"
+[series.parts]
+"W25Q64JWSSIM" = "SS"
+"W25Q64JWUUIM" = "UU"
+"W25Q64JWXGIM" = "XG"
+"W25Q64JWZPIM" = "ZP"
+"W25Q64JWZEIM" = "ZE"
+
+[[series]]
+name = "W25Q128JW"
+mbit = 128
+datasheet_url = "https://www.winbond.com/resource-files/W25Q128JW_RevB_11042019.pdf"
+vmin = "1.7 V"
+vmax = "1.95 V"
+quad = "Quad enabled at factory (QE=1)"
+[series.parts]
+"W25Q128JWSIQ" = "SS"
+"W25Q128JWPIQ" = "ZP"
+"W25Q128JWEIQ" = "E"
+
+[[series]]
+name = "W25Q128JW"
+mbit = 128
+datasheet_url = "https://www.winbond.com/resource-files/W25Q128JW_RevB_11042019.pdf"
+vmin = "1.7 V"
+vmax = "1.95 V"
+quad = "Quad NOT enabled at factory (QE=0)"
+[series.parts]
+"W25Q128JWSIM" = "SS"
+"W25Q128JWPIM" = "ZP"
+

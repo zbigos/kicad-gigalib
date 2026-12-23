@@ -1,0 +1,248 @@
+manufacturer = "Macronix"
+prefix = "Macronix"
+symbol_lib = "Macronix_Flash"
+footprint_lib = "Macronix_Packages"
+quad = "Quad NOT enabled at factory (QE=0)"
+
+[packages.M1]
+name = "SOIC-8-150mil_Macronix_M1"
+package = "SOIC-8 150mil"
+drawing = "M1"
+style = "gullwing"
+span = [5.8, 6.2]
+foot = [0.46, 0.86]
+b = [0.36, 0.51]
+body = [3.9, 4.9]
+pitch = 1.27
+z = [0.15, 1.6]
+t = 0.2
+lead_z = 0.85
+
+[packages.M2]
+name = "SOIC-8-208mil_Macronix_M2"
+package = "SOIC-8 208mil"
+drawing = "M2"
+style = "gullwing"
+span = [7.7, 8.1]
+foot = [0.5, 0.8]
+b = [0.36, 0.51]
+body = [5.28, 5.23]
+pitch = 1.27
+z = [0.15, 1.95]
+t = 0.2
+lead_z = 1.05
+
+[packages.ZN]
+name = "WSON-8-6x5_Macronix_ZN"
+package = "WSON-8 6x5"
+drawing = "ZN"
+style = "nolead"
+span = [5.9, 6.1]
+foot = [0.55, 0.65]
+b = [0.35, 0.48]
+body = [6.0, 5.0]
+pitch = 1.27
+z = [0.02, 0.75]
+t = 0.2
+ep = [[0, 0, 3.4, 4.0]]   # x, y, w, h
+
+[packages.Z2]
+name = "WSON-8-8x6_Macronix_Z2"
+package = "WSON-8 8x6"
+drawing = "Z2"
+style = "nolead"
+span = [7.9, 8.1]
+foot = [0.45, 0.55]
+b = [0.35, 0.48]
+body = [8.0, 6.0]
+pitch = 1.27
+z = [0.02, 0.75]
+t = 0.2
+ep = [[0, 0, 4.7, 4.6]]   # x, y, w, h
+
+[packages.ZB]
+name = "USON-8-4x3_Macronix_ZB"
+package = "USON-8 4x3"
+drawing = "ZB"
+style = "nolead"
+span = [2.9, 3.1]
+foot = [0.55, 0.65]
+b = [0.25, 0.35]
+body = [3.0, 4.0]
+pitch = 0.8
+z = [0.02, 0.55]
+t = 0.15
+ep = [[0, -0.8, 0.2, 0.8], [0, 0.8, 0.2, 0.8]]   # x, y, w, h
+
+[packages.ZC]
+name = "XSON-8-4x4_Macronix_ZC"
+package = "XSON-8 4x4"
+drawing = "ZC"
+style = "nolead"
+span = [3.9, 4.1]
+foot = [0.35, 0.45]
+b = [0.25, 0.35]
+body = [4.0, 4.0]
+pitch = 0.8
+z = [0.02, 0.45]
+t = 0.15
+ep = [[0, 0, 2.3, 3.0]]   # x, y, w, h
+
+[packages.ZU]
+name = "USON-8-4x4_Macronix_ZU"
+package = "USON-8 4x4"
+drawing = "ZU"
+style = "nolead"
+span = [3.9, 4.1]
+foot = [0.35, 0.45]
+b = [0.25, 0.35]
+body = [4.0, 4.0]
+pitch = 0.8
+z = [0.04, 0.55]
+t = 0.15
+ep = [[0, 0, 2.3, 3.0]]   # x, y, w, h
+
+[packages.ZU23]
+name = "USON-8-2x3_Macronix_ZU"
+package = "USON-8 2x3"
+drawing = "ZU"
+style = "nolead"
+span = [2.9, 3.1]
+foot = [0.4, 0.5]
+b = [0.2, 0.3]
+body = [3.0, 2.0]
+pitch = 0.5
+z = [0.02, 0.55]
+t = 0.15
+ep = [[0, 0, 0.2, 1.6]]   # x, y, w, h
+
+[packages.MD]
+name = "VSOP-8-150mil_Macronix_MD"
+package = "VSOP-8 150mil"
+drawing = "MD"
+style = "gullwing"
+span = [5.8, 6.2]
+foot = [0.4, 1.27]
+b = [0.33, 0.51]
+body = [3.9, 4.9]
+pitch = 1.27
+z = [0.05, 0.9]
+t = 0.15
+lead_z = 0.45
+
+[packages.Z4]
+name = "WSON-8-8x6_Macronix_Z4"
+package = "WSON-8 8x6"
+drawing = "Z4"
+style = "nolead"
+span = [7.9, 8.1]
+foot = [0.45, 0.55]
+b = [0.35, 0.48]
+body = [8.0, 6.0]
+pitch = 1.27
+z = [0.02, 0.75]
+t = 0.2
+ep = [[0, 0, 3.4, 4.3]]   # x, y, w, h
+
+[[series]]
+name = "MX25L1606E"
+mbit = 16
+datasheet_url = "https://www.macronix.com/Lists/Datasheet/Attachments/8689/MX25L1606E,%203V,%2016Mb,%20v1.9.pdf"
+quad = "No quad mode (pin 3 is WP#, pin 7 is HOLD#)"
+[series.parts]
+"MX25L1606EM1I-12G" = "M1"
+"MX25L1606EM2I-12G" = "M2"
+"MX25L1606EZNI-12G" = "ZN"
+"MX25L1606EZUI-12G" = "ZU"
+
+[[series]]
+name = "MX25L3233F"
+mbit = 32
+datasheet_url = "https://www.macronix.com/Lists/Datasheet/Attachments/8933/MX25L3233F,%203V,%2032Mb,%20v1.7.pdf"
+vmin = "2.65 V"
+[series.parts]
+"MX25L3233FM1I-08G" = "M1"
+"MX25L3233FM2I-08G" = "M2"
+"MX25L3233FZBI-08G" = "ZB"
+"MX25L3233FZNI-08G" = "ZN"
+"MX25L3233FM1I-08Q" = "M1"
+"MX25L3233FM2I-08Q" = "M2"
+"MX25L3233FZBI-08Q" = "ZB"
+"MX25L3233FZNI-08Q" = "ZN"
+"MX25L3233FZCI-08Q" = "ZC"
+
+[[series]]
+name = "MX25L6433F"
+mbit = 64
+datasheet_url = "https://www.mxic.com.tw/Lists/Datasheet/Attachments/9127/MX25L6433F,%203V,%2064Mb,%20v1.9.pdf"
+vmin = "2.65 V"
+[series.parts]
+"MX25L6433FM2I-08G" = "M2"
+"MX25L6433FZ2I-08G" = "Z2"
+"MX25L6433FZNI-08G" = "ZN"
+"MX25L6433FZBI-08G" = "ZB"
+"MX25L6433FM2I-08Q" = "M2"
+"MX25L6433FZNI-08Q" = "ZN"
+"MX25L6433FZCI-08Q" = "ZC"
+
+[[series]]
+name = "MX25L12833F"
+mbit = 128
+datasheet_url = "https://www.mxic.com.tw/Lists/Datasheet/Attachments/9273/MX25L12833F,%203V,%20128Mb,%20v1.1.pdf"
+vmin = "2.7 V"
+[series.parts]
+"MX25L12833FM2I-10G" = "M2"
+"MX25L12833FZNI-10G" = "ZN"
+"MX25L12833FZ2I-10G" = "Z2"
+
+
+# MX25U, 1.8 V
+[[series]]
+name = "MX25U1632F"
+mbit = 16
+datasheet_url = "https://www.mxic.com.tw/Lists/Datasheet/Attachments/9050/MX25U1632F,%201.8V,%2016Mb,%20v1.2.pdf"
+vmin = "1.65 V"
+vmax = "2.0 V"
+[series.parts]
+"MX25U1632FM1I02" = "M1"
+"MX25U1632FM2I02" = "M2"
+"MX25U1632FMDI02" = "MD"
+"MX25U1632FZCI02" = "ZC"
+"MX25U1632FZUI02" = "ZU23"
+
+[[series]]
+name = "MX25U3232F"
+mbit = 32
+datasheet_url = "https://www.macronix.com/Lists/Datasheet/Attachments/8909/MX25U3232F,%201.8V,%2032Mb,%20v1.2.pdf"
+vmin = "1.65 V"
+vmax = "2.0 V"
+[series.parts]
+"MX25U3232FM2I02" = "M2"
+"MX25U3232FZBI02" = "ZB"
+"MX25U3232FZNI02" = "ZN"
+"MX25U3232FM1I02" = "M1"
+
+[[series]]
+name = "MX25U6432F"
+mbit = 64
+datasheet_url = "https://www.macronix.com/Lists/Datasheet/Attachments/9209/MX25U6432F,%201.8V,%2064Mb,%20v1.2.pdf"
+vmin = "1.65 V"
+vmax = "2.0 V"
+[series.parts]
+"MX25U6432FM2I02" = "M2"
+"MX25U6432FZNI02" = "ZN"
+"MX25U6432FZ4I02" = "Z4"
+"MX25U6432FZBI02" = "ZB"
+"MX25U6432FZCI02" = "ZC"
+
+[[series]]
+name = "MX25U12832F"
+mbit = 128
+datasheet_url = "https://www.mxic.com.tw/Lists/Datasheet/Attachments/9055/MX25U12832F,%201.8V,%20128Mb,%20v1.4.pdf"
+vmin = "1.65 V"
+vmax = "2.0 V"
+[series.parts]
+"MX25U12832FM2I02" = "M2"
+"MX25U12832FZNI02" = "ZN"
+"MX25U12832FZ4I02" = "Z4"
+

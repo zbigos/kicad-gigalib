@@ -19,6 +19,10 @@ and 3D model filled in.
 | [LDOs](parts/ldo/ti/) | Texas Instruments | TPS7A20, TPS7A47, TLV767, TLV1117, LM1117, LM3480 | 212 | 13 |
 | [Crystals](parts/crystals/abracon/) | Abracon | ABM8, ABM81, ABM82 (3.2 x 2.5 mm) and ABM10 (2.5 x 2.0 mm); 12 to 114.285 MHz | 258 | 5 |
 | [Oscillators](parts/oscillators/abracon/) | Abracon | CMOS: ASE, ASD, MEMS ASDMB, ASEMB, ASFLMB; ClearClock LVPECL / LVDS / HCSL: AK1B to AX7; 1.544 to 712.52 MHz | 662 | 12 |
+| [SPI NOR flash](parts/flash/winbond/) | Winbond | W25Q..JV (3.3 V) and W25Q..JW (1.8 V); 16 to 128 Mbit, 8-pin | 61 | 9 |
+| [SPI NOR flash](parts/flash/gigadevice/) | GigaDevice | GD25Q..E (3.3 V) and GD25LQ..E (1.8 V); 16 to 128 Mbit, 8-pin | 106 | 9 |
+| [SPI NOR flash](parts/flash/issi/) | ISSI | IS25LP (3 V) and IS25WP (1.8 V); 16 to 128 Mbit, 8-pin | 80 | 9 |
+| [SPI NOR flash](parts/flash/macronix/) | Macronix | MX25L (3 V) and MX25U (1.8 V); 16 to 128 Mbit, 8-pin | 40 | 10 |
 | [Spacers](parts/spacers/wurth/) | Wurth Elektronik | WA-SMST and WA-SMSA SMT spacers, through hole and M3 / M4 | 158 | 85 |
 
 Each vendor folder has a README on what is in it, where the data came from, how
@@ -60,7 +64,7 @@ KiCad 8 or newer.
 
 ### Database library
 
-Instead of 75 symbol libraries, you can have one searchable table per part type:
+Instead of 79 symbol libraries, you can have one searchable table per part type:
 
 ```sh
 python tools/make_db.py          # writes database/ (not in git)
