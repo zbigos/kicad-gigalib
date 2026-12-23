@@ -1,0 +1,157 @@
+(kicad_symbol_lib
+	(version 20231120)
+	(generator "gigalib")
+	(generator_version "1.0")
+	(symbol "L_Abracon_Polarized"
+		(pin_numbers hide)
+		(pin_names (offset 0.254) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "L"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "L_Abracon_Polarized"
+			(at 0 1.905 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Abracon power inductor, generic, polarized, dot = pin 1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 0 -1.905 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "inductor choke Abracon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" "L_Abracon_*"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "L_Abracon_Polarized_0_1"
+			(arc (start -2.032 0) (mid -1.524 0.5058) (end -1.016 0)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start -1.016 0) (mid -0.508 0.5058) (end 0 0)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start 0 0) (mid 0.508 0.5058) (end 1.016 0)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start 1.016 0) (mid 1.524 0.5058) (end 2.032 0)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(circle (center -2.159 0.762) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+		)
+		(symbol "L_Abracon_Polarized_1_1"
+			(pin passive line (at -2.54 0 0) (length 0.508)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 2.54 0 180) (length 0.508)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "AOTA-B201610S3R3-101-T"
+		(extends "L_Abracon_Polarized")
+		(property "Reference" "L"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "AOTA-B201610S3R3-101-T"
+			(at 0 1.905 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Abracon_Inductors:L_Abracon_AOTA-B201610S3R3-101-T"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://abracon.com/datasheets/AOTA-B201610S3R3-101-T.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "3.3uH 20% AOTA-B201610S, polarized (dot = pin 1), Isat 2.4 A (30% drop), Iheat 2.1 A, DCR 115 mOhm typ, 1.6x2.0x1.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "3.3uH 2.1A"
+			(at 0 -1.905 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Abracon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "AOTA-B201610S3R3-101-T"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "3.3uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tolerance" "20%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Isat" "2.4 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Isat typ" "2.8 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iheat" "2.1 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iheat typ" "2.3 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR typ" "115 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "140 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "SRF" "21 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Polarity" "pin 1 = white dot"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "1.6x2.0x1.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "AOTA-B201610S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "inductor choke polarized Abracon AOTA-B201610S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+)
