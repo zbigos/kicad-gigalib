@@ -11,12 +11,20 @@ What each picture shows is in scenes.toml next to this file. See docs/rendering.
 from __future__ import annotations
 
 import argparse
+import functools
+import hashlib
+import importlib.metadata
 import importlib.util
+import inspect
 import math
+import multiprocessing
+import os
 import re
+import shutil
 import subprocess
 import sys
 import tomllib
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import numpy as np
@@ -48,6 +56,8 @@ import check_footprints as cf  # noqa: E402
 from make_db import read_symbols  # noqa: E402
 
 WORK = HERE / "marked"                                      # not in git: marked copies, drawn stand-ins
+MESHES = WORK / "mesh"                                      # triangles of STEP files, by content
+CORES = 2
 MASK, EDGE = (0.045, 0.23, 0.13), (0.42, 0.40, 0.26)
 COPPER, SILK, HOLE = (0.85, 0.68, 0.32), (0.93, 0.93, 0.90), (0.03, 0.03, 0.03)
 BOARD_T = 1.6
@@ -57,8 +67,8 @@ CLEAR_ALPHA = 0.45                                          # how much of a see-
 
 
 # ---------------------------------------------------------------- models --
-def step_triangles(path: Path):
-    """((points, normals, colours) opaque, the same see-through) of a STEP file; either can be None."""
+def step_faces(path: Path):
+    """The faces of a STEP file as (points, normals, triangles, colour), opaque ones and see-through ones."""
     doc = TDocStd_Document(TCollection_ExtendedString("XmlOcaf"))
     rd = STEPCAFControl_Reader()
     rd.SetColorMode(True)
@@ -98,7 +108,7 @@ def step_triangles(path: Path):
             for k in range(3):
                 np.add.at(vn, T[:, k], tn)
             vn /= np.maximum(np.linalg.norm(vn, axis=1, keepdims=True), 1e-12)
-            parts[a < 0.99].append((P[T], vn[T], np.tile((r, g, b), (len(T), 1))))
+            parts[a < 0.99].append((P, vn, T, (r, g, b)))
 
     def walk(label, loc, rgba):
         shape = st.GetShape_s(label)
@@ -127,19 +137,92 @@ def step_triangles(path: Path):
         it.Next()
         if st.IsFree_s(label) and st.IsTopLevel(label):
             walk(label, TopLoc_Location(), None)
-    return tuple(join(parts[k]) if parts[k] else None for k in (False, True))
+    return parts[False], parts[True]
+
+
+def build_mesh(path: Path, dst: Path) -> None:
+    arrays = {}
+    for k, faces in enumerate(step_faces(path)):
+        if not faces:
+            continue
+        start = np.cumsum([0] + [len(f[0]) for f in faces])
+        arrays[f"P{k}"] = np.concatenate([f[0] for f in faces])
+        arrays[f"N{k}"] = np.concatenate([f[1] for f in faces])
+        arrays[f"T{k}"] = np.concatenate([f[2] + i for f, i in zip(faces, start)]).astype(np.int32)
+        arrays[f"C{k}"] = np.array([f[3] for f in faces])
+        arrays[f"n{k}"] = np.array([len(f[2]) for f in faces])
+    tmp = dst.with_suffix(f".{os.getpid()}.tmp")
+    with open(tmp, "wb") as fh:
+        np.savez(fh, **arrays)
+    os.replace(tmp, dst)                                    # never leave half a file behind
+
+
+# changes whenever the meshing code, its settings or OCP do, so an old mesh is never used
+CODE = (inspect.getsource(step_faces) + inspect.getsource(build_mesh)
+        + importlib.metadata.version("cadquery-ocp")).encode()
+
+
+@functools.cache
+def mesh_path(path: Path) -> Path:
+    return MESHES / f"{hashlib.sha256(CODE + path.read_bytes()).hexdigest()}.npz"
+
+
+def step_triangles(path: Path):
+    """((points, normals, colours) opaque, the same see-through) of a STEP file; either can be None."""
+    dst = mesh_path(path)
+    if not dst.exists():
+        MESHES.mkdir(parents=True, exist_ok=True)
+        build_mesh(path, dst)
+    with np.load(dst) as d:
+        return tuple((d[f"P{k}"][d[f"T{k}"]], d[f"N{k}"][d[f"T{k}"]], np.repeat(d[f"C{k}"], d[f"n{k}"], axis=0))
+                     if f"T{k}" in d else None for k in (0, 1))
+
+
+def quiet() -> None:
+    for printer in Message.DefaultMessenger_s().Printers():        # no STEP writer statistics
+        printer.SetTraceLevel(Message_Gravity.Message_Fail)
 
 
 def join(tris):
     return tuple(np.concatenate([t[i] for t in tris]) for i in range(3))
 
 
+def mark_script(library_model: Path) -> Path:
+    return next(p for p in library_model.parents if (p / "generate.py").exists()) / "mark_models.py"
+
+
+@functools.cache
+def made_dir(folder: Path) -> Path:
+    """Where a vendor folder's marked models and stand-ins go: a new place when anything they're made from changes."""
+    h = hashlib.sha256(importlib.metadata.version("cadquery-ocp").encode())
+    for pattern in ("common/*.py", *(f"{folder.relative_to(REPO)}/{p}" for p in
+                    ("*.py", "data/**/*", "vendor_step/**/*", "3dmodels/**/*"))):
+        for f in sorted(REPO.glob(pattern)):
+            if f.is_file():
+                h.update(f"{f.relative_to(REPO)} {f.stat().st_size} ".encode() + f.read_bytes())
+    name = f"{folder.parent.name}-{folder.name}"
+    dst = WORK / f"{name}-{h.hexdigest()[:12]}"
+    for old in WORK.glob(f"{name}-*"):
+        if old != dst:
+            shutil.rmtree(old)
+    return dst
+
+
+def make_marks(todo: dict[Path, list[str]]) -> None:
+    """Run the mark_models.py scripts for these part numbers, CORES processes at a time."""
+    runs = [(script, mpns[i::CORES]) for script, mpns in todo.items() for i in range(CORES) if mpns[i::CORES]]
+    runs = [(script, made_dir(script.parent), mpns) for script, mpns in runs]
+    with ThreadPoolExecutor(CORES) as pool:
+        list(pool.map(lambda r: subprocess.run([sys.executable, r[0], "--out", r[1], "--mpn", *r[2]],
+                                               stdout=subprocess.DEVNULL), runs))
+
+
 def marked_model(library_model: Path, mpn: str) -> Path:
     """Copy of a model with the part's marking, made by the vendor folder's mark_models.py."""
-    dst = WORK / f"{mpn}.step"
+    script = mark_script(library_model)
+    dst = made_dir(script.parent) / f"{mpn}.step"
     if not dst.exists():
-        script = next(p for p in library_model.parents if (p / "generate.py").exists()) / "mark_models.py"
-        subprocess.run([sys.executable, script, "--mpn", mpn, "--out", WORK], check=True)
+        subprocess.run([sys.executable, script, "--mpn", mpn, "--out", dst.parent], check=True)
         if not dst.exists():
             raise SystemExit(f"{script} made no model for {mpn}")
     return dst
@@ -148,7 +231,8 @@ def marked_model(library_model: Path, mpn: str) -> Path:
 def everything(skip: dict) -> list[str]:
     """Every footprint in the repository as an entry, with a part number where the vendor's models can be marked.
     skip = {library: share to leave out}."""
-    entries = []
+    libs = []
+    made = lambda folder, m: (made_dir(folder) / f"{m}.step").exists()  # noqa: E731
     for lib in sorted(REPO.glob("parts/*/*/footprints/*.pretty")):
         folder, names = lib.parents[1], sorted((p.stem for p in lib.glob("*.kicad_mod")), key=natural)
         keep = max(1, round(len(names) * (1 - skip.get(lib.stem, 0))))
@@ -162,14 +246,18 @@ def everything(skip: dict) -> list[str]:
             for n in names:                                 # a few to choose from: some parts carry no marking
                 u = users.get(n, [])
                 marks[n] = list(dict.fromkeys(u[i * (len(u) - 1) // 2] for i in (1, 0, 2))) if u else []
-            made = lambda m: (WORK / f"{m}.step").exists()  # noqa: E731
-            for turn in range(3):
-                todo = [ms[turn] for ms in marks.values() if turn < len(ms) and not any(map(made, ms))]
-                if todo:
-                    subprocess.run([sys.executable, folder / "mark_models.py", "--out", WORK, "--mpn", *todo],
-                                   stdout=subprocess.DEVNULL)
+        libs.append((folder / "mark_models.py", names, marks))
+    for turn in range(3):
+        todo: dict[Path, list[str]] = {}
+        for script, _, marks in libs:
+            for ms in marks.values():
+                if turn < len(ms) and not any(made(script.parent, m) for m in ms):
+                    todo.setdefault(script, []).append(ms[turn])
+        make_marks({script: list(dict.fromkeys(ms)) for script, ms in todo.items()})
+    entries = []
+    for script, names, marks in libs:
         for n in names:
-            mpn = next((m for m in marks.get(n, []) if (WORK / f"{m}.step").exists()), "")
+            mpn = next((m for m in marks.get(n, []) if made(script.parent, m)), "")
             entries.append(f"{n} @ {mpn}" if mpn else n)
     return entries
 
@@ -210,9 +298,9 @@ def stand_in(name: str) -> Path:
     m = re.match(r"Spacer_Wurth_(D[\d.]+|M\d)_L([\d.]+)$", name)
     if not m:
         raise SystemExit(f"{name}: its 3D model is missing, run the folder's make_models.py")
-    dst = WORK / f"{name}.step"
+    folder = REPO / "parts" / "spacers" / "wurth"
+    dst = made_dir(folder) / f"{name}.step"
     if not dst.exists():
-        folder = REPO / "parts" / "spacers" / "wurth"
         spec = importlib.util.spec_from_file_location("spacer_models", folder / "make_models.py")
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
@@ -230,6 +318,7 @@ MODEL = re.compile(r'\(model "\$\{GIGALIB_DIR\}/([^"]+)"\s*\(offset \(xyz ([^)]*
 DRILL = re.compile(r"\(at ([-\d.]+) ([-\d.]+)\) \(size [^)]+\) \(drill ([\d.]+)\)")
 
 
+@functools.cache
 def find(name: str) -> str:
     hits = sorted(REPO.glob(f"parts/*/*/footprints/*/{name}.kicad_mod"))
     if not hits:
@@ -259,6 +348,39 @@ def outline(text: str):
     return flip(unary_union(lines)).bounds
 
 
+def models(entry: str):
+    """(STEP file, offset, scale, rotate) of an entry's part. Makes the marked copy or stand-in if needed."""
+    name, _, mpn = (s.strip() for s in entry.partition("@"))
+    for file, offset, size, turn in MODEL.findall(find(name)):
+        if file.endswith("_solder.step"):
+            continue
+        path = REPO / file
+        if mpn:
+            path = marked_model(path, mpn)
+        elif not path.exists():
+            path = stand_in(name)
+        yield path, offset, size, turn
+
+
+def prepare(entries: list[str]) -> None:
+    """Make the marked models and meshes that are missing for these entries, on all cores."""
+    todo: dict[Path, list[str]] = {}
+    for entry in entries:
+        name, _, mpn = (s.strip() for s in entry.partition("@"))
+        for file, *_ in MODEL.findall(find(name)):
+            if mpn and not file.endswith("_solder.step"):
+                script = mark_script(REPO / file)
+                if not (made_dir(script.parent) / f"{mpn}.step").exists():
+                    todo.setdefault(script, []).append(mpn)
+    make_marks({script: list(dict.fromkeys(ms)) for script, ms in todo.items()})
+    missing = {mesh_path(path): path for entry in entries for path, *_ in models(entry)}
+    missing = [(path, dst) for dst, path in missing.items() if not dst.exists()]
+    if missing:
+        MESHES.mkdir(parents=True, exist_ok=True)
+        with multiprocessing.Pool(CORES, quiet, maxtasksperchild=50) as pool:
+            pool.starmap(build_mesh, missing, chunksize=1)
+
+
 def place(entry: str, x: float, y: float):
     """(opaque, see-through) triangle sets of a footprint with its part at x, y."""
     name, _, mpn = (s.strip() for s in entry.partition("@"))
@@ -270,14 +392,7 @@ def place(entry: str, x: float, y: float):
     opaque = [flat(put(cf.copper(text).difference(holes)), 0.030, COPPER),
               flat(put(silk), 0.032, SILK), flat(put(holes), 0.031, HOLE)]
     clear = []
-    for file, offset, size, turn in MODEL.findall(text):
-        if file.endswith("_solder.step"):
-            continue
-        path = REPO / file
-        if mpn:
-            path = marked_model(path, mpn)
-        elif not path.exists():
-            path = stand_in(name)
+    for path, offset, size, turn in models(entry):
         s = np.array([float(v) for v in size.split()])
         ox, oy, oz = (float(v) for v in offset.split())
         a = math.radians(-float(turn.split()[2]))
@@ -292,7 +407,7 @@ def place(entry: str, x: float, y: float):
 
 
 # --------------------------------------------------------------- picture --
-@njit(cache=True)
+@njit(cache=True, nogil=True)
 def raster(P, A, W, H, normals):
     """Nearest triangle per pixel. P: screen x, y, depth (bigger is closer); A: corner normals."""
     Z = np.full(W * H, -1e9, np.float32)
@@ -332,10 +447,9 @@ def picture(tris, board, ss: int = 2) -> np.ndarray:
         for t in ([(ax, ay, -BOARD_T), (bx, by, -BOARD_T), (bx, by, 0)],
                   [(ax, ay, -BOARD_T), (bx, by, 0), (ax, ay, 0)]):
             side.append((np.array(t), np.array([n] * 3)))
-    V, N, K = join([flat(board, 0.0, MASK),
-                    (np.array([s[0] for s in side]), np.array([s[1] for s in side]), np.tile(EDGE, (len(side), 1))),
-                    *tris])
-    V, N, K = (q.astype(np.float32) for q in (V, N, K))
+    sets = [flat(board, 0.0, MASK),
+            (np.array([s[0] for s in side]), np.array([s[1] for s in side]), np.tile(EDGE, (len(side), 1))), *tris]
+    V, N, K = (np.concatenate([t[i] for t in sets], dtype=np.float32) for i in range(3))
 
     a, e = math.radians(AZIMUTH), math.radians(ELEVATION)
     look = np.array([-math.cos(e) * math.cos(a), -math.cos(e) * math.sin(a), -math.sin(e)])
@@ -347,9 +461,10 @@ def picture(tris, board, ss: int = 2) -> np.ndarray:
     lo, hi = Q.reshape(-1, 3).min(0), Q.reshape(-1, 3).max(0)
     cen = (lo + hi) / 2
     s = min(W / (hi[0] - lo[0]), H / (hi[1] - lo[1])) * 0.94
-    P = np.stack([(Q[..., 0] - cen[0]) * s + W / 2, H / 2 - (Q[..., 1] - cen[1]) * s, Q[..., 2]], -1)
-    Z, ID, Nn = raster(P.astype(np.float32), N, W, H, True)
-    del P, Q
+    Q[..., 0] = (Q[..., 0] - cen[0]) * s + W / 2            # in place: these arrays are big
+    Q[..., 1] = H / 2 - (Q[..., 1] - cen[1]) * s
+    P = Q.astype(np.float32)
+    del Q
 
     # shadows: how far the sun sees
     L = np.array(SUN) / np.linalg.norm(SUN)
@@ -360,14 +475,22 @@ def picture(tris, board, ss: int = 2) -> np.ndarray:
     S = 3000
     lo, hi = QL.reshape(-1, 3).min(0), QL.reshape(-1, 3).max(0)
     ks = S * 0.98 / max(hi[0] - lo[0], hi[1] - lo[1])
-    PL = np.stack([(QL[..., 0] - lo[0]) * ks + 10, (QL[..., 1] - lo[1]) * ks + 10, QL[..., 2]], -1)
-    ZL = raster(PL.astype(np.float32), N, S, S, False)[0].reshape(S, S)
+    QL[..., 0] = (QL[..., 0] - lo[0]) * ks + 10
+    QL[..., 1] = (QL[..., 1] - lo[1]) * ks + 10
+    PL = QL.astype(np.float32)
+    del QL
+    with ThreadPoolExecutor(CORES) as pool:                 # the camera's view and the sun's at once
+        sun = pool.submit(raster, PL, N, S, S, False)
+        Z, ID, Nn = raster(P, N, W, H, True)
+        ZL = sun.result()[0].reshape(S, S)
+    del P, PL
 
     half = L - look
     half /= np.linalg.norm(half)
     img = np.zeros((H * W, 4), np.float32)
     seen = np.where(ID >= 0)[0]
-    for hit in np.array_split(seen, len(seen) // 1_000_000 + 1):            # in pieces, to save memory
+
+    def shade(hit):
         px, py = hit % W + 0.5, hit // W + 0.5
         world = np.stack([(px - W / 2) / s + cen[0], (H / 2 - py) / s + cen[1], Z[hit]], -1) @ M
         n = Nn[hit]
@@ -388,6 +511,9 @@ def picture(tris, board, ss: int = 2) -> np.ndarray:
         light = 0.30 + 0.24 * (0.5 + 0.5 * n[:, 2]) + 0.62 * np.clip(n @ L, 0, 1) * lit
         img[hit, :3] = np.clip(k * light[:, None] + shine[:, None], 0, 1)
         img[hit, 3] = 1
+
+    with ThreadPoolExecutor(CORES) as pool:                 # in pieces, to save memory
+        list(pool.map(shade, np.array_split(seen, len(seen) // 500_000 + 1)))
     img = img.reshape(H // ss, ss, W // ss, ss, 4).mean((1, 3))
     img[..., :3] /= np.maximum(img[..., 3:], 1e-6)
     return img.clip(0, 1)
@@ -399,8 +525,11 @@ def render(scene: dict, dst: Path) -> None:
     gap, margin = scene.get("gap", 1.0), scene.get("margin", 1.0)
     WIDTH, HEIGHT = scene.get("size", (1800, 1400))
     sized = lambda e: (e, outline(find(e.partition("@")[0].strip())), place(e, 0, 0))   # noqa: E731
-    if scene.get("every"):
-        rows = into_rows([sized(e) for e in everything(scene.get("skip", {}))], scene["every"], gap)
+    every = scene.get("every")
+    entries = everything(scene.get("skip", {})) if every else [e for row in scene["rows"] for e in row]
+    prepare(entries)
+    if every:
+        rows = into_rows([sized(e) for e in entries], every, gap)
     else:
         rows = [[sized(e) for e in row] for row in scene["rows"]]
     widths = [sum(b[2] - b[0] for _, b, _ in row) for row in rows]
@@ -414,7 +543,9 @@ def render(scene: dict, dst: Path) -> None:
         for _, b, sets in row:
             shift = np.array([x - b[0], y - (b[1] + b[3]) / 2, 0], np.float32)
             for target, tris in zip((opaque, clear), sets):
-                target += [(V + shift, N, K) for V, N, K in tris]
+                for V, _, _ in tris:
+                    V += shift                              # in place: no second copy of the meshes
+                target += tris
             x += b[2] - b[0] + step
         y -= h / 2 + gap
     board = box(-margin, y + gap - margin, width + margin, margin)
@@ -443,8 +574,7 @@ def main() -> None:
         if name not in scenes:
             ap.error(f"no [{name}] in scenes.toml; there are: {', '.join(scenes)}")
     WORK.mkdir(exist_ok=True)
-    for printer in Message.DefaultMessenger_s().Printers():        # no STEP writer statistics
-        printer.SetTraceLevel(Message_Gravity.Message_Fail)
+    quiet()
     for name in args.names or scenes:
         render(scenes[name], args.out / f"{name}.png")
 
