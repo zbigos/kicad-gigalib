@@ -1,0 +1,7 @@
+# IHLP-1212AZ-5A - Vishay doc 34531, Standard Electrical Specifications (5 values)
+inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+0.10,7.31,8.81,11.13,7.38,440
+0.22,13.89,14.87,7.72,5.88,225
+0.33,21.07,23.30,5.85,5.05,187
+0.47,26.66,27.92,5.35,4.43,152
+1.0,56.71,58.99,3.59,3.62,91

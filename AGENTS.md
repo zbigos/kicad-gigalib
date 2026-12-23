@@ -22,6 +22,7 @@ python parts/mlcc/murata/generate.py
 python parts/resistors/panasonic/generate.py
 python parts/electrolytic/panasonic/generate.py
 python parts/polymer/panasonic/generate.py
+python parts/inductors/vishay/generate.py
 python parts/<type>/<vendor>/make_models.py [--force]
 python tools/check_footprints.py [path/to/lib.pretty]
 python tools/make_db.py
@@ -49,6 +50,10 @@ python tools/make_db.py
   `--force`) after changing its size or colour.
 - **Check polarity on every vendor model.** Files of one family can face opposite ways:
   Panasonic's 10 x 10.2 mm cans did, and it looked fine until the marks were compared.
+- **Check which gap a land dimension means.** Vishay prints overall length and the gap
+  *between* the pads; read as pad length, it gave IHLP-1212 pads that were 0.3 mm too short, and every
+  clearance check still passed. Check that the 3D model's terminals sit on the copper.
+- **One size can have two lands.** Some IHLP and IHLE sizes have wider terminals at low inductance.
 - **Compare the drawn outline with the 3D model.** A silkscreen can pass every clearance
   check and still miss the part's real corners.
 - **Solder models** are each footprint's second 3D model. Their faces are kept off

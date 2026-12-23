@@ -21,8 +21,7 @@
 #
 # Adding MOSFETs or ICs = adding a block here; nothing in the server changes.
 
-# Categories without parts in the repository yet (inductor, polarized_capacitor,
-# mosfet, ldo, ic) are ready for them.
+# Categories without parts in the repository yet (mosfet, ldo, ic) are ready for them.
 
 [spacer]
 bases = ["H_"]
@@ -44,6 +43,8 @@ params = [
   { name = "DCR", field = "DCR typ", unit = "Ohm", rule = "max", weight = 1.5 },
   { name = "DCR max", field = "DCR max", unit = "Ohm", rule = "info" },
   { name = "SRF", field = "SRF", unit = "Hz", rule = "min", weight = 0.5 },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+  { name = "AEC-Q200", field = "AEC-Q200", unit = "text", rule = "info" },
 ]
 
 [resistor]

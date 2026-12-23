@@ -1,0 +1,1020 @@
+# Vishay IHLP, IHLE and IHTH packages. All dimensions in millimetres, read from the
+# "Dimensions" and "Typical pad layout" drawings of the datasheets named in series.toml.
+# Frame: origin at the body centre, X along the terminal axis, pad 1 at -X.
+#
+# body_l    body length along the terminal axis, including the terminals (X)
+# body_w    body width across the terminal axis (Y)
+# height    maximum height
+# pad_span  outer edge to outer edge of the two pads (along X)
+# pad_l     pad size along X
+# pad_w     pad size along Y
+# pads      explicit pad list instead (IHLE, IHTH)
+# model     3D model file in 3dmodels/Vishay_Inductors.3dshapes/
+# model_scale     stretches a sibling's model where Vishay publishes no STEP
+# pad_radius      pad corner radius
+# outline         moulded body without terminals; the silkscreen sits on it (measured on Vishay's STEP model)
+# outline_radius  corner radius of the moulded body (same source)
+# terminal_w      width of the terminals sticking out of the body ends
+# terminal        [length, width] of the terminal feet, for models drawn by make_models.py
+#
+# "_W4.7" packages: some sizes are built with 4.7 mm wide terminals for low inductances and
+# 3.0 mm wide ones above, each with its own land. The limit differs per series, see
+# low_l_max_uH in series.toml.
+
+[packages.IHLP-2020AB]
+body_l = 5.49
+body_w = 5.18
+height = 1.2
+pad_span = 6.756
+pad_l = 1.983      # (6.756 - 2.79) / 2
+pad_w = 2.946
+model = "L_Vishay_IHLP-2020AB.step"
+pad_radius = 0.25
+outline = 5.146          # from Vishay's STEP model (datasheet: 5.18 +/-0.25)
+outline_radius = 0.625
+terminal_w = 2.54
+
+[packages.IHLP-2020BZ]
+body_l = 5.49
+body_w = 5.18
+height = 2.0
+pad_span = 6.756
+pad_l = 1.983
+pad_w = 2.946
+model = "L_Vishay_IHLP-2020BZ.step"
+pad_radius = 0.25
+outline = 5.146          # from Vishay's STEP model (datasheet: 5.18 +/-0.25)
+outline_radius = 0.625
+terminal_w = 2.54
+
+[packages.IHLP-2020CZ]
+body_l = 5.49
+body_w = 5.18
+height = 3.0
+pad_span = 6.756
+pad_l = 1.983
+pad_w = 2.946
+model = "L_Vishay_IHLP-2020CZ.step"
+pad_radius = 0.25
+outline = 5.146          # from Vishay's STEP model (datasheet: 5.18 +/-0.25)
+outline_radius = 0.625
+terminal_w = 2.54
+
+[packages.IHLP-1212AZ]
+body_l = 3.556
+body_w = 3.302
+height = 1.0
+pad_span = 4.2
+pad_l = 1.5      # (4.2 - 1.2) / 2
+pad_w = 2.0
+model = "L_Vishay_IHLP-1212AB.step"
+model_scale = [1.0, 1.0, 0.855]          # 1.0 / 1.17 mm model height
+outline = 3.276
+outline_radius = 0.381
+terminal_w = 1.524
+
+[packages.IHLP-1212AB]
+body_l = 3.556
+body_w = 3.302
+height = 1.2
+pad_span = 4.2
+pad_l = 1.5      # (4.2 - 1.2) / 2
+pad_w = 2.0
+model = "L_Vishay_IHLP-1212AB.step"
+outline = 3.276
+outline_radius = 0.381
+terminal_w = 1.524
+
+[packages.IHLP-1212BZ]
+body_l = 3.556
+body_w = 3.302
+height = 2.0
+pad_span = 4.2
+pad_l = 1.5      # (4.2 - 1.2) / 2
+pad_w = 2.0
+model = "L_Vishay_IHLP-1212AB.step"
+model_scale = [1.0, 1.0, 1.709]          # 2.0 / 1.17
+outline = 3.276
+outline_radius = 0.381
+terminal_w = 1.524
+
+# EZ: the newer 3.0 x 3.0 mm IHLP-1212 body (series -1Z / -1A).
+[packages.IHLP-1212ABEZ]
+body_l = 3.0
+body_w = 3.0
+height = 1.2
+pad_span = 4.2
+pad_l = 1.5      # (4.2 - 1.2) / 2
+pad_w = 1.2
+model = "L_Vishay_IHLP-1212ABEZ.step"      # no STEP published: drawn from the dimensions
+outline = 3.0
+outline_radius = 0.1
+terminal = [0.8, 0.9]
+
+[packages.IHLP-1212AEEZ]
+body_l = 3.0
+body_w = 3.0
+height = 1.5
+pad_span = 4.2
+pad_l = 1.5      # (4.2 - 1.2) / 2
+pad_w = 1.2
+model = "L_Vishay_IHLP-1212AEEZ.step"      # no STEP published: drawn from the dimensions
+outline = 3.0
+outline_radius = 0.1
+terminal = [0.8, 0.9]
+
+[packages.IHLP-1212BZEZ]
+body_l = 3.0
+body_w = 3.0
+height = 2.0
+pad_span = 4.2
+pad_l = 1.5      # (4.2 - 1.2) / 2
+pad_w = 1.2
+model = "L_Vishay_IHLP-1212BZEZ.step"      # no STEP published: drawn from the dimensions
+outline = 3.0
+outline_radius = 0.1
+terminal = [0.8, 0.9]
+
+# ------------------------------------------------- remaining IHLP sizes --
+# Packages below were added from the "Dimensions" and "Typical pad layout"
+# drawings of the datasheets named in the series tables. body_l is the
+# over-terminals length, body_w the width across, both nominal unless the
+# drawing only gives a max.
+
+[packages.IHLP-0806AB]
+body_l = 2.0
+body_w = 1.6
+height = 1.2
+pad_span = 2.3
+pad_l = 0.7      # (2.3 - 0.9) / 2
+pad_w = 1.9
+model = "L_Vishay_IHLP-0806AB.step"
+outline = [2.2, 1.8]
+outline_radius = 0.08
+
+[packages.IHLP-1008ABEZ]
+body_l = 2.5
+body_w = 2.0
+height = 1.2
+pad_span = 2.8
+pad_l = 0.8      # (2.8 - 1.2) / 2
+pad_w = 2.3
+model = "L_Vishay_IHLP-1008ABEZ.step"
+outline = [2.7, 2.2]
+outline_radius = 0.08
+
+[packages.IHLP-1210ABEZ]
+body_l = 3.2
+body_w = 2.5
+height = 1.2
+pad_span = 3.7
+pad_l = 1.25      # (3.7 - 1.2) / 2
+pad_w = 2.8
+model = "L_Vishay_IHLP-1210BZEZ.step"
+outline = [3.4, 2.7]
+outline_radius = 0.08
+model_scale = [1.0, 1.0, 0.6]
+
+[packages.IHLP-1210BZEZ]
+body_l = 3.2
+body_w = 2.5
+height = 2.0
+pad_span = 3.7
+pad_l = 0.95      # (3.7 - 1.8) / 2
+pad_w = 2.8
+model = "L_Vishay_IHLP-1210BZEZ.step"
+outline = [3.4, 2.7]
+outline_radius = 0.08
+
+[packages.IHLP-1616AB]
+body_l = 4.45
+body_w = 4.06
+height = 1.2
+pad_span = 5.639
+pad_l = 1.8545      # (5.639 - 1.930) / 2
+pad_w = 2.286
+model = "L_Vishay_IHLP-1616AB.step"
+outline = 4.13
+outline_radius = 0.625
+terminal_w = 2.032
+
+[packages.IHLP-1616BZ]
+body_l = 4.45
+body_w = 4.06
+height = 2.0
+pad_span = 5.639
+pad_l = 1.8545      # (5.639 - 1.930) / 2
+pad_w = 2.286
+model = "L_Vishay_IHLP-1616BZ.step"
+outline = 4.13
+outline_radius = 0.625
+terminal_w = 2.032
+
+[packages.IHLP-2525AH]
+body_l = 6.86
+body_w = 6.47
+height = 1.8
+pad_span = 8.255
+pad_l = 2.413      # (8.255 - 3.429) / 2
+pad_w = 3.429
+model = "L_Vishay_IHLP-2525AH.step"
+# IHLP-2525AH-A1 (doc 34239) draws the same part with a smaller minimum land (span 7.37, gap 3.71);
+# the -01 land used here covers it on both sides.
+outline = 6.67
+outline_radius = 0.625
+terminal_w = 4.573
+
+[packages.IHLP-2525BD]
+body_l = 6.86
+body_w = 6.47
+height = 2.4
+pad_span = 8.255
+pad_l = 2.413      # (8.255 - 3.429) / 2
+pad_w = 3.429
+model = "L_Vishay_IHLP-2525BD.step"
+outline = 6.67
+outline_radius = 0.625
+terminal_w = 4.573
+
+[packages.IHLP-2525CZ]
+body_l = 6.86
+body_w = 6.47
+height = 3.0
+pad_span = 8.255
+pad_l = 2.413      # (8.255 - 3.429) / 2
+pad_w = 3.429
+model = "L_Vishay_IHLP-2525CZ.step"
+outline = 6.67
+outline_radius = 0.625
+terminal_w = 4.573
+
+[packages.IHLP-2525EZ]
+body_l = 6.86
+body_w = 6.47
+height = 5.0
+pad_span = 8.255
+pad_l = 2.413      # (8.255 - 3.429) / 2
+pad_w = 3.429
+model = "L_Vishay_IHLP-2525EZ.step"
+outline = [7.28, 6.772]
+outline_radius = 1.006
+
+[packages.IHLP-3232CZ]
+body_l = 8.64
+body_w = 8.18
+height = 3.0
+pad_span = 9.652
+pad_l = 2.413      # (9.652 - 4.826) / 2
+pad_w = 5.334
+model = "L_Vishay_IHLP-3232CZ.step"
+outline = 8.194
+outline_radius = 1.006
+terminal_w = 5.08
+
+[packages.IHLP-3232DZ]
+body_l = 8.64
+body_w = 8.18
+height = 4.0
+pad_span = 9.652
+pad_l = 2.413      # (9.652 - 4.826) / 2
+pad_w = 5.334
+model = "L_Vishay_IHLP-3232DZ.step"
+outline = 8.194
+outline_radius = 1.006
+terminal_w = 5.08
+
+[packages.IHLP-4040DZ]
+body_l = 10.795
+body_w = 10.16
+height = 4.0
+pad_span = 12.065
+pad_l = 3.124      # (12.065 - 5.817) / 2
+pad_w = 3.251
+model = "L_Vishay_IHLP-4040DZ.step"
+# 3.0 mm wide terminals; low inductances have 4.7 mm ones, see IHLP-4040DZ_W4.7
+outline = 10.216
+outline_radius = 1.006
+terminal_w = 7.62
+
+[packages."IHLP-4040DZ_W4.7"]
+body_l = 10.795
+body_w = 10.16
+height = 4.0
+pad_span = 12.192
+pad_l = 3.175      # (12.192 - 5.842) / 2
+pad_w = 4.953
+model = "L_Vishay_IHLP-4040DZ_W4.7.step"
+outline = 10.216
+outline_radius = 1.006
+terminal_w = 7.62
+
+[packages.IHLP-4W40DZ]
+body_l = 10.795
+body_w = 10.16
+height = 4.0
+pad_span = 12.192
+pad_l = 3.175      # (12.192 - 5.842) / 2
+pad_w = 7.874      # 7.62 mm wide terminals
+model = "L_Vishay_IHLP-4040DZ_W4.7.step"      # stand-in: no STEP published, terminals drawn 4.7 instead of 7.62 mm wide
+outline = 10.216
+outline_radius = 1.006
+terminal_w = 7.62
+
+[packages.IHLP-4040ED]
+body_l = 11.5
+body_w = 10.3
+height = 5.4
+pad_span = 12.192
+pad_l = 3.175      # (12.192 - 5.842) / 2; body length and width are "max." values
+pad_w = 4.953
+model = "L_Vishay_IHLP-4040ED.step"
+outline = 10.216
+outline_radius = 1.006
+terminal_w = 7.62
+
+[packages.IHLP-505WFD]
+body_l = 13.213
+body_w = 12.781
+height = 6.494
+pad_span = 14.73
+pad_l = 3.23      # (14.73 - 8.27) / 2
+pad_w = 10.41
+model = "L_Vishay_IHLP-5050FD.step"
+# Height is 6.367 +/- 0.127 in the drawing; 6.494 = nominal + tolerance.
+outline = [13.213, 12.781]
+outline_radius = 1.0
+model_scale = [0.989, 0.994, 1.032]
+
+[packages.IHLP-5050CE]
+body_l = 13.2
+body_w = 12.9
+height = 3.5
+pad_span = 14.605
+pad_l = 3.175      # (14.605 - 8.255) / 2
+pad_w = 3.251
+model = "L_Vishay_IHLP-5050CE.step"
+# 3.0 mm wide terminals; low inductances have 4.7 mm ones, see IHLP-5050CE_W4.7
+outline = 12.756
+outline_radius = 1.006
+terminal_w = 10.16
+
+[packages."IHLP-5050CE_W4.7"]
+body_l = 13.2
+body_w = 12.9
+height = 3.5
+pad_span = 14.732
+pad_l = 3.2385      # (14.732 - 8.255) / 2
+pad_w = 4.95
+model = "L_Vishay_IHLP-5050CE_W4.7.step"
+outline = 12.756
+outline_radius = 1.006
+terminal_w = 10.16
+
+[packages.IHLP-5050DC]
+body_l = 13.462
+body_w = 12.9
+height = 4.3
+pad_span = 14.732
+pad_l = 3.226      # (14.732 - 8.280) / 2
+pad_w = 4.953
+model = "L_Vishay_IHLP-5050EZ.step"
+outline = 12.756
+outline_radius = 1.006
+terminal_w = 10.16
+model_scale = [1.0, 1.0, 0.86]
+
+[packages.IHLP-5050EZ]
+body_l = 13.462
+body_w = 12.9
+height = 5.0
+pad_span = 14.732
+pad_l = 3.226      # (14.732 - 8.280) / 2
+pad_w = 4.953
+model = "L_Vishay_IHLP-5050EZ.step"
+# Length over terminals: 13.2 +/-0.5 in the -01 doc (34126), 13.462 (<= 1.8 uH) or 13.335 in -A1 (34248);
+# the largest is used. Same land and 4.7 mm terminal foot in all of them.
+outline = 12.756
+outline_radius = 1.006
+terminal_w = 10.16
+
+[packages.IHLP-5050FD]
+body_l = 13.462
+body_w = 12.9
+height = 6.4
+pad_span = 14.732
+pad_l = 3.226      # (14.732 - 8.280) / 2
+pad_w = 4.953
+model = "L_Vishay_IHLP-5050FD.step"
+# CHECK: the -01 doc (34123) draws a shorter land (span 13.76, gap 7.87) for the same terminals. With a
+# length of 13.2 +/-0.5 that leaves no copper outside the terminal for a fillet, so the land of the
+# -A1/-5A/-8A/-AP/-0P docs is used for all. Length over terminals: 13.462 (<= 0.82 uH), 13.335 above.
+outline = [13.366, 12.858]
+outline_radius = 1.006
+
+[packages.IHLP-6767DZ]
+body_l = 17.15
+body_w = 17.15
+height = 4.0
+pad_span = 18.16
+pad_l = 2.87      # (18.16 - 12.42) / 2
+pad_w = 12.45
+model = "L_Vishay_IHLP-6767DZ.step"
+outline = 17.176
+outline_radius = 1.006
+
+[packages.IHLP-6767GZ]
+body_l = 17.15
+body_w = 17.15
+height = 7.0
+pad_span = 18.16
+pad_l = 2.875      # (18.16 - 12.41) / 2
+pad_w = 12.45
+model = "L_Vishay_IHLP-6767GZ.step"
+outline = 17.176
+outline_radius = 1.006
+
+[packages.IHLP-7575GZ]
+body_l = 19.1
+body_w = 19.05
+height = 7.0
+pad_span = 20.12
+pad_l = 4.245      # (20.12 - 11.63) / 2
+pad_w = 12.5
+model = "L_Vishay_IHLP-7575GZ.step"
+outline = 19.05
+outline_radius = 2.286
+terminal_w = 12.0
+model_rotate = 90
+
+[packages.IHLP-7575JZ]
+body_l = 19.1
+body_w = 19.1
+height = 10.0
+pad_span = 20.1
+pad_l = 4.25      # (20.1 - 11.6) / 2
+pad_w = 12.5
+model = "L_Vishay_IHLP-7575GZ.step"
+# The datasheet draws this part rotated 90 degrees (terminals top/bottom); length/width
+# swapped here so the terminal axis is X. No STEP is published for it (the zip on its page
+# holds only the 7575GZ, which is 7.0 mm high).
+outline = 19.05
+outline_radius = 2.286
+terminal_w = 12.0
+model_rotate = 90
+model_scale = [1.0, 1.0, 1.453]
+
+[packages.IHLP-8787MZ]
+body_l = 22.48
+body_w = 22.0
+height = 13.0
+pad_span = 24.26
+pad_l = 6.35      # (24.26 - 11.56) / 2
+pad_w = 18.8
+model = "L_Vishay_IHLP-8787MZ.step"
+outline = 22.256
+outline_radius = 1.895
+
+# ------------------------------------------------------------------ IHLE --
+# Four pads: 1 and 2 are the inductor (wide pads, orientation mark side), 3 and 4 the
+# e-field shield. The datasheets say the shield works best tied to ground, and rate the
+# isolation from inductor to shield at 50 V. Tie 3 and 4 together to GND or another quiet
+# DC node, never to the switching node. The datasheets draw the inductor pads top and
+# bottom; here they are left and right.
+
+[packages.IHLE-2020CD]
+# Dim: 0.232 [5.893] x 0.216 [5.490] x 0.128 [3.25] max. Pad layout: 0.253 [6.40] / 0.112 [2.84] / 0.120 [3.05]; 0.256 [6.50] / 0.120 [3.05] (gap) / 0.090 [2.29].
+# The 3.05 is both the gap between the shield pads and the width of the Ind pads. No STEP published.
+body_l = 5.893   # along the Ind terminal axis (drawing: dimension next to the orientation mark side)
+body_w = 5.49
+height = 3.25
+# Ind pads:    x-size (6.4 - 2.84) / 2 = 1.78, y-size 3.05, centre x = +-(2.84 + 1.78) / 2 = +-2.31
+# Shield pads: y-size (6.5 - 3.05) / 2 = 1.725, x-size 2.29, centre y = +-(3.05 + 1.725) / 2 = +-2.3875
+pads = [
+    {num = "1", x = -2.31, y = 0, w = 1.78, h = 3.05},   # Ind, dot side
+    {num = "2", x = 2.31, y = 0, w = 1.78, h = 3.05},    # Ind
+    {num = "3", x = 0, y = -2.3875, w = 2.29, h = 1.725},   # Shield (tie to GND)
+    {num = "4", x = 0, y = 2.3875, w = 2.29, h = 1.725},    # Shield (tie to GND)
+]
+model = "L_Vishay_IHLE-2020CD.step"
+
+[packages.IHLE-2525CD]
+# Dim: 0.280 [7.117] x 0.284 [7.214] x 0.128 [3.25] max. Pad layout: 0.330 [8.39] x 0.330 [8.39]; gaps 0.150 [3.82]; Ind pad 0.135 [3.43] wide; shield pad 0.094 [2.39] high.
+body_l = 7.117   # along the Ind terminal axis (drawing: dimension next to the orientation mark side)
+body_w = 7.214
+height = 3.25
+# Ind pads:    x-size (8.39 - 3.82) / 2 = 2.285, y-size 3.43, centre x = +-(3.82 + 2.285) / 2 = +-3.0525
+# Shield pads: y-size (8.39 - 3.82) / 2 = 2.285, x-size 2.39, centre y = +-(3.82 + 2.285) / 2 = +-3.0525
+pads = [
+    {num = "1", x = -3.0525, y = 0, w = 2.285, h = 3.43},   # Ind, dot side
+    {num = "2", x = 3.0525, y = 0, w = 2.285, h = 3.43},    # Ind
+    {num = "3", x = 0, y = -3.0525, w = 2.39, h = 2.285},   # Shield (tie to GND)
+    {num = "4", x = 0, y = 3.0525, w = 2.39, h = 2.285},    # Shield (tie to GND)
+]
+model = "L_Vishay_IHLE-2525CD.step"
+
+[packages.IHLE-3232DD]
+# Dim: 0.344 [8.74] x 0.350 [8.89] x 0.169 [4.293] max. Pad layout: 0.404 [10.26] both ways; Ind gap 0.196 [4.98]; shield gap 0.165 [4.185]; Ind pad 0.210 [5.33] wide; shield pad 0.112 [2.84] high.
+body_l = 8.74   # along the Ind terminal axis (drawing: dimension next to the orientation mark side)
+body_w = 8.89
+height = 4.293
+# Ind pads:    x-size (10.26 - 4.98) / 2 = 2.64, y-size 5.33, centre x = +-(4.98 + 2.64) / 2 = +-3.81
+# Shield pads: y-size (10.26 - 4.185) / 2 = 3.0375, x-size 2.84, centre y = +-(4.185 + 3.0375) / 2 = +-3.6113
+pads = [
+    {num = "1", x = -3.81, y = 0, w = 2.64, h = 5.33},   # Ind, dot side
+    {num = "2", x = 3.81, y = 0, w = 2.64, h = 5.33},    # Ind
+    {num = "3", x = 0, y = -3.6113, w = 2.84, h = 3.0375},   # Shield (tie to GND)
+    {num = "4", x = 0, y = 3.6113, w = 2.84, h = 3.0375},    # Shield (tie to GND)
+]
+model = "L_Vishay_IHLE-3232DD.step"
+
+[packages.IHLE-4040DD]
+# Layout for inductance >= 2.2 uH (datasheet: 'applies to values 2.2 uH and above').
+# Dim: 0.426 [10.820] x 0.430 [10.922] x 0.167 [4.242] max. Pad layout 0.476 [12.09] both ways, gaps 0.229 [5.82] (Ind) / 0.249 [6.32] (shield), all pads 0.128 [3.25] across.
+body_l = 10.82   # along the Ind terminal axis (drawing: dimension next to the orientation mark side)
+body_w = 10.922
+height = 4.242
+# Ind pads:    x-size (12.09 - 5.82) / 2 = 3.135, y-size 3.25, centre x = +-(5.82 + 3.135) / 2 = +-4.4775
+# Shield pads: y-size (12.09 - 6.32) / 2 = 2.885, x-size 3.25, centre y = +-(6.32 + 2.885) / 2 = +-4.6025
+pads = [
+    {num = "1", x = -4.4775, y = 0, w = 3.135, h = 3.25},   # Ind, dot side
+    {num = "2", x = 4.4775, y = 0, w = 3.135, h = 3.25},    # Ind
+    {num = "3", x = 0, y = -4.6025, w = 3.25, h = 2.885},   # Shield (tie to GND)
+    {num = "4", x = 0, y = 4.6025, w = 3.25, h = 2.885},    # Shield (tie to GND)
+]
+model = "L_Vishay_IHLE-4040DD.step"
+
+[packages."IHLE-4040DD_W4.7"]
+# Layout for inductance <= 1.5 uH of IHLE-4040DD (datasheet: 'applies to values 1.5 uH and below'): same as IHLE-4040DD
+# but the Ind pads are 0.195 [4.95] wide. Series IHLE-4040DD-51/5A use this package for L <= 1.5 uH and IHLE-4040DD otherwise
+# (see low_l_package keys on those series).
+body_l = 10.82   # along the Ind terminal axis (drawing: dimension next to the orientation mark side)
+body_w = 10.922
+height = 4.242
+# Ind pads:    x-size (12.09 - 5.82) / 2 = 3.135, y-size 4.95, centre x = +-(5.82 + 3.135) / 2 = +-4.4775
+# Shield pads: y-size (12.09 - 6.32) / 2 = 2.885, x-size 3.25, centre y = +-(6.32 + 2.885) / 2 = +-4.6025
+pads = [
+    {num = "1", x = -4.4775, y = 0, w = 3.135, h = 4.95},   # Ind, dot side
+    {num = "2", x = 4.4775, y = 0, w = 3.135, h = 4.95},    # Ind
+    {num = "3", x = 0, y = -4.6025, w = 3.25, h = 2.885},   # Shield (tie to GND)
+    {num = "4", x = 0, y = 4.6025, w = 3.25, h = 2.885},    # Shield (tie to GND)
+]
+model = "L_Vishay_IHLE-4040DD.step"
+
+[packages.IHLE-4040DDEW]
+# Dim: 0.429 [10.897] x 0.429 [10.896] x 0.167 [4.242] max. Unlike the other IHLE parts this datasheet draws the pad layout with Ind LEFT/RIGHT
+# and Shield TOP/BOTTOM and labels the pads, so no rotation is needed here.
+# Pad layout: 0.440 [11.18] / 0.230 [5.84] (Ind pads, x), 0.469 [11.91] / 0.259 [6.58] (Shield pads, y); all pads 0.128 [3.25] across.
+# No STEP published (the IHLE-4040DD one is a different body).
+body_l = 10.897
+body_w = 10.896
+height = 4.242
+# Ind pads:    x-size (11.18 - 5.84) / 2 = 2.67, y-size 3.25, centre x = +-(5.84 + 2.67) / 2 = +-4.255
+# Shield pads: y-size (11.91 - 6.58) / 2 = 2.665, x-size 3.25, centre y = +-(6.58 + 2.665) / 2 = +-4.6225
+pads = [
+    {num = "1", x = -4.255, y = 0, w = 2.67, h = 3.25},   # Ind
+    {num = "2", x = 4.255, y = 0, w = 2.67, h = 3.25},    # Ind
+    {num = "3", x = 0, y = -4.6225, w = 3.25, h = 2.665},   # Shield (tie to GND)
+    {num = "4", x = 0, y = 4.6225, w = 3.25, h = 2.665},    # Shield (tie to GND)
+]
+model = "L_Vishay_IHLE-4040DDEW.step"
+
+[packages.IHLE-5050FH]
+# Dim: 0.550 [13.970] x 0.535 [13.589] x 0.258 [6.546] max. Pad layout (labelled Ind./Shield in the datasheet): 0.580 [14.73] / 0.323 [8.20] (Ind),
+# 0.576 [14.63] / 0.318 [8.08] (Shield); both pad types 0.205 [5.21] across.
+body_l = 13.97   # along the Ind terminal axis (drawing: dimension next to the orientation mark side)
+body_w = 13.589
+height = 6.546
+# Ind pads:    x-size (14.73 - 8.2) / 2 = 3.265, y-size 5.21, centre x = +-(8.2 + 3.265) / 2 = +-5.7325
+# Shield pads: y-size (14.63 - 8.08) / 2 = 3.275, x-size 5.21, centre y = +-(8.08 + 3.275) / 2 = +-5.6775
+pads = [
+    {num = "1", x = -5.7325, y = 0, w = 3.265, h = 5.21},   # Ind, dot side
+    {num = "2", x = 5.7325, y = 0, w = 3.265, h = 5.21},    # Ind
+    {num = "3", x = 0, y = -5.6775, w = 5.21, h = 3.275},   # Shield (tie to GND)
+    {num = "4", x = 0, y = 5.6775, w = 5.21, h = 3.275},    # Shield (tie to GND)
+]
+model = "L_Vishay_IHLE-5050FH.step"
+
+# ------------------------------------------------------------------ IHTH --
+# Through hole, round body, leads on the underside along X. The datasheet gives lead pitch,
+# distance to the body edge and lead diameter per inductance, so each value has its own
+# footprint ([[packages.<name>.variants]], key l_uH). There is no recommended hole or pad:
+# generate.py makes the hole the largest lead (nominal + lead_tol) + 0.2 (IPC-2221 level B), rounded up to 0.05, and the pad 0.6 larger. `lead` below is the nominal diameter.
+
+[packages.IHTH-0750IZ]
+lead_tol = 0.127   # on the lead diameter
+model_rotate = 90   # Vishay model has its leads along model Y
+# Dim: dia 0.755 [19.177] x 0.344 [8.738] max; leads 0.165 [4.191] +-0.030 below a 0.050 [1.27] standoff.
+# Two power leads (lead pitch A depends on L, see the variants) and, for 33 uH and higher, a third 1.016 mm
+# support lead 'no connection' on the body centre line, 7.036 mm from the body edge = 2.55 mm off-centre (checked: matches the STEP model, at model -X).
+tht = true
+body_l = 19.177   # round body, diameter
+body_w = 19.177
+height = 8.738
+shape = "round"
+
+[[packages.IHTH-0750IZ.variants]]
+l_uH = 0.47
+model = "L_Vishay_IHTH-0750IZ_0.47uH.step"
+# A 8.915 B 6.198 C 4.064 D 2.007: pad 1 x = -9.5885 + 6.198 = -3.3905, pad 2 x = -3.3905 + 8.915 = 5.5245
+pads = [
+    {num = "1", x = -3.3905, y = 0.0, lead = 2.007},
+    {num = "2", x = 5.5245, y = 0.0, lead = 2.007},
+]
+
+[[packages.IHTH-0750IZ.variants]]
+l_uH = 1
+model = "L_Vishay_IHTH-0750IZ_1uH.step"
+# A 12.37 B 4.369 C 2.438 D 1.803: pad 1 x = -9.5885 + 4.369 = -5.2195, pad 2 x = -5.2195 + 12.37 = 7.1505
+pads = [
+    {num = "1", x = -5.2195, y = 0.0, lead = 1.803},
+    {num = "2", x = 7.1505, y = 0.0, lead = 1.803},
+]
+
+[[packages.IHTH-0750IZ.variants]]
+l_uH = 2.2
+model = "L_Vishay_IHTH-0750IZ_2.2uH.step"
+# A 12.37 B 4.369 C 2.438 D 1.803: pad 1 x = -9.5885 + 4.369 = -5.2195, pad 2 x = -5.2195 + 12.37 = 7.1505
+pads = [
+    {num = "1", x = -5.2195, y = 0.0, lead = 1.803},
+    {num = "2", x = 7.1505, y = 0.0, lead = 1.803},
+]
+
+[[packages.IHTH-0750IZ.variants]]
+l_uH = 3.3
+model = "L_Vishay_IHTH-0750IZ_3.3uH.step"
+# A 11.786 B 4.547 C 2.819 D 1.6: pad 1 x = -9.5885 + 4.547 = -5.0415, pad 2 x = -5.0415 + 11.786 = 6.7445
+pads = [
+    {num = "1", x = -5.0415, y = 0.0, lead = 1.6},
+    {num = "2", x = 6.7445, y = 0.0, lead = 1.6},
+]
+
+[[packages.IHTH-0750IZ.variants]]
+l_uH = 4.7
+model = "L_Vishay_IHTH-0750IZ_4.7uH.step"
+# A 11.786 B 4.547 C 2.819 D 1.422: pad 1 x = -9.5885 + 4.547 = -5.0415, pad 2 x = -5.0415 + 11.786 = 6.7445
+pads = [
+    {num = "1", x = -5.0415, y = 0.0, lead = 1.422},
+    {num = "2", x = 6.7445, y = 0.0, lead = 1.422},
+]
+
+[[packages.IHTH-0750IZ.variants]]
+l_uH = 6.8
+model = "L_Vishay_IHTH-0750IZ_6.8uH.step"
+# A 13.259 B 3.734 C 2.159 D 1.422: pad 1 x = -9.5885 + 3.734 = -5.8545, pad 2 x = -5.8545 + 13.259 = 7.4045
+pads = [
+    {num = "1", x = -5.8545, y = 0.0, lead = 1.422},
+    {num = "2", x = 7.4045, y = 0.0, lead = 1.422},
+]
+
+[[packages.IHTH-0750IZ.variants]]
+l_uH = 8.2
+model = "L_Vishay_IHTH-0750IZ_8.2uH.step"
+# A 10.846 B 6.223 C 2.083 D 1.21: pad 1 x = -9.5885 + 6.223 = -3.3655, pad 2 x = -3.3655 + 10.846 = 7.4805
+pads = [
+    {num = "1", x = -3.3655, y = 0.0, lead = 1.21},
+    {num = "2", x = 7.4805, y = 0.0, lead = 1.21},
+]
+
+[[packages.IHTH-0750IZ.variants]]
+l_uH = 10
+model = "L_Vishay_IHTH-0750IZ_10uH.step"
+# A 10.846 B 6.223 C 2.083 D 1.21: pad 1 x = -9.5885 + 6.223 = -3.3655, pad 2 x = -3.3655 + 10.846 = 7.4805
+pads = [
+    {num = "1", x = -3.3655, y = 0.0, lead = 1.21},
+    {num = "2", x = 7.4805, y = 0.0, lead = 1.21},
+]
+
+[[packages.IHTH-0750IZ.variants]]
+l_uH = 22
+model = "L_Vishay_IHTH-0750IZ_22uH.step"
+# A 11.43 B 5.74 C 2.007 D 0.991: pad 1 x = -9.5885 + 5.74 = -3.8485, pad 2 x = -3.8485 + 11.43 = 7.5815
+pads = [
+    {num = "1", x = -3.8485, y = 0.0, lead = 0.991},
+    {num = "2", x = 7.5815, y = 0.0, lead = 0.991},
+]
+
+[[packages.IHTH-0750IZ.variants]]
+l_uH = 33
+model = "L_Vishay_IHTH-0750IZ_33uH.step"
+# A 12.116 B 5.004 C 2.032 D 0.889: pad 1 x = -9.5885 + 5.004 = -4.5845, pad 2 x = -4.5845 + 12.116 = 7.5315
+pads = [
+    {num = "1", x = -4.5845, y = 0.0, lead = 0.889},
+    {num = "2", x = 7.5315, y = 0.0, lead = 0.889},
+    {num = "3", x = 0.0, y = 2.55, lead = 1.016},   # no connection (support lead)
+]
+
+[[packages.IHTH-0750IZ.variants]]
+l_uH = 47
+model = "L_Vishay_IHTH-0750IZ_47uH.step"
+# A 11.049 B 6.274 C 1.829 D 0.787: pad 1 x = -9.5885 + 6.274 = -3.3145, pad 2 x = -3.3145 + 11.049 = 7.7345
+pads = [
+    {num = "1", x = -3.3145, y = 0.0, lead = 0.787},
+    {num = "2", x = 7.7345, y = 0.0, lead = 0.787},
+    {num = "3", x = 0.0, y = 2.55, lead = 1.016},   # no connection (support lead)
+]
+
+[[packages.IHTH-0750IZ.variants]]
+l_uH = 68
+model = "L_Vishay_IHTH-0750IZ_68uH.step"
+# A 11.049 B 6.274 C 1.829 D 0.787: pad 1 x = -9.5885 + 6.274 = -3.3145, pad 2 x = -3.3145 + 11.049 = 7.7345
+pads = [
+    {num = "1", x = -3.3145, y = 0.0, lead = 0.787},
+    {num = "2", x = 7.7345, y = 0.0, lead = 0.787},
+    {num = "3", x = 0.0, y = 2.55, lead = 1.016},   # no connection (support lead)
+]
+
+[[packages.IHTH-0750IZ.variants]]
+l_uH = 82
+model = "L_Vishay_IHTH-0750IZ_82uH.step"
+# A 11.633 B 5.766 C 1.778 D 0.711: pad 1 x = -9.5885 + 5.766 = -3.8225, pad 2 x = -3.8225 + 11.633 = 7.8105
+pads = [
+    {num = "1", x = -3.8225, y = 0.0, lead = 0.711},
+    {num = "2", x = 7.8105, y = 0.0, lead = 0.711},
+    {num = "3", x = 0.0, y = 2.55, lead = 1.016},   # no connection (support lead)
+]
+
+[[packages.IHTH-0750IZ.variants]]
+l_uH = 100
+model = "L_Vishay_IHTH-0750IZ_100uH.step"
+# A 11.633 B 5.766 C 1.778 D 0.711: pad 1 x = -9.5885 + 5.766 = -3.8225, pad 2 x = -3.8225 + 11.633 = 7.8105
+pads = [
+    {num = "1", x = -3.8225, y = 0.0, lead = 0.711},
+    {num = "2", x = 7.8105, y = 0.0, lead = 0.711},
+    {num = "3", x = 0.0, y = 2.55, lead = 1.016},   # no connection (support lead)
+]
+
+[packages.IHTH-1125KZ]
+lead_tol = 0.254   # on the lead diameter
+model_rotate = 90   # Vishay model has its leads along model Y
+# Dim: dia 1.125 [28.575] x 0.423 [10.744] max; leads 0.165 [4.191] +-0.030 below a 0.050 [1.21 / 1.27] standoff.
+# Two power leads (pitch A depends on L) and, for 68 uH and higher, a third 1.016 mm 'no connection' support lead
+# on the centre line, 0.482 [12.243] from the body edge = 14.2875 - 12.243 = 2.04 mm off-centre.
+# CHECK: Vishay's 68 and 100 uH STEP files put the third lead 2.54 mm off-centre; the datasheet's 2.04 mm is used here.
+tht = true
+body_l = 28.575   # round body, diameter
+body_w = 28.575
+height = 10.744
+shape = "round"
+
+[[packages.IHTH-1125KZ.variants]]
+l_uH = 0.47
+model = "L_Vishay_IHTH-1125KZ_0.47uH.step"
+# A 14.707 B 6.934 C 6.934 D 3.302: pad 1 x = -14.2875 + 6.934 = -7.3535, pad 2 x = -7.3535 + 14.707 = 7.3535
+pads = [
+    {num = "1", x = -7.3535, y = 0.0, lead = 3.302},
+    {num = "2", x = 7.3535, y = 0.0, lead = 3.302},
+]
+
+[[packages.IHTH-1125KZ.variants]]
+l_uH = 1
+model = "L_Vishay_IHTH-1125KZ_1uH.step"
+# A 14.453 B 8.357 C 5.715 D 2.54: pad 1 x = -14.2875 + 8.357 = -5.9305, pad 2 x = -5.9305 + 14.453 = 8.5225
+pads = [
+    {num = "1", x = -5.9305, y = 0.0, lead = 2.54},
+    {num = "2", x = 8.5225, y = 0.0, lead = 2.54},
+]
+
+[[packages.IHTH-1125KZ.variants]]
+l_uH = 2.2
+model = "L_Vishay_IHTH-1125KZ_2.2uH.step"
+# A 17.247 B 6.934 C 4.293 D 2.54: pad 1 x = -14.2875 + 6.934 = -7.3535, pad 2 x = -7.3535 + 17.247 = 9.8935
+pads = [
+    {num = "1", x = -7.3535, y = 0.0, lead = 2.54},
+    {num = "2", x = 9.8935, y = 0.0, lead = 2.54},
+]
+
+[[packages.IHTH-1125KZ.variants]]
+l_uH = 3.3
+model = "L_Vishay_IHTH-1125KZ_3.3uH.step"
+# A 16.764 B 6.96 C 4.801 D 2.007: pad 1 x = -14.2875 + 6.96 = -7.3275, pad 2 x = -7.3275 + 16.764 = 9.4365
+pads = [
+    {num = "1", x = -7.3275, y = 0.0, lead = 2.007},
+    {num = "2", x = 9.4365, y = 0.0, lead = 2.007},
+]
+
+[[packages.IHTH-1125KZ.variants]]
+l_uH = 4.7
+model = "L_Vishay_IHTH-1125KZ_4.7uH.step"
+# A 16.764 B 6.96 C 4.801 D 2.007: pad 1 x = -14.2875 + 6.96 = -7.3275, pad 2 x = -7.3275 + 16.764 = 9.4365
+pads = [
+    {num = "1", x = -7.3275, y = 0.0, lead = 2.007},
+    {num = "2", x = 9.4365, y = 0.0, lead = 2.007},
+]
+
+[[packages.IHTH-1125KZ.variants]]
+l_uH = 6.8
+model = "L_Vishay_IHTH-1125KZ_6.8uH.step"
+# A 18.288 B 6.198 C 4.039 D 2.007: pad 1 x = -14.2875 + 6.198 = -8.0895, pad 2 x = -8.0895 + 18.288 = 10.1985
+pads = [
+    {num = "1", x = -8.0895, y = 0.0, lead = 2.007},
+    {num = "2", x = 10.1985, y = 0.0, lead = 2.007},
+]
+
+[[packages.IHTH-1125KZ.variants]]
+l_uH = 8.2
+model = "L_Vishay_IHTH-1125KZ_8.2uH.step"
+# A 17.831 B 6.299 C 4.369 D 1.803: pad 1 x = -14.2875 + 6.299 = -7.9885, pad 2 x = -7.9885 + 17.831 = 9.8425
+pads = [
+    {num = "1", x = -7.9885, y = 0.0, lead = 1.803},
+    {num = "2", x = 9.8425, y = 0.0, lead = 1.803},
+]
+
+[[packages.IHTH-1125KZ.variants]]
+l_uH = 10
+model = "L_Vishay_IHTH-1125KZ_10uH.step"
+# A 17.831 B 6.299 C 4.369 D 1.803: pad 1 x = -14.2875 + 6.299 = -7.9885, pad 2 x = -7.9885 + 17.831 = 9.8425
+pads = [
+    {num = "1", x = -7.9885, y = 0.0, lead = 1.803},
+    {num = "2", x = 9.8425, y = 0.0, lead = 1.803},
+]
+
+[[packages.IHTH-1125KZ.variants]]
+l_uH = 15
+model = "L_Vishay_IHTH-1125KZ_15uH.step"
+# A 14.884 B 9.436 C 4.255 D 1.6: pad 1 x = -14.2875 + 9.436 = -4.8515, pad 2 x = -4.8515 + 14.884 = 10.0325
+pads = [
+    {num = "1", x = -4.8515, y = 0.0, lead = 1.6},
+    {num = "2", x = 10.0325, y = 0.0, lead = 1.6},
+]
+
+[[packages.IHTH-1125KZ.variants]]
+l_uH = 22
+model = "L_Vishay_IHTH-1125KZ_22uH.step"
+# A 17.602 B 8.077 C 2.87 D 1.6: pad 1 x = -14.2875 + 8.077 = -6.2105, pad 2 x = -6.2105 + 17.602 = 11.3915
+pads = [
+    {num = "1", x = -6.2105, y = 0.0, lead = 1.6},
+    {num = "2", x = 11.3915, y = 0.0, lead = 1.6},
+]
+
+[[packages.IHTH-1125KZ.variants]]
+l_uH = 33
+model = "L_Vishay_IHTH-1125KZ_33uH.step"
+# A 17.831 B 7.417 C 3.251 D 1.27: pad 1 x = -14.2875 + 7.417 = -6.8705, pad 2 x = -6.8705 + 17.831 = 10.9605
+pads = [
+    {num = "1", x = -6.8705, y = 0.0, lead = 1.27},
+    {num = "2", x = 10.9605, y = 0.0, lead = 1.27},
+]
+
+[[packages.IHTH-1125KZ.variants]]
+l_uH = 47
+model = "L_Vishay_IHTH-1125KZ_47uH.step"
+# A 17.831 B 7.417 C 3.251 D 1.27: pad 1 x = -14.2875 + 7.417 = -6.8705, pad 2 x = -6.8705 + 17.831 = 10.9605
+pads = [
+    {num = "1", x = -6.8705, y = 0.0, lead = 1.27},
+    {num = "2", x = 10.9605, y = 0.0, lead = 1.27},
+]
+
+[[packages.IHTH-1125KZ.variants]]
+l_uH = 68
+model = "L_Vishay_IHTH-1125KZ_68uH.step"
+# A 16.586 B 9.068 C 2.87 D 1.118: pad 1 x = -14.2875 + 9.068 = -5.2195, pad 2 x = -5.2195 + 16.586 = 11.3665
+pads = [
+    {num = "1", x = -5.2195, y = 0.0, lead = 1.118},
+    {num = "2", x = 11.3665, y = 0.0, lead = 1.118},
+    {num = "3", x = 0.0, y = 2.04, lead = 1.016},   # no connection (support lead)
+]
+
+[[packages.IHTH-1125KZ.variants]]
+l_uH = 100
+model = "L_Vishay_IHTH-1125KZ_100uH.step"
+# A 16.586 B 9.068 C 2.87 D 1.118: pad 1 x = -14.2875 + 9.068 = -5.2195, pad 2 x = -5.2195 + 16.586 = 11.3665
+pads = [
+    {num = "1", x = -5.2195, y = 0.0, lead = 1.118},
+    {num = "2", x = 11.3665, y = 0.0, lead = 1.118},
+    {num = "3", x = 0.0, y = 2.04, lead = 1.016},   # no connection (support lead)
+]
+
+[packages.IHTH-1500MZ]
+lead_tol = 0.254   # on the lead diameter
+model_rotate = 90   # Vishay model has its leads along model Y
+# Dim: dia 1.500 [38.100] x 0.502 [12.75] max; leads 0.375 [9.53] +-0.015 below a 0.050 [1.27] standoff.
+# FOUR leads: two power leads on the centre line (pitch A, B = body edge to pad 1, D = pad 2 to the other edge, C = lead diameter)
+# plus two vibration-support leads, 2.50 mm dia, at Y = +-7.62 (0.600 [15.24] apart) on the centre line, 'do not ground' = no connection.
+# The dimension table also has a 2.7 uH row, but no 2.7 uH part is specified, so it has no footprint.
+tht = true
+body_l = 38.1   # round body, diameter
+body_w = 38.1
+height = 12.75
+shape = "round"
+
+[[packages.IHTH-1500MZ.variants]]
+l_uH = 0.47
+model = "L_Vishay_IHTH-1500MZ_0.47uH.step"
+# A 15.9 B 12.67 C 3.61 D 9.53: pad 1 x = -19.05 + 12.67 = -6.38, pad 2 x = -6.38 + 15.9 = 9.52
+pads = [
+    {num = "1", x = -6.38, y = 0.0, lead = 3.61},
+    {num = "2", x = 9.52, y = 0.0, lead = 3.61},
+    {num = "3", x = 0.0, y = -7.62, lead = 2.49},   # vibration support lead, no connection
+    {num = "4", x = 0.0, y = 7.62, lead = 2.49},   # vibration support lead, no connection
+]
+
+[[packages.IHTH-1500MZ.variants]]
+l_uH = 2.2
+model = "L_Vishay_IHTH-1500MZ_2.2uH.step"
+# A 19.13 B 11.07 C 3.61 D 7.9: pad 1 x = -19.05 + 11.07 = -7.98, pad 2 x = -7.98 + 19.13 = 11.15
+pads = [
+    {num = "1", x = -7.98, y = 0.0, lead = 3.61},
+    {num = "2", x = 11.15, y = 0.0, lead = 3.61},
+    {num = "3", x = 0.0, y = -7.62, lead = 2.49},   # vibration support lead, no connection
+    {num = "4", x = 0.0, y = 7.62, lead = 2.49},   # vibration support lead, no connection
+]
+
+[[packages.IHTH-1500MZ.variants]]
+l_uH = 4.7
+model = "L_Vishay_IHTH-1500MZ_4.7uH.step"
+# A 21.97 B 9.32 C 2.87 D 6.81: pad 1 x = -19.05 + 9.32 = -9.73, pad 2 x = -9.73 + 21.97 = 12.24
+pads = [
+    {num = "1", x = -9.73, y = 0.0, lead = 2.87},
+    {num = "2", x = 12.24, y = 0.0, lead = 2.87},
+    {num = "3", x = 0.0, y = -7.62, lead = 2.49},   # vibration support lead, no connection
+    {num = "4", x = 0.0, y = 7.62, lead = 2.49},   # vibration support lead, no connection
+]
+
+[packages.IHTH-1500TZ]
+lead_tol = 0.254   # on the lead diameter
+model_rotate = 90   # Vishay model has its leads along model Y
+# Dim: dia 1.500 [38.10] x 0.780 [19.81] max; leads 0.375 [9.525] +-0.015 below a 0.050 [1.27] standoff.
+# FOUR leads: two power leads (A pitch, B / D = edge distances, C = lead dia) plus two vibration-support leads, 2.49 mm dia, at Y = +-7.62
+# (0.600 [15.24] apart), 'do not ground' = no connection.
+tht = true
+body_l = 38.1   # round body, diameter
+body_w = 38.1
+height = 19.81
+shape = "round"
+
+[[packages.IHTH-1500TZ.variants]]
+l_uH = 6.8
+model = "L_Vishay_IHTH-1500TZ_6.8uH.step"
+# A 21.97 B 9.32 C 2.87 D 6.81: pad 1 x = -19.05 + 9.32 = -9.73, pad 2 x = -9.73 + 21.97 = 12.24
+pads = [
+    {num = "1", x = -9.73, y = 0.0, lead = 2.87},
+    {num = "2", x = 12.24, y = 0.0, lead = 2.87},
+    {num = "3", x = 0.0, y = -7.62, lead = 2.49},   # vibration support lead, no connection
+    {num = "4", x = 0.0, y = 7.62, lead = 2.49},   # vibration support lead, no connection
+]
+
+[[packages.IHTH-1500TZ.variants]]
+l_uH = 10
+model = "L_Vishay_IHTH-1500TZ_10uH.step"
+# A 21.44 B 9.58 C 2.87 D 7.09: pad 1 x = -19.05 + 9.58 = -9.47, pad 2 x = -9.47 + 21.44 = 11.97
+pads = [
+    {num = "1", x = -9.47, y = 0.0, lead = 2.87},
+    {num = "2", x = 11.97, y = 0.0, lead = 2.87},
+    {num = "3", x = 0.0, y = -7.62, lead = 2.49},   # vibration support lead, no connection
+    {num = "4", x = 0.0, y = 7.62, lead = 2.49},   # vibration support lead, no connection
+]
+
+[[packages.IHTH-1500TZ.variants]]
+l_uH = 22
+model = "L_Vishay_IHTH-1500TZ_22uH.step"
+# A 24.92 B 7.67 C 2.29 D 5.51: pad 1 x = -19.05 + 7.67 = -11.38, pad 2 x = -11.38 + 24.92 = 13.54
+pads = [
+    {num = "1", x = -11.38, y = 0.0, lead = 2.29},
+    {num = "2", x = 13.54, y = 0.0, lead = 2.29},
+    {num = "3", x = 0.0, y = -7.62, lead = 2.49},   # vibration support lead, no connection
+    {num = "4", x = 0.0, y = 7.62, lead = 2.49},   # vibration support lead, no connection
+]
+
+[[packages.IHTH-1500TZ.variants]]
+l_uH = 33
+model = "L_Vishay_IHTH-1500TZ_33uH.step"
+# A 24.92 B 7.67 C 2.29 D 5.51: pad 1 x = -19.05 + 7.67 = -11.38, pad 2 x = -11.38 + 24.92 = 13.54
+pads = [
+    {num = "1", x = -11.38, y = 0.0, lead = 2.29},
+    {num = "2", x = 13.54, y = 0.0, lead = 2.29},
+    {num = "3", x = 0.0, y = -7.62, lead = 2.49},   # vibration support lead, no connection
+    {num = "4", x = 0.0, y = 7.62, lead = 2.49},   # vibration support lead, no connection
+]
+
+[[packages.IHTH-1500TZ.variants]]
+l_uH = 47
+model = "L_Vishay_IHTH-1500TZ_47uH.step"
+# A 25.76 B 7.04 C 1.85 D 5.31: pad 1 x = -19.05 + 7.04 = -12.01, pad 2 x = -12.01 + 25.76 = 13.75
+pads = [
+    {num = "1", x = -12.01, y = 0.0, lead = 1.85},
+    {num = "2", x = 13.75, y = 0.0, lead = 1.85},
+    {num = "3", x = 0.0, y = -7.62, lead = 2.49},   # vibration support lead, no connection
+    {num = "4", x = 0.0, y = 7.62, lead = 2.49},   # vibration support lead, no connection
+]
+
+[[packages.IHTH-1500TZ.variants]]
+l_uH = 68
+model = "L_Vishay_IHTH-1500TZ_68uH.step"
+# A 25.76 B 7.04 C 1.85 D 5.31: pad 1 x = -19.05 + 7.04 = -12.01, pad 2 x = -12.01 + 25.76 = 13.75
+pads = [
+    {num = "1", x = -12.01, y = 0.0, lead = 1.85},
+    {num = "2", x = 13.75, y = 0.0, lead = 1.85},
+    {num = "3", x = 0.0, y = -7.62, lead = 2.49},   # vibration support lead, no connection
+    {num = "4", x = 0.0, y = 7.62, lead = 2.49},   # vibration support lead, no connection
+]
+
+[[packages.IHTH-1500TZ.variants]]
+l_uH = 100
+model = "L_Vishay_IHTH-1500TZ_100uH.step"
+# A 26.44 B 6.53 C 1.47 D 5.13: pad 1 x = -19.05 + 6.53 = -12.52, pad 2 x = -12.52 + 26.44 = 13.92
+pads = [
+    {num = "1", x = -12.52, y = 0.0, lead = 1.47},
+    {num = "2", x = 13.92, y = 0.0, lead = 1.47},
+    {num = "3", x = 0.0, y = -7.62, lead = 2.49},   # vibration support lead, no connection
+    {num = "4", x = 0.0, y = 7.62, lead = 2.49},   # vibration support lead, no connection
+]

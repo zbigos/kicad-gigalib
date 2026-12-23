@@ -39,7 +39,8 @@ the standard library. The rest needs:
    `data/` (TOML for packages and series, CSV for long part lists).
 3. Write `generate.py`. `common/kicad.py` has the file writers and the silk and
    courtyard geometry; `common/chip.py` draws any two-terminal chip;
-   `common/polarized.py` has the polarized-capacitor symbol.
+   `common/polarized.py` has the polarized-capacitor symbol; `common/inductor.py` the
+   inductor symbol and two-pad silkscreen.
 4. Write `make_models.py`. Prefer the vendor's STEP model where you can get one
    (`common/vendor_step.py` turns it to KiCad's axes).
    Otherwise draw the part from its dimensions with `common/step.py`.

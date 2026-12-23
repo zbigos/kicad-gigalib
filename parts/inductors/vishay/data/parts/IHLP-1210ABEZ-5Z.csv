@@ -1,0 +1,8 @@
+# IHLP-1210ABEZ-5Z - Vishay doc 34713, Standard Electrical Specifications (6 values)
+inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+0.10,8.0,10.0,9.0,10,
+0.33,13.0,16.0,5.8,7.9,
+0.47,18.0,22.0,5.1,6.5,
+0.68,25.0,30.0,4.4,5.3,
+1.0,30.0,36.0,3.9,4.3,
+4.7,150.0,180.0,1.8,2.0,

@@ -177,7 +177,8 @@ SILK_W_RANGE = ((8, 0.15), (87, 1.0))
 
 
 def silk_width(pkg: Package) -> float:
-    code = round(max(pkg.body_l, pkg.body_w) / 0.254)       # body size in 1/100 inch
+    m = re.match(r"IH(?:LP|LE)-(\d\d)", pkg.name)            # Vishay's size code says it outright
+    code = int(m[1]) if m else round(max(pkg.body_l, pkg.body_w) / 0.254)
     (c0, w0), (c1, w1) = SILK_W_RANGE
     code = min(max(code, c0), c1)
     return round(w0 + (code - c0) / (c1 - c0) * (w1 - w0), 2)

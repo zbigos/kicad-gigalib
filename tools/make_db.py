@@ -37,7 +37,8 @@ EXTENDS_RE = re.compile(r'\(extends "([^"]+)"\)')
 # table -> (base symbol name prefix, columns shown in the chooser, extra columns)
 TABLES = {
     "Inductors": ("L_", ["Inductance", "Isat", "Iheat", "DCR typ", "Manufacturer"],
-                  ["Inductance", "Isat", "Iheat", "DCR typ", "DCR max", "SRF"]),
+                  ["Inductance", "Tolerance", "Isat", "Iheat", "DCR typ", "DCR max", "SRF", "Size",
+                   "Operating temperature", "Series", "AEC-Q200"]),
     "Resistors": ("R_", ["Resistance", "Tolerance", "Power", "Case"],
                   ["Resistance", "Tolerance", "Power", "TCR", "Voltage", "Case", "Max current", "AEC-Q200"]),
     "Capacitors": ("C_", ["Capacitance", "Voltage", "Dielectric", "Size"],

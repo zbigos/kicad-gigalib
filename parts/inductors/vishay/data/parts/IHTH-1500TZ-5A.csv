@@ -1,0 +1,9 @@
+# IHTH-1500TZ-5A - Vishay doc 34559, Standard Electrical Specifications (7 values)
+inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+6.8,1.1,1.2,63.3,75.5,8.3
+10,1.6,1.7,52.9,59.6,5.7
+22,3.7,3.9,34.4,44.8,3.5
+33,4.9,5.1,28.7,39.9,2.6
+47,8.9,9.3,20.5,32.1,1.9
+68,11.8,12.6,17.3,27.6,1.6
+100,21.5,22.6,12.2,23.2,1.2
