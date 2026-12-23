@@ -172,6 +172,7 @@ def build_index(repo: Path = REPO, db: Path | None = None) -> Path:
                             description TEXT, keywords TEXT, fields TEXT);
         CREATE TABLE params (mpn TEXT, name TEXT, num REAL, txt TEXT);
         CREATE INDEX params_idx ON params (name, num);
+        CREATE INDEX params_mpn ON params (mpn);
         CREATE INDEX parts_cat ON parts (category, land);
     """)
     for sym in sorted(repo.glob("parts/*/*/symbols/*.kicad_sym")):
