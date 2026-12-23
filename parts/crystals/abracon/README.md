@@ -38,7 +38,7 @@ and stability as `D30` (-40 to +85 °C, ±30 ppm). The codes are in `data/series
 | `data/parts/*.csv` | Part numbers in stock at distributors, from [Abracon's inventory search](https://dilp.netcomponents.com/abracon.html), 2026-12-23. `also`: other spelling of the same part |
 | `data/left_out.csv` | Numbers from that search that were left out, and why |
 
-The datasheet PDFs are not in the repository yet; `data/series.toml` has their addresses.
+The datasheet PDFs are not in the repository; `data/series.toml` has their addresses.
 
 ## How it is generated
 

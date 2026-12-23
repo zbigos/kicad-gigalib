@@ -54,7 +54,7 @@ library has the datasheet's spelling and the other one is in the keywords.
 | `data/parts/*.csv` | Part numbers in stock at distributors, from [Abracon's inventory search](https://dilp.netcomponents.com/abracon.html), 2026-12-23. For AX5 also the numbers printed in its datasheet (page 9), for AX7 the printed example |
 | `data/left_out.csv` | Numbers from that search that were left out, and why |
 
-The datasheet PDFs are not in the repository yet; `data/series.toml` has their addresses.
+The datasheet PDFs are not in the repository; `data/series.toml` has their addresses.
 
 ## How it is generated
 
