@@ -6,6 +6,7 @@ and 3D model filled in.
 
 | Part type | Vendor | Contents | Parts | Footprints |
 |---|---|---|---|---|
+| [LEDs](parts/leds/wurth/) | Würth Elektronik | WL-SMCC and WL-SMCW chip LEDs, 7 colours; 0402 to 1206 | 28 | 28 |
 | [MLCC](parts/mlcc/murata/) | Murata | GRM, GRT, GCM, GJM, GQM, GCJ, GRJ; 008004 to 2220 | 22,259 | 290 |
 | [Resistors](parts/resistors/panasonic/) | Panasonic | ERJ thick film: general, precision, anti-sulfur, current sense, wide terminal; 01005 to 2512 | 18,213 | 26 |
 | [Can capacitors](parts/electrolytic/panasonic/) | Panasonic | Aluminium FK, FN, TG and polymer hybrid Z series, incl. anti-vibration; 4 to 18 mm | 1,176 | 31 |
@@ -50,7 +51,7 @@ KiCad 8 or newer.
 
 ### Database library
 
-Instead of 68 symbol libraries, you can have one searchable table per part type:
+Instead of 69 symbol libraries, you can have one searchable table per part type:
 
 ```sh
 python tools/make_db.py          # writes database/ (not in git)

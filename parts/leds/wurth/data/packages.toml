@@ -1,0 +1,53 @@
+# Würth WL-SMCC (0402) and WL-SMCW (0603, 0805, 1206) chip LEDs, mm.
+# Read from the drawing on page 1 of each part's datasheet (all colours of a size share it).
+# pad_span/pad_l/pad_w: Würth's recommended land pattern. pcb_h: substrate thickness.
+# lens_l: lens length along the pads; the lens is as wide as the body.
+# terminal_gap: distance between the two bottom terminals.
+
+[packages."0402"]        # 150040xS73240
+case_metric = "1005"
+body_l = 1.0
+body_w = 0.5
+height = 0.4
+pcb_h = 0.18
+lens_l = 1.0
+terminal_gap = 0.5
+pad_span = 1.7
+pad_l = 0.6
+pad_w = 0.6
+
+[packages."0603"]        # 150060xS75000
+case_metric = "1608"
+body_l = 1.6
+body_w = 0.8
+height = 0.7
+pcb_h = 0.3
+lens_l = 1.1
+terminal_gap = 0.7
+pad_span = 2.4
+pad_l = 0.8
+pad_w = 0.8
+
+[packages."0805"]        # 150080xS75000
+case_metric = "2012"
+body_l = 2.0
+body_w = 1.25
+height = 0.7
+pcb_h = 0.3
+lens_l = 1.4
+terminal_gap = 1.2
+pad_span = 3.2
+pad_l = 1.1
+pad_w = 1.3
+
+[packages."1206"]        # 150120xS75000
+case_metric = "3216"
+body_l = 3.2
+body_w = 1.6
+height = 0.68
+pcb_h = 0.28
+lens_l = 2.0
+terminal_gap = 2.0
+pad_span = 4.4
+pad_l = 1.4
+pad_w = 1.6
