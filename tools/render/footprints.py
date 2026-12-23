@@ -134,7 +134,7 @@ def main() -> None:
     for i, (name, colour) in enumerate(COLOUR.items()):
         key.add_patch(Rectangle((0.5, i * 1.1 + 0.6), 0.8, 0.6, color=colour))
         key.text(1.8, i * 1.1 + 0.9, name, color="white", va="center", fontsize=13)
-    fig.savefig(args.out, dpi=95, facecolor=BACK)
+    fig.savefig(args.out, dpi=95, facecolor=BACK, bbox_inches="tight", pad_inches=0.2)
     print(f"{args.out}  {len(files)} footprints")
 
 
