@@ -17,7 +17,7 @@ and 3D model filled in.
 | [Power inductors](parts/inductors/abracon/) | Abracon | AOTA-B201610S3R3-101-T, polarized, 3.3 uH; 0806 | 1 | 1 |
 | [Ferrite beads](parts/ferrites/murata/) | Murata | High-current BLM15PX, BLM18S, BLM21S, BLM31K/S, BLM41PG, BLE32P/S; 12 to 1000 Ohm, up to 20 A; 0402 to 1806 | 140 | 10 |
 | [LDOs](parts/ldo/ti/) | Texas Instruments | TPS7A20, TPS7A47, TLV767, TLV1117, LM1117, LM3480 | 212 | 13 |
-| [MOSFETs](parts/mosfets/infineon/) | Infineon | OptiMOS, SIPMOS and small signal, incl. automotive; P-channel 20 to 250 V, N-channel 15 to 30 V; SOT-323 to D2PAK | 157 | 44 |
+| [MOSFETs](parts/mosfets/infineon/) | Infineon | OptiMOS, SIPMOS and small signal, incl. automotive; P-channel 20 to 250 V, N-channel 15 to 30 V; SOT-323 to D2PAK | 157 | 25 |
 | [Spacers](parts/spacers/wurth/) | Wurth Elektronik | WA-SMST and WA-SMSA SMT spacers, through hole and M3 / M4 | 158 | 85 |
 
 Each vendor folder has a README on what is in it, where the data came from, how

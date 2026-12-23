@@ -3,7 +3,7 @@
 	(generator "gigalib")
 	(generator_version "1.0")
 	(layer "F.Cu")
-	(descr "Infineon PG-TSON-8-4, PQFN-3.3x3.3, Infineon's recommended footprint")
+	(descr "Infineon PG-TSON-8-4, PG-TSON-8-5, PQFN-3.3x3.3, Infineon's recommended footprint")
 	(tags "Infineon MOSFET PQFN-3.3x3.3")
 	(attr smd)
 	(property "Reference" "REF**" (at 0 -2.75 0) (layer "F.SilkS") (uuid "d534381e-fae4-5e7c-849b-a681ad912c34")

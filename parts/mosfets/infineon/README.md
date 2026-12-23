@@ -4,13 +4,17 @@ The parts come in batches, one symbol library each. So far:
 
 | Library | Parts | | Footprints |
 |---|---|---|---|
-| `Infineon_MOSFETs_P` | 85 | P-channel, 20 to 250 V, 51 of them automotive | 25 |
-| `Infineon_MOSFETs_N_40V` | 58 | N-channel, 15 to 30 V | 23 |
+| `Infineon_MOSFETs_P` | 85 | P-channel, 20 to 250 V, 51 of them automotive | 13 |
+| `Infineon_MOSFETs_N_40V` | 58 | N-channel, 15 to 30 V | 16 |
 | `Infineon_MOSFETs_N_Auto` | 14 | N-channel, 20 to 30 V, automotive | 4 |
 
-All are "active and preferred" at Infineon on 2026-12-23, surface mount, one silicon transistor per package. The
-footprints are in one library, `Infineon_MOSFETs`. A footprint's name ends in Infineon's own package name:
-`PQFN-5x6_Infineon_PG-TDSON-8-34`.
+All are "active and preferred" at Infineon on 2026-12-23, surface mount, one silicon transistor per package.
+
+The footprints are in one library, `Infineon_MOSFETs`. A footprint's name ends in Infineon's own package name:
+`PQFN-5x6_Infineon_PG-TDSON-8-7`. Infineon has several names for some shapes: PG-TDSON-8-1, -5, -6, -45 and -58 have the same
+pads, paste and body as PG-TDSON-8-7. Such packages share one footprint, named after the one used by most parts; see the
+`footprint` column in `data/packages.csv`. Bodies in a group may differ by up to 0.3 mm (DPAK tabs). The `Package` field
+of a symbol has the exact name.
 
 ## What a part looks like
 
@@ -28,7 +32,7 @@ the first shows.
 | `data/parts.csv` | Infineon's product table (Excel export, 2026-12-23) for the ratings; each part's datasheet for pinout and gate voltages, see `read_datasheets.py` |
 | `data/lands.json` | Infineon's footprint drawings, `datasheets/*_fpd.jpg` |
 | `data/outlines.json` | Infineon's package outline drawings, `datasheets/*_spo.jpg` |
-| `data/packages.csv` | Which drawings each package uses |
+| `data/packages.csv` | Which drawings and which footprint each package uses |
 
 ## How it is generated
 
@@ -68,7 +72,6 @@ The lettering reads with pin 1 at the lower left. It isn't what Infineon prints 
 - **Rds(on) and Qg at 10 V are missing** on 18 and 20 parts, most of them not rated at 10 V, and Id on 2. Infineon's table
   doesn't have them.
 - **Vgs(th) without a typical value** (20 parts): the datasheet only gives min and max.
-- **PG-SOT323-3-3, PG-TDSON-8-58, PG-TO252-3-1, PG-TTFN-9-1:** no outline drawing; the model is that of the nearest variant.
 
 Left out of the P-channel parts: BSR315P, BSR316P, BSR92P (SC-59) and BSV236SP (SOT-363) without a package drawing,
 BSZ086P03NS3E G with an unclear package variant, and the dual BSL308PE. Left out of the N-channel parts up to 30 V: BSR802N

@@ -3,7 +3,7 @@
 	(generator "gigalib")
 	(generator_version "1.0")
 	(layer "F.Cu")
-	(descr "Infineon PG-TO252-3-313, DPAK, Infineon's recommended footprint, solder-mask defined")
+	(descr "Infineon PG-TO252-3-313, PG-TO252-3-1, PG-TO252-3-11, PG-TO252-3-311, DPAK, Infineon's recommended footprint, solder-mask defined")
 	(tags "Infineon MOSFET DPAK")
 	(attr smd)
 	(property "Reference" "REF**" (at 0 -4.35 0) (layer "F.SilkS") (uuid "4a42ef77-708b-5756-841a-a91d7edcb5ca")

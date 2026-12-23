@@ -198,10 +198,8 @@ def main() -> None:
     n = 0
     with open(pk.DATA / "parts.csv", encoding="utf-8", newline="") as fh:
         used = {r["package"] for r in csv.DictReader(fh)}
-    for package, p in pk.load().items():
-        if package not in used:
-            continue
-        dst = HERE / "3dmodels" / f"{LIB}.3dshapes" / f"{pk.footprint_name(package, p['name'])}.step"
+    for package, p in {p["package"]: p for k, p in pk.load().items() if k in used}.items():
+        dst = HERE / "3dmodels" / f"{LIB}.3dshapes" / f"{pk.footprint_name(p)}.step"
         if (args.packages and package not in args.packages) or (dst.exists() and not args.force):
             continue
         write(build(package, p), dst, compact=True)

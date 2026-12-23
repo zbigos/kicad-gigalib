@@ -70,7 +70,7 @@ def paste(shape: dict) -> str:
 
 
 def footprint(package: str, p: dict) -> str:
-    name = pk.footprint_name(package, p["name"])
+    name = pk.footprint_name(p)
     g.uid_scope(name)
     land, outline, (ox, oy) = p["land"], p["outline"], p["offset"]
     smd = land["mask"] == "smd"
@@ -127,7 +127,7 @@ def footprint(package: str, p: dict) -> str:
         "(at 0 ", f"(at {g.f(ox)} ").replace("(size 0.8 0.8) (thickness 0.12)",
                                                f"(size {size:g} {size:g}) (thickness {size * 0.15:g})")
     kind = {"smd": "solder-mask defined", "nsmd": "non solder-mask defined"}.get(land["mask"], "")
-    descr = ", ".join(t for t in (f"Infineon {package}", p["name"], "Infineon's recommended footprint", kind) if t)
+    descr = ", ".join(t for t in (f"Infineon {package}", *p["also"], p["name"], "Infineon's recommended footprint", kind) if t)
     return (f"(footprint {g.q(name)}\n\t(version {g.FP_VERSION})\n\t(generator {g.q(g.GENERATOR)})\n"
             f"\t(generator_version \"1.0\")\n\t(layer \"F.Cu\")\n\t(descr {g.q(descr)})\n"
             f"\t(tags {g.q('Infineon MOSFET ' + p['name'])})\n\t(attr smd)\n"
@@ -255,7 +255,7 @@ def part_symbol(r: dict, base: str, p: dict) -> str:
     prop = g.symbol_property
     return (f"\t(symbol {g.q(r['mpn'])}\n\t\t(extends {g.q(base)})\n"
             + shown("Reference", "Q", 2.54) + shown("Value", r["mpn"], 0)
-            + prop("Footprint", f"{LIB}:{pk.footprint_name(r['package'], p['name'])}", 0, 0)
+            + prop("Footprint", f"{LIB}:{pk.footprint_name(p)}", 0, 0)
             + prop("Datasheet", r["datasheet"], 0, 0) + prop("Description", descr, 0, 0) + shown("Spec", spec, -2.54)
             + "".join(prop(k, v, 0, 0) for k, v in fields if v)
             + prop("ki_keywords", f"MOSFET transistor {r['channel']}-channel Infineon {r['technology']} {p['name']}", 0, 0)
@@ -291,12 +291,13 @@ def main() -> None:
     P = pk.load()
     used = {r["package"] for r in csv.DictReader(open(pk.DATA / "parts.csv", encoding="utf-8", newline=""))}
     P = {k: v for k, v in P.items() if k in used}
+    drawn = {p["package"]: p for p in P.values()}
     folder = HERE / "footprints" / f"{LIB}.pretty"
     folder.mkdir(parents=True, exist_ok=True)
     for old in folder.glob("*.kicad_mod"):
         old.unlink()
-    for package, p in P.items():
-        (folder / f"{pk.footprint_name(package, p['name'])}.kicad_mod").write_text(footprint(package, p), encoding="utf-8")
+    for package, p in drawn.items():
+        (folder / f"{pk.footprint_name(p)}.kicad_mod").write_text(footprint(package, p), encoding="utf-8")
 
     with open(pk.DATA / "parts.csv", encoding="utf-8", newline="") as fh:
         parts = list(csv.DictReader(fh))
@@ -320,7 +321,7 @@ def main() -> None:
             f"(kicad_symbol_lib\n\t(version {g.SYM_VERSION})\n\t(generator {g.q(g.GENERATOR)})\n"
             f'\t(generator_version "1.0")\n' + "".join(bases.values()) + "".join(derived) + ")\n", encoding="utf-8")
         print(f"{lib}: {len(derived)} MOSFETs, {len(bases)} base symbols")
-    print(f"{len(P)} footprints")
+    print(f"{len(drawn)} footprints")
 
 
 if __name__ == "__main__":

@@ -3,7 +3,7 @@
 	(generator "gigalib")
 	(generator_version "1.0")
 	(layer "F.Cu")
-	(descr "Infineon PG-SOT223-4-21, SOT-223, Infineon's recommended footprint")
+	(descr "Infineon PG-SOT223-4-21, PG-SOT223-4-32, SOT-223, Infineon's recommended footprint")
 	(tags "Infineon MOSFET SOT-223")
 	(attr smd)
 	(property "Reference" "REF**" (at 0 -4.35 0) (layer "F.SilkS") (uuid "02d40969-16dc-5662-99e9-d64952418c4d")

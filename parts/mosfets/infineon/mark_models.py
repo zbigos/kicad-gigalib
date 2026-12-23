@@ -29,7 +29,7 @@ def main() -> None:
     def mark(mpn: str, dst: Path) -> None:
         write(make_models.build(parts[mpn], packages[parts[mpn]], mpn), dst, compact=True)
 
-    marking.run("Infineon MOSFET", {m: pk.footprint_name(k, packages[k]["name"]) for m, k in parts.items()}, mark)
+    marking.run("Infineon MOSFET", {m: pk.footprint_name(packages[k]) for m, k in parts.items()}, mark)
 
 
 if __name__ == "__main__":

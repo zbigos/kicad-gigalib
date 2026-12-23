@@ -3,7 +3,7 @@
 	(generator "gigalib")
 	(generator_version "1.0")
 	(layer "F.Cu")
-	(descr "Infineon PG-SOT23-3-5, SOT-23, Infineon's recommended footprint, non solder-mask defined")
+	(descr "Infineon PG-SOT23-3-5, PG-SOT23-3-18, SOT-23, Infineon's recommended footprint, non solder-mask defined")
 	(tags "Infineon MOSFET SOT-23")
 	(attr smd)
 	(property "Reference" "REF**" (at 0 -2.55 0) (layer "F.SilkS") (uuid "ca0444cd-3be7-5d97-9b55-3c57e2cb9a7b")

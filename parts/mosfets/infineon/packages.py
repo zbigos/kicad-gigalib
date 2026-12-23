@@ -83,21 +83,31 @@ def inside(p: Pt, pts: list[Pt]) -> bool:
 
 
 def load() -> dict[str, dict]:
-    """{package: {"land": ..., "outline": ..., "name", "offset"}}. offset = middle of the body on the footprint."""
+    """{package: {"land", "outline", "name", "offset", "package", "also"}}. offset = middle of the body on the footprint.
+
+    Infineon has several names for some shapes. Packages with the same pads share one footprint: they all get the
+    entry of the one in the "footprint" column, whose "package" is that one and whose "also" lists the others."""
     lands = json.loads((DATA / "lands.json").read_text(encoding="utf-8"))
     outlines = json.loads((DATA / "outlines.json").read_text(encoding="utf-8"))
-    out = {}
+    out, shared = {}, {}
     with open(DATA / "packages.csv", encoding="utf-8", newline="") as fh:
         for row in csv.DictReader(fh):
+            shared[row["package"]] = row["footprint"]
+            if row["footprint"] != row["package"]:
+                continue
             land, outline = lands[row["land"]], outlines[row["outline"]]
             if row["tab"]:                                  # the tab has a pad number of its own in this package
                 big = max(land["pads"], key=lambda q: area(corners(q)))
                 land = land | {"pads": [q | {"pins": [row["tab"]]} if q is big else q for q in land["pads"]]}
             x0, y0, x1, y1 = land["body"] if land.get("body") else outline["body"]
             out[row["package"]] = {"land": land, "outline": outline, "name": row["name"],
-                                   "offset": (round((y0 + y1) / 2, 4), round((x0 + x1) / 2, 4))}
-    return out
+                                   "offset": (round((y0 + y1) / 2, 4), round((x0 + x1) / 2, 4)),
+                                   "package": row["package"], "also": []}
+    for k, v in shared.items():
+        if k != v:
+            out[v]["also"].append(k)
+    return {k: out[v] for k, v in shared.items()}
 
 
-def footprint_name(package: str, name: str) -> str:
-    return f"{name}_Infineon_{package}"
+def footprint_name(p: dict) -> str:
+    return f"{p['name']}_Infineon_{p['package']}"
