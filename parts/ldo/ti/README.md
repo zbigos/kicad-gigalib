@@ -31,6 +31,7 @@ Pins with the same name are stacked on one position; only the first is visible.
 | `data/parts/*.csv` | Packaging table of each datasheet: part number, package, status, marking |
 | `data/series.toml` | Ratings and pinouts, with notes on the test conditions |
 | `data/packages.toml` | TI's "EXAMPLE BOARD LAYOUT" and stencil drawings |
+| `data/outlines.toml` | TI's "PACKAGE OUTLINE" drawings, for the 3D models |
 | `datasheets/` | The current revisions, checked 2026-12-23 |
 
 ## How it is generated
@@ -39,6 +40,10 @@ Pins with the same name are stacked on one position; only the first is visible.
 python parts/ldo/ti/generate.py       # symbols, footprints
 python parts/ldo/ti/make_models.py    # missing 3D models (needs cadquery-ocp)
 ```
+
+**3D models** are drawn from TI's outline drawings, at the middle of the tolerances. Bend radii, draft
+angles and the height of the leads at the body are scaled off the drawing. TO-263 (KTT0003A) uses the
+KTT0003B outline.
 
 **Footprints** follow TI's drawings, including the copper that runs under the solder mask on X2SON
 and HVSSOP, and the thermal vias. Large thermal pads and tabs get their paste in several windows.

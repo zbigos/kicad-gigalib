@@ -7,7 +7,7 @@ next to this file:
     symbols/TI_LDO.kicad_sym           a base symbol per series and pinout, a
                                        derived one per orderable part number
     footprints/TI_Packages.pretty/     from TI's own "EXAMPLE BOARD LAYOUT"
-    data/generated/models.json         input for make_models.py
+    data/generated/models.json         lead positions for make_models.py
 
 Python 3.11+, standard library only.
 
@@ -46,8 +46,6 @@ BODY = {
     "KTT3": (-2.9, 5.74, -5.08, 5.08, 4.4, (0.6, 7.17, 4.0)),       # D2PAK
 }
 BODY["KTT3A"] = BODY["KTT3"]
-LEAD_W = {"DCY4": {"4": 3.0}}                                       # lead width overrides by pad
-STUBS = {"NDP3": [(0.0, 0.76)], "KVU3": [(0.0, 0.76)]}             # pin 2 cut off, no pad
 
 
 # ------------------------------------------------------------------ data --
@@ -435,36 +433,10 @@ def footprint(key: str, pk: dict, model_dir: str) -> tuple[str, dict]:
             + f"\t(model {g.q(md + '/' + name + '.step')}\n"
               f"\t\t(offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))\n)\n")
 
-    # model spec
-    leads, plates = [], []
-    lwmax = pk.get("lead_width_max")
-    for p, b in zip(pads, boxes):
-        kind = p.get("pad_type", "smd")
-        if (kind == "thermal") or (kind == "tab" and key in BODY and BODY[key][5]):
-            if style == "nolead" or style == "gullwing" and kind == "thermal":
-                hx = min(b.hx, (x1 - x0) / 2 - 0.15) * 0.9
-                hy = min(b.hy, (y1 - y0) / 2 - 0.15) * 0.9
-                if p.get("shape", "").startswith("diamond"):
-                    hx = hy = p["w"] / 2 * 0.9
-                plates.append((b.cx - hx, b.cx + hx, b.cy - hy, b.cy + hy, 0.04 if style == "nolead" else 0.08))
-            continue
-        lw = LEAD_W.get(key, {}).get(p["num"])
-        if lw is None:
-            along = p["h"] if abs(p["x"]) > abs(p["y"]) or style == "bga" else p["w"]
-            lw = min(0.85 * along, (lwmax or along) * 0.92) if style != "bga" else p["w"] * 1.1
-        leads.append((p["x"], p["y"], p["w"], p["h"], lw))
-    if tab:
-        plates.append((tab[0], tab[1], -tab[2], tab[2], 0.5 if H > 3 else 0.5))
-    body = (x0, x1, y0, y1)
-    rp = max(0.06, min(0.5, 0.08 * min(x1 - x0, y1 - y0)))
-    pin1 = (x0 + 2.2 * rp + 0.05, (p1.cy if style != "bga" else y0 + 2.2 * rp + 0.05)) if style != "bga" else (x0 + 0.12, y0 + 0.12)
-    if style == "gullwing" and abs(p1.cy) < (y1 - y0) / 2 - 2.2 * rp - 0.05:
-        pin1 = (x0 + 2.2 * rp + 0.1, max(y0 + 2.2 * rp + 0.05, p1.cy))
-    else:
-        pin1 = (x0 + 2.2 * rp + 0.05, y0 + 2.2 * rp + 0.05) if style != "bga" else (x0 + 0.12, y0 + 0.12)
-    so = {"bga": pk.get("ball_height_max", 0.13) * 0.8}.get(style, 0.1 if style == "gullwing" else 0.0)
-    spec = {"style": style, "body": body, "H": H if style != "bga" else pk["height_max"] * 0.95,
-            "standoff": so, "leads": leads, "plates": plates, "stubs": STUBS.get(key, []), "pin1": pin1}
+    # lead positions for make_models.py; everything else is in data/outlines.toml
+    spec = {"leads": [(p["x"], p["y"]) for p in pads
+                      if p.get("pad_type", "smd") != "thermal"
+                      and not (p.get("pad_type") == "tab" and key in BODY and BODY[key][5])]}
     return text, spec
 
 
