@@ -38,12 +38,12 @@ MASK_OVER = 0.05     # copper under the solder mask on mask-defined pads (TI: 0.
 
 # Package body in footprint coordinates where TI's body_x/body_y don't map
 # straight onto the footprint (leads along y, or a tab that offsets the body).
-# (x0, x1, y0, y1, height, tab plate (x0, x1, half width) or None)
+# (x0, x1, y0, y1, height, tab (end x, half width) or None)
 BODY = {
     "DCY4": (-1.75, 1.75, -3.25, 3.25, 1.6, None),                  # SOT-223: tab is a wide lead
-    "NDP3": (-2.3, 3.8, -3.29, 3.29, 2.3, (-0.5, 4.8, 2.6)),        # DPAK
-    "KVU3": (-2.4, 3.7, -3.3, 3.3, 2.3, (-0.5, 4.75, 2.6)),         # DPAK (KVU)
-    "KTT3": (-2.9, 5.74, -5.08, 5.08, 4.4, (0.6, 7.17, 4.0)),       # D2PAK
+    "NDP3": (-2.345, 3.75, -3.27, 3.27, 2.4, (4.825, 2.605)),       # DPAK
+    "KVU3": (-2.4, 3.695, -3.26, 3.26, 2.4, (4.775, 2.605)),        # DPAK (KVU)
+    "KTT3": (-2.9, 5.74, -5.08, 5.08, 4.55, (7.0, 5.08)),           # D2PAK
 }
 BODY["KTT3A"] = BODY["KTT3"]
 
@@ -370,6 +370,44 @@ def style_of(key, pk) -> str:
     return "gullwing"
 
 
+def rounded_hull(pts: list, m: float) -> list:
+    """Outline of the convex hull of pts grown by m: straight sides, arcs of radius m."""
+    pts = sorted(set((round(x, 4), round(y, 4)) for x, y in pts))
+
+    def half(seq):
+        out = []
+        for p in seq:
+            while len(out) > 1 and ((out[-1][0] - out[-2][0]) * (p[1] - out[-2][1])
+                                    - (out[-1][1] - out[-2][1]) * (p[0] - out[-2][0])) <= 1e-9:
+                out.pop()
+            out.append(p)
+        return out[:-1]
+
+    hull = half(pts) + half(pts[::-1])
+    normals = []
+    for (ax, ay), (bx, by) in zip(hull, hull[1:] + hull[:1]):
+        d = math.hypot(bx - ax, by - ay)
+        normals.append(((by - ay) / d, -(bx - ax) / d))
+    segs = []
+    for i, (x, y) in enumerate(hull):
+        (ux, uy), (vx, vy) = normals[i - 1], normals[i]
+        k = m / math.hypot(ux + vx, uy + vy)
+        nx, ny = hull[(i + 1) % len(hull)]
+        end = (x + m * vx, y + m * vy)
+        segs.append(("arc", (x + m * ux, y + m * uy), (x + k * (ux + vx), y + k * (uy + vy)), end))
+        segs.append(("line", end, (nx + m * vx, ny + m * vy)))
+    return segs
+
+
+def pin1_triangle(tip: float, y: float, h: float) -> str:
+    """Filled triangle of height h pointing right; the round outline rounds its corners."""
+    r = 0.13 * h
+    x1, x0, hy = tip - r, tip - 0.85 * h + r, h / 2 - r
+    pts = " ".join(f"(xy {g.f(a)} {g.f(b)})" for a, b in ((x1, y), (x0, y - hy), (x0, y + hy)))
+    return (f"\t(fp_poly (pts {pts})\n\t\t(stroke (width {g.f(2 * r)}) (type solid)) (fill solid) "
+            f"(layer \"F.SilkS\") (uuid {g.q(g.uid())}))\n")
+
+
 def footprint(key: str, pk: dict, model_dir: str) -> tuple[str, dict]:
     name = fp_name(key, {key: pk})
     g.uid_scope(name)
@@ -387,35 +425,30 @@ def footprint(key: str, pk: dict, model_dir: str) -> tuple[str, dict]:
     sb = g.RRect((x0 + x1) / 2, (y0 + y1) / 2, (x1 - x0) / 2 + off, (y1 - y0) / 2 + off, 0)
     silk = g.draw(g.clip_path(sb.prims(), keep, min_len=0.1), "F.SilkS", SW)
 
-    # pin-1 dot, clear of copper and silk
-    p1 = next(b for b, p in zip(boxes, pads) if p["num"] in ("1", "A1"))
-    if style == "bga":
-        dot = (sb.cx - sb.hx - 0.2, sb.cy - sb.hy - 0.2)
-    else:
-        dx = min(p1.cx - p1.hx, sb.cx - sb.hx) - CLEAR - SW * 1.5
-        dot = (dx, p1.cy)
-    dr = SW * 0.8
-    silk += (f"\t(fp_circle (center {g.f(dot[0])} {g.f(dot[1])}) (end {g.f(dot[0] + dr)} {g.f(dot[1])})\n"
-             f"\t\t(stroke (width {g.f(SW)}) (type solid)) (fill yes) (layer \"F.SilkS\") (uuid {g.q(g.uid())}))\n")
-
     # fab: body with a chamfered pin-1 corner, tab outline beyond the body
     c = min(1.0, 0.25 * min(x1 - x0, y1 - y0))
     pts = [(x0 + c, y0), (x1, y0), (x1, y1), (x0, y1), (x0, y0 + c)]
     fab = "".join(g.line(*pts[i], *pts[(i + 1) % len(pts)], "F.Fab", g.FAB_W) for i in range(len(pts)))
-    if tab and tab[1] > x1:
-        fab += (g.line(x1, -tab[2], tab[1], -tab[2], "F.Fab", g.FAB_W) + g.line(tab[1], -tab[2], tab[1], tab[2], "F.Fab", g.FAB_W)
-                + g.line(tab[1], tab[2], x1, tab[2], "F.Fab", g.FAB_W))
-
-    # courtyard
-    m = g.CRT_MARGIN
-    xs = [x0, x1] + [b.cx - b.hx for b in boxes] + [b.cx + b.hx for b in boxes]
-    ys = [y0, y1] + [b.cy - b.hy for b in boxes] + [b.cy + b.hy for b in boxes]
     if tab:
-        xs.append(tab[1])
-    cx0, cx1 = math.floor((min(xs) - m) * 100) / 100, math.ceil((max(xs) + m) * 100) / 100
-    cy0, cy1 = math.floor((min(ys) - m) * 100) / 100, math.ceil((max(ys) + m) * 100) / 100
-    crt = "".join(g.line(*a, *b, "F.CrtYd", g.CRT_W) for a, b in (
-        ((cx0, cy0), (cx1, cy0)), ((cx1, cy0), (cx1, cy1)), ((cx1, cy1), (cx0, cy1)), ((cx0, cy1), (cx0, cy0))))
+        tx, ty = tab
+        fab += (g.line(x1, -ty, tx, -ty, "F.Fab", g.FAB_W) + g.line(tx, -ty, tx, ty, "F.Fab", g.FAB_W)
+                + g.line(tx, ty, x1, ty, "F.Fab", g.FAB_W))
+
+    # courtyard: convex hull of body, pads and tab, grown by the margin, corners rounded
+    m = g.CRT_MARGIN
+    pts = [(x, y) for x in (x0, x1) for y in (y0, y1)]
+    for b, p in zip(boxes, pads):
+        pts += [tuple(q) for q in p.get("polygon", ())] or [(b.cx + i * b.hx, b.cy + j * b.hy)
+                                                            for i in (-1, 1) for j in (-1, 1)]
+    if tab:
+        pts += [(tab[0], -tab[1]), (tab[0], tab[1])]
+    crt = g.draw(rounded_hull(pts, m), "F.CrtYd", g.CRT_W)
+    cx0 = min(x for x, _ in pts) - m
+    cy0, cy1 = min(y for _, y in pts) - m, max(y for _, y in pts) + m
+
+    # pin 1: rounded triangle just outside the courtyard, pointing at the pad
+    p1 = next(b for b, p in zip(boxes, pads) if p["num"] in ("1", "A1"))
+    silk += pin1_triangle(cx0 - g.CRT_W, p1.cy, min(1.0, max(0.4, 0.15 * min(x1 - x0, y1 - y0))))
 
     padtxt = "".join(pad_text(p, pk) for p in pads)
     descr = (f"TI {pk['name']} ({pk['ti_designator']}), drawing {pk['drawing_layout']}, "
