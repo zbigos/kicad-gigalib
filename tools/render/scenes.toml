@@ -25,6 +25,7 @@ rows = [
     "CP_Panasonic_D8x10.2 @ EEEFK1V101P",
     "L_Vishay_IHLE-4040DD",
     "TO-263-3_TI_KTT0003B",
+    "TO-263-5_TI_KTT0005B",
     "Spacer_Wurth_D4.5_L8",
     "Spacer_Wurth_M4_L9",
   ],
@@ -404,6 +405,12 @@ rows = [
 gap = 1.5
 margin = 1.2
 rows = [
+  [
+    "TO-263-5_TI_KTT0005B",
+    "HVSSOP-8-PowerPAD_TI_DGN0008D",
+    "VSON-8-3x3_TI_DRB0008A",
+    "SOT-23-THIN-5_TI_DDC0005A",
+  ],
   [
     "TO-263-3_TI_KTT0003B",
     "TO-252-3_TI_NDP0003B",

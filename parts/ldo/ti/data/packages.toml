@@ -1051,3 +1051,381 @@ h = 10.8
 pad_type = "tab"
 shape = "polygon"
 polygon = [[0.635, -4.165], [5.715, -4.165], [5.715, -5.4], [7.625, -5.4], [7.625, 5.4], [5.715, 5.4], [5.715, 4.165], [0.635, 4.165]]
+
+[packages.DDC5]
+name = "SOT-23-THIN-5"
+ti_designator = "DDC"
+pins = 5
+drawing_outline = "DDC0005A 4220752/C 08/2024"
+drawing_layout = "DDC0005A 4220752/C 08/2024"
+drawing_stencil = "DDC0005A 4220752/C 08/2024"
+source_datasheet = "tps723 p.38-40"
+body_x = 1.6
+body_y = 2.9
+height_max = 1.1
+height_nom = 0.9
+mask_style = "non-solder-mask-defined (NSMD, preferred)"
+
+[[packages.DDC5.pads]]
+num = "1"
+x = -1.35
+y = -0.95
+w = 1.1
+h = 0.6
+
+[[packages.DDC5.pads]]
+num = "2"
+x = -1.35
+y = 0.0
+w = 1.1
+h = 0.6
+
+[[packages.DDC5.pads]]
+num = "3"
+x = -1.35
+y = 0.95
+w = 1.1
+h = 0.6
+
+[[packages.DDC5.pads]]
+num = "4"
+x = 1.35
+y = 0.95
+w = 1.1
+h = 0.6
+
+[[packages.DDC5.pads]]
+num = "5"
+x = 1.35
+y = -0.95
+w = 1.1
+h = 0.6
+
+[packages.DGN8D]
+name = "HVSSOP-8 PowerPAD"
+ti_designator = "DGN"
+pins = 8
+drawing_outline = "DGN0008D 4225481/A 11/2019"
+drawing_layout = "DGN0008D 4225481/A 11/2019"
+drawing_stencil = "DGN0008D 4225481/A 11/2019"
+source_datasheet = "tps7a30 p.39-41"
+body_x = 3.0
+body_y = 3.0
+height_max = 1.1
+height_nom = 1.0
+mask_style = "signal pads NSMD; exposed pad solder-mask defined: copper 2 x 3 mm, opening 1.57 x 1.89"
+
+[[packages.DGN8D.pads]]
+num = "1"
+x = -2.2
+y = -0.975
+w = 1.4
+h = 0.45
+
+[[packages.DGN8D.pads]]
+num = "2"
+x = -2.2
+y = -0.325
+w = 1.4
+h = 0.45
+
+[[packages.DGN8D.pads]]
+num = "3"
+x = -2.2
+y = 0.325
+w = 1.4
+h = 0.45
+
+[[packages.DGN8D.pads]]
+num = "4"
+x = -2.2
+y = 0.975
+w = 1.4
+h = 0.45
+
+[[packages.DGN8D.pads]]
+num = "5"
+x = 2.2
+y = 0.975
+w = 1.4
+h = 0.45
+
+[[packages.DGN8D.pads]]
+num = "6"
+x = 2.2
+y = 0.325
+w = 1.4
+h = 0.45
+
+[[packages.DGN8D.pads]]
+num = "7"
+x = 2.2
+y = -0.325
+w = 1.4
+h = 0.45
+
+[[packages.DGN8D.pads]]
+num = "8"
+x = 2.2
+y = -0.975
+w = 1.4
+h = 0.45
+
+[[packages.DGN8D.pads]]
+num = "9"
+x = 0.0
+y = 0.0
+w = 2.0
+h = 3.0
+pad_type = "thermal"
+mask_opening_w = 1.57
+mask_opening_h = 1.89
+mask_defined = true
+
+[[packages.DGN8D.thermal_vias]]
+x = -0.55
+y = -1.22
+drill = 0.2
+
+[[packages.DGN8D.thermal_vias]]
+x = 0.55
+y = -1.22
+drill = 0.2
+
+[[packages.DGN8D.thermal_vias]]
+x = -0.55
+y = 0.0
+drill = 0.2
+
+[[packages.DGN8D.thermal_vias]]
+x = 0.55
+y = 0.0
+drill = 0.2
+
+[[packages.DGN8D.thermal_vias]]
+x = -0.55
+y = 1.22
+drill = 0.2
+
+[[packages.DGN8D.thermal_vias]]
+x = 0.55
+y = 1.22
+drill = 0.2
+
+[packages.DRB8]
+name = "VSON-8 3x3"
+ti_designator = "DRB"
+pins = 8
+drawing_outline = "DRB0008A 4218875/A 01/2018"
+drawing_layout = "DRB0008A 4218875/A 01/2018"
+drawing_stencil = "DRB0008A 4218875/A 01/2018"
+source_datasheet = "tps7a30 p.35-37"
+body_x = 3.0
+body_y = 3.0
+height_max = 1.0
+height_nom = 0.9
+mask_style = "non-solder-mask-defined (NSMD, preferred)"
+
+[[packages.DRB8.pads]]
+num = "1"
+x = -1.4
+y = -0.975
+w = 0.6
+h = 0.31
+
+[[packages.DRB8.pads]]
+num = "2"
+x = -1.4
+y = -0.325
+w = 0.6
+h = 0.31
+
+[[packages.DRB8.pads]]
+num = "3"
+x = -1.4
+y = 0.325
+w = 0.6
+h = 0.31
+
+[[packages.DRB8.pads]]
+num = "4"
+x = -1.4
+y = 0.975
+w = 0.6
+h = 0.31
+
+[[packages.DRB8.pads]]
+num = "5"
+x = 1.4
+y = 0.975
+w = 0.6
+h = 0.31
+
+[[packages.DRB8.pads]]
+num = "6"
+x = 1.4
+y = 0.325
+w = 0.6
+h = 0.31
+
+[[packages.DRB8.pads]]
+num = "7"
+x = 1.4
+y = -0.325
+w = 0.6
+h = 0.31
+
+[[packages.DRB8.pads]]
+num = "8"
+x = 1.4
+y = -0.975
+w = 0.6
+h = 0.31
+
+[[packages.DRB8.pads]]
+num = "9"
+x = 0.0
+y = 0.0
+w = 1.5
+h = 1.75
+pad_type = "thermal"
+
+[[packages.DRB8.pads]]
+num = "9"
+x = -0.325
+y = -1.2875
+w = 0.23
+h = 0.825
+pad_type = "stub"
+
+[[packages.DRB8.pads]]
+num = "9"
+x = -0.325
+y = 1.2875
+w = 0.23
+h = 0.825
+pad_type = "stub"
+
+[[packages.DRB8.pads]]
+num = "9"
+x = 0.325
+y = -1.2875
+w = 0.23
+h = 0.825
+pad_type = "stub"
+
+[[packages.DRB8.pads]]
+num = "9"
+x = 0.325
+y = 1.2875
+w = 0.23
+h = 0.825
+pad_type = "stub"
+
+[[packages.DRB8.thermal_vias]]
+x = 0.0
+y = -0.625
+drill = 0.2
+
+[[packages.DRB8.thermal_vias]]
+x = -0.5
+y = 0.0
+drill = 0.2
+
+[[packages.DRB8.thermal_vias]]
+x = 0.5
+y = 0.0
+drill = 0.2
+
+[[packages.DRB8.thermal_vias]]
+x = 0.0
+y = 0.625
+drill = 0.2
+
+[[packages.DRB8.stencil_ep_openings]]
+x = 0.0
+y = 0.0
+w = 1.34
+h = 1.55
+
+[[packages.DRB8.stencil_ep_openings]]
+x = -0.325
+y = -1.337
+w = 0.23
+h = 0.725
+
+[[packages.DRB8.stencil_ep_openings]]
+x = -0.325
+y = 1.337
+w = 0.23
+h = 0.725
+
+[[packages.DRB8.stencil_ep_openings]]
+x = 0.325
+y = -1.337
+w = 0.23
+h = 0.725
+
+[[packages.DRB8.stencil_ep_openings]]
+x = 0.325
+y = 1.337
+w = 0.23
+h = 0.725
+
+[packages.KTT5]
+name = "TO-263-5 (D2PAK / DDPAK)"
+ti_designator = "KTT"
+pins = 5
+drawing_outline = "KTT0005B TS5B/D"
+drawing_layout = "KTT0005B TS5B/D"
+drawing_stencil = "KTT0005B TS5B/D"
+source_datasheet = "lm2991 p.27 (land pattern recommendation, mirrored to put pins left)"
+body_x = 10.16
+body_y = 8.64
+height_max = 4.72
+mask_style = "non-solder-mask-defined"
+
+[[packages.KTT5.pads]]
+num = "1"
+x = -6.545
+y = -3.4
+w = 2.16
+h = 1.07
+
+[[packages.KTT5.pads]]
+num = "2"
+x = -6.545
+y = -1.7
+w = 2.16
+h = 1.07
+
+[[packages.KTT5.pads]]
+num = "3"
+x = -6.545
+y = 0.0
+w = 2.16
+h = 1.07
+
+[[packages.KTT5.pads]]
+num = "4"
+x = -6.545
+y = 1.7
+w = 2.16
+h = 1.07
+
+[[packages.KTT5.pads]]
+num = "5"
+x = -6.545
+y = 3.4
+w = 2.16
+h = 1.07
+
+[[packages.KTT5.pads]]
+num = "6"
+x = 4.13
+y = 0.0
+w = 6.99
+h = 10.8
+pad_type = "tab"
+shape = "polygon"
+polygon = [[0.635, -4.165], [5.715, -4.165], [5.715, -5.4], [7.625, -5.4], [7.625, 5.4], [5.715, 5.4], [5.715, 4.165], [0.635, 4.165]]

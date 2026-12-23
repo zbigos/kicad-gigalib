@@ -1,0 +1,4 @@
+mpn,series,package,pins,vout_V,vout_range,accuracy,temp_range,reel_qty,status,device_marking,carrier,notes
+TPS7A3301RGWR,TPS7A33,RGW20,20,adj,-33 to -1.18,+-2.5%,-40..125 C,3000,ACTIVE,PXQQ,LARGE T&R,
+TPS7A3301RGWT,TPS7A33,RGW20,20,adj,-33 to -1.18,+-2.5%,-40..125 C,250,ACTIVE,PXQQ,SMALL T&R,
+TPS7A3301RGWTG4,TPS7A33,RGW20,20,adj,-33 to -1.18,+-2.5%,-40..125 C,250,ACTIVE,PXQQ,SMALL T&R,

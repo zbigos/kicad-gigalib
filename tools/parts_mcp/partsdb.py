@@ -383,7 +383,7 @@ class PartsDB:
                         score += 0.1 * p.weight * math.log(b / a)
                         why.append(f"{p.name} {b:g} vs {a:g} (better)")
                 elif p.rule == "max" and isinstance(a, float):
-                    if b > a * (1 + 1e-9):
+                    if b > a + abs(a) * 1e-9:
                         ok = False
                         break
                     if b < a and b > 0:

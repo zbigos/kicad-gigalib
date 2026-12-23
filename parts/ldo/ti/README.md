@@ -1,6 +1,6 @@
 # TI linear regulators (LDOs)
 
-212 orderable part numbers, all active.
+231 orderable part numbers, all active: 212 positive and 19 negative regulators.
 
 | Series | What it is | Packages | Parts |
 |---|---|---|---|
@@ -11,10 +11,22 @@
 | LM3480 | 100 mA, 30 V | SOT-23-3 | 8 |
 | TPS7A47 | 1 A, 35 V, 4 uVrms | VQFN-20 | 6 |
 
+### Negative regulators
+
+| Series | What it is | Output | Packages | Parts |
+|---|---|---|---|---|
+| TPS7A30 | 200 mA, -35 V, **15.1 uVrms** | adj -1.18 to -33 V | HVSSOP-8, VSON-8 | 6 |
+| TPS7A33 | 1 A, -35 V, **16 uVrms** | adj -1.18 to -33 V | VQFN-20 | 3 |
+| TPS723 | 200 mA, -10 V, 60 uVrms | adj -1.186 to -10 V, fixed -2.5 V | SOT-23-5, SOT-23-THIN-5, WSON-6 | 8 |
+| LM2991 | 1 A, -26 V | adj -3 to -24 V | TO-263-5 | 2 |
+
+Their symbols are `U_LDO_NEG_*`, voltages carry their sign and currents are magnitudes.
+
 Symbols are in `TI_LDO`, footprints in `TI_Packages`. The footprint names end in TI's own
 drawing name: `SOT-23-5_TI_DBV0005A`.
 
-Left out: TO-220, and the 8-pin SON versions of LM1117 and TLV1117.
+Left out: TO-220, and the 8-pin SON versions of LM1117 and TLV1117. Also TPS72301DBVT (obsolete),
+TPS72301DDCR and TPS72301DRVR (not recommended for new designs).
 
 ## What a part looks like
 
@@ -33,6 +45,8 @@ Pins with the same name are stacked on one position; only the first is visible.
 | `data/packages.toml` | TI's "EXAMPLE BOARD LAYOUT" and stencil drawings |
 | `data/outlines.toml` | TI's "PACKAGE OUTLINE" drawings, for the 3D models |
 | `datasheets/` | The current revisions, checked 2026-12-23 |
+
+The TO-263-5 land is the "land pattern recommendation" of TI's KTT0005B mechanical drawing, mirrored.
 
 ## How it is generated
 
@@ -61,6 +75,12 @@ and HVSSOP, and the thermal vias. Large thermal pads and tabs get their paste in
 
 ## Check before use
 
+- **TPS723 in WSON-6 (DRV):** TI doesn't say what the thermal pad connects to. It is its own pin, `EP`;
+  don't assume ground on a negative rail without checking.
+- **TPS723:** a new and a legacy chip share each part number. Dropout (280 mV) and Iq (130 uA) are the
+  legacy ones.
+- **LM2991:** the tab (pad 6) is at input potential, not ground. ON/OFF high switches it off.
+- **TPS7A33 input:** page 1 says -36 V, the electrical table -35 V. The fields use -35 V.
 - **TLV1117:** TI ships two different chips under one part number; only the label tells them apart.
   Iq (5 mA) and dropout (1.2 V) are those of the older, worse one.
 - **TLV76780DBVR:** the code means 8.0 V, but the datasheet's fixed range ends at 6.6 V.
