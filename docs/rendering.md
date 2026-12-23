@@ -19,9 +19,11 @@ pip install cadquery-ocp shapely numpy pillow numba matplotlib
 [`tools/render/scenes.toml`](../tools/render/scenes.toml) lists what is in each picture, as rows from
 back to front.
 
-- **New family:** add a section named after it, and add a few of its parts to the rows of `[all]`.
-- **Existing family:** add the new sizes to its section, and to `[all]` if they look different from
-  what is there.
+`[all]` needs no list: it shows every footprint in the repository, biggest at the back. If a new library would take over
+the picture, leave some of it out with `skip`.
+
+- **New family:** add a section named after it.
+- **Existing family:** add the new sizes to its section.
 
 ```toml
 [ldos]
@@ -37,7 +39,7 @@ An entry is a footprint name. For a part with a printed marking, add the part nu
 `"CP_Panasonic_D8x10.2 @ EEEFK1V101P"`. The marked model is made for you by the family's `mark_models.py`.
 
 Put big parts at the back, so that they don't hide small ones. Show the smallest, the largest and
-anything unusual. In `[all]`, two or three parts per row are enough.
+anything unusual.
 
 ## 2. Draw
 

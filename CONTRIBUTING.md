@@ -49,7 +49,7 @@ the standard library. The rest needs:
    `common/solder.py` makes the solder models.
 5. A new part type also needs an entry in `tools/parts_mcp/categories.toml` and
    in `TABLES` in `tools/make_db.py`. Both already have entries for inductors,
-   polarized capacitors and LDOs, and `categories.toml` has them for MOSFETs and ICs.
+   polarized capacitors, LDOs and MOSFETs, and `categories.toml` has one for ICs.
 6. Write the folder's `README.md` with the same sections as the existing ones,
    and add a row to the table in the main README.
 

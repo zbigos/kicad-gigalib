@@ -1,7 +1,6 @@
 """Marked copies of 3D models: raised lettering, and pointing the parts on a
 board at their copies. Used by the mark_models.py scripts of the capacitors,
-crystals and oscillators
-(pip install cadquery-ocp).
+crystals, oscillators and MOSFETs (pip install cadquery-ocp).
 """
 from __future__ import annotations
 
@@ -21,7 +20,7 @@ from OCP.ShapeUpgrade import ShapeUpgrade_UnifySameDomain
 
 THICK = 0.006                # lettering height, mm
 
-# Minecraft's default font, so no font file is needed: capitals, "z", digits, "." and "-", from
+# Minecraft's default font, so no font file is needed: capitals, "z", digits, ".", "-" and space, from
 # fonts/ascii.png in https://github.com/zbigos/mc2kicad. Seven pixel rows, top first. The
 # resistors' mark_models.py has the same glyphs for its characters.
 GLYPHS = {
@@ -82,9 +81,9 @@ def pixels(txt: str):
     return rects, x - 1, 7
 
 
-def text_solid(txt: str, x: float, y: float, z: float, max_h: float, max_w: float, rot90: bool = False):
+def text_solid(txt: str, x: float, y: float, z: float, max_h: float, max_w: float, rot90: int = 0):
     """txt centred on (x, y) at height z, as large as max_h x max_w allows.
-    rot90: reads along +Y instead of +X. Starts just below z so it isn't floating."""
+    rot90: 1 reads along +Y instead of +X, -1 along -Y. Starts just below z so it isn't floating."""
     rects, width, height = pixels(txt)
     k = min(max_h / height, max_w / width)
     solid = None
@@ -92,7 +91,7 @@ def text_solid(txt: str, x: float, y: float, z: float, max_h: float, max_w: floa
         outline = BRepBuilderAPI_MakePolygon()
         for px, py in rect:
             u, v = (px - width / 2) * k, (py - height / 2) * k
-            outline.Add(gp_Pnt(x - v if rot90 else x + u, y + u if rot90 else y + v, z - 0.002))
+            outline.Add(gp_Pnt(x - rot90 * v if rot90 else x + u, y + rot90 * u if rot90 else y + v, z - 0.002))
         outline.Close()
         face = BRepBuilderAPI_MakeFace(outline.Wire()).Face()
         prism = BRepPrimAPI_MakePrism(face, gp_Vec(0, 0, 0.002 + THICK)).Shape()

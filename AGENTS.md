@@ -27,6 +27,7 @@ python parts/ferrites/murata/generate.py
 python parts/ldo/ti/generate.py
 python parts/crystals/abracon/generate.py
 python parts/oscillators/abracon/generate.py
+python parts/mosfets/infineon/generate.py
 python parts/<type>/<vendor>/make_models.py [--force]
 python tools/check_footprints.py [path/to/lib.pretty]
 python tools/make_db.py
@@ -61,6 +62,8 @@ python tools/render/render.py <family> all
   *between* the pads; read as pad length, it gave IHLP-1212 pads that were 0.3 mm too short, and every
   clearance check still passed. Check that the 3D model's terminals sit on the copper.
 - **One size can have two lands.** Some IHLP and IHLE sizes have wider terminals at low inductance.
+- **A drawing and a datasheet can number the pins differently.** Infineon's SOT-223 drawing calls the tab 3, its
+  datasheets call it 2. Check that the biggest pad ends up with the function it should have.
 - **Compare the drawn outline with the 3D model.** A silkscreen can pass every clearance
   check and still miss the part's real corners.
 - **Solder models** are each footprint's second 3D model. Their faces are kept off

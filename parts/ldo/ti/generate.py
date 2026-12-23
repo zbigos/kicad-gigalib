@@ -34,7 +34,6 @@ LIB = "TI_LDO"
 FPLIB = "TI_Packages"
 SW = 0.12            # silk width
 CLEAR = 0.2          # silk to copper, as in the passives
-CRT_FILLET = 0.1     # radius of the inner courtyard corners, as on the inductors
 MASK_OVER = 0.05     # copper under the solder mask on mask-defined pads (TI: 0.05 min)
 
 # Package body in footprint coordinates where TI's body_x/body_y don't map
@@ -422,114 +421,6 @@ def occupied(body: tuple, tab, pads: list, boxes: list) -> list:
     return [tuple(round(v, 4) for v in r) for r in rects]
 
 
-def union_outline(rects: list) -> list:
-    """Corners of the union of rects, as one closed loop with the inside on the left (y up)."""
-    xs, ys = sorted({v for r in rects for v in (r[0], r[2])}), sorted({v for r in rects for v in (r[1], r[3])})
-
-    def full(i, j):
-        if not (0 <= i < len(xs) - 1 and 0 <= j < len(ys) - 1):
-            return False
-        x, y = (xs[i] + xs[i + 1]) / 2, (ys[j] + ys[j + 1]) / 2
-        return any(r[0] < x < r[2] and r[1] < y < r[3] for r in rects)
-
-    step = {}
-    for i in range(len(xs) - 1):
-        for j in range(len(ys) - 1):
-            if full(i, j):
-                a, b, c, d = (xs[i], ys[j]), (xs[i + 1], ys[j]), (xs[i + 1], ys[j + 1]), (xs[i], ys[j + 1])
-                for free, u, v in ((not full(i, j - 1), a, b), (not full(i + 1, j), b, c),
-                                   (not full(i, j + 1), c, d), (not full(i - 1, j), d, a)):
-                    if free:
-                        assert u not in step, "courtyard outline touches itself"
-                        step[u] = v
-    start = min(step)
-    loop, q = [start], step.pop(start)
-    while q != start:
-        loop.append(q)
-        q = step.pop(q)
-    assert not step, "courtyard is not one closed outline"
-    n = len(loop)
-    return [loop[k] for k in range(n)
-            if not (loop[k - 1][0] == loop[k][0] == loop[(k + 1) % n][0]
-                    or loop[k - 1][1] == loop[k][1] == loop[(k + 1) % n][1])]
-
-
-def grown_outline(poly: list, m: float, r: float) -> list:
-    """Outline m outside a right-angled polygon; outer corners have radius m, inner ones r."""
-    n, big = len(poly), m + r
-    d = [((poly[(i + 1) % n][0] - x) / math.dist(poly[i], poly[(i + 1) % n]),
-          (poly[(i + 1) % n][1] - y) / math.dist(poly[i], poly[(i + 1) % n])) for i, (x, y) in enumerate(poly)]
-    nor = [(uy, -ux) for ux, uy in d]                       # pointing out
-    size = [math.dist(poly[i], poly[(i + 1) % n]) for i in range(n)]
-    convex = [d[i - 1][0] * d[i][1] - d[i - 1][1] * d[i][0] > 0 for i in range(n)]
-
-    # Grow by m + r first. Every inner corner then is a point: the fillet centre.
-    centre = {}
-    for i in range(n):
-        if convex[i]:
-            continue
-        e, k = (i - 1) % n, i                               # edges before and after the corner
-        x, y = poly[i]
-        se, sk = size[e] < big, size[k] < big               # too short: the next corner's arc is there
-        if se and sk:                                       # the arcs of both neighbours meet
-            a, b = poly[e], poly[(i + 1) % n]
-            w = math.dist(a, b)
-            h = math.sqrt(big ** 2 - w ** 2 / 4)
-            u = ((b[1] - a[1]) / w, -(b[0] - a[0]) / w)
-            c = ((a[0] + b[0]) / 2 + h * u[0], (a[1] + b[1]) / 2 + h * u[1])
-        elif se:                                            # arc round the start of e, line of k
-            a = math.sqrt(big ** 2 - (big - size[e]) ** 2)
-            c = (x + nor[k][0] * big + nor[e][0] * a, y + nor[k][1] * big + nor[e][1] * a)
-        elif sk:
-            a = math.sqrt(big ** 2 - (big - size[k]) ** 2)
-            c = (x + nor[e][0] * big + nor[k][0] * a, y + nor[e][1] * big + nor[k][1] * a)
-        else:
-            c = (x + big * (nor[e][0] + nor[k][0]), y + big * (nor[e][1] + nor[k][1]))
-        centre[i] = (c, se, sk)
-
-    def toward(a, b, dist):
-        s = dist / math.dist(a, b)
-        return (a[0] + (b[0] - a[0]) * s, a[1] + (b[1] - a[1]) * s)
-
-    segs = []
-    for i in range(n):
-        e, k = (i - 1) % n, i
-        x, y = poly[i]
-        if convex[i]:
-            a = (x + m * nor[e][0], y + m * nor[e][1])
-            b = (x + m * nor[k][0], y + m * nor[k][1])
-            if e in centre and centre[e][2]:                # starts at the fillet of a short edge
-                a = toward(poly[i], centre[e][0], m)
-            nxt = (i + 1) % n
-            if nxt in centre and centre[nxt][1]:
-                b = toward(poly[i], centre[nxt][0], m)
-            mid = ((a[0] + b[0]) / 2 - x, (a[1] + b[1]) / 2 - y)
-            q = m / math.hypot(*mid)
-            segs.append(("arc", a, (x + mid[0] * q, y + mid[1] * q), b))
-        else:
-            c, se, sk = centre[i]
-            a = toward(c, poly[e], r) if se else (c[0] - r * nor[e][0], c[1] - r * nor[e][1])
-            b = toward(c, poly[(i + 1) % n], r) if sk else (c[0] - r * nor[k][0], c[1] - r * nor[k][1])
-            mid = ((a[0] + b[0]) / 2 - c[0], (a[1] + b[1]) / 2 - c[1])
-            q = r / math.hypot(*mid)
-            segs.append(("arc", a, (c[0] + mid[0] * q, c[1] + mid[1] * q), b))
-    out = []
-    for sg, nx in zip(segs, segs[1:] + segs[:1]):
-        out.append(sg)
-        if math.dist(sg[3], nx[1]) > 1e-6:
-            out.append(("line", sg[3], nx[1]))
-    return out
-
-
-def pin1_triangle(tip: float, y: float, h: float) -> str:
-    """Filled triangle of height h pointing right; the round outline rounds its corners."""
-    r = 0.13 * h
-    x1, x0, hy = tip - r, tip - 0.85 * h + r, h / 2 - r
-    pts = " ".join(f"(xy {g.f(a)} {g.f(b)})" for a, b in ((x1, y), (x0, y - hy), (x0, y + hy)))
-    return (f"\t(fp_poly (pts {pts})\n\t\t(stroke (width {g.f(2 * r)}) (type solid)) (fill solid) "
-            f"(layer \"F.SilkS\") (uuid {g.q(g.uid())}))\n")
-
-
 def footprint(key: str, pk: dict, model_dir: str) -> tuple[str, dict]:
     name = fp_name(key, {key: pk})
     g.uid_scope(name)
@@ -559,13 +450,13 @@ def footprint(key: str, pk: dict, model_dir: str) -> tuple[str, dict]:
     # courtyard: hugs the part; only the space between the legs is filled in
     m = g.CRT_MARGIN
     rects = occupied((x0, x1, y0, y1), tab, pads, boxes)
-    crt = g.draw(grown_outline(union_outline(rects), m, CRT_FILLET), "F.CrtYd", g.CRT_W)
+    crt = g.draw(g.grown_outline(g.union_outline(rects), m, g.CRT_FILLET), "F.CrtYd", g.CRT_W)
     cx0 = min(r[0] for r in rects) - m
     cy0, cy1 = min(r[1] for r in rects) - m, max(r[3] for r in rects) + m
 
     # pin 1: rounded triangle just outside the courtyard, pointing at the pad
     p1 = next(b for b, p in zip(boxes, pads) if p["num"] in ("1", "A1"))
-    silk += pin1_triangle(cx0 - g.CRT_W, p1.cy, min(1.0, max(0.4, 0.15 * min(x1 - x0, y1 - y0))))
+    silk += g.pin1_triangle(cx0 - g.CRT_W, p1.cy, min(1.0, max(0.4, 0.15 * min(x1 - x0, y1 - y0))))
 
     padtxt = "".join(pad_text(p, pk) for p in pads)
     descr = (f"TI {pk['name']} ({pk['ti_designator']}), drawing {pk['drawing_layout']}, "
