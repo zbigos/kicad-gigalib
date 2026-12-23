@@ -23,6 +23,7 @@ python parts/resistors/panasonic/generate.py
 python parts/electrolytic/panasonic/generate.py
 python parts/polymer/panasonic/generate.py
 python parts/inductors/vishay/generate.py
+python parts/ldo/ti/generate.py
 python parts/<type>/<vendor>/make_models.py [--force]
 python tools/check_footprints.py [path/to/lib.pretty]
 python tools/make_db.py

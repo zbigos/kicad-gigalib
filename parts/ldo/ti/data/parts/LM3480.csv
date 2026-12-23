@@ -1,0 +1,9 @@
+mpn,series,package,pins,vout_V,vout_range,accuracy,temp_range,reel_qty,status,device_marking,carrier,notes
+LM3480IM3-12/NOPB,LM3480,DBZ3,3,12,,+-5% over line/load/temp (ensured); ~+-4% at 25C,-40..125 C,1000,ACTIVE,L0C,SMALL T&R,
+LM3480IM3-15/NOPB,LM3480,DBZ3,3,15,,+-5% over line/load/temp (ensured); ~+-4% at 25C,-40..125 C,1000,ACTIVE,L0D,SMALL T&R,
+LM3480IM3-3.3/NOPB,LM3480,DBZ3,3,3.3,,+-5% over line/load/temp (ensured); ~+-4% at 25C,-40..125 C,1000,ACTIVE,L0A,SMALL T&R,
+LM3480IM3-5.0/NOPB,LM3480,DBZ3,3,5,,+-5% over line/load/temp (ensured); ~+-4% at 25C,-40..125 C,1000,ACTIVE,L0B,SMALL T&R,
+LM3480IM3X-12/NOPB,LM3480,DBZ3,3,12,,+-5% over line/load/temp (ensured); ~+-4% at 25C,-40..125 C,3000,ACTIVE,L0C,LARGE T&R,
+LM3480IM3X-15/NOPB,LM3480,DBZ3,3,15,,+-5% over line/load/temp (ensured); ~+-4% at 25C,-40..125 C,3000,ACTIVE,L0D,LARGE T&R,
+LM3480IM3X-3.3/NOPB,LM3480,DBZ3,3,3.3,,+-5% over line/load/temp (ensured); ~+-4% at 25C,-40..125 C,3000,ACTIVE,L0A,LARGE T&R,
+LM3480IM3X-5.0/NOPB,LM3480,DBZ3,3,5,,+-5% over line/load/temp (ensured); ~+-4% at 25C,-40..125 C,3000,ACTIVE,L0B,LARGE T&R,
