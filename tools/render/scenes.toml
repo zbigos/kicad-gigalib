@@ -43,11 +43,14 @@ rows = [
     "CP_Panasonic_POSCAP_D3L @ 4TPE470MCL",
     "Spacer_Wurth_D2.7_L1.5",
     "SOT-223-4_TI_DCY0004A",
+    "Oscillator_Abracon_AX7_7.0x5.0 @ AX7PAF1-644.53125",
     "L_Vishay_IHLP-2020BZ",
     "C_Murata_2220_5750Metric_T2_U2J",
   ],
   [
     "R_Panasonic_ERJ-2512 @ ERJU1TD45R3U",
+    "Oscillator_Abracon_AK5_5.0x3.2 @ AK5DAF1-125.0000T",
+    "Crystal_Abracon_ABM8_3.2x2.5 @ ABM8-12.000MHZ-B2-T",
     "R_Panasonic_ERJ-1812 @ ERJU12D42R2U",
     "C_Murata_1812_4532Metric_T2_X7R",
     "FB_Murata_1210_3225Metric_T2",
@@ -65,6 +68,8 @@ rows = [
     "C_Murata_1206_3216Metric_T0.85_CH",
     "C_Murata_1206_3216Metric_T1.15_X8L",
     "HVSSOP-8-PowerPAD_TI_DGN0008G",
+    "Oscillator_Abracon_ASEMB_3.2x2.5 @ ASEMB-12.000MHZ-LC-T",
+    "Crystal_Abracon_ABM10_2.5x2.0 @ ABM10-25.000MHZ-D30-T",
     "L_Vishay_IHLP-1616BZ",
     "L_Vishay_IHLP-1212BZ",
   ],
@@ -439,5 +444,44 @@ rows = [
     "Spacer_Wurth_D2.7_L1.5",
     "Spacer_Wurth_D2.25_L4.5",
     "Spacer_Wurth_D2.25_L1.5",
+  ],
+]
+
+[crystals]
+gap = 1
+margin = 1
+rows = [
+  [
+    "Crystal_Abracon_ABM8_3.2x2.5 @ ABM8-12.000MHZ-B2-T",
+    "Crystal_Abracon_ABM81_3.2x2.5 @ ABM81-12.000MHZ-10-B1U-T3",
+    "Crystal_Abracon_ABM82_3.2x2.5 @ ABM82-25.000MHZ-D4Y-T",
+    "Crystal_Abracon_ABM10-166_2.5x2.0 @ ABM10-166-12.000MHZ-T3",
+    "Crystal_Abracon_ABM10_2.5x2.0 @ ABM10-25.000MHZ-D30-T",
+  ],
+]
+
+[oscillators]
+gap = 1.2
+margin = 1.2
+rows = [
+  [
+    "Oscillator_Abracon_AX7_7.0x5.0 @ AX7PAF1-644.53125",
+    "Oscillator_Abracon_AK7_7.0x5.0 @ AK7DAF1-156.2500T",
+  ],
+  [
+    "Oscillator_Abracon_AX5_5.0x3.2 @ AX5PAF1-622.0800",
+    "Oscillator_Abracon_AK5_5.0x3.2 @ AK5DAF1-125.0000T",
+    "Oscillator_Abracon_ASFLMB_5.0x3.2 @ ASFLMB-12.000MHZ-LC-T",
+  ],
+  [
+    "Oscillator_Abracon_AX3_3.2x2.5 @ AX3HAF1-100.0000T",
+    "Oscillator_Abracon_ASE_3.2x2.5 @ ASE-12.000MHZ-L-C-T",
+    "Oscillator_Abracon_ASEMB_3.2x2.5 @ ASEMB-12.000MHZ-LC-T",
+    "Oscillator_Abracon_AK2_2.5x2.0 @ AK2APAF1-200.0000T",
+  ],
+  [
+    "Oscillator_Abracon_ASD_2.5x2.0 @ ASD1-12.000MHZ-EC-T",
+    "Oscillator_Abracon_ASDMB_2.5x2.0 @ ASDMB-12.000MHZ-LC-T",
+    "Oscillator_Abracon_AK1B_2.0x1.6 @ AK1BPDS1-156.2500T3",
   ],
 ]

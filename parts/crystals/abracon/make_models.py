@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+"""Draw the 3D models of the Abracon crystals from the datasheet dimensions (data/packages.toml).
+
+    pip install cadquery-ocp
+    python parts/crystals/abracon/make_models.py            # missing models only
+    python parts/crystals/abracon/make_models.py --force
+"""
+from __future__ import annotations
+
+import argparse
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path[:0] = [str(HERE), str(HERE.parents[2])]
+import generate  # noqa: E402
+from common.ceramic_step import build  # noqa: E402
+from common.step import write  # noqa: E402
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description="Build the Abracon crystal 3D models.")
+    ap.add_argument("--force", action="store_true", help="rebuild models that already exist")
+    args = ap.parse_args()
+    packages = generate.load_packages()
+    n = 0
+    for f in sorted((HERE / "footprints" / f"{generate.LIB}.pretty").glob("*.kicad_mod")):
+        dst = HERE / "3dmodels" / f"{generate.LIB}.3dshapes" / f"{f.stem}.step"
+        if dst.exists() and not args.force:
+            continue
+        write(build(packages[f.stem.split("_")[2]]), dst)
+        n += 1
+    print(f"{n} models written")
+
+
+if __name__ == "__main__":
+    main()

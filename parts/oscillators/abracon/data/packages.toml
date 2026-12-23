@@ -1,0 +1,289 @@
+# Abracon oscillator packages. All dimensions in mm.
+# height: the MAXIMUM Abracon allows, so that the 3D model never looks lower than the part can be.
+# body, term_*, pad_*: "Mechanical dimensions" / "Outline drawing" and "Recommended land pattern".
+# pad_gap_*, term_gap_*: free gap BETWEEN the pads.
+# Six and eight pads: *_pitch_x is the column pitch; *_side_*: pins 7 and 8 (x = centre).
+# lid_* (lid_t = 0: plastic, no lid), corner_r, notch_*, dot_*: scaled off the drawing where not dimensioned, 3D model only.
+
+[ASE]                       # ASEseries.pdf, revised 02-18-22, page 5
+body_l = 3.2
+body_w = 2.5
+height = 1.2                # maximum; no nominal given
+pad_l = 1.3
+pad_w = 1.1
+pad_gap_x = 0.8             # printed as pitch: 2.10 - 1.3
+pad_gap_y = 0.55            # printed as pitch: 1.65 - 1.1
+term_l = 0.9
+term_w = 0.65
+term_gap_x = 1.2
+term_gap_y = 1.0
+lid_t = 0.24
+lid_inset_x = 0.2
+lid_inset_y = 0.2
+lid_r = 0.25
+corner_r = 0.18
+notch_x = [0]
+notch_r = 0.15
+dot_x = 0.55
+dot_y = 0.75
+dot_r = 0.10
+
+[ASD]                       # ASDseries.pdf, revised 01.19.15, page 3
+body_l = 2.5
+body_w = 2.0
+height = 1.0                # maximum; no nominal given
+pad_l = 0.9
+pad_w = 0.8
+pad_gap_x = 0.85
+pad_gap_y = 0.55
+term_l = 0.72               # drawn slightly inside the 0.78 to the body edge
+term_w = 0.62               # drawn slightly inside the 0.68 to the body edge
+term_gap_x = 0.95
+term_gap_y = 0.65
+lid_t = 0.30
+lid_inset_x = 0.13
+lid_inset_y = 0.15
+lid_r = 0.18
+corner_r = 0.14
+notch_x = [0]
+notch_r = 0.12
+dot_x = 0.46
+dot_y = 0.59
+dot_r = 0.08
+
+# ---- MEMS, plastic
+
+[ASDMB]                     # ASDMB.pdf, rev. I, 1/8/2025, page 7
+body_l = 2.5
+body_w = 2.0
+height = 0.90               # 0.85 +-0.05
+pad_l = 0.65
+pad_w = 0.85
+pad_gap_x = 1.0             # printed as pitch: 1.65 - 0.65
+pad_gap_y = 0.7
+term_l = 0.65
+term_w = 0.65
+term_gap_x = 1.0
+term_gap_y = 0.7
+lid_t = 0
+dot_x = 0.29
+dot_y = 0.29
+dot_r = 0.1
+
+[ASEMB]                     # ASEMB.pdf, rev. I, 1/8/2025, page 7
+body_l = 3.2
+body_w = 2.5
+height = 0.90               # 0.85 +-0.05
+pad_l = 0.9
+pad_w = 1.0
+pad_gap_x = 1.2             # printed as pitch: 2.10 - 0.90
+pad_gap_y = 0.9
+term_l = 0.9
+term_w = 0.8
+term_gap_x = 1.2
+term_gap_y = 0.9
+lid_t = 0
+dot_x = 0.31
+dot_y = 0.29
+dot_r = 0.1
+
+[ASFLMB]                    # ASFLMB.pdf, rev. I, 1/8/2025, page 7
+body_l = 5.0
+body_w = 3.2
+height = 0.90               # 0.85 +-0.05
+pad_l = 1.2
+pad_w = 1.1
+pad_gap_x = 1.34            # printed as pitch: 2.54 - 1.20
+pad_gap_y = 1.2
+term_l = 1.2
+term_w = 0.9
+term_gap_x = 1.34
+term_gap_y = 1.2
+lid_t = 0
+dot_x = 0.3
+dot_y = 0.3
+dot_r = 0.1
+
+# ---- ClearClock, ceramic with a metal lid
+
+[AK1B]                      # AK1B.pdf, 6/13/2025, page 5
+pads = 6
+body_l = 2.0
+body_w = 1.6
+height = 0.85               # 0.75 +-0.10
+pad_l = 0.6
+pad_w = 0.7
+pad_pitch_x = 0.745         # 1.49 over two columns
+pad_gap_y = 0.3             # printed as pitch: 1.00 - 0.70
+term_l = 0.4
+term_w = 0.5
+term_pitch_x = 0.77
+term_gap_y = 0.5
+lid_t = 0.1
+lid_inset_x = 0.09
+lid_inset_y = 0.09
+lid_r = 0.2
+corner_r = 0.1
+notch_x = [0]
+notch_r = 0.08
+dot_x = 0.35
+dot_y = 0.35
+dot_r = 0.06
+
+[AK2]                       # AK2.pdf, revised 11-08-22, page 10; AK2A.pdf, rev. C, page 10 has the same drawing
+pads = 6
+body_l = 2.5
+body_w = 2.0
+height = 1.10               # 1.00 +-0.10
+pad_l = 0.7
+pad_w = 0.8
+pad_pitch_x = 1.0
+pad_gap_y = 0.45            # printed as pitch: 1.25 - 0.80
+term_l = 0.5
+term_w = 0.6
+term_pitch_x = 0.9
+term_gap_y = 0.6
+lid_t = 0.22
+lid_inset_x = 0.12
+lid_inset_y = 0.12
+lid_r = 0.2
+corner_r = 0.12
+notch_x = [0]
+notch_r = 0.1
+dot_x = 0.55
+dot_y = 0.53
+dot_r = 0.1
+
+[AX3]                       # AX3.pdf, revised 02-25-22, page 13; AK3A.pdf, rev. C, page 10 has the same drawing
+pads = 6
+body_l = 3.2
+body_w = 2.5
+height = 1.10               # 1.00 +-0.10
+pad_l = 0.9
+pad_w = 1.1
+pad_pitch_x = 1.2
+pad_gap_y = 0.5
+term_l = 0.6
+term_w = 0.8
+term_pitch_x = 1.2
+term_gap_y = 0.7
+lid_t = 0.18
+lid_inset_x = 0.13
+lid_inset_y = 0.13
+lid_r = 0.25
+corner_r = 0.14
+notch_y = [-0.42, 0.42]
+notch_r = 0.1
+dot_x = 0.65
+dot_y = 0.65
+dot_r = 0.14
+
+[AK5]                       # AK5.pdf, revised 10-06-22, page 5
+pads = 6
+body_l = 5.0
+body_w = 3.2
+height = 1.30               # 1.20 +-0.10; the title line says 1.3
+pad_l = 0.84
+pad_w = 1.2
+pad_pitch_x = 1.27
+pad_gap_y = 1.0
+term_l = 0.64
+term_w = 1.0
+term_pitch_x = 1.27
+term_gap_y = 1.2
+lid_t = 0.3
+lid_inset_x = 0.21
+lid_inset_y = 0.25
+lid_r = 0.3
+corner_r = 0.15
+notch_x = [-1.27, 0, 1.27]
+notch_r = 0.15
+dot_x = 0.74
+dot_y = 0.74
+dot_r = 0.17
+
+[AK7]                       # AK7.pdf, revised 06-17-19, page 11
+pads = 6
+body_l = 7.0
+body_w = 5.0
+height = 1.90               # 1.80 +-0.10
+pad_l = 1.8
+pad_w = 2.0
+pad_pitch_x = 2.54
+pad_gap_y = 2.2             # printed as pitch: 4.20 - 2.00
+term_l = 1.4
+term_w = 1.2
+term_pitch_x = 2.54
+term_gap_y = 2.6
+lid_t = 0.34
+lid_inset_x = 0.27
+lid_inset_y = 0.27
+lid_r = 0.4
+corner_r = 0.2
+notch_x = [-2.54, 0, 2.54]
+notch_r = 0.25
+dot_x = 1.05
+dot_y = 0.78
+dot_r = 0.2
+
+[AX5]                       # AX5.pdf, rev. A, 4/15/2019, page 12
+pads = 8
+body_l = 5.0
+body_w = 3.2
+height = 1.40               # 1.30 +-0.10
+pad_l = 0.84
+pad_w = 1.05
+pad_pitch_x = 1.27
+pad_gap_y = 1.17            # printed as pitch: 2.22 - 1.05
+pad_side_x = 2.05
+pad_side_l = 0.8
+pad_side_w = 0.8
+term_l = 0.64
+term_w = 0.9
+term_pitch_x = 1.27
+term_gap_y = 1.2
+term_side_x = 2.05
+term_side_l = 0.7
+term_side_w = 0.64
+lid_t = 0.28
+lid_inset_x = 0.15
+lid_inset_y = 0.15
+lid_r = 0.3
+corner_r = 0.15
+notch_x = [-1.27, 0, 1.27]
+notch_y = [-0.6, 0.6]
+notch_r = 0.12
+dot_x = 1.0
+dot_y = 0.76
+dot_r = 0.19
+
+[AX7]                       # AX7.pdf, rev. C, 4/15/2019, page 12
+pads = 8
+body_l = 7.0
+body_w = 5.0
+height = 1.90               # 1.80 +-0.10
+pad_l = 1.8
+pad_w = 2.0
+pad_pitch_x = 2.54
+pad_gap_y = 2.2             # printed as pitch: 4.20 - 2.00
+pad_side_x = 2.85
+pad_side_l = 1.45
+pad_side_w = 1.3
+term_l = 1.4
+term_w = 1.28
+term_pitch_x = 2.54
+term_gap_y = 2.18
+term_side_x = 2.78
+term_side_l = 1.18
+term_side_w = 1.0
+lid_t = 0.36
+lid_inset_x = 0.17
+lid_inset_y = 0.2
+lid_r = 0.4
+corner_r = 0.2
+notch_x = [-2.54, 0, 2.54]
+notch_y = [-0.87, 0.87]
+notch_r = 0.2
+dot_x = 1.05
+dot_y = 0.78
+dot_r = 0.2

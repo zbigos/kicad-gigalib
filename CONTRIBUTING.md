@@ -41,7 +41,8 @@ the standard library. The rest needs:
 3. Write `generate.py`. `common/kicad.py` has the file writers and the silk and
    courtyard geometry; `common/chip.py` draws any two-terminal chip;
    `common/polarized.py` has the polarized-capacitor symbol; `common/inductor.py` the
-   inductor symbol and two-pad silkscreen.
+   inductor symbol and two-pad silkscreen; `common/ceramic.py` draws crystal and
+   oscillator packages with 4, 6 or 8 pads.
 4. Write `make_models.py`. Prefer the vendor's STEP model where you can get one
    (`common/vendor_step.py` turns it to KiCad's axes).
    Otherwise draw the part from its dimensions with `common/step.py`.
@@ -72,7 +73,7 @@ Every PR that adds or changes parts needs these. Counts and status go in its des
 
 **Symbols**
 - One symbol per orderable part number, extending one base symbol per vendor.
-  The base name's prefix sets the category: `R_`, `C_`, `L_`, `FB_`, `CP_`, `Q_`, `U_`.
+  The base name's prefix sets the category: `R_`, `C_`, `L_`, `FB_`, `CP_`, `Q_`, `U_`, `Y_`, `X_`.
 - `Value` is the part number. `Spec` is the short visible summary. Everything
   else is a hidden field with its unit in the text (`25 V`, `10uF`).
 
