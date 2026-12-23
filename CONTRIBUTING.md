@@ -70,7 +70,7 @@ Put these in the description of every PR that adds or changes parts:
 
 **Symbols**
 - One symbol per orderable part number, extending one base symbol per vendor.
-  The base name's prefix sets the category: `R_`, `C_`, `L_`, `CP_`, `Q_`, `U_`.
+  The base name's prefix sets the category: `R_`, `C_`, `L_`, `FB_`, `CP_`, `Q_`, `U_`.
 - `Value` is the part number. `Spec` is the short visible summary. Everything
   else is a hidden field with its unit in the text (`25 V`, `10uF`).
 

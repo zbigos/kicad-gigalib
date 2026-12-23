@@ -1,0 +1,63 @@
+# Murata high-current chip ferrite beads: the nine series of Murata's chart "Lineup of
+# Ferrite Beads That Support Large Currents up to 20A"
+# (https://www.murata.com/en-global/products/emc/emifil/overview/lineup/bl).
+#
+# Per series:
+#   package    key in packages.toml; package_by_part overrides it for part numbers
+#              that start with the given text
+#   packaging  last letter of the orderable part number (180 mm reel), as printed in the
+#              rating tables of the reference specifications: D = paper tape, L = embossed tape
+#   docs       reference specification per grade: the two letters before the final "1".
+#              First letter: S standard, T thin, B 150 C. Second: N, Z, H, see [grades].
+
+[grades]
+N = "consumer and industrial"
+Z = "automotive infotainment/comfort"
+H = "automotive powertrain/safety"
+
+[series.BLM15PX]
+package = "0402_T0.5"
+package_by_part = { BLM15PX230T = "0402_T0.3" }
+packaging = "D"
+docs = { SN = "ENFA0018", TN = "ENFA0018", SZ = "QNFA9118", SH = "QNFA9103", BH = "QNFA9176" }
+
+[series.BLM18SP]
+package = "0603_T0.8"
+packaging = "D"
+docs = { SN = "ENFA0003", SZ = "QNFA9122", SH = "QNFA9101" }
+
+[series.BLM18SN]
+package = "0603_T0.6"
+packaging = "D"
+docs = { TN = "ENFA0003", TZ = "QNFA9122", TH = "QNFA9101" }
+
+[series.BLM21SP]
+package = "0805_T0.85"
+packaging = "D"
+docs = { SN = "ENFA0005", SZ = "QNFA9114", SH = "QNFA9102", BH = "QNFA9131" }
+
+[series.BLM21SN]
+package = "0805_T0.85"
+packaging = "D"
+docs = { SN = "ENFA0005", SZ = "QNFA9114", SH = "QNFA9102" }
+
+[series.BLM31KN]
+package = "1206_T1.6"
+packaging = "L"
+docs = { SN = "ENFA0091", SZ = "QNFA9149", SH = "QNFA9148", BH = "QNFA9138" }
+
+[series.BLM31SN]
+package = "1206_T1.1"
+packaging = "L"
+docs = { SN = "ENFA0006", SZ = "QNFA9115", SH = "QNFA9105", BH = "QNFA9171" }
+
+[series.BLE32PN]
+package = "1210_T2"
+package_by_part = { BLE32PN260 = "1210_T1.5" }
+packaging = "L"
+docs = { SN = "ENFA0047", SZ = "QNFA9113", SH = "QNFA9133" }
+
+[series.BLE32SN]
+package = "1210_T2"
+packaging = "L"
+docs = { SN = "ENFA0106", BN = "ENFA0110", SZ = "QNFA9173", SH = "QNFA9174", BH = "QNFA9175" }

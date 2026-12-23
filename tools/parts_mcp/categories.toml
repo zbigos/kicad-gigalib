@@ -47,6 +47,20 @@ params = [
   { name = "AEC-Q200", field = "AEC-Q200", unit = "text", rule = "info" },
 ]
 
+[ferrite_bead]
+bases = ["FB_"]
+package = "Size"
+params = [
+  { name = "Impedance", field = "Impedance", unit = "Ohm", rule = "equal", tol = 0.05, weight = 4, required = true },
+  { name = "Rated current", field = "Rated current", unit = "A", rule = "min", weight = 2, required = true },
+  { name = "Rated current 125C", field = "Rated current 125C", unit = "A", rule = "min", weight = 1.5 },
+  { name = "Rated current 150C", field = "Rated current 150C", unit = "A", rule = "info" },
+  { name = "DCR max", field = "DCR max", unit = "Ohm", rule = "max", weight = 1.5 },
+  { name = "Height", field = "Size", unit = "mm", pattern = 'x([\d.]+) mm\)', rule = "max", weight = 0.5 },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+  { name = "AEC-Q200", field = "AEC-Q200", unit = "text", rule = "info" },
+]
+
 [resistor]
 bases = ["R_"]
 package = "Case"
