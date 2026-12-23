@@ -1,0 +1,123 @@
+# Part categories for the parts search server (tools/parts_mcp).
+#
+# A category is chosen from the part's base symbol (the symbol every part symbol
+# `extends`): the first category whose `bases` prefix matches wins.
+#
+# Each parameter:
+#   name     shown to the caller and used in filters
+#   field    symbol field it is read from
+#   unit     base unit the field's number is converted to ("" = plain number;
+#            "text" = compared as text)
+#   pattern  optional regex; group 1 is the value (e.g. height out of a size text)
+#   rule     how a replacement must compare with the original part
+#              equal   within `tol` (fraction, e.g. 0.05 = ±5 %)
+#              min     at least the original (current, voltage, power, ...)
+#              max     at most the original (DCR, ESR, tolerance, height, ...)
+#              rank    as good or better in the `order` list (first = best)
+#              same    same text
+#              info    shown, never used for matching
+#   weight   how much a difference counts when ranking replacements
+#   required a candidate without this value is rejected (default: penalised)
+#
+# Adding MOSFETs or ICs = adding a block here; nothing in the server changes.
+
+# Categories without parts in the repository yet (inductor, polarized_capacitor,
+# mosfet, ldo, ic) are ready for them.
+
+[inductor]
+bases = ["L_"]
+package = "Footprint"
+params = [
+  { name = "Inductance", field = "Inductance", unit = "H", rule = "equal", tol = 0.05, weight = 4, required = true },
+  { name = "Isat", field = "Isat", unit = "A", rule = "min", weight = 2 },
+  { name = "Iheat", field = "Iheat", unit = "A", rule = "min", weight = 2 },
+  { name = "DCR", field = "DCR typ", unit = "Ohm", rule = "max", weight = 1.5 },
+  { name = "DCR max", field = "DCR max", unit = "Ohm", rule = "info" },
+  { name = "SRF", field = "SRF", unit = "Hz", rule = "min", weight = 0.5 },
+]
+
+[resistor]
+bases = ["R_"]
+package = "Case"
+params = [
+  { name = "Resistance", field = "Resistance", unit = "Ohm", rule = "equal", tol = 0.0, weight = 4, required = true },
+  { name = "Tolerance", field = "Tolerance", unit = "%", rule = "max", weight = 1 },
+  { name = "Power", field = "Power", unit = "W", rule = "min", weight = 1.5 },
+  { name = "Voltage", field = "Voltage", unit = "V", rule = "min", weight = 0.5 },
+  { name = "Case", field = "Case", unit = "text", rule = "info" },
+  { name = "TCR", field = "TCR", unit = "text", rule = "info" },
+]
+
+[capacitor]                                     # ceramic (MLCC)
+bases = ["C_"]
+package = "Size"
+params = [
+  { name = "Capacitance", field = "Capacitance", unit = "F", rule = "equal", tol = 0.0, weight = 4, required = true },
+  { name = "Voltage", field = "Voltage", unit = "V", rule = "min", weight = 2, required = true },
+  { name = "Dielectric", field = "Dielectric", unit = "text", rule = "rank", weight = 1.5, order = [
+      "C0G", "X8G", "CH", "CJ", "CK", "U2J", "UJ", "SL",
+      "X8R", "X8L", "X8M", "X8N", "X7R", "X7T", "X7S", "X7U", "R",
+      "X6S", "X6T", "X5R", "X5S", "X5T", "B", "ZLM"] },
+  { name = "Tolerance", field = "Tolerance", unit = "%", rule = "max", weight = 0.5 },
+  { name = "Case", field = "Size", unit = "text", pattern = '^(\S+)', rule = "info" },
+  { name = "Height", field = "Size", unit = "mm", pattern = 'x([\d.]+) mm\)', rule = "max", weight = 0.5 },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+  { name = "AEC-Q200", field = "AEC-Q200", unit = "text", rule = "info" },
+]
+
+[polarized_capacitor]                           # aluminium, hybrid, polymer, tantalum
+bases = ["CP_"]
+package = "Size"
+params = [
+  { name = "Capacitance", field = "Capacitance", unit = "F", rule = "equal", tol = 0.0, weight = 4, required = true },
+  { name = "Voltage", field = "Voltage", unit = "V", rule = "min", weight = 2, required = true },
+  { name = "ESR", field = "ESR", unit = "Ohm", rule = "max", weight = 1.5 },
+  { name = "Impedance", field = "Impedance", unit = "Ohm", rule = "max", weight = 1 },
+  { name = "Ripple", field = "Ripple current", unit = "A", rule = "min", weight = 1.5 },
+  { name = "Endurance", field = "Endurance", unit = "h", rule = "min", weight = 0.5 },
+  { name = "Height", field = "Height", unit = "mm", rule = "max", weight = 0.5 },
+  { name = "Size", field = "Size", unit = "text", rule = "info" },
+  { name = "Leakage", field = "Leakage", unit = "A", rule = "max", weight = 0.3 },
+]
+
+[mosfet]
+bases = ["Q_"]
+package = "Footprint"
+params = [
+  { name = "Channel", field = "Channel", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Vds", field = "Vds", unit = "V", rule = "min", weight = 3, required = true },
+  { name = "Id", field = "Id", unit = "A", rule = "min", weight = 2 },
+  { name = "Rds(on)", field = "Rds(on)", unit = "Ohm", rule = "max", weight = 2 },
+  { name = "Vgs(th)", field = "Vgs(th)", unit = "V", rule = "equal", tol = 0.3, weight = 1 },
+  { name = "Vgs max", field = "Vgs max", unit = "V", rule = "min", weight = 1 },
+  { name = "Qg", field = "Qg", unit = "C", rule = "max", weight = 1 },
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4 },
+]
+
+[ldo]
+# TI LDOs (U_LDO_ base symbols). Replacements keep the pin-out and the output
+# voltage text (a 3.3 V part only matches 3.3 V; adjustable matches adjustable).
+bases = ["U_LDO_"]
+package = "Footprint"
+params = [
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Vout", field = "Vout", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Vin max", field = "Vin max", unit = "V", rule = "min", weight = 2 },
+  { name = "Iout", field = "Iout", unit = "A", rule = "min", weight = 3 },
+  { name = "Dropout", field = "Dropout", unit = "V", rule = "max", weight = 1 },
+  { name = "Iq", field = "Iq", unit = "A", rule = "info" },
+  { name = "Noise", field = "Noise", unit = "Vrms", rule = "info" },
+  { name = "Accuracy", field = "Accuracy", unit = "text", rule = "info" },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
+
+[ic]
+bases = ["U_"]
+package = "Footprint"
+params = [
+  { name = "Function", field = "Function", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Vin max", field = "Vin max", unit = "V", rule = "min", weight = 2 },
+  { name = "Iout", field = "Iout", unit = "A", rule = "min", weight = 2 },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
