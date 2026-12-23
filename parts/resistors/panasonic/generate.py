@@ -258,6 +258,9 @@ def part_symbol(r: Resistor) -> str:
         pw_t and f"{pw_t}",
         tcr_text(s.get("tcr")) and len(tcr_text(s.get("tcr"))) < 20 and f"TCR {tcr_text(s['tcr'])}",
         r.series, f"{size_text(p)} mm") if x)
+    anti = bool(s.get("anti_sulfur"))
+    if anti:
+        desc = desc.replace("thick film resistor", "anti-sulfur thick film resistor").replace(" jumper,", " anti-sulfur jumper,")
     fields = [("Manufacturer", "Panasonic"), ("MPN", r.mpn), ("Resistance", val + ("Ohm" if r.ohms else " (jumper)")),
               ("Tolerance", tol), ("Power", pw_t + (f" ({s['power_basis']})" if s.get("power_basis") else "")),
               ("TCR", tcr_text(s.get("tcr"))),
@@ -277,7 +280,8 @@ def part_symbol(r: Resistor) -> str:
         + P("Spec", spec, 0, -1.905, hidden=False)
         + "".join(P(k, v, 0, 0) for k, v in fields if v and v.strip() not in ("V", "()", "( )"))
         + P("ki_keywords", f"R res resistor Panasonic {r.series} {s.get('grade', '')}"
-            + (" AEC-Q200" if s.get("grade") == "Automotive" else ""), 0, 0)
+            + (" AEC-Q200" if s.get("grade") == "Automotive" else "")
+            + (" anti-sulfur" if anti else ""), 0, 0)
         + "\t)\n"
     )
 

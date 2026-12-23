@@ -5,6 +5,8 @@
 #   precision AOA0000C304.pdf  'Precision Thick Film Chip Resistors'  29-May-25
 #   current   AOA0000C313.pdf  'Thick Film Chip Resistors (Low Resistance Type)'  29-Sep-23
 #   wide term AOA0000C325.pdf  'High Power Chip Resistors (Wide Terminal Type)'   24-Feb-22
+#   anti-sulf AOA0000C334.pdf  'Anti-Sulfurated Thick Film Chip Resistors'       1-Sep-20 (fetched 2026-12-23)
+#                              no NRFND mark in catalog DMM0000COL9 (2026.12), checked 2026-12-23
 #
 # --------------------------------------------------------------- MPN codes ----
 # MPN placeholders:
@@ -2255,3 +2257,412 @@ grade = "Automotive"
 aec_q200 = "Grade 0"
 datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C325.pdf"
 
+# ERJ-U08 anti-sulfurated (Ag-Pd inner electrode), 1206.  Datasheet AOA0000C334 (1-Sep-20), ratings p.2.
+[series.ERJ-U08J]
+name = "ERJ-U08"
+family = "general"
+anti_sulfur = true
+size_code = "U08"
+case_inch = "1206"
+case_metric = "3216"
+package = "ERJ-1206"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJU08J{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "5%"
+tcr = "-100..+600 (R<10 ohm), +-200 (10 ohm..1 Mohm), -400..+150 (R>1 Mohm)"
+power_W = 0.25
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 200
+max_overload_V = 400
+r_min = 1
+r_max = 10000000
+e_series = "E24"
+temp_range = "-55..+155 C"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDP0000/AOA0000C334.pdf"
+
+[series.ERJ-U08F]
+name = "ERJ-U08"
+family = "precision"
+anti_sulfur = true
+size_code = "U08"
+case_inch = "1206"
+case_metric = "3216"
+package = "ERJ-1206"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJU08{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1%"
+tol_codes = { "1%" = "F", "0.5%" = "D" }
+tcr = "-100..+600 (R<10 ohm), +-100 (10 ohm..1 Mohm)"
+power_W = 0.25
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 200
+max_overload_V = 400
+r_min = 1
+r_max = 1000000
+e_series = "E24+E96"
+temp_range = "-55..+155 C"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDP0000/AOA0000C334.pdf"
+
+[series.ERJ-U08-JUMPER]
+name = "ERJ-U08 jumper"
+family = "general"
+anti_sulfur = true
+size_code = "U08"
+case_inch = "1206"
+case_metric = "3216"
+package = "ERJ-1206"
+nrfnd = false
+jumper = true
+mpn_pattern = "ERJU080R00V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "jumper"
+tcr = "n/a"
+rated_current_A = 2
+max_overload_current_A = 4
+r_min = 0
+r_max = 0.1
+e_series = "list"
+values = [0.0]
+temp_range = "-55..+155 C"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDP0000/AOA0000C334.pdf"
+
+# ERJ-U14 anti-sulfurated (Ag-Pd inner electrode), 1210.  Datasheet AOA0000C334 (1-Sep-20), ratings p.2.
+[series.ERJ-U14J]
+name = "ERJ-U14"
+family = "general"
+anti_sulfur = true
+size_code = "U14"
+case_inch = "1210"
+case_metric = "3225"
+package = "ERJ-1210"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJU14J{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "5%"
+tcr = "-100..+600 (R<10 ohm), +-200 (10 ohm..1 Mohm), -400..+150 (R>1 Mohm)"
+power_W = 0.5
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 200
+max_overload_V = 400
+r_min = 1
+r_max = 10000000
+e_series = "E24"
+temp_range = "-55..+155 C"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDP0000/AOA0000C334.pdf"
+
+[series.ERJ-U14F]
+name = "ERJ-U14"
+family = "precision"
+anti_sulfur = true
+size_code = "U14"
+case_inch = "1210"
+case_metric = "3225"
+package = "ERJ-1210"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJU14{TOL}{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "1%"
+tol_codes = { "1%" = "F", "0.5%" = "D" }
+tcr = "-100..+600 (R<10 ohm), +-100 (10 ohm..1 Mohm)"
+power_W = 0.5
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 200
+max_overload_V = 400
+r_min = 1
+r_max = 1000000
+e_series = "E24+E96"
+temp_range = "-55..+155 C"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDP0000/AOA0000C334.pdf"
+
+[series.ERJ-U14-JUMPER]
+name = "ERJ-U14 jumper"
+family = "general"
+anti_sulfur = true
+size_code = "U14"
+case_inch = "1210"
+case_metric = "3225"
+package = "ERJ-1210"
+nrfnd = false
+jumper = true
+mpn_pattern = "ERJU140R00U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "jumper"
+tcr = "n/a"
+rated_current_A = 2
+max_overload_current_A = 4
+r_min = 0
+r_max = 0.1
+e_series = "list"
+values = [0.0]
+temp_range = "-55..+155 C"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDP0000/AOA0000C334.pdf"
+
+# ERJ-U12 anti-sulfurated (Ag-Pd inner electrode), 1812.  Datasheet AOA0000C334 (1-Sep-20), ratings p.2.
+[series.ERJ-U12J]
+name = "ERJ-U12"
+family = "general"
+anti_sulfur = true
+size_code = "U12"
+case_inch = "1812"
+case_metric = "4532"
+package = "ERJ-1812"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJU12J{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "5%"
+tcr = "-100..+600 (R<10 ohm), +-200 (10 ohm..1 Mohm), -400..+150 (R>1 Mohm)"
+power_W = 0.75
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 200
+max_overload_V = 500
+r_min = 1
+r_max = 10000000
+e_series = "E24"
+temp_range = "-55..+155 C"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDP0000/AOA0000C334.pdf"
+
+[series.ERJ-U12F]
+name = "ERJ-U12"
+family = "precision"
+anti_sulfur = true
+size_code = "U12"
+case_inch = "1812"
+case_metric = "4532"
+package = "ERJ-1812"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJU12{TOL}{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "1%"
+tol_codes = { "1%" = "F", "0.5%" = "D" }
+tcr = "-100..+600 (R<10 ohm), +-100 (10 ohm..1 Mohm)"
+power_W = 0.75
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 200
+max_overload_V = 500
+r_min = 1
+r_max = 1000000
+e_series = "E24+E96"
+temp_range = "-55..+155 C"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDP0000/AOA0000C334.pdf"
+
+[series.ERJ-U12-JUMPER]
+name = "ERJ-U12 jumper"
+family = "general"
+anti_sulfur = true
+size_code = "U12"
+case_inch = "1812"
+case_metric = "4532"
+package = "ERJ-1812"
+nrfnd = false
+jumper = true
+mpn_pattern = "ERJU120R00U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "jumper"
+tcr = "n/a"
+rated_current_A = 2
+max_overload_current_A = 4
+r_min = 0
+r_max = 0.1
+e_series = "list"
+values = [0.0]
+temp_range = "-55..+155 C"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDP0000/AOA0000C334.pdf"
+
+# ERJ-U1D anti-sulfurated (Ag-Pd inner electrode), 2010.  Datasheet AOA0000C334 (1-Sep-20), ratings p.2.
+[series.ERJ-U1DJ]
+name = "ERJ-U1D"
+family = "general"
+anti_sulfur = true
+size_code = "U1D"
+case_inch = "2010"
+case_metric = "5025"
+package = "ERJ-2010"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJU1DJ{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "5%"
+tcr = "-100..+600 (R<10 ohm), +-200 (10 ohm..1 Mohm), -400..+150 (R>1 Mohm)"
+power_W = 0.75
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 200
+max_overload_V = 500
+r_min = 1
+r_max = 10000000
+e_series = "E24"
+temp_range = "-55..+155 C"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDP0000/AOA0000C334.pdf"
+
+[series.ERJ-U1DF]
+name = "ERJ-U1D"
+family = "precision"
+anti_sulfur = true
+size_code = "U1D"
+case_inch = "2010"
+case_metric = "5025"
+package = "ERJ-2010"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJU1D{TOL}{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "1%"
+tol_codes = { "1%" = "F", "0.5%" = "D" }
+tcr = "-100..+600 (R<10 ohm), +-100 (10 ohm..1 Mohm)"
+power_W = 0.75
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 200
+max_overload_V = 500
+r_min = 1
+r_max = 1000000
+e_series = "E24+E96"
+temp_range = "-55..+155 C"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDP0000/AOA0000C334.pdf"
+
+[series.ERJ-U1D-JUMPER]
+name = "ERJ-U1D jumper"
+family = "general"
+anti_sulfur = true
+size_code = "U1D"
+case_inch = "2010"
+case_metric = "5025"
+package = "ERJ-2010"
+nrfnd = false
+jumper = true
+mpn_pattern = "ERJU1D0R00U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "jumper"
+tcr = "n/a"
+rated_current_A = 2
+max_overload_current_A = 4
+r_min = 0
+r_max = 0.1
+e_series = "list"
+values = [0.0]
+temp_range = "-55..+155 C"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDP0000/AOA0000C334.pdf"
+
+# ERJ-U1T anti-sulfurated (Ag-Pd inner electrode), 2512.  Datasheet AOA0000C334 (1-Sep-20), ratings p.2.
+[series.ERJ-U1TJ]
+name = "ERJ-U1T"
+family = "general"
+anti_sulfur = true
+size_code = "U1T"
+case_inch = "2512"
+case_metric = "6432"
+package = "ERJ-2512"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJU1TJ{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 4 000 pcs"
+tolerance = "5%"
+tcr = "-100..+600 (R<10 ohm), +-200 (10 ohm..1 Mohm), -400..+150 (R>1 Mohm)"
+power_W = 1
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 200
+max_overload_V = 500
+r_min = 1
+r_max = 10000000
+e_series = "E24"
+temp_range = "-55..+155 C"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDP0000/AOA0000C334.pdf"
+
+[series.ERJ-U1TF]
+name = "ERJ-U1T"
+family = "precision"
+anti_sulfur = true
+size_code = "U1T"
+case_inch = "2512"
+case_metric = "6432"
+package = "ERJ-2512"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJU1T{TOL}{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 4 000 pcs"
+tolerance = "1%"
+tol_codes = { "1%" = "F", "0.5%" = "D" }
+tcr = "-100..+600 (R<10 ohm), +-100 (10 ohm..1 Mohm)"
+power_W = 1
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 200
+max_overload_V = 500
+r_min = 1
+r_max = 1000000
+e_series = "E24+E96"
+temp_range = "-55..+155 C"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDP0000/AOA0000C334.pdf"
+
+[series.ERJ-U1T-JUMPER]
+name = "ERJ-U1T jumper"
+family = "general"
+anti_sulfur = true
+size_code = "U1T"
+case_inch = "2512"
+case_metric = "6432"
+package = "ERJ-2512"
+nrfnd = false
+jumper = true
+mpn_pattern = "ERJU1T0R00U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 4 000 pcs"
+tolerance = "jumper"
+tcr = "n/a"
+rated_current_A = 2
+max_overload_current_A = 4
+r_min = 0
+r_max = 0.1
+e_series = "list"
+values = [0.0]
+temp_range = "-55..+155 C"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDP0000/AOA0000C334.pdf"

@@ -7,7 +7,7 @@ and 3D model filled in.
 | Part type | Vendor | Contents | Parts | Footprints |
 |---|---|---|---|---|
 | [MLCC](parts/mlcc/murata/) | Murata | GRM, GRT, GCM, GJM, GQM, GCJ, GRJ; 008004 to 2220 | 22,259 | 290 |
-| [Resistors](parts/resistors/panasonic/) | Panasonic | ERJ thick film: general, precision, current sense, wide terminal; 01005 to 2512 | 10,513 | 26 |
+| [Resistors](parts/resistors/panasonic/) | Panasonic | ERJ thick film: general, precision, anti-sulfur, current sense, wide terminal; 01005 to 2512 | 18,213 | 26 |
 
 Each vendor folder has a README on what is in it, where the data came from, how
 it is generated and what still needs checking. **Read its "Check before use"
