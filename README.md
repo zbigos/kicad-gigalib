@@ -14,6 +14,7 @@ and 3D model filled in.
 | [Can capacitors](parts/electrolytic/panasonic/) | Panasonic | Aluminium FK, FN, TG and polymer hybrid Z series, incl. anti-vibration; 4 to 18 mm | 1,176 | 31 |
 | [Polymer capacitors](parts/polymer/panasonic/) | Panasonic | POSCAP (tantalum) and SP-Cap (aluminium), 2- and 3-terminal | 426 | 20 |
 | [Power inductors](parts/inductors/vishay/) | Vishay | IHLP, IHLE (shielded) and IHTH (through hole); 0.047 to 100 uH | 1,480 | 81 |
+| [LDOs](parts/ldo/ti/) | Texas Instruments | TPS7A20, TPS7A47, TLV767, TLV1117, LM1117, LM3480 | 212 | 13 |
 | [Spacers](parts/spacers/wurth/) | Wurth Elektronik | WA-SMST and WA-SMSA SMT spacers, through hole and M3 / M4 | 158 | 85 |
 
 Each vendor folder has a README on what is in it, where the data came from, how
@@ -54,7 +55,7 @@ KiCad 8 or newer.
 
 ### Database library
 
-Instead of 69 symbol libraries, you can have one searchable table per part type:
+Instead of 71 symbol libraries, you can have one searchable table per part type:
 
 ```sh
 python tools/make_db.py          # writes database/ (not in git)

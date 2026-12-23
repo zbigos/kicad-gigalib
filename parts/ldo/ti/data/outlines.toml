@@ -1,0 +1,125 @@
+# Package outlines for make_models.py, from TI's PACKAGE OUTLINE drawings. Units mm.
+# Middle of TI's min/max unless a comment says otherwise. +y is DOWN, like packages.toml.
+# lead_z (height of the lead where it leaves the body), draft angles and bend radii
+# are scaled off the drawing: TI does not dimension them.
+#
+# body   = [x0, x1, y0, y1] at its widest     z = [underside, top]
+# span   = [left lead tip, right lead tip]    foot = foot length    t = lead thickness
+# pad    = exposed pad [x0, x1, y0, y1]       tab = outline points, tab_t = its thickness
+
+[DBV0005A]
+body = [-0.8, 0.8, -1.45, 1.45]
+z = [0.075, 1.175]
+span = [-1.4, 1.4]
+foot = 0.45
+t = 0.15
+lead_w = 0.4
+lead_z = 0.80
+draft = 8
+
+[DBZ0003A]
+body = [-0.65, 0.65, -1.46, 1.46]
+z = [0.055, 1.005]
+span = [-1.185, 1.185]
+foot = 0.4
+t = 0.14
+lead_w = 0.4
+lead_z = 0.38
+draft = 9
+
+[DCY0004A]
+body = [-1.75, 1.75, -3.25, 3.25]
+z = [0.06, 1.66]
+span = [-3.5, 3.5]
+foot = 0.9          # 0.75 min
+t = 0.29
+lead_w = 0.75
+lead_w_4 = 3.0
+lead_z = 0.62
+draft = 10
+
+[DGN0008G]
+body = [-1.5, 1.5, -1.5, 1.5]
+z = [0.1, 1.05]
+span = [-2.45, 2.45]
+foot = 0.55
+t = 0.18
+lead_w = 0.315
+lead_z = 0.51
+draft = 10
+pad = [-0.873, 0.873, -1.025, 1.025]
+
+[NDP0003B]
+body = [-2.345, 3.75, -3.27, 3.27]
+z = [0.03, 2.4]     # 2.55 max
+span = [-5.085, 0]
+foot = 0.9          # 0.51 min
+t = 0.53
+lead_w = 0.76
+lead_z = 1.32
+draft = 8
+stub = 0.83         # pin 2, cut off
+pad = [-0.57, 3.75, -2.45, 2.45]
+tab = [[3.2, -2.605], [4.825, -2.605], [4.825, -1.93], [4.425, -1.93], [4.425, 1.93], [4.825, 1.93], [4.825, 2.605], [3.2, 2.605]]
+tab_t = 0.53
+
+[KVU0003A]
+body = [-2.4, 3.695, -3.26, 3.26]
+z = [0.065, 2.4]    # 2.52 max
+span = [-5.13, 0]
+foot = 1.59
+t = 0.53
+lead_w = 0.76
+lead_z = 1.30
+draft = 7
+stub = 0.815        # pin 2, cut off
+pad = [-0.435, 3.695, -2.16, 2.16]
+tab = [[3.2, -2.605], [4.775, -2.605], [4.775, 2.605], [3.2, 2.605]]
+tab_t = 0.53
+
+[KTT0003B]
+body = [-2.9, 5.74, -5.08, 5.08]
+z = [0.125, 4.55]
+span = [-7.2, 0]    # 14.35 max overall
+foot = 1.74
+t = 0.5
+lead_w = 0.84
+lead_z = 2.96
+draft = 6
+pad = [0.66, 5.74, -3.9, 3.9]
+tab = [[5.0, -5.08], [6.72, -5.08], [7.0, -3.98], [7.0, 3.98], [6.72, 5.08], [5.0, 5.08]]
+tab_t = 1.27
+
+[DRV0006A]
+body = [-1.0, 1.0, -1.0, 1.0]
+z = [0.02, 0.75]
+foot = 0.3
+lead_w = 0.25
+side = 0.2
+pad = [-0.5, 0.5, -0.8, 0.8]
+
+[RGW0020A]
+body = [-2.5, 2.5, -2.5, 2.5]
+z = [0.02, 0.9]
+foot = 0.4
+lead_w = 0.31
+side = 0.2
+pad = [-1.575, 1.575, -1.575, 1.575]
+
+[DQN0004A]
+body = [-0.5, 0.5, -0.5, 0.5]
+z = [0.01, 0.37]
+foot = 0.215
+lead_w = 0.25
+side = 0.1
+diamond = 0.48      # square exposed pad, turned by 45 degrees
+
+[YCJ0004-C02]
+body = [-0.308, 0.308, -0.308, 0.308]
+z = [0.1, 0.33]     # 0.35 max
+ball = 0.2
+
+[YCK0004-C01]
+body = [-0.308, 0.308, -0.308, 0.308]
+z = [0.1, 0.315]    # 0.33 max
+ball = 0.2

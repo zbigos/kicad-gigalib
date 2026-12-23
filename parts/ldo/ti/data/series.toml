@@ -1,0 +1,792 @@
+# TI LDO series data, script-generated from TI datasheets (see datasheet_url + revision per series).
+# Pinout tables: series.<NAME>.pinout.<PKG>[_adj|_fixed].pins = ordered (num,name,type). type in power_in/power_out/input/output/passive/no_connect.
+# Ground pins are typed power_in; exposed pads are 'EP' passive (connection in note).
+
+[series]
+
+[series.TPS7A20]
+datasheet_url = "https://www.ti.com/lit/ds/symlink/tps7a20.pdf"
+doc_number = "SBVS338"
+revision = "H"
+revision_date = "July 2024"
+function = "LDO"
+description = "300 mA ultra-low-noise, low-Iq, high-PSRR LDO; fixed outputs only"
+vin_min = 1.6
+vin_max = 6.0
+iout_max_A = 0.3
+vout_type = "fixed"
+vout_min = 0.8
+vout_max = 5.5
+vout_step_note = "0.8-5.5 V in 25 mV increments exist; orderable (ACTIVE) options come from parts/TPS7A20.csv"
+iq_typ_uA = 6.5
+iq_note = "IGND at IOUT=0, VIN=VEN=6 V (8.5 max @25C, 15 max over temp)"
+dropout_max_mV = 140
+dropout_note = "max at 300 mA for 2.5<=VOUT<5.5 V (145 mV DBV); typ not tabulated in the text (see Fig. dropout vs load)"
+noise_uVrms = 7
+noise_band = "10 Hz-100 kHz, IOUT=300 mA, VOUT=2.8 V (10 uVrms @ 1 mA); no noise-bypass cap needed"
+psrr_dB = 95
+psrr_freq = "1 kHz (feature list, light load); 92 dB @1 kHz / 65 dB @100 Hz / 75 dB @10 kHz / 60 dB @100 kHz / 40 dB @1 MHz at IOUT=300 mA, VIN=VOUT+1 V"
+accuracy = "+-1.5% over line/load/temp (VOUT>=1.85 V DQN/YCJ/YCK; >=2.8 V DBV); +-30 mV (+-40 mV DBV) below those voltages"
+tj_min = -40
+tj_max = 125
+tj_note = "operating junction"
+packages = ["DBV5", "DQN4", "YCJ4", "YCK4"]
+code_note = "Orderable: TPS7A20 xx(x) [P] yyy z ; xx(x)=VOUT (2 digits = 0.1 V resolution e.g. 28=2.8 V; 3 digits = 0.01 V e.g. 105=1.05 V; 4 digits e.g. 1825=1.825 V, 2275=2.275 V); P = active output discharge; z=R reel (3000 DQN/DBV, 12000 YCJ/YCK)"
+
+[series.TPS7A20.pinout]
+
+[series.TPS7A20.pinout.DBV5]
+
+[[series.TPS7A20.pinout.DBV5.pins]]
+num = "1"
+name = "IN"
+type = "power_in"
+
+[[series.TPS7A20.pinout.DBV5.pins]]
+num = "2"
+name = "GND"
+type = "power_in"
+
+[[series.TPS7A20.pinout.DBV5.pins]]
+num = "3"
+name = "EN"
+type = "input"
+
+[[series.TPS7A20.pinout.DBV5.pins]]
+num = "4"
+name = "NC"
+type = "no_connect"
+note = "no internal connection"
+
+[[series.TPS7A20.pinout.DBV5.pins]]
+num = "5"
+name = "OUT"
+type = "power_out"
+
+[series.TPS7A20.pinout.DQN4]
+
+[[series.TPS7A20.pinout.DQN4.pins]]
+num = "1"
+name = "OUT"
+type = "power_out"
+
+[[series.TPS7A20.pinout.DQN4.pins]]
+num = "2"
+name = "GND"
+type = "power_in"
+
+[[series.TPS7A20.pinout.DQN4.pins]]
+num = "3"
+name = "EN"
+type = "input"
+
+[[series.TPS7A20.pinout.DQN4.pins]]
+num = "4"
+name = "IN"
+type = "power_in"
+
+[[series.TPS7A20.pinout.DQN4.pins]]
+num = "5"
+name = "EP"
+type = "passive"
+note = "exposed thermal pad: connect to GND or leave floating; no other potential"
+
+[series.TPS7A20.pinout.YCJ4]
+
+[[series.TPS7A20.pinout.YCJ4.pins]]
+num = "A1"
+name = "IN"
+type = "power_in"
+
+[[series.TPS7A20.pinout.YCJ4.pins]]
+num = "A2"
+name = "OUT"
+type = "power_out"
+
+[[series.TPS7A20.pinout.YCJ4.pins]]
+num = "B1"
+name = "EN"
+type = "input"
+
+[[series.TPS7A20.pinout.YCJ4.pins]]
+num = "B2"
+name = "GND"
+type = "power_in"
+
+[series.TPS7A20.pinout.YCK4]
+
+[[series.TPS7A20.pinout.YCK4.pins]]
+num = "A1"
+name = "IN"
+type = "power_in"
+
+[[series.TPS7A20.pinout.YCK4.pins]]
+num = "A2"
+name = "OUT"
+type = "power_out"
+
+[[series.TPS7A20.pinout.YCK4.pins]]
+num = "B1"
+name = "EN"
+type = "input"
+
+[[series.TPS7A20.pinout.YCK4.pins]]
+num = "B2"
+name = "GND"
+type = "power_in"
+
+[series.TLV767]
+datasheet_url = "https://www.ti.com/lit/ds/symlink/tlv767.pdf"
+doc_number = "SLVSE84"
+revision = "D"
+revision_date = "July 2021"
+function = "LDO"
+description = "1 A, 16 V precision LDO, fixed (SNS pin) and adjustable (FB pin) versions"
+vin_min = 2.5
+vin_max = 16.0
+iout_max_A = 1.0
+vout_type = "fixed+adjustable"
+vout_min = 0.8
+vout_max = 14.6
+vout_adj_min = 0.8
+vout_adj_max = 14.6
+vout_fixed_min = 0.8
+vout_fixed_max = 6.6
+vout_step_note = "fixed 0.8-6.6 V in 50 mV steps per datasheet; CHECK TLV76780DBVR (see CSV note)"
+iq_typ_uA = 50
+iq_note = "adjustable, IOUT=0 (80 max); fixed 60 typ / 95 max; shutdown 1.5 uA typ"
+dropout_typ_mV = 900
+dropout_note = "typ 0.9 V @ 1 A, VIN>=3.0 V (max 1.4 V DRV / 1.5 V DGN); 0.8 V typ @800 mA for 2.5<=VIN<3.0 V"
+noise_uVrms = 60
+noise_band = "10 Hz-100 kHz, VIN=3.3 V, VOUT=0.8 V, IOUT=100 mA"
+psrr_dB = 70
+psrr_freq = "120 Hz (300 mA, VOUT=1.8 V); datasheet text: 70 dB @1 kHz, 46 dB @1 MHz"
+accuracy = "+-1% over load and temperature (+-0.5% at 25C)"
+tj_min = -40
+tj_max = 125
+tj_note = "temperature range"
+packages = ["DBV5", "DRV6", "DGN8"]
+code_note = "Orderable: TLV767 xx(x) yyy z ; xx(x) = VOUT (2 digits = 0.1 V resolution, else 3 digits); 01 = adjustable; yyy package; z = R large reel / T small reel. DBV5 exists in fixed form only (TLV76780DBVR)."
+
+[series.TLV767.pinout]
+
+[series.TLV767.pinout.DRV6_adj]
+
+[[series.TLV767.pinout.DRV6_adj.pins]]
+num = "1"
+name = "OUT"
+type = "power_out"
+
+[[series.TLV767.pinout.DRV6_adj.pins]]
+num = "2"
+name = "FB"
+type = "input"
+
+[[series.TLV767.pinout.DRV6_adj.pins]]
+num = "3"
+name = "GND"
+type = "power_in"
+
+[[series.TLV767.pinout.DRV6_adj.pins]]
+num = "4"
+name = "EN"
+type = "input"
+
+[[series.TLV767.pinout.DRV6_adj.pins]]
+num = "5"
+name = "GND"
+type = "power_in"
+
+[[series.TLV767.pinout.DRV6_adj.pins]]
+num = "6"
+name = "IN"
+type = "power_in"
+
+[[series.TLV767.pinout.DRV6_adj.pins]]
+num = "7"
+name = "EP"
+type = "passive"
+note = "exposed thermal pad: connect to GND or leave floating"
+
+[series.TLV767.pinout.DRV6_fixed]
+
+[[series.TLV767.pinout.DRV6_fixed.pins]]
+num = "1"
+name = "OUT"
+type = "power_out"
+
+[[series.TLV767.pinout.DRV6_fixed.pins]]
+num = "2"
+name = "SNS"
+type = "input"
+note = "connect to OUT or load sense point; do not float"
+
+[[series.TLV767.pinout.DRV6_fixed.pins]]
+num = "3"
+name = "GND"
+type = "power_in"
+
+[[series.TLV767.pinout.DRV6_fixed.pins]]
+num = "4"
+name = "EN"
+type = "input"
+
+[[series.TLV767.pinout.DRV6_fixed.pins]]
+num = "5"
+name = "GND"
+type = "power_in"
+
+[[series.TLV767.pinout.DRV6_fixed.pins]]
+num = "6"
+name = "IN"
+type = "power_in"
+
+[[series.TLV767.pinout.DRV6_fixed.pins]]
+num = "7"
+name = "EP"
+type = "passive"
+note = "exposed thermal pad: connect to GND or leave floating"
+
+[series.TLV767.pinout.DGN8_adj]
+
+[[series.TLV767.pinout.DGN8_adj.pins]]
+num = "1"
+name = "OUT"
+type = "power_out"
+
+[[series.TLV767.pinout.DGN8_adj.pins]]
+num = "2"
+name = "FB"
+type = "input"
+
+[[series.TLV767.pinout.DGN8_adj.pins]]
+num = "3"
+name = "NC"
+type = "no_connect"
+
+[[series.TLV767.pinout.DGN8_adj.pins]]
+num = "4"
+name = "GND"
+type = "power_in"
+
+[[series.TLV767.pinout.DGN8_adj.pins]]
+num = "5"
+name = "EN"
+type = "input"
+
+[[series.TLV767.pinout.DGN8_adj.pins]]
+num = "6"
+name = "GND"
+type = "power_in"
+
+[[series.TLV767.pinout.DGN8_adj.pins]]
+num = "7"
+name = "NC"
+type = "no_connect"
+
+[[series.TLV767.pinout.DGN8_adj.pins]]
+num = "8"
+name = "IN"
+type = "power_in"
+
+[[series.TLV767.pinout.DGN8_adj.pins]]
+num = "9"
+name = "EP"
+type = "passive"
+note = "exposed thermal pad: connect to GND or leave floating"
+
+[series.TLV767.pinout.DGN8_fixed]
+
+[[series.TLV767.pinout.DGN8_fixed.pins]]
+num = "1"
+name = "OUT"
+type = "power_out"
+
+[[series.TLV767.pinout.DGN8_fixed.pins]]
+num = "2"
+name = "SNS"
+type = "input"
+note = "connect to OUT or load sense point; do not float"
+
+[[series.TLV767.pinout.DGN8_fixed.pins]]
+num = "3"
+name = "NC"
+type = "no_connect"
+
+[[series.TLV767.pinout.DGN8_fixed.pins]]
+num = "4"
+name = "GND"
+type = "power_in"
+
+[[series.TLV767.pinout.DGN8_fixed.pins]]
+num = "5"
+name = "EN"
+type = "input"
+
+[[series.TLV767.pinout.DGN8_fixed.pins]]
+num = "6"
+name = "GND"
+type = "power_in"
+
+[[series.TLV767.pinout.DGN8_fixed.pins]]
+num = "7"
+name = "NC"
+type = "no_connect"
+
+[[series.TLV767.pinout.DGN8_fixed.pins]]
+num = "8"
+name = "IN"
+type = "power_in"
+
+[[series.TLV767.pinout.DGN8_fixed.pins]]
+num = "9"
+name = "EP"
+type = "passive"
+note = "exposed thermal pad: connect to GND or leave floating"
+
+[series.TLV767.pinout.DBV5_fixed]
+
+[[series.TLV767.pinout.DBV5_fixed.pins]]
+num = "1"
+name = "IN"
+type = "power_in"
+
+[[series.TLV767.pinout.DBV5_fixed.pins]]
+num = "2"
+name = "GND"
+type = "power_in"
+
+[[series.TLV767.pinout.DBV5_fixed.pins]]
+num = "3"
+name = "EN"
+type = "input"
+
+[[series.TLV767.pinout.DBV5_fixed.pins]]
+num = "4"
+name = "DNC"
+type = "no_connect"
+note = "do not connect to a biased voltage; tie to GND or leave floating"
+
+[[series.TLV767.pinout.DBV5_fixed.pins]]
+num = "5"
+name = "OUT"
+type = "power_out"
+
+[series.TPS7A47]
+datasheet_url = "https://www.ti.com/lit/ds/symlink/tps7a47.pdf"
+doc_number = "SBVS204"
+revision = "G"
+revision_date = "May 2026"
+function = "LDO"
+description = "36 V, 1 A, 4 uVrms RF LDO; TPS7A4700 = ANY-OUT only, TPS7A4701 = ANY-OUT or external-resistor adjustable"
+vin_min = 3.0
+vin_max = 35.0
+vin_abs_max = 36.0
+iout_max_A = 1.0
+vout_type = "ANY-OUT / adjustable"
+vout_min = 1.4
+vout_max = 34.0
+vout_anyout_min = 1.4
+vout_anyout_max = 20.5
+vout_adj_min = 1.4
+vout_adj_max = 34.0
+vout_step_note = "ANY-OUT: 1.4 V base + sum of pins tied to GND (0.1/0.2/0.4/0.8/1.6/3.2/6.4/6.4 V), 100 mV steps up to 20.5 V; TPS7A4701 adjustable up to 34 V (Vref 1.4 V)"
+iq_typ_uA = 580
+iq_note = "IGND 0.58 mA typ (1.0 mA max) at IOUT=0; 6.1 mA typ at 1 A; shutdown 2.55 uA typ"
+dropout_typ_mV = 307
+dropout_note = "307 mV typ @1 A (450 max); 216 mV typ @0.5 A"
+noise_uVrms = 4.17
+noise_band = "10 Hz-100 kHz (datasheet headline 4 uVrms), VI=3 V, VO=1.4 V, COUT=50 uF, CNR=1 uF"
+psrr_dB = 82
+psrr_freq = "100 Hz (feature list); 78 dB @1 kHz (VI=16 V, VO=15 V, 500 mA, CNR=1 uF); >=55 dB 10 Hz-10 MHz"
+accuracy = "+-1.0% (25C); +-2.5% over line/load/temp"
+tj_min = -40
+tj_max = 125
+tj_note = "operating virtual junction"
+packages = ["RGW20"]
+code_note = "Orderable: TPS7A4700RGW[R|T] (ANY-OUT) / TPS7A4701RGW[R|T] (ANY-OUT or adjustable); R=3000 reel, T=250 small reel; G4 suffix variants listed as separate orderables"
+
+[series.TPS7A47.pinout]
+
+[series.TPS7A47.pinout.RGW20]
+
+[[series.TPS7A47.pinout.RGW20.pins]]
+num = "1"
+name = "OUT"
+type = "power_out"
+
+[[series.TPS7A47.pinout.RGW20.pins]]
+num = "2"
+name = "NC"
+type = "no_connect"
+note = "open or tied to any voltage between GND and IN"
+
+[[series.TPS7A47.pinout.RGW20.pins]]
+num = "3"
+name = "SENSE/FB"
+type = "input"
+note = "TPS7A4700: SENSE (connect to OUT); TPS7A4701: SENSE (ANY-OUT) or FB (external resistors)"
+
+[[series.TPS7A47.pinout.RGW20.pins]]
+num = "4"
+name = "6P4V2"
+type = "input"
+note = "tie to GND to add 6.4 V (ANY-OUT); leave open otherwise; GND only"
+
+[[series.TPS7A47.pinout.RGW20.pins]]
+num = "5"
+name = "6P4V1"
+type = "input"
+note = "tie to GND to add 6.4 V (ANY-OUT); leave open otherwise; GND only"
+
+[[series.TPS7A47.pinout.RGW20.pins]]
+num = "6"
+name = "3P2V"
+type = "input"
+note = "adds 3.2 V when tied to GND"
+
+[[series.TPS7A47.pinout.RGW20.pins]]
+num = "7"
+name = "GND"
+type = "power_in"
+
+[[series.TPS7A47.pinout.RGW20.pins]]
+num = "8"
+name = "1P6V"
+type = "input"
+note = "adds 1.6 V when tied to GND"
+
+[[series.TPS7A47.pinout.RGW20.pins]]
+num = "9"
+name = "0P8V"
+type = "input"
+note = "adds 0.8 V when tied to GND"
+
+[[series.TPS7A47.pinout.RGW20.pins]]
+num = "10"
+name = "0P4V"
+type = "input"
+note = "adds 0.4 V when tied to GND"
+
+[[series.TPS7A47.pinout.RGW20.pins]]
+num = "11"
+name = "0P2V"
+type = "input"
+note = "adds 0.2 V when tied to GND"
+
+[[series.TPS7A47.pinout.RGW20.pins]]
+num = "12"
+name = "0P1V"
+type = "input"
+note = "adds 0.1 V when tied to GND"
+
+[[series.TPS7A47.pinout.RGW20.pins]]
+num = "13"
+name = "EN"
+type = "input"
+
+[[series.TPS7A47.pinout.RGW20.pins]]
+num = "14"
+name = "NR"
+type = "passive"
+note = "noise-reduction capacitor to GND (>=10 nF)"
+
+[[series.TPS7A47.pinout.RGW20.pins]]
+num = "15"
+name = "IN"
+type = "power_in"
+
+[[series.TPS7A47.pinout.RGW20.pins]]
+num = "16"
+name = "IN"
+type = "power_in"
+
+[[series.TPS7A47.pinout.RGW20.pins]]
+num = "17"
+name = "NC"
+type = "no_connect"
+
+[[series.TPS7A47.pinout.RGW20.pins]]
+num = "18"
+name = "NC"
+type = "no_connect"
+
+[[series.TPS7A47.pinout.RGW20.pins]]
+num = "19"
+name = "NC"
+type = "no_connect"
+
+[[series.TPS7A47.pinout.RGW20.pins]]
+num = "20"
+name = "OUT"
+type = "power_out"
+
+[[series.TPS7A47.pinout.RGW20.pins]]
+num = "21"
+name = "EP"
+type = "passive"
+note = "exposed thermal pad: internally connected to GND; connect to large ground plane"
+
+[series.LM1117]
+datasheet_url = "https://www.ti.com/lit/ds/symlink/lm1117.pdf"
+doc_number = "SNOS412"
+revision = "Q"
+revision_date = "January 2023"
+function = "LDO"
+description = "800 mA low-dropout regulator (NPN-pass style: needs >=10 uF tantalum/low-ESR output cap, adjustable version needs >=5 mA min load). TI recommends TLV1117 as newer drop-in."
+vin_max = 15.0
+vin_abs_max = 20.0
+iout_max_A = 0.8
+vout_type = "fixed+adjustable"
+vout_fixed_options = [1.8, 2.5, 3.3, 5.0]
+vout_adj_min = 1.25
+vout_adj_max = 13.8
+vout_min = 1.25
+vout_max = 13.8
+vin_note = "no Vin min tabulated; needs Vin >= Vout + dropout (1.2 V typ @ 800 mA)"
+iq_typ_uA = 5000
+iq_note = "5 mA typ (10 mA max C grade, 15 mA I grade); adjustable min load 1.7 mA typ (5 mA max)"
+dropout_typ_mV = 1200
+dropout_note = "1.2 V typ @800 mA (1.3 V max, C grade); 1.1 V @100 mA, 1.15 V @500 mA typ"
+noise_text = "0.003 % of VOUT"
+noise_band = "10 Hz-10 kHz (p.8)"
+psrr_dB = 75
+psrr_freq = "120 Hz, VIN-VOUT=3 V, 1 Vpp ripple (60 dB min)"
+accuracy = "+-1% at 25C; over line/load/temp C-grade +-2% (1.8 V: +-3%; ADJ Vref 1.225-1.27), I-grade 3.3/5.0 V +-4%, ADJ Vref 1.20-1.29"
+tj_min = 0
+tj_max = 125
+tj_note = "LM1117 (C): 0 to 125 C; LM1117I: -40 to 125 C"
+packages = ["DCY4", "NDP3", "KTT3"]
+excluded_packages = "TO-220 (NDE, through-hole) and WSON-8 (NGN) not included per request scope"
+code_note = "LM1117 [I] xx - VOUT / NOPB ; DT=TO-252 tube, DTX=TO-252 reel, MP=SOT-223 small reel(1000), MPX=SOT-223 large reel(2000), S=TO-263 tube, SX=TO-263 reel; I = -40..125 C"
+
+[series.LM1117.pinout]
+
+[series.LM1117.pinout.DCY4]
+
+[[series.LM1117.pinout.DCY4.pins]]
+num = "1"
+name = "ADJ/GND"
+type = "passive"
+note = "ADJ for adjustable version, GND for fixed versions"
+
+[[series.LM1117.pinout.DCY4.pins]]
+num = "2"
+name = "VOUT"
+type = "power_out"
+
+[[series.LM1117.pinout.DCY4.pins]]
+num = "3"
+name = "VIN"
+type = "power_in"
+
+[[series.LM1117.pinout.DCY4.pins]]
+num = "4"
+name = "VOUT"
+type = "power_out"
+note = "tab (SOT-223 pin 4) = VOUT"
+
+[series.LM1117.pinout.NDP3]
+
+[[series.LM1117.pinout.NDP3.pins]]
+num = "1"
+name = "ADJ/GND"
+type = "passive"
+note = "ADJ for adjustable version, GND for fixed versions"
+
+[[series.LM1117.pinout.NDP3.pins]]
+num = "2"
+name = "VOUT"
+type = "power_out"
+note = "no land in TI pattern (pin 2 = tab)"
+
+[[series.LM1117.pinout.NDP3.pins]]
+num = "3"
+name = "VIN"
+type = "power_in"
+
+[[series.LM1117.pinout.NDP3.pins]]
+num = "4"
+name = "VOUT"
+type = "power_out"
+note = "tab = VOUT"
+
+[series.LM1117.pinout.KTT3]
+
+[[series.LM1117.pinout.KTT3.pins]]
+num = "1"
+name = "ADJ/GND"
+type = "passive"
+note = "ADJ for adjustable version, GND for fixed versions"
+
+[[series.LM1117.pinout.KTT3.pins]]
+num = "2"
+name = "VOUT"
+type = "power_out"
+
+[[series.LM1117.pinout.KTT3.pins]]
+num = "3"
+name = "VIN"
+type = "power_in"
+
+[[series.LM1117.pinout.KTT3.pins]]
+num = "4"
+name = "VOUT"
+type = "power_out"
+note = "tab = VOUT"
+
+[series.TLV1117]
+datasheet_url = "https://www.ti.com/lit/ds/symlink/tlv1117.pdf"
+doc_number = "SLVS561"
+revision = "O"
+revision_date = "June 2025"
+function = "LDO"
+description = "800 mA low-dropout regulator, fixed and adjustable"
+vin_min = 2.7
+vin_min_fixed = {"1.5" = 2.9, "1.8" = 3.2, "2.5" = 3.9, "3.3" = 4.7, "5" = 6.4}   # p.5
+vin_max = 15.0
+vin_abs_max = 16.0
+iout_max_A = 0.8
+vout_type = "fixed+adjustable"
+vout_fixed_options = [1.5, 1.8, 2.5, 3.3, 5.0]
+vout_adj_min = 1.25
+vout_adj_max = 13.8
+vout_min = 1.25
+vout_max = 13.8
+iq_typ_uA = 5000
+iq_note = "TI ships two chips under the same part number (p.29: told apart by the fab source on the label). Values are the older chip's: 5 mA typ. New fixed chip: 65 uA typ, 110 max"
+dropout_typ_mV = 1200
+dropout_note = "older chip, 800 mA (1.3 V max C grade, 1.4 V I grade). New fixed chip: 0.8 V typ, 1.2 max"
+noise_band = "depends on the chip: 0.003 % of VOUT, or 60 uVrms on the new fixed one (p.8)"
+psrr_dB = 70
+psrr_freq = "120 Hz, VIN-VOUT=3 V, 1 Vpp (new-chip fixed 70 dB typ; legacy 75 typ, 60 min)"
+accuracy = "see parts/TLV1117.csv, from the table on p.7"
+tj_min = -40
+tj_max = 125
+tj_note = "C grade 0-125 C, I grade -40-125 C"
+packages = ["DCY4", "KVU3", "KTT3A"]
+excluded_packages = "TO-220 (KCS/KCT, through-hole), SON-8 DRJ (small, partly NRND) not included per request scope"
+code_note = "TLV1117 [-xx] [C|I] yyy [R] [G3]; xx = 15/18/25/33/50 => 1.5/1.8/2.5/3.3/5.0 V, no xx = adjustable; C = 0-125 C, I = -40-125 C; R = reel (2500 DCY/KVU, 500 KTT), G3 = alt lead-free orderable"
+
+[series.TLV1117.pinout]
+
+[series.TLV1117.pinout.DCY4]
+
+[[series.TLV1117.pinout.DCY4.pins]]
+num = "1"
+name = "ADJ/GND"
+type = "passive"
+note = "ADJ for adjustable version, GND for fixed versions"
+
+[[series.TLV1117.pinout.DCY4.pins]]
+num = "2"
+name = "VOUT"
+type = "power_out"
+
+[[series.TLV1117.pinout.DCY4.pins]]
+num = "3"
+name = "VIN"
+type = "power_in"
+
+[[series.TLV1117.pinout.DCY4.pins]]
+num = "4"
+name = "VOUT"
+type = "power_out"
+note = "tab = VOUT"
+
+[series.TLV1117.pinout.KVU3]
+
+[[series.TLV1117.pinout.KVU3.pins]]
+num = "1"
+name = "ADJ/GND"
+type = "passive"
+note = "ADJ for adjustable version, GND for fixed versions"
+
+[[series.TLV1117.pinout.KVU3.pins]]
+num = "2"
+name = "VOUT"
+type = "power_out"
+note = "no land in TI pattern (pin 2 = tab)"
+
+[[series.TLV1117.pinout.KVU3.pins]]
+num = "3"
+name = "VIN"
+type = "power_in"
+
+[[series.TLV1117.pinout.KVU3.pins]]
+num = "4"
+name = "VOUT"
+type = "power_out"
+note = "tab = VOUT"
+
+[series.TLV1117.pinout.KTT3A]
+
+[[series.TLV1117.pinout.KTT3A.pins]]
+num = "1"
+name = "ADJ/GND"
+type = "passive"
+note = "ADJ for adjustable version, GND for fixed versions"
+
+[[series.TLV1117.pinout.KTT3A.pins]]
+num = "2"
+name = "VOUT"
+type = "power_out"
+
+[[series.TLV1117.pinout.KTT3A.pins]]
+num = "3"
+name = "VIN"
+type = "power_in"
+
+[[series.TLV1117.pinout.KTT3A.pins]]
+num = "4"
+name = "VOUT"
+type = "power_out"
+note = "tab = VOUT"
+
+[series.LM3480]
+datasheet_url = "https://www.ti.com/lit/ds/symlink/lm3480.pdf"
+doc_number = "SNVS011"
+revision = "H"
+revision_date = "September 2015"
+function = "LDO"
+description = "100 mA, 30 V quasi-LDO in 3-pin SOT-23 (DBZ); fixed 3.3/5/12/15 V; chosen as the mainstream TI active family offered in DBZ"
+vin_max = 30.0
+vin_abs_max = 35.0
+iout_max_A = 0.1
+vout_type = "fixed"
+vout_fixed_options = [3.3, 5.0, 12.0, 15.0]
+vout_min = 3.3
+vout_max = 15.0
+vin_note = "needs Vin >= Vout + 1.5 V for specified operation"
+iq_typ_uA = 2000
+iq_note = "IGND 2 mA typ no load (4 mA max)"
+dropout_typ_mV = 900
+dropout_note = "0.9 V typ @100 mA (1.1 V max at 25C, 1.2 V max over temp); 0.7 V typ @10 mA (0.9 V max, 1.0 V over temp)"
+noise_uVrms = 100
+noise_band = "10 Hz-100 kHz, VIN=10 V (3.3/5 V versions; 360 uVrms for 12/15 V)"
+psrr_freq = "not specified"
+accuracy = "+-5% over line/load/temp (ensured); ~+-4% at 25C"
+tj_min = -40
+tj_max = 125
+tj_note = "operating junction"
+packages = ["DBZ3"]
+code_note = "LM3480 IM3 [X] - xx / NOPB ; IM3 = SOT-23-3 small reel (1000), IM3X = large reel (3000)"
+
+[series.LM3480.pinout]
+
+[series.LM3480.pinout.DBZ3]
+
+[[series.LM3480.pinout.DBZ3.pins]]
+num = "1"
+name = "OUT"
+type = "power_out"
+
+[[series.LM3480.pinout.DBZ3.pins]]
+num = "2"
+name = "IN"
+type = "power_in"
+
+[[series.LM3480.pinout.DBZ3.pins]]
+num = "3"
+name = "GND"
+type = "power_in"
