@@ -40,8 +40,8 @@ python parts/leds/wurth/make_models.py    # missing 3D models (needs cadquery-oc
 its own footprint so that it carries its own 3D model. Cathode marked on the silkscreen.
 
 **3D models** are drawn from the datasheet dimensions, not supplied by Würth: white substrate, tin
-terminals, a green cathode mark, a **clear see-through lens** and inside it a small **cube in the
-emitting colour** standing for the die. The cube is there to tell the LEDs apart; it is not the
+terminals, a green cathode mark, a **clear see-through lens** and inside it a **square block in
+the emitting colour** standing for the die. The block is there to tell the LEDs apart; it is not the
 size or colour of the real die. The display colours were picked by eye. A second model adds the
 solder.
 

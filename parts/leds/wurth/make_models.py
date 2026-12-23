@@ -3,8 +3,8 @@
 
 Not vendor models: drawn from the datasheet dimensions as a white substrate,
 tin terminals under its ends, a green cathode mark on top, a clear see-through
-lens and, inside it, a small cube in the emitting colour standing for the die.
-The cube is there to tell the LEDs apart; it is not the size or colour of the
+lens and, inside it, a square block in the emitting colour standing for the die.
+The block is there to tell the LEDs apart; it is not the size or colour of the
 real die.
 Run generate.py first; it writes data/generated/solder.json.
 
@@ -39,7 +39,7 @@ SUBSTRATE = srgb(0.92, 0.92, 0.88)
 TIN = (0.80, 0.80, 0.82)
 MARK = srgb(0.10, 0.40, 0.20)
 CLEAR = (*srgb(0.93, 0.95, 0.96), 0.30)   # water clear lens; last value is opacity
-# die cube: on-screen colours, picked by eye from the dominant wavelength
+# die block: on-screen colours, picked by eye from the dominant wavelength
 DIE = {
     "Red": srgb(0.93, 0.08, 0.08),            # 625 nm
     "Super Red": srgb(0.68, 0.00, 0.10),      # 630 nm
@@ -63,8 +63,8 @@ def build(p: dict, colour: str):
         pcb = BRepAlgoAPI_Cut(pcb, term).Shape()
     ll = p["lens_l"] / 2
     lens = box(-ll, -hy, t, ll, hy, H)
-    a = min(0.35 * p["body_w"], 0.7 * (H - t))      # die cube edge
-    die = box(-a / 2, -a / 2, t, a / 2, a / 2, t + a)
+    a = 0.65 * min(p["lens_l"], p["body_w"])        # die block: square side
+    die = box(-a / 2, -a / 2, t, a / 2, a / 2, t + 0.8 * (H - t))
     lens = BRepAlgoAPI_Cut(lens, die).Shape()
     # cathode (pin 1, -x) mark: on the substrate beside the lens where there is
     # room, otherwise a stripe on the lens top (0402, lens over the whole body)
