@@ -86,10 +86,11 @@ def text_property(key: str, value: str, x: float, y: float) -> str:
             f"\t\t\t(effects (font (size 1.27 1.27)) (justify left))\n\t\t)\n")
 
 
-def pin(num: str, name: str, typ: str, x: float, y: float, rot: int, length: float, shape: str = "line") -> str:
-    return (f"\t\t\t(pin {typ} {shape} (at {g.f(x)} {g.f(y)} {rot}) (length {g.f(length)})\n"
+def pin(num: str, name: str, typ: str, x: float, y: float, rot: int, length: float, shape: str = "line",
+        hidden: bool = False, num_size: float = 1.27) -> str:
+    return (f"\t\t\t(pin {typ} {shape} (at {g.f(x)} {g.f(y)} {rot}) (length {g.f(length)}){' hide' if hidden else ''}\n"
             f"\t\t\t\t(name {g.q(name)} (effects (font (size 1.27 1.27))))\n"
-            f"\t\t\t\t(number {g.q(num)} (effects (font (size 1.27 1.27)))))\n")
+            f"\t\t\t\t(number {g.q(num)} (effects (font (size {num_size:g} {num_size:g})))))\n")
 
 
 def part_symbol(mpn: str, base: str, ref: str, pos: tuple, footprint_ref: str, datasheet: str, descr: str,

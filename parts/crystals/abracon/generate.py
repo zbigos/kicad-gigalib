@@ -32,7 +32,7 @@ DATA = HERE / "data"
 LIB = "Abracon_Crystals"
 BASE = "Y_Abracon"
 MODEL_ROOT = f"${{GIGALIB_DIR}}/{HERE.relative_to(REPO).as_posix()}/3dmodels"
-POS = ((3.175, 5.08), (3.175, 3.175), (3.175, -3.81))       # Reference, Value, Spec
+POS = (1.905, 5.08), (1.905, 3.175), (1.905, -3.175)       # Reference, Value, Spec
 PINOUT = "1:XTAL 2:GND 3:XTAL 4:GND"
 
 
@@ -104,14 +104,13 @@ def base_symbol() -> str:
     def poly(*pts, w=0):
         return (f"\t\t\t(polyline (pts {' '.join(f'(xy {g.f(x)} {g.f(y)})' for x, y in pts)})\n"
                 f"\t\t\t\t(stroke (width {w}) (type default)) (fill (type none)))\n")
-    art = (f"\t\t\t(rectangle (start -1.143 2.54) (end 1.143 -2.54)\n"
-           f"\t\t\t\t(stroke (width 0.3048) (type default)) (fill (type none)))\n"
-           + "".join(poly((s * 2.032, -1.27), (s * 2.032, 1.27), w=0.508) + poly((s * 2.54, 0), (s * 2.032, 0))
-                     for s in (-1, 1))
-           + "".join(poly((-2.54, s * 2.286), (-2.54, s * 3.556), (2.54, s * 3.556), (2.54, s * 2.286))
-                     + poly((0, s * 3.556), (0, s * 3.81)) for s in (-1, 1)))
+    # same drawing and pin positions as KiCad's Crystal_GND24_Small
+    art = ("\t\t\t(rectangle (start -0.762 -1.524) (end 0.762 1.524)\n"
+           "\t\t\t\t(stroke (width 0) (type default)) (fill (type none)))\n"
+           + "".join(poly((s * 1.27, -0.762), (s * 1.27, 0.762), w=0.381) for s in (-1, 1))
+           + "".join(poly((-1.27, s * 1.27), (-1.27, s * 1.905), (1.27, s * 1.905), (1.27, s * 1.27)) for s in (-1, 1)))
     P = g.symbol_property
-    return (f"\t(symbol {g.q(BASE)}\n\t\t(pin_names (offset 1.016) hide)\n"
+    return (f"\t(symbol {g.q(BASE)}\n\t\t(pin_numbers hide) (pin_names (offset 1.016) hide)\n"
             "\t\t(exclude_from_sim no) (in_bom yes) (on_board yes)\n"
             + c.text_property("Reference", "Y", *POS[0]) + c.text_property("Value", BASE, *POS[1])
             + P("Footprint", "", 0, 0) + P("Datasheet", "~", 0, 0)
@@ -119,8 +118,9 @@ def base_symbol() -> str:
             + c.text_property("Spec", "", *POS[2])
             + P("ki_keywords", "quartz crystal Abracon", 0, 0) + P("ki_fp_filters", "Crystal_Abracon_*", 0, 0)
             + f"\t\t(symbol {g.q(BASE + '_0_1')}\n{art}\t\t)\n\t\t(symbol {g.q(BASE + '_1_1')}\n"
-            + c.pin("1", "1", "passive", -3.81, 0, 0, 1.27) + c.pin("2", "GND", "passive", 0, 5.08, 270, 1.27)
-            + c.pin("3", "3", "passive", 3.81, 0, 180, 1.27) + c.pin("4", "GND", "passive", 0, -5.08, 90, 1.27)
+            + "".join(c.pin(n, name, "passive", x, y, rot, length, num_size=0.762) for n, name, x, y, rot, length in (
+                ("1", "1", -2.54, 0, 0, 1.27), ("2", "GND", 0, 2.54, 270, 0.635),
+                ("3", "3", 2.54, 0, 180, 1.27), ("4", "GND", 0, -2.54, 90, 0.635)))
             + "\t\t)\n\t)\n")
 
 

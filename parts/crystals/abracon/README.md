@@ -16,7 +16,8 @@ ABM8-272-T3 (12 MHz, 10 pF, 50 Ω) has its own Abracon drawing and is included.
 
 `ABM8-12.000MHZ-B2-T`: Spec `12MHz 18pF`, with Frequency, Load capacitance, ESR max, Tolerance, Stability,
 Operating temperature, Mode, Shunt capacitance, Drive level, Aging, Size, Packing and the datasheet link as fields.
-Pins 2 and 4 are both visible and both go to ground.
+The symbol is drawn like KiCad's `Crystal_GND24_Small`: 1 and 3 are the crystal (left, right), 2 and 4 are ground
+(top, bottom).
 
 ### Part numbers
 
@@ -65,7 +66,7 @@ lid is scaled off the drawing. There is no solder model: the terminals are under
 - Production status: no discontinuation notice found for ABM8 or ABM10. DigiKey lists ABM8-16.000MHZ-B2-T and
   ABM10-24.576MHZ-E20-T as active, Abracon lists ABM10-16.000MHZ-E20-T as active. The other parts were not looked up
   one by one.
-- Nothing has been opened in KiCad itself yet.
+- All symbols and footprints load in KiCad 7.0.11, as copies with the older file version. Not tried in KiCad 8 or 9.
 
 ## Check before use
 
