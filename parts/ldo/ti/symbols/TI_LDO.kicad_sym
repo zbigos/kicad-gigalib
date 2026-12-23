@@ -630,11 +630,11 @@
 	(symbol "U_LDO_TLV767_DBV5_FIXED"
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "U"
-			(at 0 10.16 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "U_LDO_TLV767_DBV5_FIXED"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
@@ -654,40 +654,40 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(symbol "U_LDO_TLV767_DBV5_FIXED_0_1"
-			(rectangle (start -5.08 7.62) (end 5.08 -7.62)
+			(rectangle (start -5.08 2.54) (end 5.08 -5.08)
 				(stroke (width 0.254) (type default)) (fill (type background)))
 		)
 		(symbol "U_LDO_TLV767_DBV5_FIXED_1_1"
-			(pin power_in line (at -7.62 5.08 0) (length 2.54)
+			(pin power_in line (at -7.62 0 0) (length 2.54)
 				(name "IN" (effects (font (size 1.27 1.27))))
 				(number "1" (effects (font (size 1.27 1.27))))
 			)
-			(pin input line (at -7.62 2.54 0) (length 2.54)
+			(pin input line (at -7.62 -2.54 0) (length 2.54)
 				(name "EN" (effects (font (size 1.27 1.27))))
 				(number "3" (effects (font (size 1.27 1.27))))
 			)
-			(pin no_connect line (at -7.62 -2.54 0) (length 2.54)
-				(name "DNC" (effects (font (size 1.27 1.27))))
-				(number "4" (effects (font (size 1.27 1.27))))
-			)
-			(pin power_out line (at 7.62 5.08 180) (length 2.54)
+			(pin power_out line (at 7.62 0 180) (length 2.54)
 				(name "OUT" (effects (font (size 1.27 1.27))))
 				(number "5" (effects (font (size 1.27 1.27))))
 			)
-			(pin power_in line (at 0 -10.16 90) (length 2.54)
+			(pin power_in line (at 0 -7.62 90) (length 2.54)
 				(name "GND" (effects (font (size 1.27 1.27))))
 				(number "2" (effects (font (size 1.27 1.27))))
+			)
+			(pin no_connect line (at -5.08 -2.54 0) (length 2.54) hide
+				(name "DNC" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27))))
 			)
 		)
 	)
 	(symbol "U_LDO_TLV767_DGN8_FIXED"
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "U"
-			(at 0 12.7 0)
+			(at 0 7.62 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "U_LDO_TLV767_DGN8_FIXED"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
@@ -707,56 +707,56 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(symbol "U_LDO_TLV767_DGN8_FIXED_0_1"
-			(rectangle (start -5.08 10.16) (end 5.08 -10.16)
+			(rectangle (start -5.08 5.08) (end 5.08 -7.62)
 				(stroke (width 0.254) (type default)) (fill (type background)))
 		)
 		(symbol "U_LDO_TLV767_DGN8_FIXED_1_1"
-			(pin power_in line (at -7.62 7.62 0) (length 2.54)
+			(pin power_in line (at -7.62 2.54 0) (length 2.54)
 				(name "IN" (effects (font (size 1.27 1.27))))
 				(number "8" (effects (font (size 1.27 1.27))))
 			)
-			(pin input line (at -7.62 5.08 0) (length 2.54)
+			(pin input line (at -7.62 0 0) (length 2.54)
 				(name "EN" (effects (font (size 1.27 1.27))))
 				(number "5" (effects (font (size 1.27 1.27))))
 			)
-			(pin no_connect line (at -7.62 0 0) (length 2.54)
-				(name "NC" (effects (font (size 1.27 1.27))))
-				(number "3" (effects (font (size 1.27 1.27))))
-			)
-			(pin no_connect line (at -7.62 -2.54 0) (length 2.54)
-				(name "NC" (effects (font (size 1.27 1.27))))
-				(number "7" (effects (font (size 1.27 1.27))))
-			)
-			(pin power_out line (at 7.62 7.62 180) (length 2.54)
+			(pin power_out line (at 7.62 2.54 180) (length 2.54)
 				(name "OUT" (effects (font (size 1.27 1.27))))
 				(number "1" (effects (font (size 1.27 1.27))))
 			)
-			(pin input line (at 7.62 5.08 180) (length 2.54)
+			(pin input line (at 7.62 0 180) (length 2.54)
 				(name "SNS" (effects (font (size 1.27 1.27))))
 				(number "2" (effects (font (size 1.27 1.27))))
 			)
-			(pin power_in line (at -2.54 -12.7 90) (length 2.54)
+			(pin power_in line (at -2.54 -10.16 90) (length 2.54)
 				(name "GND" (effects (font (size 1.27 1.27))))
 				(number "4" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at -2.54 -12.7 90) (length 2.54) hide
+			(pin passive line (at -2.54 -10.16 90) (length 2.54) hide
 				(name "GND" (effects (font (size 1.27 1.27))))
 				(number "6" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 2.54 -12.7 90) (length 2.54)
+			(pin passive line (at 2.54 -10.16 90) (length 2.54)
 				(name "EP" (effects (font (size 1.27 1.27))))
 				(number "9" (effects (font (size 1.27 1.27))))
+			)
+			(pin no_connect line (at -5.08 -5.08 0) (length 2.54) hide
+				(name "NC" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+			(pin no_connect line (at -5.08 -5.08 0) (length 2.54) hide
+				(name "NC" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27))))
 			)
 		)
 	)
 	(symbol "U_LDO_TLV767_DGN8_ADJ"
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "U"
-			(at 0 12.7 0)
+			(at 0 7.62 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "U_LDO_TLV767_DGN8_ADJ"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
@@ -776,45 +776,45 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(symbol "U_LDO_TLV767_DGN8_ADJ_0_1"
-			(rectangle (start -5.08 10.16) (end 5.08 -10.16)
+			(rectangle (start -5.08 5.08) (end 5.08 -7.62)
 				(stroke (width 0.254) (type default)) (fill (type background)))
 		)
 		(symbol "U_LDO_TLV767_DGN8_ADJ_1_1"
-			(pin power_in line (at -7.62 7.62 0) (length 2.54)
+			(pin power_in line (at -7.62 2.54 0) (length 2.54)
 				(name "IN" (effects (font (size 1.27 1.27))))
 				(number "8" (effects (font (size 1.27 1.27))))
 			)
-			(pin input line (at -7.62 5.08 0) (length 2.54)
+			(pin input line (at -7.62 0 0) (length 2.54)
 				(name "EN" (effects (font (size 1.27 1.27))))
 				(number "5" (effects (font (size 1.27 1.27))))
 			)
-			(pin no_connect line (at -7.62 0 0) (length 2.54)
-				(name "NC" (effects (font (size 1.27 1.27))))
-				(number "3" (effects (font (size 1.27 1.27))))
-			)
-			(pin no_connect line (at -7.62 -2.54 0) (length 2.54)
-				(name "NC" (effects (font (size 1.27 1.27))))
-				(number "7" (effects (font (size 1.27 1.27))))
-			)
-			(pin power_out line (at 7.62 7.62 180) (length 2.54)
+			(pin power_out line (at 7.62 2.54 180) (length 2.54)
 				(name "OUT" (effects (font (size 1.27 1.27))))
 				(number "1" (effects (font (size 1.27 1.27))))
 			)
-			(pin input line (at 7.62 5.08 180) (length 2.54)
+			(pin input line (at 7.62 0 180) (length 2.54)
 				(name "FB" (effects (font (size 1.27 1.27))))
 				(number "2" (effects (font (size 1.27 1.27))))
 			)
-			(pin power_in line (at -2.54 -12.7 90) (length 2.54)
+			(pin power_in line (at -2.54 -10.16 90) (length 2.54)
 				(name "GND" (effects (font (size 1.27 1.27))))
 				(number "4" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at -2.54 -12.7 90) (length 2.54) hide
+			(pin passive line (at -2.54 -10.16 90) (length 2.54) hide
 				(name "GND" (effects (font (size 1.27 1.27))))
 				(number "6" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 2.54 -12.7 90) (length 2.54)
+			(pin passive line (at 2.54 -10.16 90) (length 2.54)
 				(name "EP" (effects (font (size 1.27 1.27))))
 				(number "9" (effects (font (size 1.27 1.27))))
+			)
+			(pin no_connect line (at -5.08 -5.08 0) (length 2.54) hide
+				(name "NC" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+			(pin no_connect line (at -5.08 -5.08 0) (length 2.54) hide
+				(name "NC" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27))))
 			)
 		)
 	)
@@ -1163,11 +1163,11 @@
 	(symbol "U_LDO_TPS7A20_DBV5"
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "U_LDO_TPS7A20_DBV5"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
@@ -1187,29 +1187,29 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(symbol "U_LDO_TPS7A20_DBV5_0_1"
-			(rectangle (start -5.08 5.08) (end 5.08 -7.62)
+			(rectangle (start -5.08 2.54) (end 5.08 -5.08)
 				(stroke (width 0.254) (type default)) (fill (type background)))
 		)
 		(symbol "U_LDO_TPS7A20_DBV5_1_1"
-			(pin power_in line (at -7.62 2.54 0) (length 2.54)
+			(pin power_in line (at -7.62 0 0) (length 2.54)
 				(name "IN" (effects (font (size 1.27 1.27))))
 				(number "1" (effects (font (size 1.27 1.27))))
 			)
-			(pin input line (at -7.62 0 0) (length 2.54)
+			(pin input line (at -7.62 -2.54 0) (length 2.54)
 				(name "EN" (effects (font (size 1.27 1.27))))
 				(number "3" (effects (font (size 1.27 1.27))))
 			)
-			(pin no_connect line (at -7.62 -5.08 0) (length 2.54)
-				(name "NC" (effects (font (size 1.27 1.27))))
-				(number "4" (effects (font (size 1.27 1.27))))
-			)
-			(pin power_out line (at 7.62 2.54 180) (length 2.54)
+			(pin power_out line (at 7.62 0 180) (length 2.54)
 				(name "OUT" (effects (font (size 1.27 1.27))))
 				(number "5" (effects (font (size 1.27 1.27))))
 			)
-			(pin power_in line (at 0 -10.16 90) (length 2.54)
+			(pin power_in line (at 0 -7.62 90) (length 2.54)
 				(name "GND" (effects (font (size 1.27 1.27))))
 				(number "2" (effects (font (size 1.27 1.27))))
+			)
+			(pin no_connect line (at -5.08 -2.54 0) (length 2.54) hide
+				(name "NC" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27))))
 			)
 		)
 	)
@@ -11292,11 +11292,11 @@
 	(symbol "TLV76780DBVR"
 		(extends "U_LDO_TLV767_DBV5_FIXED")
 		(property "Reference" "U"
-			(at 0 10.16 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TLV76780DBVR"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -11312,7 +11312,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "8V 1A LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -11395,11 +11395,11 @@
 	(symbol "TLV76708DGNR"
 		(extends "U_LDO_TLV767_DGN8_FIXED")
 		(property "Reference" "U"
-			(at 0 12.7 0)
+			(at 0 7.62 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TLV76708DGNR"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:HVSSOP-8-PowerPAD_TI_DGN0008G"
@@ -11415,7 +11415,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "0.8V 1A LDO"
-			(at 0 -17.78 0)
+			(at 0 -15.24 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -11498,11 +11498,11 @@
 	(symbol "TLV76718DGNR"
 		(extends "U_LDO_TLV767_DGN8_FIXED")
 		(property "Reference" "U"
-			(at 0 12.7 0)
+			(at 0 7.62 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TLV76718DGNR"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:HVSSOP-8-PowerPAD_TI_DGN0008G"
@@ -11518,7 +11518,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "1.8V 1A LDO"
-			(at 0 -17.78 0)
+			(at 0 -15.24 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -11601,11 +11601,11 @@
 	(symbol "TLV76725DGNR"
 		(extends "U_LDO_TLV767_DGN8_FIXED")
 		(property "Reference" "U"
-			(at 0 12.7 0)
+			(at 0 7.62 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TLV76725DGNR"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:HVSSOP-8-PowerPAD_TI_DGN0008G"
@@ -11621,7 +11621,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "2.5V 1A LDO"
-			(at 0 -17.78 0)
+			(at 0 -15.24 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -11704,11 +11704,11 @@
 	(symbol "TLV76728DGNR"
 		(extends "U_LDO_TLV767_DGN8_FIXED")
 		(property "Reference" "U"
-			(at 0 12.7 0)
+			(at 0 7.62 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TLV76728DGNR"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:HVSSOP-8-PowerPAD_TI_DGN0008G"
@@ -11724,7 +11724,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "2.8V 1A LDO"
-			(at 0 -17.78 0)
+			(at 0 -15.24 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -11807,11 +11807,11 @@
 	(symbol "TLV76733DGNR"
 		(extends "U_LDO_TLV767_DGN8_FIXED")
 		(property "Reference" "U"
-			(at 0 12.7 0)
+			(at 0 7.62 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TLV76733DGNR"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:HVSSOP-8-PowerPAD_TI_DGN0008G"
@@ -11827,7 +11827,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "3.3V 1A LDO"
-			(at 0 -17.78 0)
+			(at 0 -15.24 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -11910,11 +11910,11 @@
 	(symbol "TLV76750DGNR"
 		(extends "U_LDO_TLV767_DGN8_FIXED")
 		(property "Reference" "U"
-			(at 0 12.7 0)
+			(at 0 7.62 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TLV76750DGNR"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:HVSSOP-8-PowerPAD_TI_DGN0008G"
@@ -11930,7 +11930,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "5V 1A LDO"
-			(at 0 -17.78 0)
+			(at 0 -15.24 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -12013,11 +12013,11 @@
 	(symbol "TLV76701DGNR"
 		(extends "U_LDO_TLV767_DGN8_ADJ")
 		(property "Reference" "U"
-			(at 0 12.7 0)
+			(at 0 7.62 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TLV76701DGNR"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:HVSSOP-8-PowerPAD_TI_DGN0008G"
@@ -12033,7 +12033,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ADJ 1A LDO"
-			(at 0 -17.78 0)
+			(at 0 -15.24 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -14485,11 +14485,11 @@
 	(symbol "TPS7A2009PDBVR"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2009PDBVR"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -14505,7 +14505,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "0.9V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -14588,11 +14588,11 @@
 	(symbol "TPS7A2012PDBVR"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2012PDBVR"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -14608,7 +14608,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "1.2V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -14691,11 +14691,11 @@
 	(symbol "TPS7A2012PDBVRG4"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2012PDBVRG4"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -14711,7 +14711,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "1.2V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -14794,11 +14794,11 @@
 	(symbol "TPS7A2015PDBVR"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2015PDBVR"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -14814,7 +14814,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "1.5V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -14897,11 +14897,11 @@
 	(symbol "TPS7A2018PDBVR"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2018PDBVR"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -14917,7 +14917,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "1.8V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -15000,11 +15000,11 @@
 	(symbol "TPS7A2018PDBVRG4"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2018PDBVRG4"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -15020,7 +15020,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "1.8V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -15103,11 +15103,11 @@
 	(symbol "TPS7A20185PDBVR"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A20185PDBVR"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -15123,7 +15123,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "1.85V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -15206,11 +15206,11 @@
 	(symbol "TPS7A20185PDBVRG4"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A20185PDBVRG4"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -15226,7 +15226,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "1.85V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -15309,11 +15309,11 @@
 	(symbol "TPS7A2024PDBVR"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2024PDBVR"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -15329,7 +15329,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "2.4V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -15412,11 +15412,11 @@
 	(symbol "TPS7A2025PDBVR"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2025PDBVR"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -15432,7 +15432,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "2.5V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -15515,11 +15515,11 @@
 	(symbol "TPS7A2025PDBVRG4"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2025PDBVRG4"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -15535,7 +15535,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "2.5V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -15618,11 +15618,11 @@
 	(symbol "TPS7A2028PDBVR"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2028PDBVR"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -15638,7 +15638,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "2.8V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -15721,11 +15721,11 @@
 	(symbol "TPS7A20285PDBVR"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A20285PDBVR"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -15741,7 +15741,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "2.85V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -15824,11 +15824,11 @@
 	(symbol "TPS7A2030PDBVR"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2030PDBVR"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -15844,7 +15844,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "3V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -15927,11 +15927,11 @@
 	(symbol "TPS7A2030PDBVRG4"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2030PDBVRG4"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -15947,7 +15947,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "3V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -16030,11 +16030,11 @@
 	(symbol "TPS7A2031PDBVR"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2031PDBVR"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -16050,7 +16050,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "3.1V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -16133,11 +16133,11 @@
 	(symbol "TPS7A2031PDBVRG4"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2031PDBVRG4"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -16153,7 +16153,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "3.1V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -16236,11 +16236,11 @@
 	(symbol "TPS7A2032PDBVR"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2032PDBVR"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -16256,7 +16256,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "3.2V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -16339,11 +16339,11 @@
 	(symbol "TPS7A2033PDBVR"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2033PDBVR"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -16359,7 +16359,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "3.3V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -16442,11 +16442,11 @@
 	(symbol "TPS7A2036PDBVR"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2036PDBVR"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -16462,7 +16462,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "3.6V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -16545,11 +16545,11 @@
 	(symbol "TPS7A2042PDBVR"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2042PDBVR"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -16565,7 +16565,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "4.2V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -16648,11 +16648,11 @@
 	(symbol "TPS7A2042PDBVRG4"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2042PDBVRG4"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -16668,7 +16668,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "4.2V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -16751,11 +16751,11 @@
 	(symbol "TPS7A2045PDBVR"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2045PDBVR"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -16771,7 +16771,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "4.5V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -16854,11 +16854,11 @@
 	(symbol "TPS7A2050PDBVR"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2050PDBVR"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -16874,7 +16874,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "5V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -16957,11 +16957,11 @@
 	(symbol "TPS7A2050PDBVRG4"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2050PDBVRG4"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -16977,7 +16977,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "5V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -17060,11 +17060,11 @@
 	(symbol "TPS7A2055PDBVR"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2055PDBVR"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -17080,7 +17080,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "5.5V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"
@@ -17163,11 +17163,11 @@
 	(symbol "TPS7A2055PDBVRG4"
 		(extends "U_LDO_TPS7A20_DBV5")
 		(property "Reference" "U"
-			(at 0 7.62 0)
+			(at 0 5.08 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "TPS7A2055PDBVRG4"
-			(at 0 -12.7 0)
+			(at 0 -10.16 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TI_Packages:SOT-23-5_TI_DBV0005A"
@@ -17183,7 +17183,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "5.5V 300mA LDO"
-			(at 0 -15.24 0)
+			(at 0 -12.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Texas Instruments"

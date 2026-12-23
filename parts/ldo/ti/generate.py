@@ -204,9 +204,7 @@ def base_symbol(name: str, pins: list[dict]) -> str:
         return order
 
     L, R, B = stack(groups["L"]), stack(groups["R"]), stack(groups["B"])
-    # negative regulators keep their unconnected pins hidden (TPS7A33 has 12)
-    nc = [] if neg else groups["NC"]
-    hidden_nc = groups["NC"] if neg else []
+    hidden_nc = groups["NC"]                       # unconnected pins are not drawn
     plain = lambda grps: max([len(x[0]["name"].replace("~{", "").replace("}", "")) for x in grps] + [0])
     if neg:
         half_w = max(math.ceil(((plain(L) + plain(R[:2])) * 1.1 + 2.0) / 2 / G) * G, 2 * G)
@@ -214,11 +212,10 @@ def base_symbol(name: str, pins: list[dict]) -> str:
         lw = max([len(x[0]["name"]) for x in L] + [0])
         rw = max([len(x[0]["name"]) for x in R] + [0])
         half_w = max(math.ceil(((lw + rw) * 0.7 + 2.5) / 2 / G) * G, math.ceil(len(B) * G / 2 / G + 0.5) * G, 2 * G)
-    left = [(x[0]["name"], i + 1) for i, x in enumerate(L)] + [(p["name"], len(L) + 2 + i) for i, p in enumerate(nc)]
+    left = [(x[0]["name"], i + 1) for i, x in enumerate(L)]
     min_rows = 3 if neg or any(x[0]["name"].startswith("NR") for x in R) else 2
     top, bot, right_rows, xs = fit_body(half_w, min_rows, left, [x[0]["name"] for x in R], [x[0]["name"] for x in B])
     left_at = [top - G * (i + 1) for i in range(len(L))]
-    nc_at = [top - G * (len(L) + 2 + i) for i in range(len(nc))]
     right_at = [top - G * r for r in right_rows]
     POS[name] = (top + 1.27 + G * 0.5, bot - 2 * G)
     out = [f"\t(symbol {g.q(name)}\n\t\t(exclude_from_sim no) (in_bom yes) (on_board yes)\n",
@@ -242,8 +239,6 @@ def base_symbol(name: str, pins: list[dict]) -> str:
     for grp, y in zip(L, left_at):
         for i, p in enumerate(grp):
             out.append(pin(p, -half_w - G, y, 0, hide=i > 0))
-    for p, y in zip(nc, nc_at):
-        out.append(pin(p, -half_w - G, y, 0))
     for grp, y in zip(R, right_at):
         for i, p in enumerate(grp):
             out.append(pin(p, half_w + G, y, 180, hide=i > 0))

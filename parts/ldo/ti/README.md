@@ -33,7 +33,7 @@ TPS72301DDCR and TPS72301DRVR (not recommended for new designs).
 Package, Operating temperature, Marking and the datasheet link as fields. `Pinout` lists every pin and
 is what the parts search compares before it calls something a replacement.
 
-Pins with the same name are stacked on one position; only the first is visible.
+Pins with the same name are stacked on one position; only the first is visible. NC and DNC pins are hidden.
 
 ## Where the data comes from
 
