@@ -5,6 +5,8 @@ The parts come in batches, one symbol library each. So far:
 | Library | Parts | | Footprints |
 |---|---|---|---|
 | `Infineon_MOSFETs_P` | 85 | P-channel, 20 to 250 V, 51 of them automotive | 25 |
+| `Infineon_MOSFETs_N_40V` | 58 | N-channel, 15 to 30 V | 23 |
+| `Infineon_MOSFETs_N_Auto` | 14 | N-channel, 20 to 30 V, automotive | 4 |
 
 All are "active and preferred" at Infineon on 2026-12-23, surface mount, one silicon transistor per package. The
 footprints are in one library, `Infineon_MOSFETs`. A footprint's name ends in Infineon's own package name:
@@ -63,9 +65,11 @@ The lettering reads with pin 1 at the lower left. It isn't what Infineon prints 
 
 ## Check before use
 
-- **Rds(on) and Qg at 10 V are missing** on 6 and 6 parts, most of them not rated at 10 V, and Id on 2. Infineon's table
+- **Rds(on) and Qg at 10 V are missing** on 18 and 20 parts, most of them not rated at 10 V, and Id on 2. Infineon's table
   doesn't have them.
-- **PG-SOT323-3-3, PG-TDSON-8-58, PG-TO252-3-1:** no outline drawing; the model is that of the nearest variant.
+- **Vgs(th) without a typical value** (20 parts): the datasheet only gives min and max.
+- **PG-SOT323-3-3, PG-TDSON-8-58, PG-TO252-3-1, PG-TTFN-9-1:** no outline drawing; the model is that of the nearest variant.
 
-Left out: BSR315P, BSR316P, BSR92P (SC-59) and BSV236SP (SOT-363) without a package drawing, BSZ086P03NS3E G with an
-unclear package variant, and the dual BSL308PE.
+Left out of the P-channel parts: BSR315P, BSR316P, BSR92P (SC-59) and BSV236SP (SOT-363) without a package drawing,
+BSZ086P03NS3E G with an unclear package variant, and the dual BSL308PE. Left out of the N-channel parts up to 30 V: BSR802N
+(SC-59) without a package drawing, and BSZ065N03LS, IQDH29NE2LM5CG and IQDH35N03LM5CG with an unclear package variant.
