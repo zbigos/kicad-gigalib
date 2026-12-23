@@ -1,0 +1,11 @@
+# IHLP-5050CE-07 - Vishay doc 34166, Standard Electrical Specifications (9 values)
+inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+0.60,1.85,,29,51,
+0.68,2.34,,28,49,
+1.0,3.21,,24,40,
+1.5,4.97,,19,35,
+2.2,7.20,,16,29,
+3.3,10.69,,12,27,
+4.7,14.27,,10,24,
+5.6,18.19,,9.5,19,
+10,30.86,,7,14,

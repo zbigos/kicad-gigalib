@@ -1,0 +1,8 @@
+# IHLP-2020AB-01 - Vishay doc 34283, Standard Electrical Specifications (6 values)
+inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+0.1,4.32,4.6,13.5,35.0,256
+0.47,18.2,19.2,6.5,13.0,108
+1,44.3,46.5,4.4,6.5,64
+2.2,73.6,77.3,3.4,4.7,47
+3.3,98.4,103,2.8,5,33
+4.7,159,168,2.2,3,30

@@ -1,0 +1,10 @@
+# IHLP-1210BZEZ-5A - Vishay doc 34652, Standard Electrical Specifications (8 values)
+inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+0.33,8.5,10,14.5,10.3,
+0.47,9.2,11,12,8.2,
+0.68,13,16.5,9.0,7.1,
+1.0,19,23,7.2,7.0,
+1.5,26,31,6.3,6.6,
+2.2,35,46,5.4,5.0,
+3.3,63,70,4.2,4.0,
+4.7,98,108,3.0,3.5,

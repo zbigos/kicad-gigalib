@@ -1,0 +1,6 @@
+# IHLP-0806AB-5A - Vishay doc 34618, Standard Electrical Specifications (4 values)
+inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+0.22,15.0,18.0,5.8,5.1,
+0.24,17.0,20.0,5.1,5.0,
+0.33,19.0,23.0,4.7,4.8,
+0.47,21.0,25.0,4.6,4.5,

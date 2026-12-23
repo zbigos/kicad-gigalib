@@ -11,6 +11,7 @@ and 3D model filled in.
 | [Resistors](parts/resistors/panasonic/) | Panasonic | ERJ thick film: general, precision, anti-sulfur, current sense, wide terminal; 01005 to 2512 | 18,213 | 26 |
 | [Can capacitors](parts/electrolytic/panasonic/) | Panasonic | Aluminium FK, FN, TG and polymer hybrid Z series, incl. anti-vibration; 4 to 18 mm | 1,176 | 31 |
 | [Polymer capacitors](parts/polymer/panasonic/) | Panasonic | POSCAP (tantalum) and SP-Cap (aluminium), 2- and 3-terminal | 426 | 20 |
+| [Power inductors](parts/inductors/vishay/) | Vishay | IHLP, IHLE (shielded) and IHTH (through hole); 0.047 to 100 uH | 1,480 | 81 |
 | [Spacers](parts/spacers/wurth/) | Wurth Elektronik | WA-SMST and WA-SMSA SMT spacers, through hole and M3 / M4 | 158 | 85 |
 
 Each vendor folder has a README on what is in it, where the data came from, how

@@ -1,0 +1,935 @@
+# Vishay IHLP, IHLE and IHTH series. Electrical values are in parts/<series>.csv, copied from
+# the "Standard Electrical Specifications" table of the datasheet named here. isat_A is the
+# current for a 20 % inductance drop in every series, iheat_A the one for a 40 C rise.
+#
+# package        key into packages.toml
+# low_l_package  used instead up to and including low_l_max_uH (wider terminals)
+# mpn            part number, {L} = Vishay's inductance code (R10, 1R0, 100)
+# grade          Commercial or Automotive (AEC-Q200)
+# temp           operating temperature, including self-heating
+
+# IHLP-2020, 5.18 x 5.49 mm
+[series.IHLP-2020AB-01]
+package = "IHLP-2020AB"
+mpn = "IHLP2020ABEK{L}M01"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34283/ihlp2020ab-01.pdf"
+
+[series.IHLP-2020AB-A1]
+package = "IHLP-2020AB"
+mpn = "IHLP2020ABEK{L}MA1"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34711/ihlp2020ab-a1.pdf"
+
+[series.IHLP-2020BZ-01]
+package = "IHLP-2020BZ"
+mpn = "IHLP2020BZEK{L}M01"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34253/ihlp2020bz-01.pdf"
+
+[series.IHLP-2020BZ-11]
+package = "IHLP-2020BZ"
+mpn = "IHLP2020BZEK{L}M11"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34261/ihlp-2020bz-11.pdf"
+
+[series.IHLP-2020BZ-A1]
+package = "IHLP-2020BZ"
+mpn = "IHLP2020BZEK{L}MA1"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34302/ihlp-2020bz-a1.pdf"
+
+[series.IHLP-2020BZ-1A]
+package = "IHLP-2020BZ"
+mpn = "IHLP2020BZEK{L}M1A"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34303/ihlp-2020bz-1a.pdf"
+
+[series.IHLP-2020BZ-5A]
+package = "IHLP-2020BZ"
+mpn = "IHLP2020BZEK{L}M5A"
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34500/ihlp-2020bz-5a.pdf"
+
+[series.IHLP-2020CZ-01]
+package = "IHLP-2020CZ"
+mpn = "IHLP2020CZEK{L}M01"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34280/ihlp-2020cz-01.pdf"
+
+[series.IHLP-2020CZ-11]
+package = "IHLP-2020CZ"
+mpn = "IHLP2020CZEK{L}M11"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34260/ihlp-2020cz-11.pdf"
+
+[series.IHLP-2020CZ-A1]
+package = "IHLP-2020CZ"
+mpn = "IHLP2020CZEK{L}MA1"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34304/ihlp-2020cz-a1.pdf"
+
+[series.IHLP-2020CZ-1A]
+package = "IHLP-2020CZ"
+mpn = "IHLP2020CZEK{L}M1A"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34305/ihlp-2020cz-1a.pdf"
+
+[series.IHLP-2020CZ-5A]
+package = "IHLP-2020CZ"
+mpn = "IHLP2020CZEK{L}M5A"
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34384/ihlp-2020cz-5a.pdf"
+
+[series.IHLP-2020CZ-8A]
+package = "IHLP-2020CZ"
+mpn = "IHLP2020CZEK{L}M8A"
+grade = "Automotive"
+temp = "-55 to +180 C"
+datasheet = "https://www.vishay.com/docs/34563/ihlp-2020cz-8a.pdf"
+
+# IHLP-1212, 3.30 x 3.56 mm
+[series.IHLP-1212AZ-01]
+package = "IHLP-1212AZ"
+mpn = "IHLP1212AZEV{L}M01"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34541/ihlp-1212az-01.pdf"
+
+[series.IHLP-1212AZ-5A]
+package = "IHLP-1212AZ"
+mpn = "IHLP1212AZEV{L}M5A"
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34531/ihlp-1212az-5a.pdf"
+
+[series.IHLP-1212AZ-A1]
+package = "IHLP-1212AZ"
+mpn = "IHLP1212AZEV{L}MA1"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34532/ihlp-1212az-a1.pdf"
+
+[series.IHLP-1212AB-01]
+package = "IHLP-1212AB"
+mpn = "IHLP1212ABEV{L}M01"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34539/ihlp-1212ab-01.pdf"
+
+[series.IHLP-1212AB-5A]
+package = "IHLP-1212AB"
+mpn = "IHLP1212ABEV{L}M5A"
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34527/ihlp-1212ab-5a.pdf"
+
+[series.IHLP-1212AB-A1]
+package = "IHLP-1212AB"
+mpn = "IHLP1212ABEV{L}MA1"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34528/ihlp-1212ab-a1.pdf"
+
+[series.IHLP-1212BZ-01]
+package = "IHLP-1212BZ"
+mpn = "IHLP1212BZEV{L}M01"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34543/ihlp-1212bz-01.pdf"
+
+[series.IHLP-1212BZ-5A]
+package = "IHLP-1212BZ"
+mpn = "IHLP1212BZEV{L}M5A"
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34535/ihlp-1212bz-5a.pdf"
+
+[series.IHLP-1212BZ-A1]
+package = "IHLP-1212BZ"
+mpn = "IHLP1212BZEV{L}MA1"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34536/ihlp-1212bz-a1.pdf"
+
+# IHLP-1212 EZ, 3.0 x 3.0 mm (replaces the old IHLP-1212AB/AE/BZ-11)
+[series.IHLP-1212ABEZ-1Z]
+package = "IHLP-1212ABEZ"
+mpn = "IHLP1212ABEZ{L}M1Z"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34671/ihlp-1212-ez-1z.pdf"
+
+[series.IHLP-1212AEEZ-1Z]
+package = "IHLP-1212AEEZ"
+mpn = "IHLP1212AEEZ{L}M1Z"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34671/ihlp-1212-ez-1z.pdf"
+
+[series.IHLP-1212BZEZ-1Z]
+package = "IHLP-1212BZEZ"
+mpn = "IHLP1212BZEZ{L}M1Z"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34671/ihlp-1212-ez-1z.pdf"
+
+[series.IHLP-1212ABEZ-1A]
+package = "IHLP-1212ABEZ"
+mpn = "IHLP1212ABEZ{L}M1A"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34716/ihlp-1212-ez-1a.pdf"
+
+[series.IHLP-1212AEEZ-1A]
+package = "IHLP-1212AEEZ"
+mpn = "IHLP1212AEEZ{L}M1A"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34716/ihlp-1212-ez-1a.pdf"
+
+[series.IHLP-1212BZEZ-1A]
+package = "IHLP-1212BZEZ"
+mpn = "IHLP1212BZEZ{L}M1A"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34716/ihlp-1212-ez-1a.pdf"
+
+# IHLP-0806AB
+[series.IHLP-0806AB-5A]
+package = "IHLP-0806AB"
+mpn = "IHLP0806ABEZ{L}M5A"
+grade = "Automotive"
+temp = "-55 to +165 C"
+datasheet = "https://www.vishay.com/docs/34618/ihlp-0806ab-5a.pdf"
+
+# IHLP-1008ABEZ
+[series.IHLP-1008ABEZ-5A]
+package = "IHLP-1008ABEZ"
+mpn = "IHLP1008ABEZ{L}M5A"
+grade = "Automotive"
+temp = "-55 to +165 C"
+datasheet = "https://www.vishay.com/docs/34609/ihlp-1008abez-5a.pdf"
+
+[series.IHLP-1008ABEZ-5Z]
+package = "IHLP-1008ABEZ"
+mpn = "IHLP1008ABEZ{L}M5Z"
+grade = "Commercial"
+temp = "-55 to +165 C"
+datasheet = "https://www.vishay.com/docs/34712/ihlp-1008abez-5z.pdf"
+
+# IHLP-1210ABEZ
+[series.IHLP-1210ABEZ-5A]
+package = "IHLP-1210ABEZ"
+mpn = "IHLP1210ABEZ{L}M5A"
+grade = "Automotive"
+temp = "-55 to +165 C"
+datasheet = "https://www.vishay.com/docs/34614/ihlp-1210abez-5a.pdf"
+
+[series.IHLP-1210ABEZ-5Z]
+package = "IHLP-1210ABEZ"
+mpn = "IHLP1210ABEZ{L}M5Z"
+grade = "Commercial"
+temp = "-55 to +165 C"
+datasheet = "https://www.vishay.com/docs/34713/ihlp-1210abez-5z.pdf"
+
+# IHLP-1210BZEZ
+[series.IHLP-1210BZEZ-5A]
+package = "IHLP-1210BZEZ"
+mpn = "IHLP1210BZEZ{L}M5A"
+grade = "Automotive"
+temp = "-55 to +165 C"
+datasheet = "https://www.vishay.com/docs/34652/ihlp-1210bzez-5a.pdf"
+
+[series.IHLP-1210BZEZ-5Z]
+package = "IHLP-1210BZEZ"
+mpn = "IHLP1210BZEZ{L}M5Z"
+grade = "Commercial"
+temp = "-55 to +165 C"
+datasheet = "https://www.vishay.com/docs/34714/ihlp-1210bzez-5z.pdf"
+
+# IHLP-1616AB
+[series.IHLP-1616AB-11]
+package = "IHLP-1616AB"
+mpn = "IHLP1616ABEK{L}M11"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34194/ihlp-1616ab-11.pdf"
+
+[series.IHLP-1616AB-01]
+package = "IHLP-1616AB"
+mpn = "IHLP1616ABEK{L}M01"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34197/ihlp-1616ab-01.pdf"
+
+[series.IHLP-1616AB-A1]
+package = "IHLP-1616AB"
+mpn = "IHLP1616ABEK{L}MA1"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34235/ihlp-1616ab-a1.pdf"
+
+[series.IHLP-1616AB-1A]
+package = "IHLP-1616AB"
+mpn = "IHLP1616ABEK{L}M1A"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34236/ihlp-1616ab-1a.pdf"
+
+# IHLP-1616BZ
+[series.IHLP-1616BZ-01]
+package = "IHLP-1616BZ"
+mpn = "IHLP1616BZER{L}M01"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34195/ihlp-1616bz-01.pdf"
+
+[series.IHLP-1616BZ-11]
+package = "IHLP-1616BZ"
+mpn = "IHLP1616BZER{L}M11"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34196/lp16bz11.pdf"
+
+[series.IHLP-1616BZ-A1]
+package = "IHLP-1616BZ"
+mpn = "IHLP1616BZER{L}MA1"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34237/ihlp-1616bz-a1.pdf"
+
+[series.IHLP-1616BZ-1A]
+package = "IHLP-1616BZ"
+mpn = "IHLP1616BZER{L}M1A"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34238/lp16bz1a.pdf"
+
+[series.IHLP-1616BZ-5A]
+package = "IHLP-1616BZ"
+mpn = "IHLP1616BZER{L}M5A"
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34436/ihlp1616bz5a.pdf"
+
+[series.IHLP-1616BZ-0H]
+package = "IHLP-1616BZ"
+mpn = "IHLP1616BZER{L}M0H"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34452/ihlp1616bz0h.pdf"
+
+# IHLP-2525AH
+[series.IHLP-2525AH-01]
+package = "IHLP-2525AH"
+mpn = "IHLP2525AHEK{L}M01"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34125/ihlp-2525ah-01.pdf"
+
+[series.IHLP-2525AH-A1]
+package = "IHLP-2525AH"
+mpn = "IHLP2525AHEK{L}MA1"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34239/ihlp-2525ah-a1.pdf"
+
+# IHLP-2525BD
+[series.IHLP-2525BD-01]
+package = "IHLP-2525BD"
+mpn = "IHLP2525BDEK{L}M01"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34154/ihlp-2525bd-01.pdf"
+
+[series.IHLP-2525BD-A1]
+package = "IHLP-2525BD"
+mpn = "IHLP2525BDEK{L}MA1"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34240/ihlp-2525bd-a1.pdf"
+
+# IHLP-2525CZ
+[series.IHLP-2525CZ-01]
+package = "IHLP-2525CZ"
+mpn = "IHLP2525CZEK{L}M01"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34104/ihlp-2525cz-01.pdf"
+
+# Tolerance-DCR series: the datasheet gives one DCR (+/-10 % at 25 C); it is stored in dcr_typ_mOhm, dcr_max_mOhm is empty.
+[series.IHLP-2525CZ-06]
+package = "IHLP-2525CZ"
+mpn = "IHLP2525CZEK{L}M06"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34167/ihlp-2525cz-06.pdf"
+
+# Tolerance-DCR series: the datasheet gives one DCR (+/-5 % at 25 C); it is stored in dcr_typ_mOhm, dcr_max_mOhm is empty.
+[series.IHLP-2525CZ-07]
+package = "IHLP-2525CZ"
+mpn = "IHLP2525CZEK{L}M07"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34168/ihlp-2525cz-07.pdf"
+
+[series.IHLP-2525CZ-11]
+package = "IHLP-2525CZ"
+mpn = "IHLP2525CZEK{L}M11"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34190/ihlp-2525cz-11.pdf"
+
+[series.IHLP-2525CZ-A1]
+package = "IHLP-2525CZ"
+mpn = "IHLP2525CZEK{L}MA1"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34241/ihlp-2525cz-a1.pdf"
+
+[series.IHLP-2525CZ-1A]
+package = "IHLP-2525CZ"
+mpn = "IHLP2525CZEK{L}M1A"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34242/ihlp-2525cz-1a.pdf"
+
+[series.IHLP-2525CZ-5A]
+package = "IHLP-2525CZ"
+mpn = "IHLP2525CZEK{L}M5A"
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34335/ihlp-2525cz-5a.pdf"
+
+[series.IHLP-2525CZ-8A]
+package = "IHLP-2525CZ"
+mpn = "IHLP2525CZEK{L}M8A"
+grade = "Automotive"
+temp = "-55 to +180 C"
+datasheet = "https://www.vishay.com/docs/34362/ihlp-2525cz-8a.pdf"
+
+# IHLP-2525EZ
+[series.IHLP-2525EZ-01]
+package = "IHLP-2525EZ"
+mpn = "IHLP2525EZEK{L}M01"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34177/ihlp-2525ez-01.pdf"
+
+[series.IHLP-2525EZ-A1]
+package = "IHLP-2525EZ"
+mpn = "IHLP2525EZEK{L}MA1"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34244/ihlp-2525ez-a1.pdf"
+
+# IHLP-3232CZ
+# NOTE: listed under "Automotive Grade" on vishay.com, but the datasheet is a Commercial series with no AEC-Q200 claim.
+[series.IHLP-3232CZ-01]
+package = "IHLP-3232CZ"
+mpn = "IHLP3232CZEK{L}M01"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34320/ihlp3232cz-01.pdf"
+
+[series.IHLP-3232CZ-11]
+package = "IHLP-3232CZ"
+mpn = "IHLP3232CZEK{L}M11"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34321/ihlp3232cz-11.pdf"
+
+[series.IHLP-3232CZ-A1]
+package = "IHLP-3232CZ"
+mpn = "IHLP3232CZEK{L}MA1"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34332/ihlp3232cz-a1.pdf"
+
+[series.IHLP-3232CZ-1A]
+package = "IHLP-3232CZ"
+mpn = "IHLP3232CZEK{L}M1A"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34333/ihlp3232cz-1a.pdf"
+
+# IHLP-3232DZ
+[series.IHLP-3232DZ-11]
+package = "IHLP-3232DZ"
+mpn = "IHLP3232DZEK{L}M11"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34313/ihlp3232dz-11.pdf"
+
+[series.IHLP-3232DZ-01]
+package = "IHLP-3232DZ"
+mpn = "IHLP3232DZEK{L}M01"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34316/ihlp3232dz-01.pdf"
+
+[series.IHLP-3232DZ-1A]
+package = "IHLP-3232DZ"
+mpn = "IHLP3232DZEK{L}M1A"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34317/ihlp3232dz-1a.pdf"
+
+[series.IHLP-3232DZ-A1]
+package = "IHLP-3232DZ"
+mpn = "IHLP3232DZEK{L}MA1"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34318/ihlp3232dz-a1.pdf"
+
+[series.IHLP-3232DZ-5A]
+package = "IHLP-3232DZ"
+mpn = "IHLP3232DZEK{L}M5A"
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34336/ihlp3232dz-5a.pdf"
+
+[series.IHLP-3232DZ-8A]
+package = "IHLP-3232DZ"
+mpn = "IHLP3232DZEK{L}M8A"
+grade = "Automotive"
+temp = "-55 to +180 C"
+datasheet = "https://www.vishay.com/docs/34403/ihlp3232dz-8a.pdf"
+
+# IHLP-4040DZ
+[series.IHLP-4040DZ-01]
+package = "IHLP-4040DZ"
+low_l_package = "IHLP-4040DZ_W4.7"
+low_l_max_uH = 0.56
+mpn = "IHLP4040DZEK{L}M01"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34193/ihlp-4040dz-01.pdf"
+
+[series.IHLP-4040DZ-11]
+package = "IHLP-4040DZ"
+low_l_package = "IHLP-4040DZ_W4.7"
+low_l_max_uH = 1.0
+mpn = "IHLP4040DZEK{L}M11"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34192/ihlp-4040dz-11.pdf"
+
+[series.IHLP-4040DZ-A1]
+package = "IHLP-4040DZ"
+low_l_package = "IHLP-4040DZ_W4.7"
+low_l_max_uH = 0.56
+mpn = "IHLP4040DZEK{L}MA1"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34245/ihlp-4040dz-a1.pdf"
+
+[series.IHLP-4040DZ-1A]
+package = "IHLP-4040DZ"
+low_l_package = "IHLP-4040DZ_W4.7"
+low_l_max_uH = 1.0
+mpn = "IHLP4040DZEK{L}M1A"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34246/ihlp-4040dz-1a.pdf"
+
+[series.IHLP-4040DZ-5A]
+package = "IHLP-4040DZ"
+low_l_package = "IHLP-4040DZ_W4.7"
+low_l_max_uH = 1.5
+mpn = "IHLP4040DZEK{L}M5A"
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34315/ihlp-4040dz-5a.pdf"
+
+[series.IHLP-4040DZ-8A]
+package = "IHLP-4040DZ"
+low_l_package = "IHLP-4040DZ_W4.7"
+low_l_max_uH = 1.5
+mpn = "IHLP4040DZEK{L}M8A"
+grade = "Automotive"
+temp = "-55 to +180 C"
+datasheet = "https://www.vishay.com/docs/34363/ihlp-4040dz-8a.pdf"
+
+[series.IHLP-4W40DZ-5A]
+package = "IHLP-4W40DZ"
+mpn = "IHLP4W40DZEK{L}M5A"
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34496/ihlp-4w40dz-5a.pdf"
+
+# IHLP-4040ED
+[series.IHLP-4040ED-5A]
+package = "IHLP-4040ED"
+mpn = "IHLP4040EDEK{L}M5A"
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34499/ihlp-4040ed-5a.pdf"
+
+# IHLP-5050CE
+[series.IHLP-5050CE-01]
+package = "IHLP-5050CE"
+low_l_package = "IHLP-5050CE_W4.7"
+low_l_max_uH = 0.6
+mpn = "IHLP5050CEEK{L}M01"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34105/ihlp-5050ce-01.pdf"
+
+# Tolerance-DCR series: the datasheet gives one DCR (+/-10 % at 25 C); it is stored in dcr_typ_mOhm, dcr_max_mOhm is empty.
+[series.IHLP-5050CE-06]
+package = "IHLP-5050CE"
+low_l_package = "IHLP-5050CE_W4.7"
+low_l_max_uH = 0.6
+mpn = "IHLP5050CEER{L}M06"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34165/ihlp-5050ce-06.pdf"
+
+# Tolerance-DCR series: the datasheet gives one DCR (+/-5 % at 25 C); it is stored in dcr_typ_mOhm, dcr_max_mOhm is empty.
+[series.IHLP-5050CE-07]
+package = "IHLP-5050CE"
+low_l_package = "IHLP-5050CE_W4.7"
+low_l_max_uH = 0.6
+mpn = "IHLP5050CEER{L}M07"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34166/ihlp-5050ce-07.pdf"
+
+# CHECK: this datasheet draws only the 3.0 mm terminal and its land, for every value, while -01/-06/-07 have
+# 4.7 mm terminals up to 0.6 uH.
+[series.IHLP-5050CE-A1]
+package = "IHLP-5050CE"
+mpn = "IHLP5050CEEK{L}MA1"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34247/ihlp-5050ce-a1.pdf"
+
+# IHLP-5050DC
+[series.IHLP-5050DC-5A]
+package = "IHLP-5050DC"
+mpn = "IHLP5050DCER{L}M5A"
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34594/ihlp-5050dc-5a.pdf"
+
+# IHLP-5050EZ
+[series.IHLP-5050EZ-01]
+package = "IHLP-5050EZ"
+mpn = "IHLP5050EZEK{L}M01"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34126/ihlp-5050ez-01.pdf"
+
+[series.IHLP-5050EZ-A1]
+package = "IHLP-5050EZ"
+mpn = "IHLP5050EZEK{L}MA1"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34248/ihlp5050ez-a1.pdf"
+
+[series.IHLP-5050EZ-5A]
+package = "IHLP-5050EZ"
+mpn = "IHLP5050EZEK{L}M5A"
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34507/ihlp-5050ez-5a.pdf"
+
+# IHLP-5050FD
+[series.IHLP-5050FD-01]
+package = "IHLP-5050FD"
+mpn = "IHLP5050FDEK{L}M01"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34123/ihlp5050fd-01.pdf"
+
+[series.IHLP-5050FD-A1]
+package = "IHLP-5050FD"
+mpn = "IHLP5050FDEK{L}MA1"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34249/ihlp5050fd-a1.pdf"
+
+[series.IHLP-5050FD-5A]
+package = "IHLP-5050FD"
+mpn = "IHLP5050FDEK{L}M5A"
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34337/ihlp5050fd-5a.pdf"
+
+[series.IHLP-5050FD-8A]
+package = "IHLP-5050FD"
+mpn = "IHLP5050FDEK{L}M8A"
+grade = "Automotive"
+temp = "-55 to +180 C"
+datasheet = "https://www.vishay.com/docs/34386/ihlp5050fd-8a.pdf"
+
+[series.IHLP-5050FD-AP]
+package = "IHLP-5050FD"
+mpn = "IHLP5050FDEK{L}MAP"
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34569/ihlp5050fd-ap.pdf"
+
+[series.IHLP-5050FD-0P]
+package = "IHLP-5050FD"
+mpn = "IHLP5050FDER{L}M0P"
+grade = "Commercial"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34615/ihlp-5050fd-0p.pdf"
+
+# IHLP-505WFD
+[series.IHLP-505WFD-5A]
+package = "IHLP-505WFD"
+mpn = "IHLP505WFDEK{L}M5A"
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34654/ihlp505wfd-5a.pdf"
+
+# IHLP-6767DZ
+[series.IHLP-6767DZ-01]
+package = "IHLP-6767DZ"
+mpn = "IHLP6767DZEK{L}M01"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34296/ihlp-6767dz-01.pdf"
+
+[series.IHLP-6767DZ-11]
+package = "IHLP-6767DZ"
+mpn = "IHLP6767DZEK{L}M11"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34306/ihlp-6767dz-11.pdf"
+
+[series.IHLP-6767DZ-A1]
+package = "IHLP-6767DZ"
+mpn = "IHLP6767DZEK{L}MA1"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34307/ihlp-6767dz-a1.pdf"
+
+[series.IHLP-6767DZ-1A]
+package = "IHLP-6767DZ"
+mpn = "IHLP6767DZEK{L}M1A"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34308/ihlp-6767dz-1a.pdf"
+
+# IHLP-6767GZ
+[series.IHLP-6767GZ-01]
+package = "IHLP-6767GZ"
+mpn = "IHLP6767GZEK{L}M01"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34000/ihlp-6767gz-01.pdf"
+
+[series.IHLP-6767GZ-11]
+package = "IHLP-6767GZ"
+mpn = "IHLP6767GZEK{L}M11"
+grade = "Commercial"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34282/ihlp-6767gz-11.pdf"
+
+[series.IHLP-6767GZ-A1]
+package = "IHLP-6767GZ"
+mpn = "IHLP6767GZEK{L}MA1"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34309/ihlp-6767gz-a1.pdf"
+
+[series.IHLP-6767GZ-1A]
+package = "IHLP-6767GZ"
+mpn = "IHLP6767GZEK{L}M1A"
+grade = "Automotive"
+temp = "-55 to +125 C"
+datasheet = "https://www.vishay.com/docs/34310/ihlp6767gz-1a.pdf"
+
+[series.IHLP-6767GZ-51]
+package = "IHLP-6767GZ"
+mpn = "IHLP6767GZEK{L}M51"
+grade = "Commercial"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34312/ihlp-6767gz-51.pdf"
+
+[series.IHLP-6767GZ-5A]
+package = "IHLP-6767GZ"
+mpn = "IHLP6767GZEK{L}M5A"
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34319/ihlp-6767gz-5a.pdf"
+
+[series.IHLP-6767GZ-8A]
+package = "IHLP-6767GZ"
+mpn = "IHLP6767GZEK{L}M8A"
+grade = "Automotive"
+temp = "-55 to +180 C"
+datasheet = "https://www.vishay.com/docs/34498/ihlp-6767gz-8a.pdf"
+
+# IHLP-7575GZ
+[series.IHLP-7575GZ-5A]
+package = "IHLP-7575GZ"
+mpn = "IHLP7575GZER{L}M5A"
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34573/ihlp-7575gz-5a.pdf"
+
+# IHLP-7575JZ
+[series.IHLP-7575JZ-3A]
+package = "IHLP-7575JZ"
+mpn = "IHLP7575JZEK{L}M3A"
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34676/ihlp-7575jz-3a.pdf"
+
+[series.IHLP-7575JZ-31]
+package = "IHLP-7575JZ"
+mpn = "IHLP7575JZEK{L}M31"
+grade = "Commercial"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34709/ihlp-7575jz-31.pdf"
+
+# IHLP-8787MZ
+[series.IHLP-8787MZ-5A]
+package = "IHLP-8787MZ"
+mpn = "IHLP8787MZER{L}M5A"
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34350/ihlp-8787mz-5a.pdf"
+
+# IHLE and IHTH
+
+[series.IHLE-2020CD-51]
+package = "IHLE-2020CD"
+mpn = "IHLE2020CDER{L}M51"   # datasheet example IHLE2020CDER1R0M51
+grade = "Commercial"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34576/ihle-2020cd-51.pdf"
+
+[series.IHLE-2020CD-5A]
+package = "IHLE-2020CD"
+mpn = "IHLE2020CDER{L}M5A"   # datasheet example IHLE2020CDER1R0M5A
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34577/ihle-2020cd-5a.pdf"
+
+[series.IHLE-2525CD-51]
+package = "IHLE-2525CD"
+mpn = "IHLE2525CDER{L}M51"   # datasheet example IHLE2525CDER150M51
+grade = "Commercial"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34426/ihle-2525cd-51.pdf"
+
+[series.IHLE-2525CD-5A]
+package = "IHLE-2525CD"
+mpn = "IHLE2525CDER{L}M5A"   # datasheet example IHLE2525CDER150M5A
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34388/ihle-2525cd-5a.pdf"
+
+[series.IHLE-3232DD-51]
+package = "IHLE-3232DD"
+mpn = "IHLE3232DDER{L}M51"   # datasheet example IHLE3232DDER150M51
+grade = "Commercial"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34427/ihle-3232dd-51.pdf"
+
+[series.IHLE-3232DD-5A]
+package = "IHLE-3232DD"
+mpn = "IHLE3232DDER{L}M5A"   # datasheet example IHLE3232DDER150M5A
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34378/ihle-3232dd-5a.pdf"
+
+[series.IHLE-4040DD-51]
+package = "IHLE-4040DD"
+low_l_package = "IHLE-4040DD_W4.7"   # used for L <= low_l_max_uH
+low_l_max_uH = 1.5
+mpn = "IHLE4040DDER{L}M51"   # datasheet example IHLE4040DDER330M51
+grade = "Commercial"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34428/ihle-4040dd-51.pdf"
+
+[series.IHLE-4040DD-5A]
+package = "IHLE-4040DD"
+low_l_package = "IHLE-4040DD_W4.7"   # used for L <= low_l_max_uH
+low_l_max_uH = 1.5
+mpn = "IHLE4040DDER{L}M5A"   # datasheet example IHLE4040DDER330M5A
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34380/ihle-4040dd-5a.pdf"
+
+[series.IHLE-4040DDEW-5A]
+package = "IHLE-4040DDEW"
+mpn = "IHLE4040DDEW{L}M5A"   # datasheet example IHLE4040DDEW4R7M5A
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34587/ihle-4040ddew-5a.pdf"
+
+[series.IHLE-5050FH-51]
+package = "IHLE-5050FH"
+mpn = "IHLE5050FHER{L}M51"   # datasheet example IHLE5050FHER1R0M51
+grade = "Commercial"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34546/ihle-5050fh-51.pdf"
+
+[series.IHLE-5050FH-5A]
+package = "IHLE-5050FH"
+mpn = "IHLE5050FHER{L}M5A"   # datasheet example IHLE5050FHER1R0M5A
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34459/ihle-5050fh-5a.pdf"
+
+[series.IHTH-0750IZ-51]
+package = "IHTH-0750IZ"
+mpn = "IHTH0750IZEB{L}M51"   # datasheet example IHTH0750IZEB4R7M51
+grade = "Commercial"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34394/ihth-0750iz-51.pdf"
+
+[series.IHTH-0750IZ-5A]
+package = "IHTH-0750IZ"
+mpn = "IHTH0750IZEB{L}M5A"   # datasheet example IHTH0750IZEB4R7M5A
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34348/ihth-0750iz-5a.pdf"
+
+[series.IHTH-1125KZ-51]
+package = "IHTH-1125KZ"
+mpn = "IHTH1125KZEB{L}M51"   # datasheet example IHTH1125KZEB4R7M51
+grade = "Commercial"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34395/ihth-1125kz-51.pdf"
+
+[series.IHTH-1125KZ-5A]
+package = "IHTH-1125KZ"
+mpn = "IHTH1125KZEB{L}M5A"   # datasheet example IHTH1125KZEB4R7M5A
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34349/ihth-1125kz-5a.pdf"
+
+[series.IHTH-1500MZ-5A]
+package = "IHTH-1500MZ"
+mpn = "IHTH1500MZEB{L}M5A"   # datasheet example IHTH1500MZEB4R7M5A
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34570/ihth-1500mz-5a.pdf"
+
+[series.IHTH-1500TZ-5A]
+package = "IHTH-1500TZ"
+mpn = "IHTH1500TZEB{L}M5A"   # datasheet example IHTH1500TZEB6R8M5A
+grade = "Automotive"
+temp = "-55 to +155 C"
+datasheet = "https://www.vishay.com/docs/34559/ihth-1500tz-5a.pdf"

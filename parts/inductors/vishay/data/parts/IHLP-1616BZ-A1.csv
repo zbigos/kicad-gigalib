@@ -1,0 +1,8 @@
+# IHLP-1616BZ-A1 - Vishay doc 34237, Standard Electrical Specifications (6 values)
+inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+0.10,4.50,5.00,11.0,35.0,327
+0.22,8.20,8.60,13.0,24.0,151
+0.47,16.0,18.0,5.60,11.50,97
+1.0,33.0,37.0,3.75,8.50,90
+1.5,43.3,46.3,5.1,6.1,90
+2.2,80.0,90.0,2.85,6.00,39

@@ -135,6 +135,8 @@ def land_key(text: str) -> tuple[str, int]:
     pads = []
     for m in PAD_RE.finditer(text):
         num, kind, shape, x, y, rot, w, h, d1, d2 = m.groups()
+        if kind == "smd" and not num:                  # solder paste opening, no copper
+            continue
         pads.append((num, kind, shape, round(float(x), 2), round(float(y), 2), round(float(rot or 0), 1),
                      round(float(w), 2), round(float(h), 2), d1, d2))
     pads.sort()
