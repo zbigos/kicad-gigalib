@@ -1,0 +1,10 @@
+# Panasonic POSCAP TPS (B1S small/low-profile 1.1 mm, face-down terminals), conductive polymer tantalum solid capacitors, SMD molded chip, polarized
+# Source table: datasheet https://industrial.panasonic.com/cdbs/www-data/pdf/AAA8000/ast-ind-126744.pdf rev 09-Jul-21 -- Characteristics list (TPS series, p.1); part list/status cross-read from industrial.panasonic.com POSCAP model list (fetched 2026-12-18)
+# Conditions: capacitance tolerance +/-20 % (120 Hz/+20 C); ESR = max at esr_freq_Hz/+20 C; ripple_mA = rated ripple current (mA rms) at ripple_freq_Hz and ripple_temp_C (45 C for TPx/TCx, 105 C for TQx/TDC); tan_delta max at 120 Hz/+20 C; leakage_uA max after 5 min at rated V
+# NRFND (not recommended for new design) parts are excluded. endurance_h = guaranteed life at endurance_temp_C (last column; 85 C rated parts exist in TPE/TPB) with rated voltage applied. temp_range = category temperature range in C (min..max)
+mpn,series,voltage_V,capacitance_uF,tolerance,case,L_mm,W_mm,H_mm,esr_mohm,esr_freq_Hz,ripple_mA,ripple_freq_Hz,ripple_temp_C,leakage_uA,tan_delta,endurance_h,temp_range,status,endurance_temp_C
+ETPS220MUD,TPS,2.5,220,+/-20%,B1S,3.5,2.8,1.1,30,100000,1400,100000,45,55,0.1,2000,-55..105,Active,105
+ETPS330MUD,TPS,2.5,330,+/-20%,B1S,3.5,2.8,1.1,30,100000,1400,100000,45,82.5,0.1,2000,-55..105,Active,105
+4TPS220MUD,TPS,4,220,+/-20%,B1S,3.5,2.8,1.1,30,100000,1400,100000,45,88,0.1,2000,-55..105,Active,105
+6TPS150MUD,TPS,6.3,150,+/-20%,B1S,3.5,2.8,1.1,30,100000,1400,100000,45,94.5,0.1,2000,-55..105,Active,105
+6TPS150MZD,TPS,6.3,150,+/-20%,B1S,3.5,2.8,1.1,35,100000,1250,100000,45,94.5,0.1,2000,-55..105,Active,105

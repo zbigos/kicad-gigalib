@@ -1,0 +1,602 @@
+# Panasonic SP-Cap (conductive polymer aluminum electrolytic, molded rectangular chip) - active series only.
+# Generated from the Panasonic series datasheets + the Panasonic model list (industrial.panasonic.com/ww/products/pt/sp-cap/models, fetched 2026-12-18).
+# Lineup page: https://industrial.panasonic.com/ww/products/pt/sp-cap/lineup (status as of 2026-12-18). Parts: parts/<SERIES>.csv, packages: packages.toml, models: models.toml.
+# Skipped as NRFND (Not Recommended for New Design): whole series CY/SY (ECGCY*/ECGSY*, 4 parts); CX/CT/CS 10-35 V (33 parts); HX 10-25 V and 3 x 15 mOhm 2.0/2.5 V parts (18 parts); SX 4.0 V 82/100/150 uF (4 parts). No series was marked obsolete/discontinued.
+# Grade: Panasonic states "SP-Cap (all series) does not meet the quality standards required for automotive-related equipment ... AEC-Q200" for all series except AX (AEC-Q200 Rev E) -> grade "Automotive" only for AX, "Standard" otherwise.
+# All parts: body 7.3 x 4.3 mm, tolerance +/-20 % (120 Hz/+20 C), DC leakage <= 0.1 CV uA (2 min), surge voltage 1.25 x rated, anode = side with the black polarity bar.
+# Categories: J*/K*/T* = long life (Panasonic recommends them for continuous high-load use), A* = automotive, C*/S*/G*/L*/H* = general (not for accelerator/humanoid/continuous high-load use).
+# Recommended soldering profile + land pattern: https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ABE0000COL4.pdf (rev 01-Aug-25), peak 260 C / 10 s, max 3 reflow cycles.
+
+[series.JZ]
+name = "JZ"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ast-ind-273681.pdf"
+datasheet_rev = "29-May-26"
+temp_C = 125   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 3000   # +125 C 3000 h (category voltage)
+grade = "Standard"
+status = "active"
+terminals = 2
+feature = "Long-life large capacitance (2.2 mm), 125 C 3000 h"
+voltage_range = "2 V"
+capacitance_range = "560 uF"
+esr_range_mohm = "3-9"
+tan_delta_max = 0.1   # series spec limit at 120 Hz / +20 C
+parts_csv = "parts/JZ.csv"
+part_count = 3
+packages = ["7343-2.2"]
+notes = "Category voltage 1.6 V at 125 C (rated 2.0 V at 105 C). Not for automotive (use AX)."
+mpn_rules = """
+Example: EEFJZ0D561RE
+Structure: EEF + series (2 letters) + voltage code (2 chars) + capacitance code (3 digits) + special code (ESR/terminal variant).
+Voltage code: 0D=2.0 V, 0E=2.5, 0G=4.0, 0J=6.3, 1A=10, 1C=16, 1D=20, 1E=25, 1V=35. Capacitance code: 2 significant digits + multiplier exponent in uF (471 = 470 uF, 820 = 82 uF).
+Special code ESR: RE 9, RC 4.5, RB 3 mOhm.
+Packaging: embossed 12 mm tape on reel, 3500 pcs (HX "P" variants 500 pcs).
+"""
+
+[series.KZ]
+name = "KZ"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ast-ind-273685.pdf"
+datasheet_rev = "29-May-26"
+temp_C = 125   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 5500   # +125 C 5500 h (category voltage)
+grade = "Standard"
+status = "active"
+terminals = 2
+feature = "Long-life large capacitance (2.2 mm), 125 C 5500 h"
+voltage_range = "2 V"
+capacitance_range = "560 uF"
+esr_range_mohm = "3-9"
+tan_delta_max = 0.1   # series spec limit at 120 Hz / +20 C
+parts_csv = "parts/KZ.csv"
+part_count = 3
+packages = ["7343-2.2"]
+notes = "Category voltage 1.6 V at 125 C. Not for automotive (use AX)."
+mpn_rules = """
+Example: EEFKZ0D561RE
+Structure: EEF + series (2 letters) + voltage code (2 chars) + capacitance code (3 digits) + special code (ESR/terminal variant).
+Voltage code: 0D=2.0 V, 0E=2.5, 0G=4.0, 0J=6.3, 1A=10, 1C=16, 1D=20, 1E=25, 1V=35. Capacitance code: 2 significant digits + multiplier exponent in uF (471 = 470 uF, 820 = 82 uF).
+Special code ESR: RE 9, RC 4.5, RB 3 mOhm.
+Packaging: embossed 12 mm tape on reel, 3500 pcs (HX "P" variants 500 pcs).
+"""
+
+[series.TZ]
+name = "TZ"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ast-ind-273691.pdf"
+datasheet_rev = "29-May-26"
+temp_C = 135   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 5500   # +135 C 5500 h (category voltage)
+grade = "Standard"
+status = "active"
+terminals = 2
+feature = "Long-life large capacitance (2.2 mm), 135 C 5500 h"
+voltage_range = "2 V"
+capacitance_range = "560 uF"
+esr_range_mohm = "3-9"
+tan_delta_max = 0.1   # series spec limit at 120 Hz / +20 C
+parts_csv = "parts/TZ.csv"
+part_count = 3
+packages = ["7343-2.2"]
+notes = "Category voltage 1.6 V at 135 C. Not for automotive (use AX)."
+mpn_rules = """
+Example: EEFTZ0D561RE
+Structure: EEF + series (2 letters) + voltage code (2 chars) + capacitance code (3 digits) + special code (ESR/terminal variant).
+Voltage code: 0D=2.0 V, 0E=2.5, 0G=4.0, 0J=6.3, 1A=10, 1C=16, 1D=20, 1E=25, 1V=35. Capacitance code: 2 significant digits + multiplier exponent in uF (471 = 470 uF, 820 = 82 uF).
+Special code ESR: RE 9, RC 4.5, RB 3 mOhm.
+Packaging: embossed 12 mm tape on reel, 3500 pcs (HX "P" variants 500 pcs).
+"""
+
+[series.JX]
+name = "JX"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ast-ind-199072.pdf"
+datasheet_rev = "01-Sep-26"
+temp_C = 125   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 3000   # +125 C 3000 h (category voltage)
+grade = "Standard"
+status = "active"
+terminals = 2
+feature = "Long-life low ESR, 125 C 3000 h"
+voltage_range = "2-6.3 V"
+capacitance_range = "120-470 uF"
+esr_range_mohm = "3-15"
+tan_delta_max = 0.1   # series spec limit at 120 Hz / +20 C
+parts_csv = "parts/JX.csv"
+part_count = 20
+packages = ["7343-1.9"]
+notes = "Category voltage (125 C): 2.0->1.6, 2.5->2.0, 4.0->3.2, 6.3->5.0 V. Damp heat 85 C/85 %RH 1000 h. 4.0 V RE parts are marked NEW in the datasheet. Not for automotive (use AX)."
+mpn_rules = """
+Example: EEFJX0D331RE
+Structure: EEF + series (2 letters) + voltage code (2 chars) + capacitance code (3 digits) + special code (ESR/terminal variant).
+Voltage code: 0D=2.0 V, 0E=2.5, 0G=4.0, 0J=6.3, 1A=10, 1C=16, 1D=20, 1E=25, 1V=35. Capacitance code: 2 significant digits + multiplier exponent in uF (471 = 470 uF, 820 = 82 uF).
+Special code ESR: RF 15, RE 9, RC 4.5, RB 3 mOhm.
+Packaging: embossed 12 mm tape on reel, 3500 pcs (HX "P" variants 500 pcs).
+"""
+
+[series.KX]
+name = "KX"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ast-ind-217184.pdf"
+datasheet_rev = "01-Sep-26"
+temp_C = 125   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 5500   # +125 C 5500 h (category voltage)
+grade = "Standard"
+status = "active"
+terminals = 2
+feature = "Long-life low ESR, 125 C 5500 h"
+voltage_range = "2-6.3 V"
+capacitance_range = "120-470 uF"
+esr_range_mohm = "3-15"
+tan_delta_max = 0.1   # series spec limit at 120 Hz / +20 C
+parts_csv = "parts/KX.csv"
+part_count = 20
+packages = ["7343-1.9"]
+notes = "Category voltage (125 C): 2.0->1.6, 2.5->2.0, 4.0->3.2, 6.3->5.0 V. Damp heat 85 C/85 %RH 1000 h. 4.0 V RE parts are marked NEW in the datasheet. Not for automotive (use AX)."
+mpn_rules = """
+Example: EEFKX0D331RE
+Structure: EEF + series (2 letters) + voltage code (2 chars) + capacitance code (3 digits) + special code (ESR/terminal variant).
+Voltage code: 0D=2.0 V, 0E=2.5, 0G=4.0, 0J=6.3, 1A=10, 1C=16, 1D=20, 1E=25, 1V=35. Capacitance code: 2 significant digits + multiplier exponent in uF (471 = 470 uF, 820 = 82 uF).
+Special code ESR: RF 15, RE 9, RC 4.5, RB 3 mOhm.
+Packaging: embossed 12 mm tape on reel, 3500 pcs (HX "P" variants 500 pcs).
+"""
+
+[series.TX]
+name = "TX"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ast-ind-273688.pdf"
+datasheet_rev = "01-Sep-26"
+temp_C = 135   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 5500   # +135 C 5500 h (category voltage)
+grade = "Standard"
+status = "active"
+terminals = 2
+feature = "Long-life low ESR, 135 C 5500 h"
+voltage_range = "2-6.3 V"
+capacitance_range = "120-470 uF"
+esr_range_mohm = "3-15"
+tan_delta_max = 0.1   # series spec limit at 120 Hz / +20 C
+parts_csv = "parts/TX.csv"
+part_count = 17
+packages = ["7343-1.9"]
+notes = "Category voltage (135 C): 2.0->1.6, 2.5->2.0, 4.0->3.2, 6.3->5.0 V. Damp heat 85 C/85 %RH 1000 h. 4.0 V RE parts are marked NEW in the datasheet. Not for automotive (use AX)."
+mpn_rules = """
+Example: EEFTX0D331RE
+Structure: EEF + series (2 letters) + voltage code (2 chars) + capacitance code (3 digits) + special code (ESR/terminal variant).
+Voltage code: 0D=2.0 V, 0E=2.5, 0G=4.0, 0J=6.3, 1A=10, 1C=16, 1D=20, 1E=25, 1V=35. Capacitance code: 2 significant digits + multiplier exponent in uF (471 = 470 uF, 820 = 82 uF).
+Special code ESR: RF 15, RE 9, RC 4.5, RB 3 mOhm.
+Packaging: embossed 12 mm tape on reel, 3500 pcs (HX "P" variants 500 pcs).
+"""
+
+[series.AX]
+name = "AX"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ast-ind-413528.pdf"
+datasheet_rev = "29-May-26"
+temp_C = 125   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 2000   # +125 C 2000 h (category voltage)
+grade = "Automotive"
+status = "active"
+terminals = 2
+feature = "Automotive grade (ADAS, IVI), AEC-Q200 Rev E, 125 C 2000 h"
+voltage_range = "2.5 V"
+capacitance_range = "470 uF"
+esr_range_mohm = "3-6"
+tan_delta_max = 0.06   # series spec limit at 120 Hz / +20 C
+parts_csv = "parts/AX.csv"
+part_count = 3
+packages = ["7343-1.9"]
+notes = "Datasheet: 'Compliant with AEC-Q200-Rev E'. Rated 2.5 V, category voltage 2.0 V at 125 C. Ripple current rated at 100 kHz / +85 C (not +45 C). Only the 2-terminal land pattern is given in the AX catalog (same 8.8/4.0/2.8 as the others)."
+mpn_rules = """
+Example: EEFAX0E471RD
+Structure: EEF + series (2 letters) + voltage code (2 chars) + capacitance code (3 digits) + special code (ESR/terminal variant).
+Voltage code: 0D=2.0 V, 0E=2.5, 0G=4.0, 0J=6.3, 1A=10, 1C=16, 1D=20, 1E=25, 1V=35. Capacitance code: 2 significant digits + multiplier exponent in uF (471 = 470 uF, 820 = 82 uF).
+Special code ESR: RD 6, RC 4.5, RB 3 mOhm. Delivery-specification document required (Panasonic will not supply without it).
+Packaging: embossed 12 mm tape on reel, 3500 pcs (HX "P" variants 500 pcs).
+"""
+
+[series.CX]
+name = "CX"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ABE0000C49.pdf"
+datasheet_rev = "29-May-26"
+temp_C = 105   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 2000   # +105 C, rated voltage
+grade = "Standard"
+status = "active (2.0-6.3 V only; 10-35 V NRFND)"
+terminals = 2
+feature = "Standard 1.9 mm"
+voltage_range = "2-6.3 V"
+capacitance_range = "100-560 uF"
+esr_range_mohm = "12-15"
+tan_delta_max = 0.06   # series spec limit at 120 Hz / +20 C
+parts_csv = "parts/CX.csv"
+part_count = 24
+packages = ["7343-1.9"]
+notes = "Only 2.0-6.3 V kept: the 10-35 V parts (CX, CT, CS) are Not Recommended for New Design (datasheet section + model list). Not for automotive."
+mpn_rules = """
+Example: EEFCX0D221R
+Structure: EEF + series (2 letters) + voltage code (2 chars) + capacitance code (3 digits) + special code (ESR/terminal variant).
+Voltage code: 0D=2.0 V, 0E=2.5, 0G=4.0, 0J=6.3, 1A=10, 1C=16, 1D=20, 1E=25, 1V=35. Capacitance code: 2 significant digits + multiplier exponent in uF (471 = 470 uF, 820 = 82 uF).
+Special code ESR: R 15 mOhm (up to 6.3 V), XR 12 mOhm.
+Packaging: embossed 12 mm tape on reel, 3500 pcs (HX "P" variants 500 pcs).
+"""
+
+[series.CT]
+name = "CT"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ABE0000C49.pdf"
+datasheet_rev = "29-May-26"
+temp_C = 105   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 2000   # +105 C, rated voltage
+grade = "Standard"
+status = "active (2.0-6.3 V only; 10-35 V NRFND)"
+terminals = 2
+feature = "Low profile 1.4 mm"
+voltage_range = "4-6.3 V"
+capacitance_range = "100-180 uF"
+esr_range_mohm = "15"
+tan_delta_max = 0.06   # series spec limit at 120 Hz / +20 C
+parts_csv = "parts/CT.csv"
+part_count = 2
+packages = ["7343-1.4"]
+notes = "Only 4.0-6.3 V kept; the 10-35 V parts are NRFND. Not for automotive."
+mpn_rules = """
+Example: EEFCT0G181R
+Structure: EEF + series (2 letters) + voltage code (2 chars) + capacitance code (3 digits) + special code (ESR/terminal variant).
+Voltage code: 0D=2.0 V, 0E=2.5, 0G=4.0, 0J=6.3, 1A=10, 1C=16, 1D=20, 1E=25, 1V=35. Capacitance code: 2 significant digits + multiplier exponent in uF (471 = 470 uF, 820 = 82 uF).
+Special code R: ESR 15 mOhm (up to 6.3 V).
+Packaging: embossed 12 mm tape on reel, 3500 pcs (HX "P" variants 500 pcs).
+"""
+
+[series.CS]
+name = "CS"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ABE0000C49.pdf"
+datasheet_rev = "29-May-26"
+temp_C = 105   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 2000   # +105 C, rated voltage
+grade = "Standard"
+status = "active (2.0-6.3 V only; 10-35 V NRFND)"
+terminals = 2
+feature = "Low profile 1.1 mm"
+voltage_range = "4-6.3 V"
+capacitance_range = "68-120 uF"
+esr_range_mohm = "15"
+tan_delta_max = 0.06   # series spec limit at 120 Hz / +20 C
+parts_csv = "parts/CS.csv"
+part_count = 2
+packages = ["7343-1.1"]
+notes = "Only 4.0-6.3 V kept; the 10-35 V parts are NRFND. Not for automotive."
+mpn_rules = """
+Example: EEFCS0G121R
+Structure: EEF + series (2 letters) + voltage code (2 chars) + capacitance code (3 digits) + special code (ESR/terminal variant).
+Voltage code: 0D=2.0 V, 0E=2.5, 0G=4.0, 0J=6.3, 1A=10, 1C=16, 1D=20, 1E=25, 1V=35. Capacitance code: 2 significant digits + multiplier exponent in uF (471 = 470 uF, 820 = 82 uF).
+Special code R: ESR 15 mOhm (up to 6.3 V).
+Packaging: embossed 12 mm tape on reel, 3500 pcs (HX "P" variants 500 pcs).
+"""
+
+[series.HX]
+name = "HX"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ABE0000C90.pdf"
+datasheet_rev = "11-Dec-26"
+temp_C = 125   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 1000   # +125 C 1000 h (category voltage)
+grade = "Standard"
+status = "active (partial: 2.0/2.5 V R9/R6/R4 only; remainder NRFND)"
+terminals = 2
+feature = "125 C 1000 h guaranteed"
+voltage_range = "2-2.5 V"
+capacitance_range = "330-470 uF"
+esr_range_mohm = "4.5-15"
+tan_delta_max = 0.1   # series spec limit at 120 Hz / +20 C
+parts_csv = "parts/HX.csv"
+part_count = 13
+packages = ["7343-1.9"]
+notes = "Only 2.0/2.5 V R9/R6/R4 kept plus the 4 site-only 'P' variants (EEFHX0E471P*). Datasheet NRFND: all 10-25 V parts and EEFHX0D471R/0E331R/0E471R (15 mOhm). Category voltage 1.6 V/2.0 V at 125 C. Datasheet rev 11-Dec-26 (newest of the set)."
+mpn_rules = """
+Example: EEFHX0D471R9
+Structure: EEF + series (2 letters) + voltage code (2 chars) + capacitance code (3 digits) + special code (ESR/terminal variant).
+Voltage code: 0D=2.0 V, 0E=2.5, 0G=4.0, 0J=6.3, 1A=10, 1C=16, 1D=20, 1E=25, 1V=35. Capacitance code: 2 significant digits + multiplier exponent in uF (471 = 470 uF, 820 = 82 uF).
+Special code ESR: R9 9, R6 6, R4 4.5 mOhm; plain R = 15 mOhm (NRFND).
+Packaging: embossed 12 mm tape on reel, 3500 pcs (HX "P" variants 500 pcs).
+"""
+
+[series.SX]
+name = "SX"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ABE0000C79.pdf"
+datasheet_rev = "29-May-26"
+temp_C = 105   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 2000   # +105 C, rated voltage
+grade = "Standard"
+status = "active (4.0 V 82-150 uF NRFND)"
+terminals = 2
+feature = "Low ESR 1.9 mm"
+voltage_range = "2-6.3 V"
+capacitance_range = "120-560 uF"
+esr_range_mohm = "4.5-9"
+tan_delta_max = 0.06   # series spec limit at 120 Hz / +20 C
+parts_csv = "parts/SX.csv"
+part_count = 38
+packages = ["7343-1.9"]
+notes = "4.0 V 82/100/150 uF (EEFSX0G820ER, 0G101ER, 0G151ER, 0G151E7) are NRFND and skipped. Datasheet carries a banner 'Some part numbers are not a recommended product' (2026-04-09 news). Not for automotive or accelerator/continuous high-load use."
+mpn_rules = """
+Example: EEFSX0D181ER
+Structure: EEF + series (2 letters) + voltage code (2 chars) + capacitance code (3 digits) + special code (ESR/terminal variant).
+Voltage code: 0D=2.0 V, 0E=2.5, 0G=4.0, 0J=6.3, 1A=10, 1C=16, 1D=20, 1E=25, 1V=35. Capacitance code: 2 significant digits + multiplier exponent in uF (471 = 470 uF, 820 = 82 uF).
+Special code ESR: ER 9, E7 7, XE 6, E4 4.5 mOhm.
+Packaging: embossed 12 mm tape on reel, 3500 pcs (HX "P" variants 500 pcs).
+"""
+
+[series.GX]
+name = "GX"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ABE0000C61.pdf"
+datasheet_rev = "29-May-26"
+temp_C = 105   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 2000   # +105 C, rated voltage
+grade = "Standard"
+status = "active"
+terminals = 2
+feature = "Super low ESR, high ripple current 1.9 mm, 2 terminals"
+voltage_range = "2-2.5 V"
+capacitance_range = "330-560 uF"
+esr_range_mohm = "3"
+tan_delta_max = 0.06   # series spec limit at 120 Hz / +20 C
+parts_csv = "parts/GX.csv"
+part_count = 5
+packages = ["7343-1.9"]
+notes = "Not for automotive or accelerator use."
+mpn_rules = """
+Example: EEFGX0D331R
+Structure: EEF + series (2 letters) + voltage code (2 chars) + capacitance code (3 digits) + special code (ESR/terminal variant).
+Voltage code: 0D=2.0 V, 0E=2.5, 0G=4.0, 0J=6.3, 1A=10, 1C=16, 1D=20, 1E=25, 1V=35. Capacitance code: 2 significant digits + multiplier exponent in uF (471 = 470 uF, 820 = 82 uF).
+Special code R = 3 mOhm, 2-terminal ("L" = 3-terminal, see GX-L).
+Packaging: embossed 12 mm tape on reel, 3500 pcs (HX "P" variants 500 pcs).
+"""
+
+[series."GX-L"]
+name = "GX-L"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ABE0000C61.pdf"
+datasheet_rev = "29-May-26"
+temp_C = 105   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 2000   # +105 C, rated voltage
+grade = "Standard"
+status = "active"
+terminals = 3
+feature = "Super low ESR, high ripple current 1.9 mm, 3 terminals (low ESL)"
+voltage_range = "2-2.5 V"
+capacitance_range = "470-560 uF"
+esr_range_mohm = "3"
+tan_delta_max = 0.06   # series spec limit at 120 Hz / +20 C
+parts_csv = "parts/GX-L.csv"
+part_count = 3
+packages = ["7343-1.9-3T"]
+notes = "Datasheet lists it as 'GX-L' inside the GX datasheet (column 'number of terminals 3'). Low ESL (3 terminal). Not for automotive."
+mpn_rules = """
+Example: EEFGX0D471L
+Structure: EEF + series (2 letters) + voltage code (2 chars) + capacitance code (3 digits) + special code (ESR/terminal variant).
+Voltage code: 0D=2.0 V, 0E=2.5, 0G=4.0, 0J=6.3, 1A=10, 1C=16, 1D=20, 1E=25, 1V=35. Capacitance code: 2 significant digits + multiplier exponent in uF (471 = 470 uF, 820 = 82 uF).
+MPN ends in L (e.g. EEFGX0D471L): same electrical values as GX, 3-terminal version.
+Packaging: embossed 12 mm tape on reel, 3500 pcs (HX "P" variants 500 pcs).
+"""
+
+[series.LX]
+name = "LX"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ABE0000C63.pdf"
+datasheet_rev = "29-May-26"
+temp_C = 105   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 2000   # +105 C, rated voltage
+grade = "Standard"
+status = "active"
+terminals = 3
+feature = "Low ESR / low ESL (3 terminals) 1.9 mm"
+voltage_range = "2-2.5 V"
+capacitance_range = "330-560 uF"
+esr_range_mohm = "4.5-6"
+tan_delta_max = 0.06   # series spec limit at 120 Hz / +20 C
+parts_csv = "parts/LX.csv"
+part_count = 10
+packages = ["7343-1.9-3T"]
+notes = "Low ESL 3-terminal (50 % lower ESL than 2 terminal, ESL 0.5 nH typ. @500 MHz per lineup page). Not for automotive."
+mpn_rules = """
+Example: EEFLX0D331R
+Structure: EEF + series (2 letters) + voltage code (2 chars) + capacitance code (3 digits) + special code (ESR/terminal variant).
+Voltage code: 0D=2.0 V, 0E=2.5, 0G=4.0, 0J=6.3, 1A=10, 1C=16, 1D=20, 1E=25, 1V=35. Capacitance code: 2 significant digits + multiplier exponent in uF (471 = 470 uF, 820 = 82 uF).
+Special code ESR: R 6, R4 4.5 mOhm.
+Packaging: embossed 12 mm tape on reel, 3500 pcs (HX "P" variants 500 pcs).
+"""
+
+[series.ST]
+name = "ST"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ABE0000C51.pdf"
+datasheet_rev = "29-May-26"
+temp_C = 105   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 2000   # +105 C, rated voltage
+grade = "Standard"
+status = "active"
+terminals = 2
+feature = "Low profile 1.4 mm, low ESR"
+voltage_range = "2-2.5 V"
+capacitance_range = "270-330 uF"
+esr_range_mohm = "6"
+tan_delta_max = 0.06   # series spec limit at 120 Hz / +20 C
+parts_csv = "parts/ST.csv"
+part_count = 2
+packages = ["7343-1.4"]
+notes = "Not for automotive."
+mpn_rules = """
+Example: EEFST0D331R
+Structure: EEF + series (2 letters) + voltage code (2 chars) + capacitance code (3 digits) + special code (ESR/terminal variant).
+Voltage code: 0D=2.0 V, 0E=2.5, 0G=4.0, 0J=6.3, 1A=10, 1C=16, 1D=20, 1E=25, 1V=35. Capacitance code: 2 significant digits + multiplier exponent in uF (471 = 470 uF, 820 = 82 uF).
+Special code R = 6 mOhm.
+Packaging: embossed 12 mm tape on reel, 3500 pcs (HX "P" variants 500 pcs).
+"""
+
+[series.LT]
+name = "LT"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ABE0000C51.pdf"
+datasheet_rev = "29-May-26"
+temp_C = 105   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 2000   # +105 C, rated voltage
+grade = "Standard"
+status = "active"
+terminals = 3
+feature = "Low profile 1.4 mm, low ESR, low ESL (3 terminals)"
+voltage_range = "2-2.5 V"
+capacitance_range = "270-330 uF"
+esr_range_mohm = "6"
+tan_delta_max = 0.06   # series spec limit at 120 Hz / +20 C
+parts_csv = "parts/LT.csv"
+part_count = 2
+packages = ["7343-1.4-3T"]
+notes = "3-terminal. Not for automotive."
+mpn_rules = """
+Example: EEFLT0D331R
+Structure: EEF + series (2 letters) + voltage code (2 chars) + capacitance code (3 digits) + special code (ESR/terminal variant).
+Voltage code: 0D=2.0 V, 0E=2.5, 0G=4.0, 0J=6.3, 1A=10, 1C=16, 1D=20, 1E=25, 1V=35. Capacitance code: 2 significant digits + multiplier exponent in uF (471 = 470 uF, 820 = 82 uF).
+Special code R = 6 mOhm.
+Packaging: embossed 12 mm tape on reel, 3500 pcs (HX "P" variants 500 pcs).
+"""
+
+[series.SS]
+name = "SS"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ABE0000C51.pdf"
+datasheet_rev = "29-May-26"
+temp_C = 105   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 2000   # +105 C, rated voltage
+grade = "Standard"
+status = "active"
+terminals = 2
+feature = "Low profile 1.1 mm, low ESR"
+voltage_range = "2-2.5 V"
+capacitance_range = "180-220 uF"
+esr_range_mohm = "6"
+tan_delta_max = 0.06   # series spec limit at 120 Hz / +20 C
+parts_csv = "parts/SS.csv"
+part_count = 2
+packages = ["7343-1.1"]
+notes = "Not for automotive."
+mpn_rules = """
+Example: EEFSS0D221R
+Structure: EEF + series (2 letters) + voltage code (2 chars) + capacitance code (3 digits) + special code (ESR/terminal variant).
+Voltage code: 0D=2.0 V, 0E=2.5, 0G=4.0, 0J=6.3, 1A=10, 1C=16, 1D=20, 1E=25, 1V=35. Capacitance code: 2 significant digits + multiplier exponent in uF (471 = 470 uF, 820 = 82 uF).
+Special code R = 6 mOhm.
+Packaging: embossed 12 mm tape on reel, 3500 pcs (HX "P" variants 500 pcs).
+"""
+
+[series.LS]
+name = "LS"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ABE0000C51.pdf"
+datasheet_rev = "29-May-26"
+temp_C = 105   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 2000   # +105 C, rated voltage
+grade = "Standard"
+status = "active"
+terminals = 3
+feature = "Low profile 1.1 mm, low ESR, low ESL (3 terminals)"
+voltage_range = "2-2.5 V"
+capacitance_range = "180-220 uF"
+esr_range_mohm = "6"
+tan_delta_max = 0.06   # series spec limit at 120 Hz / +20 C
+parts_csv = "parts/LS.csv"
+part_count = 2
+packages = ["7343-1.1-3T"]
+notes = "3-terminal. Not for automotive."
+mpn_rules = """
+Example: EEFLS0D221R
+Structure: EEF + series (2 letters) + voltage code (2 chars) + capacitance code (3 digits) + special code (ESR/terminal variant).
+Voltage code: 0D=2.0 V, 0E=2.5, 0G=4.0, 0J=6.3, 1A=10, 1C=16, 1D=20, 1E=25, 1V=35. Capacitance code: 2 significant digits + multiplier exponent in uF (471 = 470 uF, 820 = 82 uF).
+Special code R = 6 mOhm.
+Packaging: embossed 12 mm tape on reel, 3500 pcs (HX "P" variants 500 pcs).
+"""
+
+[series.SR]
+name = "SR"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ABE0000C51.pdf"
+datasheet_rev = "29-May-26"
+temp_C = 105   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 2000   # +105 C, rated voltage
+grade = "Standard"
+status = "active"
+terminals = 2
+feature = "Low profile 1.0 mm max, low ESR"
+voltage_range = "2-6.3 V"
+capacitance_range = "68-220 uF"
+esr_range_mohm = "4.5-9"
+tan_delta_max = 0.06   # series spec limit at 120 Hz / +20 C
+parts_csv = "parts/SR.csv"
+part_count = 6
+packages = ["7343-1.0"]
+notes = "H = 1.0 mm MAX (no nominal given). Not for automotive."
+mpn_rules = """
+Example: EEFSR0D221R
+Structure: EEF + series (2 letters) + voltage code (2 chars) + capacitance code (3 digits) + special code (ESR/terminal variant).
+Voltage code: 0D=2.0 V, 0E=2.5, 0G=4.0, 0J=6.3, 1A=10, 1C=16, 1D=20, 1E=25, 1V=35. Capacitance code: 2 significant digits + multiplier exponent in uF (471 = 470 uF, 820 = 82 uF).
+Special code ESR: R 6 mOhm (up to 2.5 V) / 9 mOhm (4.0-6.3 V), R4 4.5 mOhm.
+Packaging: embossed 12 mm tape on reel, 3500 pcs (HX "P" variants 500 pcs).
+"""
+
+[series.LR]
+name = "LR"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ABE0000C51.pdf"
+datasheet_rev = "29-May-26"
+temp_C = 105   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 2000   # +105 C, rated voltage
+grade = "Standard"
+status = "active"
+terminals = 3
+feature = "Low profile 1.0 mm max, low ESR, low ESL (3 terminals)"
+voltage_range = "2-6.3 V"
+capacitance_range = "68-220 uF"
+esr_range_mohm = "4.5-9"
+tan_delta_max = 0.06   # series spec limit at 120 Hz / +20 C
+parts_csv = "parts/LR.csv"
+part_count = 6
+packages = ["7343-1.0-3T"]
+notes = "3-terminal, H = 1.0 mm MAX. CHECK: Panasonic model list shows 6 mOhm / 7500 mA for EEFLR0G121R and EEFLR0J680R, datasheet says 9 mOhm / 6300 mA (datasheet used)."
+mpn_rules = """
+Example: EEFLR0D221R
+Structure: EEF + series (2 letters) + voltage code (2 chars) + capacitance code (3 digits) + special code (ESR/terminal variant).
+Voltage code: 0D=2.0 V, 0E=2.5, 0G=4.0, 0J=6.3, 1A=10, 1C=16, 1D=20, 1E=25, 1V=35. Capacitance code: 2 significant digits + multiplier exponent in uF (471 = 470 uF, 820 = 82 uF).
+Special code ESR: R 6 mOhm (up to 2.5 V) / 9 mOhm (4.0-6.3 V), R4 4.5 mOhm.
+Packaging: embossed 12 mm tape on reel, 3500 pcs (HX "P" variants 500 pcs).
+"""
+
+[series.GY]
+name = "GY"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ABE0000C110.pdf"
+datasheet_rev = "29-May-26"
+temp_C = 105   # category upper temperature (lower: -55)
+temp_min_C = -55
+endurance_h = 2000   # +105 C, rated voltage
+grade = "Standard"
+status = "active"
+terminals = 2
+feature = "Super low ESR, high ripple current, 2.8 mm (3.0 mm max)"
+voltage_range = "2-2.5 V"
+capacitance_range = "680-820 uF"
+esr_range_mohm = "3"
+tan_delta_max = 0.06   # series spec limit at 120 Hz / +20 C
+parts_csv = "parts/GY.csv"
+part_count = 2
+packages = ["7343-2.8"]
+notes = "Datasheet title bar says 'Height 3.0 mm max'; table H = 2.8 +/-0.2. Not for automotive. (CY/SY of the same drawing are NRFND and not included.)"
+mpn_rules = """
+Example: EEFGY0D821R
+Structure: EEF + series (2 letters) + voltage code (2 chars) + capacitance code (3 digits) + special code (ESR/terminal variant).
+Voltage code: 0D=2.0 V, 0E=2.5, 0G=4.0, 0J=6.3, 1A=10, 1C=16, 1D=20, 1E=25, 1V=35. Capacitance code: 2 significant digits + multiplier exponent in uF (471 = 470 uF, 820 = 82 uF).
+Special code R = 3 mOhm.
+Packaging: embossed 12 mm tape on reel, 3500 pcs (HX "P" variants 500 pcs).
+"""

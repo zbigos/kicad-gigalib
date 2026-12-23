@@ -1,0 +1,6 @@
+# Panasonic POSCAP TQT (35 V low-profile (1.4 mm) D15S), conductive polymer tantalum solid capacitors, SMD molded chip, polarized
+# Source table: datasheet https://industrial.panasonic.com/cdbs/www-data/pdf/AAA8000/ast-ind-294479.pdf rev 11-Dec-23 -- Characteristics list (TQT series); part list/status cross-read from industrial.panasonic.com POSCAP model list (fetched 2026-12-18)
+# Conditions: capacitance tolerance +/-20 % (120 Hz/+20 C); ESR = max at esr_freq_Hz/+20 C; ripple_mA = rated ripple current (mA rms) at ripple_freq_Hz and ripple_temp_C (45 C for TPx/TCx, 105 C for TQx/TDC); tan_delta max at 120 Hz/+20 C; leakage_uA max after 5 min at rated V
+# NRFND (not recommended for new design) parts are excluded. endurance_h = guaranteed life at endurance_temp_C (last column; 85 C rated parts exist in TPE/TPB) with rated voltage applied. temp_range = category temperature range in C (min..max)
+mpn,series,voltage_V,capacitance_uF,tolerance,case,L_mm,W_mm,H_mm,esr_mohm,esr_freq_Hz,ripple_mA,ripple_freq_Hz,ripple_temp_C,leakage_uA,tan_delta,endurance_h,temp_range,status,endurance_temp_C
+35TQT56M,TQT,35,56,+/-20%,D15S,7.3,4.3,1.4,100,100000,1200,100000,105,196,0.1,2000,-55..105,Active,105

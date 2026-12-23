@@ -1,0 +1,275 @@
+# Panasonic POSCAP (conductive polymer tantalum solid) SMD chip capacitors -- series data. Parts live in parts/<series>.csv, packages in packages.toml, 3D models in models.toml.
+# Fetched 2026-12-18. Datasheets: https://industrial.panasonic.com/cdbs/www-data/pdf/AAA8000/<file>; part list/status: https://industrial.panasonic.com/ww/products/capacitors/polymer-capacitors/poscap/models?series=<id>
+# Series list from https://industrial.panasonic.com/ww/products/pt/poscap/lineup. None of the POSCAP datasheets claims AEC-Q200 -> grade = "Standard" (general electronics) for all.
+# NRFND-flagged part numbers are excluded from the CSVs (model list status flag is authoritative: the datasheet PDFs show the flag as a picture badge on some rows). No whole series is NRFND/EOL on the lineup page.
+# Not covered: EOL/discontinued series (TPA, TPD, TPLF, TPU, TA, TV ... see AAA8000COL111.pdf 30-Sep-26) and NRFND parts.
+# Where the web model list and the datasheet disagree, the datasheet value is used (11 field corrections, listed in series.toml notes of the affected series).
+
+[series.TPS]
+name = "TPS"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/AAA8000/ast-ind-126744.pdf"
+datasheet_rev = "09-Jul-21"
+temp_min_C = -55
+temp_max_C = 105   # category temperature range upper limit
+endurance_h = 2000   # most common value; per-row value (and endurance_temp_C) in the CSV
+grade = "Standard"   # no AEC-Q200 claim in datasheet
+status = "Active"   # NRFND part numbers excluded
+parts_csv = "parts/TPS.csv"
+part_count = 5
+case_codes = ["B1S"]
+voltage_range = "2.5-6.3 V"
+capacitance_range = "150-330 uF"
+notes = "Small size / low profile (1.1 mm), face-down terminals; 105 C 2000 h."
+mpn_rules = """
+Structure: <rated voltage code><series><capacitance code>M<special code>   e.g. 2R5TPB330ML = 2.5 V, 330 uF, +/-20 %, ESR/type code L
+Voltage code: 2=2.0 V, 2R5 or E=2.5 V, 4=4.0 V, 6=6.3 V, 8=8.0 V, 10=10 V, 12=12.5 V, 16 or 1C=16 V, 20=20 V, 25=25 V, 35=35 V, 50, 63.
+Capacitance code: value in uF, R = decimal point (4R7 = 4.7 uF). Tolerance letter M = +/-20 %.
+Special code (0-4 chars) encodes ESR class / height / capacitance-enlarged variants; the letter A prefix (AZB, AP, AL...) = 85 C-rated version. Source: Panasonic 'Explanation of part numbers' (ast-ind-139503.pdf, 30-Sep-26). Take MPNs verbatim from the CSV.
+"""
+
+[series.TPSF]
+name = "TPSF"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/AAA8000/AAA8000C34.pdf"
+datasheet_rev = "18-Jun-18"
+temp_min_C = -55
+temp_max_C = 105   # category temperature range upper limit
+endurance_h = 1000   # most common value; per-row value (and endurance_temp_C) in the CSV
+grade = "Standard"   # no AEC-Q200 claim in datasheet
+status = "Active"   # NRFND part numbers excluded
+parts_csv = "parts/TPSF.csv"
+part_count = 3
+case_codes = ["B2S"]
+voltage_range = "2-2.5 V"
+capacitance_range = "270-270 uF"
+notes = "Super-low ESR / ESL (0.7 nH max), face-down terminals; 105 C 1000 h. Datasheet is the 2018 revision (not re-issued)."
+mpn_rules = """
+Structure: <rated voltage code><series><capacitance code>M<special code>   e.g. 2R5TPB330ML = 2.5 V, 330 uF, +/-20 %, ESR/type code L
+Voltage code: 2=2.0 V, 2R5 or E=2.5 V, 4=4.0 V, 6=6.3 V, 8=8.0 V, 10=10 V, 12=12.5 V, 16 or 1C=16 V, 20=20 V, 25=25 V, 35=35 V, 50, 63.
+Capacitance code: value in uF, R = decimal point (4R7 = 4.7 uF). Tolerance letter M = +/-20 %.
+Special code (0-4 chars) encodes ESR class / height / capacitance-enlarged variants; the letter A prefix (AZB, AP, AL...) = 85 C-rated version. Source: Panasonic 'Explanation of part numbers' (ast-ind-139503.pdf, 30-Sep-26). Take MPNs verbatim from the CSV.
+"""
+
+[series.TPE]
+name = "TPE"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/AAA8000/AAA8000C36.pdf"
+datasheet_rev = "30-Oct-26"
+temp_min_C = -55
+temp_max_C = 105   # category temperature range upper limit
+endurance_h = 2000   # most common value; per-row value (and endurance_temp_C) in the CSV
+grade = "Standard"   # no AEC-Q200 claim in datasheet
+status = "Active"   # NRFND part numbers excluded
+parts_csv = "parts/TPE.csv"
+part_count = 88
+case_codes = ["B2", "D2E", "D3L", "D4"]
+voltage_range = "2-10 V"
+capacitance_range = "47-1500 uF"
+notes = "Low ESR. B2 sizes: 1000 h (85 C-rated parts: 85 C 1000 h; one 2000 h @85 C), D sizes 2000 h @105 C. Two PDF pages (B size + D size), same series. Datasheet vs web corrections: tan_delta of 2TPE470MAJGB (0.08 per datasheet, web 0.10); leakage of 6TPE150M/MF/MI (94.5, web 94.4) and 6TPE470MZ (296.1, web 296.0)."
+mpn_rules = """
+Structure: <rated voltage code><series><capacitance code>M<special code>   e.g. 2R5TPB330ML = 2.5 V, 330 uF, +/-20 %, ESR/type code L
+Voltage code: 2=2.0 V, 2R5 or E=2.5 V, 4=4.0 V, 6=6.3 V, 8=8.0 V, 10=10 V, 12=12.5 V, 16 or 1C=16 V, 20=20 V, 25=25 V, 35=35 V, 50, 63.
+Capacitance code: value in uF, R = decimal point (4R7 = 4.7 uF). Tolerance letter M = +/-20 %.
+Special code (0-4 chars) encodes ESR class / height / capacitance-enlarged variants; the letter A prefix (AZB, AP, AL...) = 85 C-rated version. Source: Panasonic 'Explanation of part numbers' (ast-ind-139503.pdf, 30-Sep-26). Take MPNs verbatim from the CSV.
+TPE: B2 codes ZB/PB/LB/FB = ESR 35/25/21/15 mOhm, FGB = 15 mOhm @300 kHz, 9GB = 9 mOhm @300 kHz; A-prefixed codes (AZB, APB, AFB, ADGB, AJGB) = 85 C-rated versions. D sizes: ESR letter per the part-number document's all-series table (Z=35, I=18, F=15, C=12, 9=9, 7=7 mOhm, none = 25 mOhm, W=40, V=45); D3L parts add suffix L; D4 parts have no size suffix.
+"""
+
+[series.TPF]
+name = "TPF"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/AAA8000/AAA8000C38.pdf"
+datasheet_rev = "30-Oct-26"
+temp_min_C = -55
+temp_max_C = 105   # category temperature range upper limit
+endurance_h = 2000   # most common value; per-row value (and endurance_temp_C) in the CSV
+grade = "Standard"   # no AEC-Q200 claim in datasheet
+status = "Active"   # NRFND part numbers excluded
+parts_csv = "parts/TPF.csv"
+part_count = 26
+case_codes = ["D3L", "D4"]
+voltage_range = "2.5-10 V"
+capacitance_range = "150-1000 uF"
+notes = "Super-low ESR (5 mOhm max), large capacitance (1000 uF max); 105 C 2000 h."
+mpn_rules = """
+Structure: <rated voltage code><series><capacitance code>M<special code>   e.g. 2R5TPB330ML = 2.5 V, 330 uF, +/-20 %, ESR/type code L
+Voltage code: 2=2.0 V, 2R5 or E=2.5 V, 4=4.0 V, 6=6.3 V, 8=8.0 V, 10=10 V, 12=12.5 V, 16 or 1C=16 V, 20=20 V, 25=25 V, 35=35 V, 50, 63.
+Capacitance code: value in uF, R = decimal point (4R7 = 4.7 uF). Tolerance letter M = +/-20 %.
+Special code (0-4 chars) encodes ESR class / height / capacitance-enlarged variants; the letter A prefix (AZB, AP, AL...) = 85 C-rated version. Source: Panasonic 'Explanation of part numbers' (ast-ind-139503.pdf, 30-Sep-26). Take MPNs verbatim from the CSV.
+TPF: D3L: 9L/7L/6L/5L = ESR 9/7/6/5 mOhm, plain L = 10 mOhm; D4: 6H/5H = 6/5 mOhm, AH = 10 mOhm.
+"""
+
+[series.TQC]
+name = "TQC"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/AAA8000/AAA8000C62.pdf"
+datasheet_rev = "30-Oct-26"
+temp_min_C = -55
+temp_max_C = 105   # category temperature range upper limit
+endurance_h = 2000   # most common value; per-row value (and endurance_temp_C) in the CSV
+grade = "Standard"   # no AEC-Q200 claim in datasheet
+status = "Active"   # NRFND part numbers excluded
+parts_csv = "parts/TQC.csv"
+part_count = 30
+case_codes = ["B2", "D15", "D2", "D3L"]
+voltage_range = "16-35 V"
+capacitance_range = "10-220 uF"
+notes = "High voltage 16-35 V; 105 C 2000 h (one B2 part 1000 h). Ripple rated at 105 C. Many part numbers NRFND (21 of 51 on the part list) -- excluded. 1CTQC15173F1 is a special-suffix 16 V 150 uF D2 part listed in the datasheet."
+mpn_rules = """
+Structure: <rated voltage code><series><capacitance code>M<special code>   e.g. 2R5TPB330ML = 2.5 V, 330 uF, +/-20 %, ESR/type code L
+Voltage code: 2=2.0 V, 2R5 or E=2.5 V, 4=4.0 V, 6=6.3 V, 8=8.0 V, 10=10 V, 12=12.5 V, 16 or 1C=16 V, 20=20 V, 25=25 V, 35=35 V, 50, 63.
+Capacitance code: value in uF, R = decimal point (4R7 = 4.7 uF). Tolerance letter M = +/-20 %.
+Special code (0-4 chars) encodes ESR class / height / capacitance-enlarged variants; the letter A prefix (AZB, AP, AL...) = 85 C-rated version. Source: Panasonic 'Explanation of part numbers' (ast-ind-139503.pdf, 30-Sep-26). Take MPNs verbatim from the CSV.
+TQC/TDC: YF = capacitance-enlarged type (YFB = B2, YFT = D15, YFD or D2 = D2, D3 = D3L); G/V/W/Z/I/F/C/9/7/6/5 = ESR class (55/45/40/35/18/15/12/9/7/6/5 mOhm).
+"""
+
+[series.TQT]
+name = "TQT"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/AAA8000/ast-ind-294479.pdf"
+datasheet_rev = "11-Dec-23"
+temp_min_C = -55
+temp_max_C = 105   # category temperature range upper limit
+endurance_h = 2000   # most common value; per-row value (and endurance_temp_C) in the CSV
+grade = "Standard"   # no AEC-Q200 claim in datasheet
+status = "Active"   # NRFND part numbers excluded
+parts_csv = "parts/TQT.csv"
+part_count = 1
+case_codes = ["D15S"]
+voltage_range = "35-35 V"
+capacitance_range = "56-56 uF"
+notes = "35 V 56 uF low-profile D15S (1.4 mm); 105 C 2000 h; ripple rated at 105 C."
+mpn_rules = """
+Structure: <rated voltage code><series><capacitance code>M<special code>   e.g. 2R5TPB330ML = 2.5 V, 330 uF, +/-20 %, ESR/type code L
+Voltage code: 2=2.0 V, 2R5 or E=2.5 V, 4=4.0 V, 6=6.3 V, 8=8.0 V, 10=10 V, 12=12.5 V, 16 or 1C=16 V, 20=20 V, 25=25 V, 35=35 V, 50, 63.
+Capacitance code: value in uF, R = decimal point (4R7 = 4.7 uF). Tolerance letter M = +/-20 %.
+Special code (0-4 chars) encodes ESR class / height / capacitance-enlarged variants; the letter A prefix (AZB, AP, AL...) = 85 C-rated version. Source: Panasonic 'Explanation of part numbers' (ast-ind-139503.pdf, 30-Sep-26). Take MPNs verbatim from the CSV.
+"""
+
+[series.TQS]
+name = "TQS"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/AAA8000/AAA8000C80.pdf"
+datasheet_rev = "26-Apr-24"
+temp_min_C = -55
+temp_max_C = 105   # category temperature range upper limit
+endurance_h = 2000   # most common value; per-row value (and endurance_temp_C) in the CSV
+grade = "Standard"   # no AEC-Q200 claim in datasheet
+status = "Active"   # NRFND part numbers excluded
+parts_csv = "parts/TQS.csv"
+part_count = 2
+case_codes = ["D15S", "D2S"]
+voltage_range = "35-35 V"
+capacitance_range = "47-68 uF"
+notes = "35 V D15S / D2S; 105 C 2000 h. 35TQS47MEU is NRFND (excluded); the datasheet shows the NRFND flag only as a picture badge, not in the PDF text."
+mpn_rules = """
+Structure: <rated voltage code><series><capacitance code>M<special code>   e.g. 2R5TPB330ML = 2.5 V, 330 uF, +/-20 %, ESR/type code L
+Voltage code: 2=2.0 V, 2R5 or E=2.5 V, 4=4.0 V, 6=6.3 V, 8=8.0 V, 10=10 V, 12=12.5 V, 16 or 1C=16 V, 20=20 V, 25=25 V, 35=35 V, 50, 63.
+Capacitance code: value in uF, R = decimal point (4R7 = 4.7 uF). Tolerance letter M = +/-20 %.
+Special code (0-4 chars) encodes ESR class / height / capacitance-enlarged variants; the letter A prefix (AZB, AP, AL...) = 85 C-rated version. Source: Panasonic 'Explanation of part numbers' (ast-ind-139503.pdf, 30-Sep-26). Take MPNs verbatim from the CSV.
+TQS/TQT: EU = D15S (ESR 100 mOhm, height 1.5 mm max), E2 = D2S (ESR 100 mOhm, height 2.0 mm max); the EX suffix (35TQS47MEX, a second D15S 47 uF part) is not explained in the part-number document -- CHECK.
+"""
+
+[series.TPB]
+name = "TPB"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/AAA8000/AAA8000C65.pdf"
+datasheet_rev = "30-Oct-26"
+temp_min_C = -55
+temp_max_C = 105   # category temperature range upper limit
+endurance_h = 2000   # most common value; per-row value (and endurance_temp_C) in the CSV
+grade = "Standard"   # no AEC-Q200 claim in datasheet
+status = "Active"   # NRFND part numbers excluded
+parts_csv = "parts/TPB.csv"
+part_count = 15
+case_codes = ["B2", "D3L", "D4"]
+voltage_range = "4-10 V"
+capacitance_range = "33-470 uF"
+notes = "Standard series; B2 1000 h, D3L/D4 2000 h @105 C (some 85 C-rated)."
+mpn_rules = """
+Structure: <rated voltage code><series><capacitance code>M<special code>   e.g. 2R5TPB330ML = 2.5 V, 330 uF, +/-20 %, ESR/type code L
+Voltage code: 2=2.0 V, 2R5 or E=2.5 V, 4=4.0 V, 6=6.3 V, 8=8.0 V, 10=10 V, 12=12.5 V, 16 or 1C=16 V, 20=20 V, 25=25 V, 35=35 V, 50, 63.
+Capacitance code: value in uF, R = decimal point (4R7 = 4.7 uF). Tolerance letter M = +/-20 %.
+Special code (0-4 chars) encodes ESR class / height / capacitance-enlarged variants; the letter A prefix (AZB, AP, AL...) = 85 C-rated version. Source: Panasonic 'Explanation of part numbers' (ast-ind-139503.pdf, 30-Sep-26). Take MPNs verbatim from the CSV.
+"""
+
+[series.TPC]
+name = "TPC"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/AAA8000/AAA8000C68.pdf"
+datasheet_rev = "30-Oct-26"
+temp_min_C = -55
+temp_max_C = 105   # category temperature range upper limit
+endurance_h = 2000   # most common value; per-row value (and endurance_temp_C) in the CSV
+grade = "Standard"   # no AEC-Q200 claim in datasheet
+status = "Active"   # NRFND part numbers excluded
+parts_csv = "parts/TPC.csv"
+part_count = 5
+case_codes = ["D2"]
+voltage_range = "10-10 V"
+capacitance_range = "68-100 uF"
+notes = "Low profile D2 (1.9 mm), 10 V only; 105 C 2000 h."
+mpn_rules = """
+Structure: <rated voltage code><series><capacitance code>M<special code>   e.g. 2R5TPB330ML = 2.5 V, 330 uF, +/-20 %, ESR/type code L
+Voltage code: 2=2.0 V, 2R5 or E=2.5 V, 4=4.0 V, 6=6.3 V, 8=8.0 V, 10=10 V, 12=12.5 V, 16 or 1C=16 V, 20=20 V, 25=25 V, 35=35 V, 50, 63.
+Capacitance code: value in uF, R = decimal point (4R7 = 4.7 uF). Tolerance letter M = +/-20 %.
+Special code (0-4 chars) encodes ESR class / height / capacitance-enlarged variants; the letter A prefix (AZB, AP, AL...) = 85 C-rated version. Source: Panasonic 'Explanation of part numbers' (ast-ind-139503.pdf, 30-Sep-26). Take MPNs verbatim from the CSV.
+"""
+
+[series.TCE]
+name = "TCE"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/AAA8000/AAA8000C74.pdf"
+datasheet_rev = "24-Apr-26"
+temp_min_C = -55
+temp_max_C = 125   # category temperature range upper limit
+endurance_h = 1000   # most common value; per-row value (and endurance_temp_C) in the CSV
+grade = "Standard"   # no AEC-Q200 claim in datasheet
+status = "Active"   # NRFND part numbers excluded
+parts_csv = "parts/TCE.csv"
+part_count = 31
+case_codes = ["B2", "D2E", "D3L", "D4"]
+voltage_range = "2.5-10 V"
+capacitance_range = "100-1000 uF"
+notes = "TC series TCE type: 125 C guaranteed 1000 h (category voltage = 0.8 x rated above 105 C), low ESR. TC datasheet covers TCE and TCF. Datasheet vs web corrections: tan_delta of 6TCE150M/6TCE220M/6TCE220MI (0.15 per datasheet, web 0.10); ETCE330M9GB tan_delta 0.08 and ESR frequency 300 kHz (web 0.10 / 100 kHz)."
+mpn_rules = """
+Structure: <rated voltage code><series><capacitance code>M<special code>   e.g. 2R5TPB330ML = 2.5 V, 330 uF, +/-20 %, ESR/type code L
+Voltage code: 2=2.0 V, 2R5 or E=2.5 V, 4=4.0 V, 6=6.3 V, 8=8.0 V, 10=10 V, 12=12.5 V, 16 or 1C=16 V, 20=20 V, 25=25 V, 35=35 V, 50, 63.
+Capacitance code: value in uF, R = decimal point (4R7 = 4.7 uF). Tolerance letter M = +/-20 %.
+Special code (0-4 chars) encodes ESR class / height / capacitance-enlarged variants; the letter A prefix (AZB, AP, AL...) = 85 C-rated version. Source: Panasonic 'Explanation of part numbers' (ast-ind-139503.pdf, 30-Sep-26). Take MPNs verbatim from the CSV.
+"""
+
+[series.TCF]
+name = "TCF"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/AAA8000/AAA8000C74.pdf"
+datasheet_rev = "24-Apr-26"
+temp_min_C = -55
+temp_max_C = 125   # category temperature range upper limit
+endurance_h = 1000   # most common value; per-row value (and endurance_temp_C) in the CSV
+grade = "Standard"   # no AEC-Q200 claim in datasheet
+status = "Active"   # NRFND part numbers excluded
+parts_csv = "parts/TCF.csv"
+part_count = 12
+case_codes = ["D3L", "D4"]
+voltage_range = "2.5-10 V"
+capacitance_range = "150-1000 uF"
+notes = "TC series TCF type: 125 C guaranteed 1000 h, ultra-low ESR (5-10 mOhm), D3L/D4."
+mpn_rules = """
+Structure: <rated voltage code><series><capacitance code>M<special code>   e.g. 2R5TPB330ML = 2.5 V, 330 uF, +/-20 %, ESR/type code L
+Voltage code: 2=2.0 V, 2R5 or E=2.5 V, 4=4.0 V, 6=6.3 V, 8=8.0 V, 10=10 V, 12=12.5 V, 16 or 1C=16 V, 20=20 V, 25=25 V, 35=35 V, 50, 63.
+Capacitance code: value in uF, R = decimal point (4R7 = 4.7 uF). Tolerance letter M = +/-20 %.
+Special code (0-4 chars) encodes ESR class / height / capacitance-enlarged variants; the letter A prefix (AZB, AP, AL...) = 85 C-rated version. Source: Panasonic 'Explanation of part numbers' (ast-ind-139503.pdf, 30-Sep-26). Take MPNs verbatim from the CSV.
+"""
+
+[series.TDC]
+name = "TDC"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/AAA8000/AAA8000C83.pdf"
+datasheet_rev = "31-Oct-25"
+temp_min_C = -55
+temp_max_C = 125   # category temperature range upper limit
+endurance_h = 1000   # most common value; per-row value (and endurance_temp_C) in the CSV
+grade = "Standard"   # no AEC-Q200 claim in datasheet
+status = "Active"   # NRFND part numbers excluded
+parts_csv = "parts/TDC.csv"
+part_count = 20
+case_codes = ["B2", "D2", "D3L"]
+voltage_range = "16-35 V"
+capacitance_range = "10-220 uF"
+notes = "High voltage 16-35 V, 125 C guaranteed 1000 h; ripple rated at 105 C. NEW series per lineup page; 7 parts NRFND -- excluded. Datasheet vs web corrections: ripple of 16TDC47MBD2 (1250 mA per datasheet, web 1450)."
+mpn_rules = """
+Structure: <rated voltage code><series><capacitance code>M<special code>   e.g. 2R5TPB330ML = 2.5 V, 330 uF, +/-20 %, ESR/type code L
+Voltage code: 2=2.0 V, 2R5 or E=2.5 V, 4=4.0 V, 6=6.3 V, 8=8.0 V, 10=10 V, 12=12.5 V, 16 or 1C=16 V, 20=20 V, 25=25 V, 35=35 V, 50, 63.
+Capacitance code: value in uF, R = decimal point (4R7 = 4.7 uF). Tolerance letter M = +/-20 %.
+Special code (0-4 chars) encodes ESR class / height / capacitance-enlarged variants; the letter A prefix (AZB, AP, AL...) = 85 C-rated version. Source: Panasonic 'Explanation of part numbers' (ast-ind-139503.pdf, 30-Sep-26). Take MPNs verbatim from the CSV.
+TQC/TDC: YF = capacitance-enlarged type (YFB = B2, YFD or D2 = D2, D3 = D3L).
+"""
