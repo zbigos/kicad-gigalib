@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Make copies of the Panasonic ERJ 3D models with the resistance code printed on top.
+"""Make copies of the Panasonic ERJ 3D models with the resistance printed on top.
 
 Only for the parts you name or have on a board; the library models stay blank.
 Which series carry no marking is in data/erj_series.toml (marking = false).
@@ -32,60 +32,49 @@ from common.step import write  # noqa: E402
 INK = (0.90, 0.90, 0.88)
 THICK = 0.006                # lettering height, mm
 
-# Our own lettering, after the blocky digits in Panasonic's product photos, so no font is needed.
-# Each character is a list of stroke centre lines on a 3 x 5 grid (M is 4 wide).
-STROKE = 1.0                 # stroke width, grid units
-GAP = 0.6                    # between characters, grid units
+# Minecraft's default font, the characters a marking needs, so no font file is needed.
+# Taken from fonts/ascii.png in https://github.com/zbigos/mc2kicad. Seven pixel rows, top first.
 GLYPHS = {
-    "0": ["10 20 31 34 25 15 04 01 10"],
-    "1": ["04 15 10", "00 30"],
-    "2": ["04 15 25 34 33 00 30"],
-    "3": ["05 2.4,5 3,4.4 3,3.1 2.4,2.5 1,2.5", "2.4,2.5 3,1.9 3,0.6 2.4,0 00"],
-    "4": ["05 02 32", "35 30"],
-    "5": ["35 05 0,2.8 2.2,2.8 32 31 20 00"],
-    "6": ["35 15 04 01 10 20 31 32 2.2,2.8 0,2.8"],
-    "7": ["05 35 34 10"],
-    "8": ["0.5,0 2.5,0 3,0.5 3,4.5 2.5,5 0.5,5 0,4.5 0,0.5 0.5,0", "0,2.5 3,2.5"],
-    "9": ["00 20 31 34 25 15 04 03 0.8,2.2 3,2.2"],
-    "R": ["00 05 25 34 33 2,2.5 0,2.5", "1.5,2.5 30"],
-    "M": ["00 05 2,2.5 45 40"],
-    "C": ["34 25 15 04 01 10 20 31"],
+    "0": ".###. #...# #..## #.#.# ##..# #...# .###.",
+    "1": "..#.. .##.. ..#.. ..#.. ..#.. ..#.. #####",
+    "2": ".###. #...# ....# ..##. .#... #...# #####",
+    "3": ".###. #...# ....# ..##. ....# #...# .###.",
+    "4": "...## ..#.# .#..# #...# ##### ....# ....#",
+    "5": "##### #.... ####. ....# ....# #...# .###.",
+    "6": "..##. .#... #.... ####. #...# #...# .###.",
+    "7": "##### #...# ....# ...#. ..#.. ..#.. ..#..",
+    "8": ".###. #...# #...# .###. #...# #...# .###.",
+    "9": ".###. #...# #...# .#### ....# ...#. .##..",
+    "R": "####. #...# ####. #...# #...# #...# #...#",
+    "m": "..... ..... ##.#. #.#.# #.#.# #...# #...#",
 }
 MARKED = "${KIPRJMOD}/3dmodels/marked"
 
 
-def hull(points):
-    """Convex hull, counterclockwise."""
-    def half(pts):
-        out = []
-        for p in pts:
-            while len(out) > 1 and ((out[-1][0] - out[-2][0]) * (p[1] - out[-2][1])
-                                    <= (out[-1][1] - out[-2][1]) * (p[0] - out[-2][0])):
-                out.pop()
-            out.append(p)
-        return out[:-1]
-    pts = sorted(set(points))
-    return half(pts) + half(pts[::-1])
+def marking(r: generate.Resistor) -> str:
+    """The text on the part: the resistance code, but milliohms below 1 ohm (R015 -> 15mR)."""
+    if r.ohms < 1:
+        return f"{round(r.ohms * 1000)}mR"
+    return generate.series_rules(r.s)[0](r.ohms)
 
 
-def strokes(txt):
-    """txt as convex polygons (one per stroke segment) and its ink size, in grid units."""
-    polys, x = [], 0.0
+def pixels(txt):
+    """txt as rectangles (one per run of lit pixels) and its ink size, in font pixels."""
+    rects, x = [], 0
     for ch in txt:
-        lines = [[tuple(map(float, q.split(",") if "," in q else q)) for q in line.split()]
-                 for line in GLYPHS[ch]]
-        for line in lines:
-            for a, b in zip(line, line[1:]):
-                polys.append(hull([(x + px + dx, py + dy) for px, py in (a, b)
-                                   for dx in (0, STROKE) for dy in (0, STROKE)]))
-        x += max(px for line in lines for px, _ in line) + STROKE + GAP
-    return polys, x - GAP, 5 + STROKE
+        rows = GLYPHS[ch].split()
+        for y, row in enumerate(reversed(rows)):
+            for run in re.finditer("#+", row):
+                a, b = x + run.start(), x + run.end()
+                rects.append([(a, y), (b, y), (b, y + 1), (a, y + 1)])
+        x += len(rows[0]) + 1                                     # one pixel between characters
+    return rects, x - 1, 7
 
 
 def text_solid(txt, z, max_h, max_w, rot90=False):
     """txt centred on the origin at height z, as large as max_h x max_w allows.
     rot90: reads along +Y instead of +X. Starts just below z so it isn't floating."""
-    polys, width, height = strokes(txt)
+    polys, width, height = pixels(txt)
     k = min(max_h / height, max_w / width)
     solid = None
     for poly in polys:
@@ -97,7 +86,7 @@ def text_solid(txt, z, max_h, max_w, rot90=False):
         face = BRepBuilderAPI_MakeFace(outline.Wire()).Face()
         prism = BRepPrimAPI_MakePrism(face, gp_Vec(0, 0, 0.002 + THICK)).Shape()
         solid = prism if solid is None else BRepAlgoAPI_Fuse(solid, prism).Shape()
-    merged = ShapeUpgrade_UnifySameDomain(solid)                  # drop the seams between strokes
+    merged = ShapeUpgrade_UnifySameDomain(solid)                  # drop the seams between pixels
     merged.Build()
     return merged.Shape()
 
@@ -114,10 +103,9 @@ def unmarked(r: generate.Resistor) -> str:
 def mark(r: generate.Resistor, dst: Path) -> None:
     p = r.pkg
     wide = r.s["family"] == "wide_terminal"                   # text runs along the long side (Y)
-    code = generate.series_rules(r.s)[0](r.ohms)
     x, y = p.body_l - 2 * p.terminal_l, 0.94 * p.body_w       # the black coat, as build() draws it
     w, h = (y, x) if wide else (x, y)                         # along / across the text
-    solid = text_solid(code, p.height, 0.72 * h, 0.85 * w, rot90=wide)
+    solid = text_solid(marking(r), p.height, 0.72 * h, 0.85 * w, rot90=wide)
     write(make_models.build(p) + [(solid, INK)], dst)
 
 

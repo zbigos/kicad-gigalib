@@ -83,8 +83,8 @@ fillets.
 
 ## Value markings
 
-The library models are blank. `mark_models.py` makes copies with the resistance code printed
-on top (`105`, `1002`, `R10`), only for the parts you use (needs cadquery-ocp 8):
+The library models are blank. `mark_models.py` makes copies with the resistance printed
+on top (`105`, `1002`, `100mR`), only for the parts you use (needs cadquery-ocp 8):
 
 ```sh
 python parts/resistors/panasonic/mark_models.py --mpn ERJ6ENF1002V ERJ8BSFR10V
@@ -103,8 +103,9 @@ sense 0402 and all LW, BW and CW (`marking = false` in `data/erj_series.toml`). 
 other sizes (`ERJ3GEY0R00V`, `ERJ6GEY0R00V` and the ERJ-U ones) are left blank too, because
 the datasheets don't say what is printed on them.
 
-The lettering is drawn by the script, after the blocky digits in Panasonic's product photos,
-so no font is needed.
+Parts of 1 Ω and up carry the resistance code from the part number. Below 1 Ω the text is in
+milliohms (`100mR` where the real part says `R10`). The lettering is Minecraft's default font,
+built into the script.
 
 ## What was checked
 
