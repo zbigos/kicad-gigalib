@@ -1,0 +1,49 @@
+# Body colour of the MLCC 3D models, per dielectric (temperature characteristic).
+#
+# There is no standard. Murata: "The colors of ceramic elements are determined by the
+# ceramic materials, and include colors such as browns and grays" and the tone shifts with
+# lighting and lot (murata.com Ceramic Capacitors FAQ conf/0005, conf/0010).
+# Common observation (RayPCB "C0G Capacitor (NP0)", AllAboutCircuits "X7R, X5R, C0G..."
+# comments, JLCPCB "How to read SMD capacitor codes"): C0G/NP0 bodies are grey, X7R brown,
+# MLCCs in general beige / grey / light brown.
+#
+# So the family hue follows that pattern (class 1 = greys, X7x/X8x = browns, X5x/X6x and
+# JIS B = tans), and each dielectric inside a family gets its own shade so they can be told
+# apart in the 3D view. High-Q series (GJM/GQM) get a lighter grey of their own.
+# Colours are sRGB 0..1. End terminations are Ni/Sn: TIN.
+
+TIN = [0.80, 0.80, 0.82]
+
+[class1]                       # temperature-compensating, greys
+C0G = [0.55, 0.55, 0.53]
+CH  = [0.50, 0.52, 0.55]
+CJ  = [0.47, 0.49, 0.52]
+CK  = [0.44, 0.46, 0.49]
+SL  = [0.60, 0.58, 0.54]
+U2J = [0.62, 0.60, 0.55]
+UJ  = [0.58, 0.56, 0.52]
+X8G = [0.52, 0.53, 0.57]       # class 1 to 150 C
+HIGHQ = [0.74, 0.73, 0.69]     # GJM / GQM (class 1, low loss), C0G: light grey
+HIGHQ_X8G = [0.70, 0.71, 0.74] # GJM / GQM, X8G: light cool grey
+
+[x7]                           # X7x / X8x and JIS R: browns
+X7R = [0.48, 0.34, 0.22]
+X7S = [0.42, 0.29, 0.19]
+X7T = [0.52, 0.31, 0.21]
+X7U = [0.38, 0.26, 0.18]
+X8L = [0.33, 0.22, 0.15]
+R   = [0.46, 0.33, 0.23]
+X8R = [0.36, 0.24, 0.16]
+X8M = [0.40, 0.25, 0.17]
+X8N = [0.30, 0.20, 0.14]
+
+[x5]                           # X5x / X6x and JIS B: tans
+X5R = [0.66, 0.52, 0.35]
+X5S = [0.62, 0.49, 0.33]
+X5T = [0.70, 0.56, 0.38]
+X6S = [0.60, 0.45, 0.28]
+X6T = [0.56, 0.42, 0.27]
+B   = [0.68, 0.55, 0.40]
+ZLM = [0.72, 0.60, 0.44]
+
+DEFAULT = [0.55, 0.45, 0.35]

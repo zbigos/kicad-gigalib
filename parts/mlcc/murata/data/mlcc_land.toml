@@ -1,0 +1,507 @@
+# Murata chip MLCC recommended REFLOW land patterns (a=gap between lands, b=land length, c=land width), mm.
+# Source: Murata reference sheets, "Notice > 2. Land Dimensions > Table 2 Reflow Soldering Method" (GRM, p.27 of GRM2195C1H912JA01-01A):
+#   https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM2195C1H912JA01-01A-EN_PDF_CERAMICCAPACITORSMD
+# Same table (reflow) also in GRM329B11H433KA01-01, GRT188R61E105KE13-01A, GCM1885C2A330JA16-01A, GCM21BR71H104KA37-01A, GCJ188R71H104KA12-02B,
+#   GQM2195C2E100JB12-01A, GJM1555C1H1R0WB01-01A (all pim.murata.com .../ceramicCapacitorSMD/<PN>-<rev>-EN_PDF_CERAMICCAPACITORSMD).
+# Tables headed Test Jig / Pressurization NOT used. Murata says: "confirm the suitable land dimension by evaluating the actual SET / PCB".
+# Pad nominal = midpoint of ranges. pad_span = pad_gap + 2*pad_l (outer-to-outer). Where several tolerance rows exist, the
+# nominal uses the row marked default=true (the tight/standard-tolerance row); all rows are listed under rows.
+
+[sizes."01"]
+eia = "008004"
+metric = "0201"
+L = 0.25
+W = 0.125
+a_min = 0.1
+a_max = 0.11
+b_min = 0.07
+b_max = 0.12
+c_min = 0.125
+c_max = 0.145
+pad_gap = 0.105
+pad_l = 0.095
+pad_w = 0.135
+pad_span = 0.295
+source = "GRM2195C1H912JA01-01A p.27 Table 2 Reflow Soldering Method (+ other series sheets)"
+# CHECK: 008004 table also in GJM sheets; only GRM/GJM list it
+[[sizes."01".rows]]
+tolerance = "GRM/GJM"
+default = true
+a_min = 0.1
+a_max = 0.11
+b_min = 0.07
+b_max = 0.12
+c_min = 0.125
+c_max = 0.145
+
+[sizes."02"]
+eia = "01005"
+metric = "0402"
+L = 0.4
+W = 0.2
+a_min = 0.16
+a_max = 0.2
+b_min = 0.12
+b_max = 0.18
+c_min = 0.2
+c_max = 0.23
+pad_gap = 0.18
+pad_l = 0.15
+pad_w = 0.215
+pad_span = 0.48
+source = "GRM2195C1H912JA01-01A p.27 Table 2 Reflow Soldering Method (+ other series sheets)"
+[[sizes."02".rows]]
+tolerance = "GRM/GJM/GQM/GCM/GRT"
+default = true
+a_min = 0.16
+a_max = 0.2
+b_min = 0.12
+b_max = 0.18
+c_min = 0.2
+c_max = 0.23
+
+[sizes."MD"]
+eia = "0201 (0.5x0.25)"
+metric = ""
+L = 0.5
+W = 0.25
+a_min = 0.17
+a_max = 0.23
+b_min = 0.22
+b_max = 0.28
+c_min = 0.25
+c_max = 0.3
+pad_gap = 0.2
+pad_l = 0.25
+pad_w = 0.275
+pad_span = 0.7
+source = "GRM2195C1H912JA01-01A p.27 Table 2 Reflow Soldering Method (+ other series sheets)"
+# CHECK: MD = 0.5x0.25 (0201-ish) only appears in GRM2195 sheet; not in GRM329 (2016) sheet
+[[sizes."MD".rows]]
+tolerance = "GRM"
+default = true
+a_min = 0.17
+a_max = 0.23
+b_min = 0.22
+b_max = 0.28
+c_min = 0.25
+c_max = 0.3
+
+[sizes."03"]
+eia = "0201"
+metric = "0603"
+L = 0.6
+W = 0.3
+a_min = 0.2
+a_max = 0.25
+b_min = 0.2
+b_max = 0.3
+c_min = 0.25
+c_max = 0.35
+pad_gap = 0.225
+pad_l = 0.25
+pad_w = 0.3
+pad_span = 0.725
+source = "GRM2195C1H912JA01-01A p.27 Table 2 Reflow Soldering Method (+ other series sheets)"
+# CHECK: GRM329 (2016) sheet gives one older row a 0.2-0.3, b 0.2-0.35, c 0.2-0.4; newer sheets split by tolerance
+[[sizes."03".rows]]
+tolerance = "L/W +/-0.03 (GRM/GJM/GQM/GRT/GCM)"
+default = true
+a_min = 0.2
+a_max = 0.25
+b_min = 0.2
+b_max = 0.3
+c_min = 0.25
+c_max = 0.35
+[[sizes."03".rows]]
+tolerance = "L/W +/-0.05 (GRM/GRT)"
+default = false
+a_min = 0.2
+a_max = 0.25
+b_min = 0.25
+b_max = 0.35
+c_min = 0.3
+c_max = 0.4
+[[sizes."03".rows]]
+tolerance = "L/W +/-0.09 (GRM/GRT/GCM)"
+default = false
+a_min = 0.23
+a_max = 0.3
+b_min = 0.25
+b_max = 0.35
+c_min = 0.3
+c_max = 0.4
+
+[sizes."15"]
+eia = "0402"
+metric = "1005"
+L = 1.0
+W = 0.5
+a_min = 0.3
+a_max = 0.5
+b_min = 0.35
+b_max = 0.45
+c_min = 0.4
+c_max = 0.6
+pad_gap = 0.4
+pad_l = 0.4
+pad_w = 0.5
+pad_span = 1.2
+flow_a_min = 0.6
+flow_a_max = 0.8
+flow_b_min = 0.6
+flow_b_max = 0.8
+flow_c_min = 0.45
+flow_c_max = 0.55
+# flow = Table 1 Flow Soldering Method (GRM; GRT/GCM same for 18/21/31; 15 row is from GRM2195 sheet only)
+source = "GRM2195C1H912JA01-01A p.27 Table 2 Reflow Soldering Method (+ other series sheets)"
+[[sizes."15".rows]]
+tolerance = "L/W within +/-0.10 (GRM/GCM/GJM/GQM/GRT/GCJ)"
+default = true
+a_min = 0.3
+a_max = 0.5
+b_min = 0.35
+b_max = 0.45
+c_min = 0.4
+c_max = 0.6
+[[sizes."15".rows]]
+tolerance = "L/W +/-0.15, +/-0.20"
+default = false
+a_min = 0.4
+a_max = 0.6
+b_min = 0.4
+b_max = 0.5
+c_min = 0.5
+c_max = 0.7
+
+[sizes."18"]
+eia = "0603"
+metric = "1608"
+L = 1.6
+W = 0.8
+a_min = 0.6
+a_max = 0.8
+b_min = 0.6
+b_max = 0.7
+c_min = 0.6
+c_max = 0.8
+pad_gap = 0.7
+pad_l = 0.65
+pad_w = 0.7
+pad_span = 2.0
+flow_a_min = 0.6
+flow_a_max = 1.0
+flow_b_min = 0.8
+flow_b_max = 0.9
+flow_c_min = 0.6
+flow_c_max = 0.8
+# flow = Table 1 Flow Soldering Method (GRM; GRT/GCM same for 18/21/31; 15 row is from GRM2195 sheet only)
+source = "GRM2195C1H912JA01-01A p.27 Table 2 Reflow Soldering Method (+ other series sheets)"
+[[sizes."18".rows]]
+tolerance = "L/W within +/-0.10"
+default = true
+a_min = 0.6
+a_max = 0.8
+b_min = 0.6
+b_max = 0.7
+c_min = 0.6
+c_max = 0.8
+[[sizes."18".rows]]
+tolerance = "L/W +/-0.15, +/-0.20 (GCM/GCJ also +/-0.25)"
+default = false
+a_min = 0.7
+a_max = 0.9
+b_min = 0.7
+b_max = 0.8
+c_min = 0.8
+c_max = 1.0
+
+[sizes."JN"]
+eia = "0603 (1.8x1.0)"
+metric = ""
+L = 1.8
+W = 1.0
+a_min = 0.8
+a_max = 0.9
+b_min = 0.6
+b_max = 0.8
+c_min = 0.9
+c_max = 1.1
+pad_gap = 0.85
+pad_l = 0.7
+pad_w = 1.0
+pad_span = 2.25
+source = "GRM2195C1H912JA01-01A p.27 Table 2 Reflow Soldering Method (+ other series sheets)"
+# CHECK: size code JN 1.8x1.0 from GRM sheet only
+[[sizes."JN".rows]]
+tolerance = "GRM"
+default = true
+a_min = 0.8
+a_max = 0.9
+b_min = 0.6
+b_max = 0.8
+c_min = 0.9
+c_max = 1.1
+
+[sizes."21"]
+eia = "0805"
+metric = "2012"
+L = 2.0
+W = 1.25
+a_min = 1.2
+a_max = 1.2
+b_min = 0.6
+b_max = 0.6
+c_min = 1.25
+c_max = 1.25
+pad_gap = 1.2
+pad_l = 0.6
+pad_w = 1.25
+pad_span = 2.4
+flow_a_min = 1.0
+flow_a_max = 1.2
+flow_b_min = 0.9
+flow_b_max = 1.0
+flow_c_min = 0.8
+flow_c_max = 1.1
+# flow = Table 1 Flow Soldering Method (GRM; GRT/GCM same for 18/21/31; 15 row is from GRM2195 sheet only)
+source = "GRM2195C1H912JA01-01A p.27 Table 2 Reflow Soldering Method (+ other series sheets)"
+# CHECK: GQM row differs (b 0.6-0.7); default row is the tight GRM one with a=1.2 fixed; loosest-tolerance parts may prefer row 3
+[[sizes."21".rows]]
+tolerance = "L/W within +/-0.10 (GRM/GRT)"
+default = true
+a_min = 1.2
+a_max = 1.2
+b_min = 0.6
+b_max = 0.6
+c_min = 1.25
+c_max = 1.25
+[[sizes."21".rows]]
+tolerance = "L/W +/-0.15 (GRM/GRT/GCM)"
+default = false
+a_min = 1.2
+a_max = 1.2
+b_min = 0.6
+b_max = 0.8
+c_min = 1.2
+c_max = 1.4
+[[sizes."21".rows]]
+tolerance = "L/W +/-0.20 (GRM/GRT/GCM; GCJ also +/-0.30/0.35)"
+default = false
+a_min = 1.0
+a_max = 1.4
+b_min = 0.6
+b_max = 0.8
+c_min = 1.2
+c_max = 1.4
+[[sizes."21".rows]]
+tolerance = "GQM only"
+default = false
+a_min = 1.0
+a_max = 1.2
+b_min = 0.6
+b_max = 0.7
+c_min = 0.8
+c_max = 1.1
+
+[sizes."31"]
+eia = "1206"
+metric = "3216"
+L = 3.2
+W = 1.6
+a_min = 1.8
+a_max = 2.0
+b_min = 0.9
+b_max = 1.2
+c_min = 1.5
+c_max = 1.7
+pad_gap = 1.9
+pad_l = 1.05
+pad_w = 1.6
+pad_span = 4.0
+flow_a_min = 2.2
+flow_a_max = 2.6
+flow_b_min = 1.0
+flow_b_max = 1.1
+flow_c_min = 1.0
+flow_c_max = 1.4
+# flow = Table 1 Flow Soldering Method (GRM; GRT/GCM same for 18/21/31; 15 row is from GRM2195 sheet only)
+source = "GRM2195C1H912JA01-01A p.27 Table 2 Reflow Soldering Method (+ other series sheets)"
+[[sizes."31".rows]]
+tolerance = "L/W within +/-0.20"
+default = true
+a_min = 1.8
+a_max = 2.0
+b_min = 0.9
+b_max = 1.2
+c_min = 1.5
+c_max = 1.7
+[[sizes."31".rows]]
+tolerance = "L/W +/-0.30"
+default = false
+a_min = 1.9
+a_max = 2.1
+b_min = 1.0
+b_max = 1.3
+c_min = 1.7
+c_max = 1.9
+
+[sizes."32"]
+eia = "1210"
+metric = "3225"
+L = 3.2
+W = 2.5
+a_min = 2.0
+a_max = 2.4
+b_min = 1.0
+b_max = 1.2
+c_min = 1.8
+c_max = 2.3
+pad_gap = 2.2
+pad_l = 1.1
+pad_w = 2.05
+pad_span = 4.4
+source = "GRM2195C1H912JA01-01A p.27 Table 2 Reflow Soldering Method (+ other series sheets)"
+# CHECK: no thickness split in the table
+[[sizes."32".rows]]
+tolerance = "all"
+default = true
+a_min = 2.0
+a_max = 2.4
+b_min = 1.0
+b_max = 1.2
+c_min = 1.8
+c_max = 2.3
+
+[sizes."22"]
+eia = "1111 (GQM only)"
+metric = "2828"
+L = 2.8
+W = 2.8
+a_min = 2.2
+a_max = 2.5
+b_min = 0.8
+b_max = 1.0
+c_min = 1.9
+c_max = 2.3
+pad_gap = 2.35
+pad_l = 0.9
+pad_w = 2.1
+pad_span = 4.15
+source = "GRM2195C1H912JA01-01A p.27 Table 2 Reflow Soldering Method (+ other series sheets)"
+# CHECK: GQM only
+[[sizes."22".rows]]
+tolerance = "GQM"
+default = true
+a_min = 2.2
+a_max = 2.5
+b_min = 0.8
+b_max = 1.0
+c_min = 1.9
+c_max = 2.3
+
+[sizes."43"]
+eia = "1812"
+metric = "4532"
+L = 4.5
+W = 3.2
+a_min = 3.0
+a_max = 3.5
+b_min = 1.2
+b_max = 1.4
+c_min = 2.3
+c_max = 3.0
+pad_gap = 3.25
+pad_l = 1.3
+pad_w = 2.65
+pad_span = 5.85
+source = "GRM2195C1H912JA01-01A p.27 Table 2 Reflow Soldering Method (+ other series sheets)"
+[[sizes."43".rows]]
+tolerance = "GRM"
+default = true
+a_min = 3.0
+a_max = 3.5
+b_min = 1.2
+b_max = 1.4
+c_min = 2.3
+c_max = 3.0
+
+[sizes."55"]
+eia = "2220"
+metric = "5750"
+L = 5.7
+W = 5.0
+a_min = 4.0
+a_max = 4.6
+b_min = 1.4
+b_max = 1.6
+c_min = 3.5
+c_max = 4.8
+pad_gap = 4.3
+pad_l = 1.5
+pad_w = 4.15
+pad_span = 7.3
+source = "GRM2195C1H912JA01-01A p.27 Table 2 Reflow Soldering Method (+ other series sheets)"
+[[sizes."55".rows]]
+tolerance = "GRM"
+default = true
+a_min = 4.0
+a_max = 4.6
+b_min = 1.4
+b_max = 1.6
+c_min = 3.5
+c_max = 4.8
+
+[sizes."42"]
+eia = "1808"
+metric = "4520"
+L = 4.5
+W = 2.0
+# CHECK: NO Murata land table found for 42 (4.5x2.0) in GRM/GRT/GCM/GQM/GJM/GCJ reference sheets; pim.murata.com GRM42* sheets not found.
+# CHECK: values below are INFERRED by interpolating between 32 (3.2x2.5) and 43 (4.5x3.2); gap/length from 43, width scaled to W=2.0. Verify before use.
+inferred = true
+a_min = 3.0
+a_max = 3.5
+b_min = 1.2
+b_max = 1.4
+c_min = 1.6
+c_max = 2.0
+pad_gap = 3.25
+pad_l = 1.3
+pad_w = 1.8
+pad_span = 5.85
+source = "inferred, not from Murata"
+
+[packaging]
+source = "Murata reference sheets, Part Numbering item 9 Package: GRM2195C1H912JA01-01A p.2, GCM1885C2A330JA16-01A, GCM21BR71H104KA37-01A, GRM32ER61E226KE15-01A, GRM55DR72A105KA01-01A, GJM0225C1E1R0WB01-01A; GRM329B11H433KA01-01 Package section 1.1 (quantities by size/thickness)"
+rule = "Last char of part number (the # / item 9). Paper tape: D = 180mm, J = 330mm (W8P4/W8P2 standard); W = 180mm paper W8P2/W8P1 (high density, 03/15/18 thin), V = 330mm paper high density. Plastic (embossed) tape: L = 180mm, K = 330mm. 01/02 sizes: L only (plastic W4P1). Murata also uses E/F (paper alt) and J/F in older catalog."
+
+[packaging.codes]
+D = "180mm reel paper tape (W8P4 for 18+; W8P2 for 15/03 (GJM/GCM 15 and 03))"
+J = "330mm reel paper tape"
+W = "180mm reel paper tape, finer pitch (W8P2 on 18; W8P1 on 15/03)"
+V = "330mm reel paper tape, finer pitch"
+L = "180mm reel plastic/embossed tape"
+K = "330mm reel plastic/embossed tape"
+
+[packaging.by_size]
+# tape type chosen by chip thickness T (GRM329B11H433KA01-01 sec 1.1/1.2 tables)
+"01" = "L only (plastic W4P1, 50000/reel 180mm)"
+"02" = "L only (plastic W4P1, 40000) for 02; GJM0225 sheet confirms L"
+"03" = "paper D (or W W8P1), J/V 330mm"
+"15" = "paper D/W/J/V (T 0.5 max)"
+"18" = "paper D/J (+W/V on GCM/GRT) for T <= 0.8 (all 18 are paper)"
+"21" = "paper D/J for T <= 0.85 (T codes 6,9); plastic L/K for T >= 1.0 (codes A,B: 1.0 and 1.25)"
+"31" = "paper D/J for T 0.6/0.85 (codes 6,9); plastic L/K for T >= 1.15 (codes B,M,X,C)"
+"32" = "paper D/J only for T 0.85 (code 9); plastic L/K for T >= 1.0 (A,M,N,C,R,D,E)"
+"43" = "plastic L/K only"
+"55" = "plastic L/K only"
+"42" = "# CHECK not verified; assume plastic L/K"
+
+[packaging.rule_summary]
+paper_max_T_mm = 0.85
+# CHECK: paper-tape upper thickness is 0.85 mm for 21/31/32 (T code 9 max); 1.0 mm and above is plastic. 18 is paper whole range (T<=0.8).
+default_paper_180 = "D"
+default_plastic_180 = "L"
+default_paper_330 = "J"
+default_plastic_330 = "K"

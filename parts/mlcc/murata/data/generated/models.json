@@ -1,0 +1,2032 @@
+{
+ "C_Murata_008004_0201Metric_T0.125_C0G": {
+  "L": 0.25,
+  "T": 0.125,
+  "W": 0.125,
+  "colour": "C0G",
+  "e": 0.062
+ },
+ "C_Murata_008004_0201Metric_T0.125_X5R": {
+  "L": 0.25,
+  "T": 0.125,
+  "W": 0.125,
+  "colour": "X5R",
+  "e": 0.062
+ },
+ "C_Murata_008004_0201Metric_T0.125_X6S": {
+  "L": 0.25,
+  "T": 0.125,
+  "W": 0.125,
+  "colour": "X6S",
+  "e": 0.062
+ },
+ "C_Murata_01005_0402Metric_T0.135_X5R": {
+  "L": 0.4,
+  "T": 0.135,
+  "W": 0.2,
+  "colour": "X5R",
+  "e": 0.1
+ },
+ "C_Murata_01005_0402Metric_T0.135_X6T": {
+  "L": 0.4,
+  "T": 0.135,
+  "W": 0.2,
+  "colour": "X6T",
+  "e": 0.1
+ },
+ "C_Murata_01005_0402Metric_T0.135_X7T": {
+  "L": 0.4,
+  "T": 0.135,
+  "W": 0.2,
+  "colour": "X7T",
+  "e": 0.1
+ },
+ "C_Murata_01005_0402Metric_T0.2_B": {
+  "L": 0.4,
+  "T": 0.2,
+  "W": 0.2,
+  "colour": "B",
+  "e": 0.1
+ },
+ "C_Murata_01005_0402Metric_T0.2_C0G": {
+  "L": 0.4,
+  "T": 0.2,
+  "W": 0.2,
+  "colour": "C0G",
+  "e": 0.1
+ },
+ "C_Murata_01005_0402Metric_T0.2_CH": {
+  "L": 0.4,
+  "T": 0.2,
+  "W": 0.2,
+  "colour": "CH",
+  "e": 0.1
+ },
+ "C_Murata_01005_0402Metric_T0.2_CJ": {
+  "L": 0.4,
+  "T": 0.2,
+  "W": 0.2,
+  "colour": "CJ",
+  "e": 0.1
+ },
+ "C_Murata_01005_0402Metric_T0.2_CK": {
+  "L": 0.4,
+  "T": 0.2,
+  "W": 0.2,
+  "colour": "CK",
+  "e": 0.1
+ },
+ "C_Murata_01005_0402Metric_T0.2_HIGHQ": {
+  "L": 0.4,
+  "T": 0.2,
+  "W": 0.2,
+  "colour": "HIGHQ",
+  "e": 0.1
+ },
+ "C_Murata_01005_0402Metric_T0.2_HIGHQ_X8G": {
+  "L": 0.4,
+  "T": 0.2,
+  "W": 0.2,
+  "colour": "HIGHQ_X8G",
+  "e": 0.1
+ },
+ "C_Murata_01005_0402Metric_T0.2_X5R": {
+  "L": 0.4,
+  "T": 0.2,
+  "W": 0.2,
+  "colour": "X5R",
+  "e": 0.1
+ },
+ "C_Murata_01005_0402Metric_T0.2_X6S": {
+  "L": 0.4,
+  "T": 0.2,
+  "W": 0.2,
+  "colour": "X6S",
+  "e": 0.1
+ },
+ "C_Murata_01005_0402Metric_T0.2_X6T": {
+  "L": 0.4,
+  "T": 0.2,
+  "W": 0.2,
+  "colour": "X6T",
+  "e": 0.1
+ },
+ "C_Murata_01005_0402Metric_T0.2_X7R": {
+  "L": 0.4,
+  "T": 0.2,
+  "W": 0.2,
+  "colour": "X7R",
+  "e": 0.1
+ },
+ "C_Murata_01005_0402Metric_T0.2_X7S": {
+  "L": 0.4,
+  "T": 0.2,
+  "W": 0.2,
+  "colour": "X7S",
+  "e": 0.1
+ },
+ "C_Murata_01005_0402Metric_T0.2_X7T": {
+  "L": 0.4,
+  "T": 0.2,
+  "W": 0.2,
+  "colour": "X7T",
+  "e": 0.1
+ },
+ "C_Murata_0201_0603Metric_T0.095_X5R": {
+  "L": 0.6,
+  "T": 0.095,
+  "W": 0.3,
+  "colour": "X5R",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.095_X6T": {
+  "L": 0.6,
+  "T": 0.095,
+  "W": 0.3,
+  "colour": "X6T",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.095_X7T": {
+  "L": 0.6,
+  "T": 0.095,
+  "W": 0.3,
+  "colour": "X7T",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.2_X5R_Tol0.09": {
+  "L": 0.6,
+  "T": 0.2,
+  "W": 0.3,
+  "colour": "X5R",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.2_X6T_Tol0.09": {
+  "L": 0.6,
+  "T": 0.2,
+  "W": 0.3,
+  "colour": "X6T",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.3_B": {
+  "L": 0.6,
+  "T": 0.3,
+  "W": 0.3,
+  "colour": "B",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.3_C0G": {
+  "L": 0.6,
+  "T": 0.3,
+  "W": 0.3,
+  "colour": "C0G",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.3_CH": {
+  "L": 0.6,
+  "T": 0.3,
+  "W": 0.3,
+  "colour": "CH",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.3_CJ": {
+  "L": 0.6,
+  "T": 0.3,
+  "W": 0.3,
+  "colour": "CJ",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.3_CK": {
+  "L": 0.6,
+  "T": 0.3,
+  "W": 0.3,
+  "colour": "CK",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.3_HIGHQ": {
+  "L": 0.6,
+  "T": 0.3,
+  "W": 0.3,
+  "colour": "HIGHQ",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.3_HIGHQ_X8G": {
+  "L": 0.6,
+  "T": 0.3,
+  "W": 0.3,
+  "colour": "HIGHQ_X8G",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.3_R": {
+  "L": 0.6,
+  "T": 0.3,
+  "W": 0.3,
+  "colour": "R",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.3_X5R": {
+  "L": 0.6,
+  "T": 0.3,
+  "W": 0.3,
+  "colour": "X5R",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.3_X5R_Tol0.05": {
+  "L": 0.6,
+  "T": 0.3,
+  "W": 0.3,
+  "colour": "X5R",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.3_X5R_Tol0.09": {
+  "L": 0.6,
+  "T": 0.3,
+  "W": 0.3,
+  "colour": "X5R",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.3_X5T_Tol0.09": {
+  "L": 0.6,
+  "T": 0.3,
+  "W": 0.3,
+  "colour": "X5T",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.3_X6S": {
+  "L": 0.6,
+  "T": 0.3,
+  "W": 0.3,
+  "colour": "X6S",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.3_X6S_Tol0.09": {
+  "L": 0.6,
+  "T": 0.3,
+  "W": 0.3,
+  "colour": "X6S",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.3_X6T_Tol0.09": {
+  "L": 0.6,
+  "T": 0.3,
+  "W": 0.3,
+  "colour": "X6T",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.3_X7R": {
+  "L": 0.6,
+  "T": 0.3,
+  "W": 0.3,
+  "colour": "X7R",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.3_X7S": {
+  "L": 0.6,
+  "T": 0.3,
+  "W": 0.3,
+  "colour": "X7S",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.3_X7T": {
+  "L": 0.6,
+  "T": 0.3,
+  "W": 0.3,
+  "colour": "X7T",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.3_X7T_Tol0.09": {
+  "L": 0.6,
+  "T": 0.3,
+  "W": 0.3,
+  "colour": "X7T",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.3_X8M": {
+  "L": 0.6,
+  "T": 0.3,
+  "W": 0.3,
+  "colour": "X8M",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.3_X8M_Tol0.09": {
+  "L": 0.6,
+  "T": 0.3,
+  "W": 0.3,
+  "colour": "X8M",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.5_X5R_Tol0.09": {
+  "L": 0.6,
+  "T": 0.5,
+  "W": 0.3,
+  "colour": "X5R",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.5_X6S_Tol0.09": {
+  "L": 0.6,
+  "T": 0.5,
+  "W": 0.3,
+  "colour": "X6S",
+  "e": 0.15
+ },
+ "C_Murata_0201_0603Metric_T0.5_X7T_Tol0.09": {
+  "L": 0.6,
+  "T": 0.5,
+  "W": 0.3,
+  "colour": "X7T",
+  "e": 0.15
+ },
+ "C_Murata_0402_1005Metric_T0.2_X5R": {
+  "L": 1.0,
+  "T": 0.2,
+  "W": 0.5,
+  "colour": "X5R",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.2_X5R_Tol0.2": {
+  "L": 1.0,
+  "T": 0.2,
+  "W": 0.5,
+  "colour": "X5R",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.2_X6S": {
+  "L": 1.0,
+  "T": 0.2,
+  "W": 0.5,
+  "colour": "X6S",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.2_X6T": {
+  "L": 1.0,
+  "T": 0.2,
+  "W": 0.5,
+  "colour": "X6T",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.2_X6T_Tol0.2": {
+  "L": 1.0,
+  "T": 0.2,
+  "W": 0.5,
+  "colour": "X6T",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.3_B": {
+  "L": 1.0,
+  "T": 0.3,
+  "W": 0.5,
+  "colour": "B",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.3_X5R": {
+  "L": 1.0,
+  "T": 0.3,
+  "W": 0.5,
+  "colour": "X5R",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.3_X5R_Tol0.2": {
+  "L": 1.0,
+  "T": 0.3,
+  "W": 0.5,
+  "colour": "X5R",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.3_X6S": {
+  "L": 1.0,
+  "T": 0.3,
+  "W": 0.5,
+  "colour": "X6S",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.3_X6T": {
+  "L": 1.0,
+  "T": 0.3,
+  "W": 0.5,
+  "colour": "X6T",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_B": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "B",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_B_Tol0.15": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "B",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_C0G": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "C0G",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_C0G_Tol0.15": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "C0G",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_CH": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "CH",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_HIGHQ": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "HIGHQ",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_HIGHQ_X8G": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "HIGHQ_X8G",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_R": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "R",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_U2J": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "U2J",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_UJ": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "UJ",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X5R": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X5R",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X5R_Tol0.15": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X5R",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X5R_Tol0.2": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X5R",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X5S_Tol0.2": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X5S",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X6S": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X6S",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X6S_Tol0.15": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X6S",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X6S_Tol0.2": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X6S",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X6T": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X6T",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X6T_Tol0.15": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X6T",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X6T_Tol0.2": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X6T",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X7R": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X7R",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X7R_Tol0.15": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X7R",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X7R_Tol0.2": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X7R",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X7S": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X7S",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X7S_Tol0.2": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X7S",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X7T": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X7T",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X7T_Tol0.15": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X7T",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X7T_Tol0.2": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X7T",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X8G": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X8G",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X8L": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X8L",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X8M": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X8M",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X8M_Tol0.15": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X8M",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.5_X8M_Tol0.2": {
+  "L": 1.0,
+  "T": 0.5,
+  "W": 0.5,
+  "colour": "X8M",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.8_X5R_Tol0.2": {
+  "L": 1.0,
+  "T": 0.8,
+  "W": 0.5,
+  "colour": "X5R",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.8_X6S_Tol0.2": {
+  "L": 1.0,
+  "T": 0.8,
+  "W": 0.5,
+  "colour": "X6S",
+  "e": 0.25
+ },
+ "C_Murata_0402_1005Metric_T0.8_X7T_Tol0.2": {
+  "L": 1.0,
+  "T": 0.8,
+  "W": 0.5,
+  "colour": "X7T",
+  "e": 0.25
+ },
+ "C_Murata_0603_1608Metric_T0.5_SL": {
+  "L": 1.6,
+  "T": 0.5,
+  "W": 0.8,
+  "colour": "SL",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.5_U2J": {
+  "L": 1.6,
+  "T": 0.5,
+  "W": 0.8,
+  "colour": "U2J",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.5_UJ": {
+  "L": 1.6,
+  "T": 0.5,
+  "W": 0.8,
+  "colour": "UJ",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.5_X5R_Tol0.2": {
+  "L": 1.6,
+  "T": 0.5,
+  "W": 0.8,
+  "colour": "X5R",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.5_X6S_Tol0.2": {
+  "L": 1.6,
+  "T": 0.5,
+  "W": 0.8,
+  "colour": "X6S",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.5_X7T_Tol0.2": {
+  "L": 1.6,
+  "T": 0.5,
+  "W": 0.8,
+  "colour": "X7T",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.6_X5R_Tol0.2": {
+  "L": 1.6,
+  "T": 0.6,
+  "W": 0.8,
+  "colour": "X5R",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.7_HIGHQ_Tol0.15": {
+  "L": 1.6,
+  "T": 0.7,
+  "W": 0.8,
+  "colour": "HIGHQ",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.7_HIGHQ_X8G_Tol0.15": {
+  "L": 1.6,
+  "T": 0.7,
+  "W": 0.8,
+  "colour": "HIGHQ_X8G",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.7_X5R_Tol0.2": {
+  "L": 1.6,
+  "T": 0.7,
+  "W": 0.8,
+  "colour": "X5R",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.7_X5S_Tol0.2": {
+  "L": 1.6,
+  "T": 0.7,
+  "W": 0.8,
+  "colour": "X5S",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_B": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "B",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_B_Tol0.15": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "B",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_B_Tol0.2": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "B",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_C0G": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "C0G",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_CH": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "CH",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_SL": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "SL",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_U2J": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "U2J",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_UJ": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "UJ",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X5R": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X5R",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X5R_Tol0.15": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X5R",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X5R_Tol0.2": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X5R",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X5S_Tol0.2": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X5S",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X6S": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X6S",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X6S_Tol0.15": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X6S",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X6S_Tol0.2": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X6S",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X7R": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X7R",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X7R_Tol0.15": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X7R",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X7R_Tol0.2": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X7R",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X7S": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X7S",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X7S_Tol0.15": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X7S",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X7S_Tol0.2": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X7S",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X7S_Tol0.3": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X7S",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X7T": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X7T",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X7T_Tol0.15": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X7T",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X7T_Tol0.2": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X7T",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X7T_Tol0.3": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X7T",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X8G": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X8G",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X8L": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X8L",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X8L_Tol0.2": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X8L",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X8L_Tol0.3": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X8L",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X8M_Tol0.2": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X8M",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X8M_Tol0.3": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X8M",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X8N_Tol0.2": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X8N",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X8R": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X8R",
+  "e": 0.4
+ },
+ "C_Murata_0603_1608Metric_T0.8_X8R_Tol0.2": {
+  "L": 1.6,
+  "T": 0.8,
+  "W": 0.8,
+  "colour": "X8R",
+  "e": 0.4
+ },
+ "C_Murata_0805_2012Metric_T0.6_C0G": {
+  "L": 2.0,
+  "T": 0.6,
+  "W": 1.25,
+  "colour": "C0G",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.6_C0G_Tol0.15": {
+  "L": 2.0,
+  "T": 0.6,
+  "W": 1.25,
+  "colour": "C0G",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.6_CH": {
+  "L": 2.0,
+  "T": 0.6,
+  "W": 1.25,
+  "colour": "CH",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.6_SL": {
+  "L": 2.0,
+  "T": 0.6,
+  "W": 1.25,
+  "colour": "SL",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.6_U2J": {
+  "L": 2.0,
+  "T": 0.6,
+  "W": 1.25,
+  "colour": "U2J",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.6_UJ": {
+  "L": 2.0,
+  "T": 0.6,
+  "W": 1.25,
+  "colour": "UJ",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.6_X7R_Tol0.15": {
+  "L": 2.0,
+  "T": 0.6,
+  "W": 1.25,
+  "colour": "X7R",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.6_X8G_Tol0.15": {
+  "L": 2.0,
+  "T": 0.6,
+  "W": 1.25,
+  "colour": "X8G",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.85_C0G": {
+  "L": 2.0,
+  "T": 0.85,
+  "W": 1.25,
+  "colour": "C0G",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.85_C0G_Tol0.15": {
+  "L": 2.0,
+  "T": 0.85,
+  "W": 1.25,
+  "colour": "C0G",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.85_CH": {
+  "L": 2.0,
+  "T": 0.85,
+  "W": 1.25,
+  "colour": "CH",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.85_HIGHQ_GQM": {
+  "L": 2.0,
+  "T": 0.85,
+  "W": 1.25,
+  "colour": "HIGHQ",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.85_HIGHQ_X8G_GQM": {
+  "L": 2.0,
+  "T": 0.85,
+  "W": 1.25,
+  "colour": "HIGHQ_X8G",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.85_SL": {
+  "L": 2.0,
+  "T": 0.85,
+  "W": 1.25,
+  "colour": "SL",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.85_U2J": {
+  "L": 2.0,
+  "T": 0.85,
+  "W": 1.25,
+  "colour": "U2J",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.85_UJ": {
+  "L": 2.0,
+  "T": 0.85,
+  "W": 1.25,
+  "colour": "UJ",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.85_X5R": {
+  "L": 2.0,
+  "T": 0.85,
+  "W": 1.25,
+  "colour": "X5R",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.85_X5R_Tol0.15": {
+  "L": 2.0,
+  "T": 0.85,
+  "W": 1.25,
+  "colour": "X5R",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.85_X5R_Tol0.2": {
+  "L": 2.0,
+  "T": 0.85,
+  "W": 1.25,
+  "colour": "X5R",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.85_X6S_Tol0.15": {
+  "L": 2.0,
+  "T": 0.85,
+  "W": 1.25,
+  "colour": "X6S",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.85_X6S_Tol0.2": {
+  "L": 2.0,
+  "T": 0.85,
+  "W": 1.25,
+  "colour": "X6S",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.85_X6T_Tol0.2": {
+  "L": 2.0,
+  "T": 0.85,
+  "W": 1.25,
+  "colour": "X6T",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.85_X7R": {
+  "L": 2.0,
+  "T": 0.85,
+  "W": 1.25,
+  "colour": "X7R",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.85_X7R_Tol0.15": {
+  "L": 2.0,
+  "T": 0.85,
+  "W": 1.25,
+  "colour": "X7R",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.85_X7R_Tol0.3": {
+  "L": 2.0,
+  "T": 0.85,
+  "W": 1.25,
+  "colour": "X7R",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.85_X7S_Tol0.2": {
+  "L": 2.0,
+  "T": 0.85,
+  "W": 1.25,
+  "colour": "X7S",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.85_X8G_Tol0.15": {
+  "L": 2.0,
+  "T": 0.85,
+  "W": 1.25,
+  "colour": "X8G",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.85_X8R_Tol0.15": {
+  "L": 2.0,
+  "T": 0.85,
+  "W": 1.25,
+  "colour": "X8R",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T0.85_ZLM_Tol0.15": {
+  "L": 2.0,
+  "T": 0.85,
+  "W": 1.25,
+  "colour": "ZLM",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_B": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "B",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_B_Tol0.15": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "B",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_B_Tol0.2": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "B",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_C0G": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "C0G",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_C0G_Tol0.15": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "C0G",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_C0G_Tol0.2": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "C0G",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_CH": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "CH",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_SL": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "SL",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_U2J": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "U2J",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_U2J_Tol0.2": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "U2J",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_UJ": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "UJ",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X5R": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X5R",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X5R_Tol0.15": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X5R",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X5R_Tol0.2": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X5R",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X5R_Tol0.3": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X5R",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X6S": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X6S",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X6S_Tol0.15": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X6S",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X6S_Tol0.2": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X6S",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X7R": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X7R",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X7R_Tol0.15": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X7R",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X7R_Tol0.2": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X7R",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X7R_Tol0.3": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X7R",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X7S_Tol0.15": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X7S",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X7S_Tol0.2": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X7S",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X7S_Tol0.35": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X7S",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X7T_Tol0.15": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X7T",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X7T_Tol0.2": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X7T",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X7T_Tol0.35": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X7T",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X7U_Tol0.15": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X7U",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X8G_Tol0.15": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X8G",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X8L_Tol0.15": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X8L",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X8L_Tol0.2": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X8L",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X8L_Tol0.3": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X8L",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X8M_Tol0.2": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X8M",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1.25_X8R_Tol0.15": {
+  "L": 2.0,
+  "T": 1.25,
+  "W": 1.25,
+  "colour": "X8R",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1_C0G_Tol0.2": {
+  "L": 2.0,
+  "T": 1.0,
+  "W": 1.25,
+  "colour": "C0G",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1_U2J_Tol0.2": {
+  "L": 2.0,
+  "T": 1.0,
+  "W": 1.25,
+  "colour": "U2J",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1_X7R": {
+  "L": 2.0,
+  "T": 1.0,
+  "W": 1.25,
+  "colour": "X7R",
+  "e": 0.5
+ },
+ "C_Murata_0805_2012Metric_T1_X7R_Tol0.2": {
+  "L": 2.0,
+  "T": 1.0,
+  "W": 1.25,
+  "colour": "X7R",
+  "e": 0.5
+ },
+ "C_Murata_1206_3216Metric_T0.85_B": {
+  "L": 3.2,
+  "T": 0.85,
+  "W": 1.6,
+  "colour": "B",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T0.85_C0G": {
+  "L": 3.2,
+  "T": 0.85,
+  "W": 1.6,
+  "colour": "C0G",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T0.85_CH": {
+  "L": 3.2,
+  "T": 0.85,
+  "W": 1.6,
+  "colour": "CH",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T0.85_X5R": {
+  "L": 3.2,
+  "T": 0.85,
+  "W": 1.6,
+  "colour": "X5R",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T0.85_X8G": {
+  "L": 3.2,
+  "T": 0.85,
+  "W": 1.6,
+  "colour": "X8G",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.15_C0G": {
+  "L": 3.2,
+  "T": 1.15,
+  "W": 1.6,
+  "colour": "C0G",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.15_CH": {
+  "L": 3.2,
+  "T": 1.15,
+  "W": 1.6,
+  "colour": "CH",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.15_SL": {
+  "L": 3.2,
+  "T": 1.15,
+  "W": 1.6,
+  "colour": "SL",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.15_U2J": {
+  "L": 3.2,
+  "T": 1.15,
+  "W": 1.6,
+  "colour": "U2J",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.15_UJ": {
+  "L": 3.2,
+  "T": 1.15,
+  "W": 1.6,
+  "colour": "UJ",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.15_X5R": {
+  "L": 3.2,
+  "T": 1.15,
+  "W": 1.6,
+  "colour": "X5R",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.15_X6S": {
+  "L": 3.2,
+  "T": 1.15,
+  "W": 1.6,
+  "colour": "X6S",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.15_X7R": {
+  "L": 3.2,
+  "T": 1.15,
+  "W": 1.6,
+  "colour": "X7R",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.15_X7R_Tol0.3": {
+  "L": 3.2,
+  "T": 1.15,
+  "W": 1.6,
+  "colour": "X7R",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.15_X7R_Tol0.4": {
+  "L": 3.2,
+  "T": 1.15,
+  "W": 1.6,
+  "colour": "X7R",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.15_X8L": {
+  "L": 3.2,
+  "T": 1.15,
+  "W": 1.6,
+  "colour": "X8L",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.15_X8L_Tol0.3": {
+  "L": 3.2,
+  "T": 1.15,
+  "W": 1.6,
+  "colour": "X8L",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.15_X8L_Tol0.4": {
+  "L": 3.2,
+  "T": 1.15,
+  "W": 1.6,
+  "colour": "X8L",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.15_X8R": {
+  "L": 3.2,
+  "T": 1.15,
+  "W": 1.6,
+  "colour": "X8R",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.25_C0G": {
+  "L": 3.2,
+  "T": 1.25,
+  "W": 1.6,
+  "colour": "C0G",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.25_U2J": {
+  "L": 3.2,
+  "T": 1.25,
+  "W": 1.6,
+  "colour": "U2J",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.25_X7R": {
+  "L": 3.2,
+  "T": 1.25,
+  "W": 1.6,
+  "colour": "X7R",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_C0G": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "C0G",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_CH": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "CH",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_U2J": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "U2J",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_X5R": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "X5R",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_X5R_Tol0.3": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "X5R",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_X6S": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "X6S",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_X6S_Tol0.3": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "X6S",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_X6T": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "X6T",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_X6T_Tol0.3": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "X6T",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_X7R": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "X7R",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_X7R_Tol0.3": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "X7R",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_X7S": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "X7S",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_X7S_Tol0.3": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "X7S",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_X7S_Tol0.4": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "X7S",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_X7T": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "X7T",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_X7T_Tol0.3": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "X7T",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_X7T_Tol0.4": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "X7T",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_X7U": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "X7U",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_X8L": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "X8L",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_X8L_Tol0.3": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "X8L",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_X8L_Tol0.4": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "X8L",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_X8M": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "X8M",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_X8M_Tol0.3": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "X8M",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_X8N_Tol0.3": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "X8N",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1.6_X8R": {
+  "L": 3.2,
+  "T": 1.6,
+  "W": 1.6,
+  "colour": "X8R",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1_C0G": {
+  "L": 3.2,
+  "T": 1.0,
+  "W": 1.6,
+  "colour": "C0G",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1_U2J": {
+  "L": 3.2,
+  "T": 1.0,
+  "W": 1.6,
+  "colour": "U2J",
+  "e": 0.6
+ },
+ "C_Murata_1206_3216Metric_T1_X7R": {
+  "L": 3.2,
+  "T": 1.0,
+  "W": 1.6,
+  "colour": "X7R",
+  "e": 0.6
+ },
+ "C_Murata_1210_3225Metric_T1.25_U2J": {
+  "L": 3.2,
+  "T": 1.25,
+  "W": 2.5,
+  "colour": "U2J",
+  "e": 0.6
+ },
+ "C_Murata_1210_3225Metric_T1.5_U2J": {
+  "L": 3.2,
+  "T": 1.5,
+  "W": 2.5,
+  "colour": "U2J",
+  "e": 0.6
+ },
+ "C_Murata_1210_3225Metric_T1.5_X7R": {
+  "L": 3.2,
+  "T": 1.5,
+  "W": 2.5,
+  "colour": "X7R",
+  "e": 0.6
+ },
+ "C_Murata_1210_3225Metric_T1_U2J": {
+  "L": 3.2,
+  "T": 1.0,
+  "W": 2.5,
+  "colour": "U2J",
+  "e": 0.6
+ },
+ "C_Murata_1210_3225Metric_T2.5_C0G": {
+  "L": 3.2,
+  "T": 2.5,
+  "W": 2.5,
+  "colour": "C0G",
+  "e": 0.6
+ },
+ "C_Murata_1210_3225Metric_T2.5_U2J": {
+  "L": 3.2,
+  "T": 2.5,
+  "W": 2.5,
+  "colour": "U2J",
+  "e": 0.6
+ },
+ "C_Murata_1210_3225Metric_T2.5_X5R": {
+  "L": 3.2,
+  "T": 2.5,
+  "W": 2.5,
+  "colour": "X5R",
+  "e": 0.6
+ },
+ "C_Murata_1210_3225Metric_T2.5_X6S": {
+  "L": 3.2,
+  "T": 2.5,
+  "W": 2.5,
+  "colour": "X6S",
+  "e": 0.6
+ },
+ "C_Murata_1210_3225Metric_T2.5_X7R": {
+  "L": 3.2,
+  "T": 2.5,
+  "W": 2.5,
+  "colour": "X7R",
+  "e": 0.6
+ },
+ "C_Murata_1210_3225Metric_T2.5_X7S": {
+  "L": 3.2,
+  "T": 2.5,
+  "W": 2.5,
+  "colour": "X7S",
+  "e": 0.6
+ },
+ "C_Murata_1210_3225Metric_T2.5_X7T": {
+  "L": 3.2,
+  "T": 2.5,
+  "W": 2.5,
+  "colour": "X7T",
+  "e": 0.6
+ },
+ "C_Murata_1210_3225Metric_T2.5_X7U": {
+  "L": 3.2,
+  "T": 2.5,
+  "W": 2.5,
+  "colour": "X7U",
+  "e": 0.6
+ },
+ "C_Murata_1210_3225Metric_T2.5_X8L": {
+  "L": 3.2,
+  "T": 2.5,
+  "W": 2.5,
+  "colour": "X8L",
+  "e": 0.6
+ },
+ "C_Murata_1210_3225Metric_T2.5_X8M": {
+  "L": 3.2,
+  "T": 2.5,
+  "W": 2.5,
+  "colour": "X8M",
+  "e": 0.6
+ },
+ "C_Murata_1210_3225Metric_T2.5_X8R": {
+  "L": 3.2,
+  "T": 2.5,
+  "W": 2.5,
+  "colour": "X8R",
+  "e": 0.6
+ },
+ "C_Murata_1210_3225Metric_T2_C0G": {
+  "L": 3.2,
+  "T": 2.0,
+  "W": 2.5,
+  "colour": "C0G",
+  "e": 0.6
+ },
+ "C_Murata_1210_3225Metric_T2_U2J": {
+  "L": 3.2,
+  "T": 2.0,
+  "W": 2.5,
+  "colour": "U2J",
+  "e": 0.6
+ },
+ "C_Murata_1210_3225Metric_T2_X7R": {
+  "L": 3.2,
+  "T": 2.0,
+  "W": 2.5,
+  "colour": "X7R",
+  "e": 0.6
+ },
+ "C_Murata_1210_3225Metric_T2_X7S": {
+  "L": 3.2,
+  "T": 2.0,
+  "W": 2.5,
+  "colour": "X7S",
+  "e": 0.6
+ },
+ "C_Murata_1210_3225Metric_T2_X8L": {
+  "L": 3.2,
+  "T": 2.0,
+  "W": 2.5,
+  "colour": "X8L",
+  "e": 0.6
+ },
+ "C_Murata_1808_4520Metric_T1_U2J": {
+  "L": 4.5,
+  "T": 1.0,
+  "W": 2.0,
+  "colour": "U2J",
+  "e": 0.6
+ },
+ "C_Murata_1812_4532Metric_T1.5_U2J": {
+  "L": 4.5,
+  "T": 1.5,
+  "W": 3.2,
+  "colour": "U2J",
+  "e": 0.6
+ },
+ "C_Murata_1812_4532Metric_T1.5_X7R": {
+  "L": 4.5,
+  "T": 1.5,
+  "W": 3.2,
+  "colour": "X7R",
+  "e": 0.6
+ },
+ "C_Murata_1812_4532Metric_T2_U2J": {
+  "L": 4.5,
+  "T": 2.0,
+  "W": 3.2,
+  "colour": "U2J",
+  "e": 0.6
+ },
+ "C_Murata_1812_4532Metric_T2_X7R": {
+  "L": 4.5,
+  "T": 2.0,
+  "W": 3.2,
+  "colour": "X7R",
+  "e": 0.6
+ },
+ "C_Murata_2220_5750Metric_T1.5_U2J": {
+  "L": 5.7,
+  "T": 1.5,
+  "W": 5.0,
+  "colour": "U2J",
+  "e": 0.6
+ },
+ "C_Murata_2220_5750Metric_T2_U2J": {
+  "L": 5.7,
+  "T": 2.0,
+  "W": 5.0,
+  "colour": "U2J",
+  "e": 0.6
+ },
+ "C_Murata_2220_5750Metric_T2_X7R": {
+  "L": 5.7,
+  "T": 2.0,
+  "W": 5.0,
+  "colour": "X7R",
+  "e": 0.6
+ },
+ "C_Murata_22_2.8x2.8mm_T1.15_HIGHQ": {
+  "L": 2.8,
+  "T": 1.15,
+  "W": 2.8,
+  "colour": "HIGHQ",
+  "e": 0.6
+ },
+ "C_Murata_JN_1.8x1mm_T0.6_C0G": {
+  "L": 1.8,
+  "T": 0.6,
+  "W": 1.0,
+  "colour": "C0G",
+  "e": 0.45
+ },
+ "C_Murata_JN_1.8x1mm_T0.7_X5R": {
+  "L": 1.8,
+  "T": 0.7,
+  "W": 1.0,
+  "colour": "X5R",
+  "e": 0.45
+ },
+ "C_Murata_MD_0.5x0.25mm_T0.25_X5R": {
+  "L": 0.5,
+  "T": 0.25,
+  "W": 0.25,
+  "colour": "X5R",
+  "e": 0.125
+ }
+}
