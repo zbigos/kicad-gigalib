@@ -1,6 +1,6 @@
 # TI linear regulators (LDOs)
 
-231 orderable part numbers, all active: 212 positive and 19 negative regulators.
+225 orderable part numbers, all active: 206 positive and 19 negative regulators.
 
 | Series | What it is | Packages | Parts |
 |---|---|---|---|
@@ -9,7 +9,6 @@
 | LM1117 | 800 mA, 15 V | SOT-223, TO-252, TO-263 | 36 |
 | TLV767 | 1 A, 16 V | WSON-6, HVSSOP-8, SOT-23-5 | 23 |
 | LM3480 | 100 mA, 30 V | SOT-23-3 | 8 |
-| TPS7A47 | 1 A, 35 V, 4 uVrms | VQFN-20 | 6 |
 
 ### Negative regulators
 
@@ -67,7 +66,7 @@ and HVSSOP, and the thermal vias. Large thermal pads and tabs get their paste in
 
 ## What was checked
 
-- All 212 part numbers against the datasheets of 2026-12-23: status, package, pins, marking, temperature.
+- All 206 part numbers against the datasheets of 2026-12-23: status, package, pins, marking, temperature.
 - Every pinout, by eye, against the datasheet's pin table.
 - Every pad against TI's board layout drawing.
 - All footprints pass `tools/check_footprints.py`.

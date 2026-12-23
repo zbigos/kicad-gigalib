@@ -214,9 +214,6 @@ def base_symbol(name: str, pins: list[dict]) -> str:
         lw = max([len(x[0]["name"]) for x in L] + [0])
         rw = max([len(x[0]["name"]) for x in R] + [0])
         half_w = max(math.ceil(((lw + rw) * 0.7 + 2.5) / 2 / G) * G, math.ceil(len(B) * G / 2 / G + 0.5) * G, 2 * G)
-    # height cannot help a single name that is longer than the body (SENSE/FB)
-    longest = max(text_len(x[0]["name"]) for x in L + R)
-    half_w = max(half_w, math.ceil((longest + 2 * INSET) / 2 / G) * G)
     left = [(x[0]["name"], i + 1) for i, x in enumerate(L)] + [(p["name"], len(L) + 2 + i) for i, p in enumerate(nc)]
     min_rows = 3 if neg or any(x[0]["name"].startswith("NR") for x in R) else 2
     top, bot, right_rows, xs = fit_body(half_w, min_rows, left, [x[0]["name"] for x in R], [x[0]["name"] for x in B])
