@@ -1,0 +1,562 @@
+# Panasonic ERJ chip resistor packages (body + recommended land pattern).
+#
+# Sources (all fetched from industrial.panasonic.com, 2026-12-17):
+#   AOA0000C301.pdf  Thick Film Chip Resistors (general purpose), dimensions p.3, footer 22-Dec-22
+#   AOA0000C304.pdf  Precision Thick Film Chip Resistors, dimensions p.4, footer 29-May-25
+#   AOA0000C313.pdf  Low Resistance Type (ERJ*LW/BW/CW/B/R/L), dimensions p.5, footer 29-Sep-23
+#   AOA0000C325.pdf  High Power Chip Resistors, Wide Terminal Type (ERJ A1/B1/B2/B3), dimensions p.4, footer 24-Feb-22
+#   AOA0000C90.pdf   Panasonic 'Data Files' (packaging, land pattern, soldering), land pattern p.5, footer 04 Dec 2012
+#
+# Conventions
+#   X = terminal axis, Y = across.  body_l is along X, body_w along Y.  All mm.
+#   body_l, body_w, height are the NOMINAL values of the datasheet 'Dimensions' table; the tolerance text
+#   is in the comment of each package.  height_max = nominal + upper tolerance of T.
+#   terminal_a = 'a' dimension (top / marking side), terminal_b = 'b' dimension (bottom / board side).
+#   terminal_l = terminal_b (the length that sits on the pad).
+#   Land pattern: Panasonic's drawing has a = gap between the pads, b = outer edge to outer edge,
+#   c = pad width.  Hence pad_span = b, pad_l = (b - a) / 2, pad_w = c, pad_gap = a.
+#   Panasonic gives RANGES for the rectangular sizes; the midpoint of each range is used.
+#   Panasonic gives one land pattern only (no separate reflow / flow patterns); the PDF says 'An example of a land pattern'.
+#   The land pattern document is from 2012 (CHECK: a newer revision may exist on the web page that is under maintenance).
+
+[packages.ERJ-01005]
+# 01005 inch / 0402 metric.  Tolerances: L+-0.02 W+-0.02 T+-0.02 a,b+-0.03
+# ERJXG; datasheets AOA0000C301/C304 'Dimensions'
+manufacturer = "Panasonic"
+case_inch = "01005"
+case_metric = "0402"
+body_l = 0.40
+body_w = 0.20
+height = 0.13
+height_max = 0.15
+terminal_a = 0.10
+terminal_b = 0.10
+terminal_l = 0.10
+# land pattern: Panasonic AOA0000C90 p.5 'Recommended Land Pattern', row 0402/01005: a (gap) = 0.15 to 0.2, b (outer span) = 0.5 to 0.7, c (pad width) = 0.2 to 0.25
+# (range midpoints used) pad_l = (b - a) / 2 = (0.6 - 0.175) / 2 = 0.2125
+pad_span = 0.6
+pad_l = 0.2125
+pad_w = 0.225
+pad_gap = 0.175
+
+[packages.ERJ-0201]
+# 0201 inch / 0603 metric.  Tolerances: L+-0.03 W+-0.03 T+-0.03 a+-0.05 b+-0.05
+# ERJ1G, ERJ1R
+manufacturer = "Panasonic"
+case_inch = "0201"
+case_metric = "0603"
+body_l = 0.60
+body_w = 0.30
+height = 0.23
+height_max = 0.26
+terminal_a = 0.10
+terminal_b = 0.15
+terminal_l = 0.15
+# land pattern: Panasonic AOA0000C90 p.5 'Recommended Land Pattern', row 0603/0201: a (gap) = 0.3 to 0.4, b (outer span) = 0.8 to 0.9, c (pad width) = 0.25 to 0.35
+# (range midpoints used) pad_l = (b - a) / 2 = (0.85 - 0.35) / 2 = 0.25
+pad_span = 0.85
+pad_l = 0.25
+pad_w = 0.3
+pad_gap = 0.35
+
+[packages.ERJ-0402]
+# 0402 inch / 1005 metric.  Tolerances: L+-0.05 W+-0.05 T+-0.05 a+-0.10 b+-0.05
+# ERJ2G, ERJ2R. ERJ2B/2BS/2BQ lists a=0.20 b=0.27 (+-0.10) in AOA0000C313: shares this package (CHECK, 0.02 mm)
+manufacturer = "Panasonic"
+case_inch = "0402"
+case_metric = "1005"
+body_l = 1.00
+body_w = 0.50
+height = 0.35
+height_max = 0.40
+terminal_a = 0.20
+terminal_b = 0.25
+terminal_l = 0.25
+# land pattern: Panasonic AOA0000C90 p.5 'Recommended Land Pattern', row 1005/0402: a (gap) = 0.5 to 0.6, b (outer span) = 1.4 to 1.6, c (pad width) = 0.4 to 0.6
+# (range midpoints used) pad_l = (b - a) / 2 = (1.5 - 0.55) / 2 = 0.475
+pad_span = 1.5
+pad_l = 0.475
+pad_w = 0.5
+pad_gap = 0.55
+
+[packages.ERJ-0603]
+# 0603 inch / 1608 metric.  Tolerances: L+-0.15 W+0.15/-0.05 T+-0.10 a+-0.20 b+-0.15
+# ERJ3G, ERJ3R/3E, ERJ3B/3R(S/Q), ERJL03 and ERJ3BW share this body (AOA0000C301/C304/C313)
+manufacturer = "Panasonic"
+case_inch = "0603"
+case_metric = "1608"
+body_l = 1.60
+body_w = 0.80
+height = 0.45
+height_max = 0.55
+terminal_a = 0.30
+terminal_b = 0.30
+terminal_l = 0.30
+# land pattern: Panasonic AOA0000C90 p.5 'Recommended Land Pattern', row 1608/0603: a (gap) = 0.7 to 0.9, b (outer span) = 2 to 2.2, c (pad width) = 0.8 to 1
+# (range midpoints used) pad_l = (b - a) / 2 = (2.1 - 0.8) / 2 = 0.65
+pad_span = 2.1
+pad_l = 0.65
+pad_w = 0.9
+pad_gap = 0.8
+
+[packages.ERJ-0805]
+# 0805 inch / 2012 metric.  Tolerances: L+-0.20 W+-0.10 T+-0.10 a+-0.20 b+-0.20
+# ERJ6G, ERJ6R/6E, ERJ6B/6D/6R(S/Q), ERJL06. ERJ6D lists b=0.55+-0.25 (CHECK, ignored)
+manufacturer = "Panasonic"
+case_inch = "0805"
+case_metric = "2012"
+body_l = 2.00
+body_w = 1.25
+height = 0.60
+height_max = 0.70
+terminal_a = 0.40
+terminal_b = 0.40
+terminal_l = 0.40
+# land pattern: Panasonic AOA0000C90 p.5 'Recommended Land Pattern', row 2012/0805: a (gap) = 1 to 1.4, b (outer span) = 3.2 to 3.8, c (pad width) = 0.9 to 1.4
+# (range midpoints used) pad_l = (b - a) / 2 = (3.5 - 1.2) / 2 = 1.15
+pad_span = 3.5
+pad_l = 1.15
+pad_w = 1.15
+pad_gap = 1.2
+
+[packages.ERJ-1206]
+# 1206 inch / 3216 metric.  Tolerances: L+0.05/-0.20 W+0.05/-0.15 T+-0.10 a,b+-0.20
+# ERJ8G/8E/8B/8R, ERJL08 (NRFND for the general/precision series)
+manufacturer = "Panasonic"
+case_inch = "1206"
+case_metric = "3216"
+body_l = 3.20
+body_w = 1.60
+height = 0.60
+height_max = 0.70
+terminal_a = 0.50
+terminal_b = 0.50
+terminal_l = 0.50
+# land pattern: Panasonic AOA0000C90 p.5 'Recommended Land Pattern', row 3216/1206: a (gap) = 2 to 2.4, b (outer span) = 4.4 to 5, c (pad width) = 1.2 to 1.8
+# (range midpoints used) pad_l = (b - a) / 2 = (4.7 - 2.2) / 2 = 1.25
+pad_span = 4.7
+pad_l = 1.25
+pad_w = 1.5
+pad_gap = 2.2
+
+[packages.ERJ-1210]
+# 1210 inch / 3225 metric.  Tolerances: L+-0.20 W+-0.20 T+-0.10 a,b+-0.20
+# ERJ14, ERJ14N, ERJ14B/14R(S/Q), ERJL14
+manufacturer = "Panasonic"
+case_inch = "1210"
+case_metric = "3225"
+body_l = 3.20
+body_w = 2.50
+height = 0.60
+height_max = 0.70
+terminal_a = 0.50
+terminal_b = 0.50
+terminal_l = 0.50
+# land pattern: Panasonic AOA0000C90 p.5 'Recommended Land Pattern', row 3225/1210: a (gap) = 2 to 2.4, b (outer span) = 4.4 to 5, c (pad width) = 1.8 to 2.8
+# (range midpoints used) pad_l = (b - a) / 2 = (4.7 - 2.2) / 2 = 1.25
+pad_span = 4.7
+pad_l = 1.25
+pad_w = 2.3
+pad_gap = 2.2
+
+[packages.ERJ-1812]
+# 1812 inch / 4532 metric.  Tolerances: L+-0.20 W+-0.20 T+-0.10 a,b+-0.20
+# ERJ12, ERJ12N, ERJ12R(S/Q), ERJL12
+manufacturer = "Panasonic"
+case_inch = "1812"
+case_metric = "4532"
+body_l = 4.50
+body_w = 3.20
+height = 0.60
+height_max = 0.70
+terminal_a = 0.50
+terminal_b = 0.50
+terminal_l = 0.50
+# land pattern: Panasonic AOA0000C90 p.5 'Recommended Land Pattern', row 4532/1812: a (gap) = 3.3 to 3.7, b (outer span) = 5.7 to 6.5, c (pad width) = 2.3 to 3.5
+# (range midpoints used) pad_l = (b - a) / 2 = (6.1 - 3.5) / 2 = 1.3
+pad_span = 6.1
+pad_l = 1.3
+pad_w = 2.9
+pad_gap = 3.5
+
+[packages.ERJ-2010]
+# 2010 inch / 5025 metric.  Tolerances: L+-0.20 W+-0.20 T+-0.10 a,b+-0.20
+# ERJ12Z, ERJ12S, ERJ12Z(S/Q), ERJL1D
+manufacturer = "Panasonic"
+case_inch = "2010"
+case_metric = "5025"
+body_l = 5.00
+body_w = 2.50
+height = 0.60
+height_max = 0.70
+terminal_a = 0.60
+terminal_b = 0.60
+terminal_l = 0.60
+# land pattern: Panasonic AOA0000C90 p.5 'Recommended Land Pattern', row 5025/2010: a (gap) = 3.6 to 4, b (outer span) = 6.2 to 7, c (pad width) = 1.8 to 2.8
+# (range midpoints used) pad_l = (b - a) / 2 = (6.6 - 3.8) / 2 = 1.4
+pad_span = 6.6
+pad_l = 1.4
+pad_w = 2.3
+pad_gap = 3.8
+
+[packages.ERJ-2512]
+# 2512 inch / 6432 metric.  Tolerances: L+-0.20 W+-0.20 T+-0.10 a+-0.20 b+-0.20
+# ERJ1T, ERJ1TN, ERJ1TR(S/Q)
+manufacturer = "Panasonic"
+case_inch = "2512"
+case_metric = "6432"
+body_l = 6.40
+body_w = 3.20
+height = 0.60
+height_max = 0.70
+terminal_a = 0.65
+terminal_b = 0.60
+terminal_l = 0.60
+# land pattern: Panasonic AOA0000C90 p.5 'Recommended Land Pattern', row 6432/2512: a (gap) = 5 to 5.4, b (outer span) = 7.6 to 8.6, c (pad width) = 2.3 to 3.5
+# (range midpoints used) pad_l = (b - a) / 2 = (8.1 - 5.2) / 2 = 1.45
+pad_span = 8.1
+pad_l = 1.45
+pad_w = 2.9
+pad_gap = 5.2
+
+[packages.ERJ-0402-LW]
+# 0402 inch / 1005 metric, current sensing.  Tolerances: L+-0.10 W+0.10/-0.05 T+-0.05 a,b+-0.10
+# ERJ2LW. Panasonic's land table has no ERJ2LW row: ERJ2BW row used (CHECK)
+manufacturer = "Panasonic"
+case_inch = "0402"
+case_metric = "1005"
+body_l = 1.00
+body_w = 0.50
+height = 0.40
+height_max = 0.45
+terminal_a = 0.25
+terminal_b = 0.25
+terminal_l = 0.25
+# land pattern: Panasonic AOA0000C90 p.5 'Recommended Land Pattern', row ERJ2BW 1005/0402: a (gap) = 0.52, b (outer span) = 1.4 to 1.6, c (pad width) = 0.4 to 0.6
+# (range midpoints used) pad_l = (b - a) / 2 = (1.5 - 0.52) / 2 = 0.49
+pad_span = 1.5
+pad_l = 0.49
+pad_w = 0.5
+pad_gap = 0.52
+
+[packages.ERJ-0402-BW]
+# 0402 inch / 1005 metric, current sensing.  Tolerances: L+-0.10 W+0.10/-0.05 T+-0.05 a,b+-0.10
+# ERJ2BW
+manufacturer = "Panasonic"
+case_inch = "0402"
+case_metric = "1005"
+body_l = 1.00
+body_w = 0.50
+height = 0.35
+height_max = 0.40
+terminal_a = 0.24
+terminal_b = 0.24
+terminal_l = 0.24
+# land pattern: Panasonic AOA0000C90 p.5 'Recommended Land Pattern', row ERJ2BW 1005/0402: a (gap) = 0.52, b (outer span) = 1.4 to 1.6, c (pad width) = 0.4 to 0.6
+# (range midpoints used) pad_l = (b - a) / 2 = (1.5 - 0.52) / 2 = 0.49
+pad_span = 1.5
+pad_l = 0.49
+pad_w = 0.5
+pad_gap = 0.52
+
+[packages.ERJ-0603-BW]
+# 0603 inch / 1608 metric, current sensing.  Tolerances: L+-0.15 W+0.15/-0.05 T+-0.10 a+-0.20 b+-0.15
+# ERJ3BW: same body as ERJ-0603, high-power land pattern
+manufacturer = "Panasonic"
+case_inch = "0603"
+case_metric = "1608"
+body_l = 1.60
+body_w = 0.80
+height = 0.45
+height_max = 0.55
+terminal_a = 0.30
+terminal_b = 0.30
+terminal_l = 0.30
+# land pattern: Panasonic AOA0000C90 p.5 'Recommended Land Pattern', row ERJ3BW 1608/0603: a (gap) = 0.5 to 0.8, b (outer span) = 2.5 to 2.7, c (pad width) = 0.9 to 1.1
+# (range midpoints used) pad_l = (b - a) / 2 = (2.6 - 0.65) / 2 = 0.975
+pad_span = 2.6
+pad_l = 0.975
+pad_w = 1
+pad_gap = 0.65
+
+[packages.ERJ-0603-LW5M]
+# 0603 inch / 1608 metric, current sensing.  Tolerances: L+-0.15 W+-0.15 T+-0.10 a,b+-0.20
+# ERJ3LW 5 mohm. No ERJ3LW row in the land table: ERJ3BW row used (CHECK)
+manufacturer = "Panasonic"
+case_inch = "0603"
+case_metric = "1608"
+body_l = 1.60
+body_w = 0.80
+height = 0.55
+height_max = 0.65
+terminal_a = 0.50
+terminal_b = 0.50
+terminal_l = 0.50
+# land pattern: Panasonic AOA0000C90 p.5 'Recommended Land Pattern', row ERJ3BW 1608/0603: a (gap) = 0.5 to 0.8, b (outer span) = 2.5 to 2.7, c (pad width) = 0.9 to 1.1
+# (range midpoints used) pad_l = (b - a) / 2 = (2.6 - 0.65) / 2 = 0.975
+pad_span = 2.6
+pad_l = 0.975
+pad_w = 1
+pad_gap = 0.65
+
+[packages.ERJ-0603-LW10M]
+# 0603 inch / 1608 metric, current sensing.  Tolerances: L+-0.15 W+-0.15 T+-0.10 a,b+-0.20
+# ERJ3LW 10 mohm. No ERJ3LW row in the land table: ERJ3BW row used (CHECK)
+manufacturer = "Panasonic"
+case_inch = "0603"
+case_metric = "1608"
+body_l = 1.60
+body_w = 0.80
+height = 0.55
+height_max = 0.65
+terminal_a = 0.40
+terminal_b = 0.40
+terminal_l = 0.40
+# land pattern: Panasonic AOA0000C90 p.5 'Recommended Land Pattern', row ERJ3BW 1608/0603: a (gap) = 0.5 to 0.8, b (outer span) = 2.5 to 2.7, c (pad width) = 0.9 to 1.1
+# (range midpoints used) pad_l = (b - a) / 2 = (2.6 - 0.65) / 2 = 0.975
+pad_span = 2.6
+pad_l = 0.975
+pad_w = 1
+pad_gap = 0.65
+
+[packages.ERJ-0805-LW]
+# 0805 inch / 2012 metric, current sensing.  Tolerances: L+-0.20 W+-0.20 T+-0.10 a,b+-0.20
+# ERJ6LW. No ERJ6LW row in the land table: ERJ6BW row used (CHECK)
+manufacturer = "Panasonic"
+case_inch = "0805"
+case_metric = "2012"
+body_l = 2.00
+body_w = 1.25
+height = 0.70
+height_max = 0.80
+terminal_a = 0.63
+terminal_b = 0.63
+terminal_l = 0.63
+# land pattern: Panasonic AOA0000C90 p.5 'Recommended Land Pattern', row ERJ6BW 2012/0805: a (gap) = 0.9, b (outer span) = 3.2 to 3.8, c (pad width) = 1.1 to 1.4
+# (range midpoints used) pad_l = (b - a) / 2 = (3.5 - 0.9) / 2 = 1.3
+pad_span = 3.5
+pad_l = 1.3
+pad_w = 1.25
+pad_gap = 0.9
+
+[packages.ERJ-0805-BW]
+# 0805 inch / 2012 metric, current sensing.  Tolerances: L+-0.20 W+-0.20 T+-0.10 a,b+-0.20
+# ERJ6BW
+manufacturer = "Panasonic"
+case_inch = "0805"
+case_metric = "2012"
+body_l = 2.00
+body_w = 1.25
+height = 0.65
+height_max = 0.75
+terminal_a = 0.55
+terminal_b = 0.55
+terminal_l = 0.55
+# land pattern: Panasonic AOA0000C90 p.5 'Recommended Land Pattern', row ERJ6BW 2012/0805: a (gap) = 0.9, b (outer span) = 3.2 to 3.8, c (pad width) = 1.1 to 1.4
+# (range midpoints used) pad_l = (b - a) / 2 = (3.5 - 0.9) / 2 = 1.3
+pad_span = 3.5
+pad_l = 1.3
+pad_w = 1.25
+pad_gap = 0.9
+
+[packages.ERJ-0805-CW-A]
+# 0805 inch / 2012 metric, current sensing.  Tolerances: L+-0.20 W+-0.20 T+-0.10 a,b+-0.20
+# ERJ6CW 10..13 mohm. No ERJ6CW row in the land table: ERJ6BW row used (CHECK)
+manufacturer = "Panasonic"
+case_inch = "0805"
+case_metric = "2012"
+body_l = 2.05
+body_w = 1.30
+height = 0.65
+height_max = 0.75
+terminal_a = 0.60
+terminal_b = 0.60
+terminal_l = 0.60
+# land pattern: Panasonic AOA0000C90 p.5 'Recommended Land Pattern', row ERJ6BW 2012/0805: a (gap) = 0.9, b (outer span) = 3.2 to 3.8, c (pad width) = 1.1 to 1.4
+# (range midpoints used) pad_l = (b - a) / 2 = (3.5 - 0.9) / 2 = 1.3
+pad_span = 3.5
+pad_l = 1.3
+pad_w = 1.25
+pad_gap = 0.9
+
+[packages.ERJ-0805-CW-B]
+# 0805 inch / 2012 metric, current sensing.  Tolerances: L+-0.20 W+-0.20 T+-0.10 a,b+-0.20
+# ERJ6CW 15..30 mohm. No ERJ6CW row in the land table: ERJ6BW row used (CHECK)
+manufacturer = "Panasonic"
+case_inch = "0805"
+case_metric = "2012"
+body_l = 2.05
+body_w = 1.30
+height = 0.65
+height_max = 0.75
+terminal_a = 0.45
+terminal_b = 0.45
+terminal_l = 0.45
+# land pattern: Panasonic AOA0000C90 p.5 'Recommended Land Pattern', row ERJ6BW 2012/0805: a (gap) = 0.9, b (outer span) = 3.2 to 3.8, c (pad width) = 1.1 to 1.4
+# (range midpoints used) pad_l = (b - a) / 2 = (3.5 - 0.9) / 2 = 1.3
+pad_span = 3.5
+pad_l = 1.3
+pad_w = 1.25
+pad_gap = 0.9
+
+[packages.ERJ-1206-BW]
+# 1206 inch / 3216 metric, current sensing.  Tolerances: L+-0.20 W+-0.20 T+-0.10 a,b+-0.20
+# ERJ8BW
+manufacturer = "Panasonic"
+case_inch = "1206"
+case_metric = "3216"
+body_l = 3.20
+body_w = 1.60
+height = 0.65
+height_max = 0.75
+terminal_a = 1.00
+terminal_b = 1.00
+terminal_l = 1.00
+# land pattern: Panasonic AOA0000C90 p.5 'Recommended Land Pattern', row ERJ8BW / ERJ8CW(10-16mohm) 3216/1206: a (gap) = 1.2, b (outer span) = 4.4 to 5, c (pad width) = 1.3 to 1.8
+# (range midpoints used) pad_l = (b - a) / 2 = (4.7 - 1.2) / 2 = 1.75
+pad_span = 4.7
+pad_l = 1.75
+pad_w = 1.55
+pad_gap = 1.2
+
+[packages.ERJ-1206-CW-A]
+# 1206 inch / 3216 metric, current sensing.  Tolerances: L+-0.20 W+-0.20 T+-0.10 a,b+-0.20
+# ERJ8CW 10..16 mohm (land row shared with ERJ8BW in Panasonic's table)
+manufacturer = "Panasonic"
+case_inch = "1206"
+case_metric = "3216"
+body_l = 3.20
+body_w = 1.60
+height = 0.65
+height_max = 0.75
+terminal_a = 1.10
+terminal_b = 1.10
+terminal_l = 1.10
+# land pattern: Panasonic AOA0000C90 p.5 'Recommended Land Pattern', row ERJ8BW / ERJ8CW(10-16mohm) 3216/1206: a (gap) = 1.2, b (outer span) = 4.4 to 5, c (pad width) = 1.3 to 1.8
+# (range midpoints used) pad_l = (b - a) / 2 = (4.7 - 1.2) / 2 = 1.75
+pad_span = 4.7
+pad_l = 1.75
+pad_w = 1.55
+pad_gap = 1.2
+
+[packages.ERJ-1206-CW-B]
+# 1206 inch / 3216 metric, current sensing.  Tolerances: L+-0.20 W+-0.20 T+-0.10 a,b+-0.20
+# ERJ8CW 18..50 mohm
+manufacturer = "Panasonic"
+case_inch = "1206"
+case_metric = "3216"
+body_l = 3.20
+body_w = 1.60
+height = 0.65
+height_max = 0.75
+terminal_a = 0.60
+terminal_b = 0.60
+terminal_l = 0.60
+# land pattern: Panasonic AOA0000C90 p.5 'Recommended Land Pattern', row ERJ8CW(18-50mohm) 3216/1206: a (gap) = 2 to 2.6, b (outer span) = 4.4 to 5, c (pad width) = 1.2 to 1.8
+# (range midpoints used) pad_l = (b - a) / 2 = (4.7 - 2.3) / 2 = 1.2
+pad_span = 4.7
+pad_l = 1.2
+pad_w = 1.5
+pad_gap = 2.3
+
+[packages.ERJ-1225-WT]
+# 1225 'inch' name / 3264 metric, ERJA1, WIDE-TERMINAL type.
+# ORIENTATION: the terminals are on the two LONG sides of the body.  Panasonic's L (short side, the dimension between
+# the terminals) is body_l = X, the terminal axis; W (long side) is body_w = Y.  The inch name 1225 etc. is L x W
+# (0.12 x 0.25 in = 3.2 x 6.4 mm).  Tolerances: L+-0.20 W+-0.20 T+-0.10 B1(top)+-0.20 B2(bottom)+-0.15 A1+-0.20 A2+-0.20 P+-0.10 phiD +0.10/-0.20 C 0.4 min
+# ERJA1: 5 interdigitated fingers per terminal (pitch P=1.27, 10 castellations of phi 0.30 along the W edges); A1/A2 = 0.70 are the end-finger offsets, C = 0.4 min gap of the bottom terminals
+# terminal_a = B1 (top side, 0.45), terminal_b = B2 (board side, 1.25)
+manufacturer = "Panasonic"
+orientation = "terminals_on_long_sides"
+case_inch = "1225"
+case_metric = "3264"
+body_l = 3.20
+body_w = 6.40
+height = 0.55
+height_max = 0.65
+terminal_a = 0.45
+terminal_b = 1.25
+terminal_l = 1.25
+# land pattern: AOA0000C90 p.5 'High Power Chip Resistors / Wide Terminal Type'.  The drawing shows two pads stacked
+# along the terminal axis: a = 6.4 = pad extent across the terminals (Y), b = 1.7 = pad length along X (each),
+# c = 0.6 = gap between the pads.  pad_span = 2b + c = 2*1.7 + 0.6 = 4.
+pad_span = 4
+pad_l = 1.7
+pad_w = 6.4
+pad_gap = 0.6
+
+[packages.ERJ-1020-WT]
+# 1020 'inch' name / 2550 metric, ERJB1 (ERJC1/ERJD land pattern identical, not included), WIDE-TERMINAL type.
+# ORIENTATION: the terminals are on the two LONG sides of the body.  Panasonic's L (short side, the dimension between
+# the terminals) is body_l = X, the terminal axis; W (long side) is body_w = Y.  The inch name 1225 etc. is L x W
+# (0.12 x 0.25 in = 3.2 x 6.4 mm).  Tolerances: L+-0.20 W+-0.20 T+-0.20 a+-0.20 b+-0.20
+# terminal_a = a (top side), terminal_b = b (board side)
+manufacturer = "Panasonic"
+orientation = "terminals_on_long_sides"
+case_inch = "1020"
+case_metric = "2550"
+body_l = 2.50
+body_w = 5.00
+height = 0.55
+height_max = 0.75
+terminal_a = 0.25
+terminal_b = 0.90
+terminal_l = 0.90
+# land pattern: AOA0000C90 p.5 'High Power Chip Resistors / Wide Terminal Type'.  The drawing shows two pads stacked
+# along the terminal axis: a = 5 = pad extent across the terminals (Y), b = 1.3 = pad length along X (each),
+# c = 0.75 = gap between the pads.  pad_span = 2b + c = 2*1.3 + 0.75 = 3.35.
+pad_span = 3.35
+pad_l = 1.3
+pad_w = 5
+pad_gap = 0.75
+
+[packages.ERJ-0612-WT]
+# 0612 'inch' name / 1632 metric, ERJB2, WIDE-TERMINAL type.
+# ORIENTATION: the terminals are on the two LONG sides of the body.  Panasonic's L (short side, the dimension between
+# the terminals) is body_l = X, the terminal axis; W (long side) is body_w = Y.  The inch name 1225 etc. is L x W
+# (0.12 x 0.25 in = 3.2 x 6.4 mm).  Tolerances: L+-0.15 W+-0.20; 10 mohm..220 mohm: a 0.30+-0.20 b 0.50+-0.20 T 0.55+-0.15; 5..10 mohm: a,b 0.30+-0.20 T 0.65+-0.15; 220 mohm..1 Mohm: a 0.25+-0.20 b 0.50+-0.20 T 0.55+-0.15
+# values given are the 10 mohm..220 mohm row (the 5..10 mohm row has b=0.30, T=0.65; the >220 mohm row a=0.25)
+manufacturer = "Panasonic"
+orientation = "terminals_on_long_sides"
+case_inch = "0612"
+case_metric = "1632"
+body_l = 1.60
+body_w = 3.20
+height = 0.55
+height_max = 0.70
+terminal_a = 0.30
+terminal_b = 0.50
+terminal_l = 0.50
+# land pattern: AOA0000C90 p.5 'High Power Chip Resistors / Wide Terminal Type'.  The drawing shows two pads stacked
+# along the terminal axis: a = 3.2 = pad extent across the terminals (Y), b = 0.95 = pad length along X (each),
+# c = 0.7 = gap between the pads.  pad_span = 2b + c = 2*0.95 + 0.7 = 2.6.
+pad_span = 2.6
+pad_l = 0.95
+pad_w = 3.2
+pad_gap = 0.7
+
+[packages.ERJ-0508-WT]
+# 0508 'inch' name / 1220 metric, ERJB3, WIDE-TERMINAL type.
+# ORIENTATION: the terminals are on the two LONG sides of the body.  Panasonic's L (short side, the dimension between
+# the terminals) is body_l = X, the terminal axis; W (long side) is body_w = Y.  The inch name 1225 etc. is L x W
+# (0.12 x 0.25 in = 3.2 x 6.4 mm).  Tolerances: L+-0.10 W+-0.15 T+-0.10 a+-0.20 b+-0.20
+# terminal_a = a (top side), terminal_b = b (board side)
+manufacturer = "Panasonic"
+orientation = "terminals_on_long_sides"
+case_inch = "0508"
+case_metric = "1220"
+body_l = 1.25
+body_w = 2.00
+height = 0.50
+height_max = 0.60
+terminal_a = 0.25
+terminal_b = 0.40
+terminal_l = 0.40
+# land pattern: AOA0000C90 p.5 'High Power Chip Resistors / Wide Terminal Type'.  The drawing shows two pads stacked
+# along the terminal axis: a = 2 = pad extent across the terminals (Y), b = 0.8 = pad length along X (each),
+# c = 0.6 = gap between the pads.  pad_span = 2b + c = 2*0.8 + 0.6 = 2.2.
+pad_span = 2.2
+pad_l = 0.8
+pad_w = 2
+pad_gap = 0.6
+

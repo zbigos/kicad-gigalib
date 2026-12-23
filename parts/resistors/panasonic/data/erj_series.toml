@@ -1,0 +1,2257 @@
+# Panasonic ERJ thick film chip resistors: sub-series x size.
+#
+# Sources (industrial.panasonic.com, fetched 2026-12-17; page footers give the revision):
+#   general   AOA0000C301.pdf  'Thick Film Chip Resistors'            22-Dec-22
+#   precision AOA0000C304.pdf  'Precision Thick Film Chip Resistors'  29-May-25
+#   current   AOA0000C313.pdf  'Thick Film Chip Resistors (Low Resistance Type)'  29-Sep-23
+#   wide term AOA0000C325.pdf  'High Power Chip Resistors (Wide Terminal Type)'   24-Feb-22
+#
+# --------------------------------------------------------------- MPN codes ----
+# MPN placeholders:
+#   {R}    resistance code, see the per-family rules below
+#   {TOL}  tolerance letter: D = 0.5 %, F = 1 %, G = 2 %, J = 5 %  (see tol_codes of the series)
+#   {REG}  resistance-region letter (series that have one, rule in the comment of the series)
+# The default packaging suffix is the LAST character of mpn_pattern; packaging_default says what it is.
+# Packaging letters (identical in all four datasheets):
+#   Y  pressed carrier tape W8P2, 20 000 pcs (01005 only);  U on 01005 = embossed W4P1, 40 000 pcs
+#   C  pressed carrier (paper) tape, 2 mm pitch, 15 000 pcs (0201)
+#   X  punched carrier (paper) tape, 2 mm pitch, 10 000 pcs (0402)
+#   V  punched carrier (paper) tape, 4 mm pitch, 5 000 pcs (0603, 0805, 1206, 0612, 0508, ERJL03/06/08)
+#   U  embossed carrier (plastic) tape, 4 mm pitch, 5 000 pcs (1210, 1812, 2010, 1020 ..) or 4 000 pcs (2512, 1225)
+# Default = the (only) letter the datasheet lists for the size; for 01005 Y (20 000 pcs paper) was chosen over U (40 000 pcs).
+#
+# Resistance codes, GENERAL purpose (5 %) series: 3 characters.  First two digits are significant figures,
+#   third = number of zeros; R is the decimal point.  222 = 2.2 kohm, 4R7 = 4.7 ohm, 100 = 10 ohm, 1R0 = 1.0 ohm, 106 = 10 Mohm.
+#   Jumper: tolerance code is the digit 0 and the value is R00: ERJ3GEY0R00V.
+# Resistance codes, PRECISION (1 %, 0.5 %) series: 4 characters.  First three digits significant, fourth = number of zeros,
+#   R is the decimal point.  1002 = 10 kohm, 1000 = 100 ohm, 10R0 = 10.0 ohm, 97R6 = 97.6 ohm, 1R00 = 1.00 ohm, 9R76 = 9.76 ohm.
+# Resistance codes, ERJ*LW/BW/CW: 4 characters R + 3 digits = milliohm: R005 = 5 mohm, R047 = 47 mohm, R100 = 100 mohm.
+# Resistance codes, ERJ*B/*R (S/Q): 3 characters, R is the decimal point: R10 = 0.10 ohm, R22 = 0.22 ohm, 1R0 = 1.0 ohm, 9R1 = 9.1 ohm
+#   (the datasheet says 4 characters, e.g. R102, only for tolerance D, or F outside E24; irrelevant for E24 values).
+# Resistance codes, ERJL (low TCR): 3 characters, M = milliohm, C = 10 milliohm: 20M = 20 mohm, 47M = 47 mohm, 10C = 100 mohm.
+#   {REG} = K for the standard values (20, 22, 33, 39, 47, 50, 100 mohm), U for any other (custom, 1 mohm step) value.
+# Resistance codes, wide terminal ERJA/ERJB: 3 characters (4 when needed): 102 = 1 kohm, 4R7 = 4.7 ohm, R01 = 10 mohm, R015 = 15 mohm,
+#   R005 = 5 mohm.  {REG} = A for R >= 10 ohm, B for 0.22 <= R < 10 ohm, C for 0.01 <= R < 0.22 ohm, D for 0.005 <= R < 0.01 ohm.
+#
+# --------------------------------------------------------------- Fields ----
+# grade: 'Automotive' if Panasonic lists an AEC-Q200 grade for the series, otherwise 'Commercial' (aec_q200 holds the grade).
+# power_W is the rating at 70 C ambient; above 70 C it derates linearly to 0 W at power_derating end temperature.
+# nrfnd = true: Panasonic marks the series 'Not Recommended For New Design' (datasheet Oct 2021 note, sizes 1206 and bigger for the
+#   general and precision families).
+# e_series: 'E24' / 'E96' / 'E24+E96' expanded by the generator within [r_min, r_max]; 'list' = explicit values (ohm).
+# regions: sub-ranges where limits differ (inline tables); the top-level r_min/r_max/power_W are the extremes.
+
+[series.ERJ-XGNJ]
+# XGN general purpose thick film, 5 %.  Datasheet AOA0000C301 (22-Dec-22).
+# No value marking on the body for this size: the marking letter Y is omitted from the MPN (datasheet note).
+# Datasheet: 01005 is not AEC-Q200; E24 only; 1 ohm to 1 Mohm.
+name = "ERJ-XGN"
+family = "general"
+size_code = "XG"
+case_inch = "01005"
+case_metric = "0402"
+package = "ERJ-01005"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJXGNJ{R}Y"
+packaging_default = "Y"
+packaging_note = "pressed paper W8P2, 20 000 pcs"
+tolerance = "5%"
+tcr = "-100..+600 (R<10 ohm), +-300 (10 ohm <= R < 100 ohm), +-200 (R >= 100 ohm)"
+power_W = 0.031
+power_derating = "linear from 70 C to 0 W at 125 C"
+limiting_voltage_V = 15
+max_overload_V = 30
+temp_range = "-55..+125 C"
+r_min = 1
+r_max = 1000000
+e_series = "E24"
+grade = "Commercial"
+aec_q200 = "none"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C301.pdf"
+
+[series.ERJ-XGNJ-JUMPER]
+# XGN jumper (0 ohm), datasheet AOA0000C301 'For Jumper': 50 mohm max, rated current 0.5 A, overload current 1 A.
+# Y marking letter omitted for this size.
+name = "ERJ-XGN jumper"
+family = "general"
+size_code = "XG"
+case_inch = "01005"
+case_metric = "0402"
+package = "ERJ-01005"
+nrfnd = false
+jumper = true
+mpn_pattern = "ERJXGN0R00Y"
+packaging_default = "Y"
+packaging_note = "pressed paper W8P2, 20 000 pcs"
+tolerance = "jumper"
+tcr = "n/a"
+power_W = 0.031
+rated_current_A = 0.5
+max_overload_current_A = 1
+temp_range = "-55..+125 C"
+r_min = 0
+r_max = 0.05
+e_series = "list"
+values = [0.0]
+grade = "Commercial"
+aec_q200 = "none"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C301.pdf"
+
+[series.ERJ-1GNJ]
+# 1GN general purpose thick film, 5 %.  Datasheet AOA0000C301 (22-Dec-22).
+# No value marking on the body for this size: the marking letter Y is omitted from the MPN (datasheet note).
+# 1GN is not AEC-Q200 (datasheet); use 1GJ for automotive.
+name = "ERJ-1GN"
+family = "general"
+size_code = "1G"
+case_inch = "0201"
+case_metric = "0603"
+package = "ERJ-0201"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ1GNJ{R}C"
+packaging_default = "C"
+packaging_note = "pressed paper 2 mm pitch, 15 000 pcs"
+tolerance = "5%"
+tcr = "-100..+600 (R<10 ohm), +-200 (10 ohm..1 Mohm), -400..+150 (R>1 Mohm)"
+power_W = 0.05
+power_derating = "linear from 70 C to 0 W at 125 C"
+limiting_voltage_V = 25
+max_overload_V = 50
+temp_range = "-55..+125 C"
+r_min = 1
+r_max = 10000000
+e_series = "E24"
+grade = "Commercial"
+aec_q200 = "none"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C301.pdf"
+
+[series.ERJ-1GNJ-JUMPER]
+# 1GN jumper (0 ohm), datasheet AOA0000C301 'For Jumper': 50 mohm max, rated current 0.5 A, overload current 1 A.
+# Y marking letter omitted for this size.
+name = "ERJ-1GN jumper"
+family = "general"
+size_code = "1G"
+case_inch = "0201"
+case_metric = "0603"
+package = "ERJ-0201"
+nrfnd = false
+jumper = true
+mpn_pattern = "ERJ1GN0R00C"
+packaging_default = "C"
+packaging_note = "pressed paper 2 mm pitch, 15 000 pcs"
+tolerance = "jumper"
+tcr = "n/a"
+power_W = 0.05
+rated_current_A = 0.5
+max_overload_current_A = 1
+temp_range = "-55..+125 C"
+r_min = 0
+r_max = 0.05
+e_series = "list"
+values = [0.0]
+grade = "Commercial"
+aec_q200 = "none"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C301.pdf"
+
+[series.ERJ-1GJJ]
+# 1GJ general purpose thick film, 5 %.  Datasheet AOA0000C301 (22-Dec-22).
+# No value marking on the body for this size: the marking letter Y is omitted from the MPN (datasheet note).
+# CHECK: 1GJ is the automotive 0201 (AEC-Q200 grade 1); pattern 'ERJ1GJ'+'J'+value is built from the datasheet's code table, not seen quoted in a datasheet.
+name = "ERJ-1GJ"
+family = "general"
+size_code = "1G"
+case_inch = "0201"
+case_metric = "0603"
+package = "ERJ-0201"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ1GJJ{R}C"
+packaging_default = "C"
+packaging_note = "pressed paper 2 mm pitch, 15 000 pcs"
+tolerance = "5%"
+tcr = "-100..+600 (R<10 ohm), +-200 (10 ohm..1 Mohm), -400..+150 (R>1 Mohm)"
+power_W = 0.05
+power_derating = "linear from 70 C to 0 W at 125 C"
+limiting_voltage_V = 25
+max_overload_V = 50
+temp_range = "-55..+125 C"
+r_min = 1
+r_max = 10000000
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 1"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C301.pdf"
+
+[series.ERJ-1GJJ-JUMPER]
+# 1GJ jumper (0 ohm), datasheet AOA0000C301 'For Jumper': 50 mohm max, rated current 0.5 A, overload current 1 A.
+# Y marking letter omitted for this size.
+name = "ERJ-1GJ jumper"
+family = "general"
+size_code = "1G"
+case_inch = "0201"
+case_metric = "0603"
+package = "ERJ-0201"
+nrfnd = false
+jumper = true
+mpn_pattern = "ERJ1GJ0R00C"
+packaging_default = "C"
+packaging_note = "pressed paper 2 mm pitch, 15 000 pcs"
+tolerance = "jumper"
+tcr = "n/a"
+power_W = 0.05
+rated_current_A = 0.5
+max_overload_current_A = 1
+temp_range = "-55..+125 C"
+r_min = 0
+r_max = 0.05
+e_series = "list"
+values = [0.0]
+grade = "Automotive"
+aec_q200 = "Grade 1"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C301.pdf"
+
+[series.ERJ-2GEJ]
+# 2GE general purpose thick film, 5 %.  Datasheet AOA0000C301 (22-Dec-22).
+# No value marking on the body for this size: the marking letter Y is omitted from the MPN (datasheet note).
+# MPN example: ERJ2GEJ103X (10 kohm; Y omitted as the datasheet states for 2GE)
+name = "ERJ-2GE"
+family = "general"
+size_code = "2G"
+case_inch = "0402"
+case_metric = "1005"
+package = "ERJ-0402"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ2GEJ{R}X"
+packaging_default = "X"
+packaging_note = "punched paper 2 mm pitch, 10 000 pcs"
+tolerance = "5%"
+tcr = "-100..+600 (R<10 ohm), +-200 (10 ohm..1 Mohm), -400..+150 (R>1 Mohm)"
+power_W = 0.1
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 50
+max_overload_V = 100
+temp_range = "-55..+155 C"
+r_min = 1
+r_max = 10000000
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C301.pdf"
+
+[series.ERJ-2GEJ-JUMPER]
+# 2GE jumper (0 ohm), datasheet AOA0000C301 'For Jumper': 50 mohm max, rated current 1 A, overload current 2 A.
+# Y marking letter omitted for this size.
+name = "ERJ-2GE jumper"
+family = "general"
+size_code = "2G"
+case_inch = "0402"
+case_metric = "1005"
+package = "ERJ-0402"
+nrfnd = false
+jumper = true
+mpn_pattern = "ERJ2GE0R00X"
+packaging_default = "X"
+packaging_note = "punched paper 2 mm pitch, 10 000 pcs"
+tolerance = "jumper"
+tcr = "n/a"
+power_W = 0.1
+rated_current_A = 1
+max_overload_current_A = 2
+temp_range = "-55..+155 C"
+r_min = 0
+r_max = 0.05
+e_series = "list"
+values = [0.0]
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C301.pdf"
+
+[series.ERJ-3GEYJ]
+# 3GE general purpose thick film, 5 %.  Datasheet AOA0000C301 (22-Dec-22).
+# MPN examples: ERJ3GEYJ102V (datasheet C301 code table), ERJ3GEYJ4R7V (4.7 ohm, distributor listing)
+name = "ERJ-3GE"
+family = "general"
+size_code = "3G"
+case_inch = "0603"
+case_metric = "1608"
+package = "ERJ-0603"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ3GEYJ{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "5%"
+tcr = "-100..+600 (R<10 ohm), +-200 (10 ohm..1 Mohm), -400..+150 (R>1 Mohm)"
+power_W = 0.1
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 75
+max_overload_V = 150
+temp_range = "-55..+155 C"
+r_min = 1
+r_max = 10000000
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C301.pdf"
+
+[series.ERJ-3GEYJ-JUMPER]
+# 3GE jumper (0 ohm), datasheet AOA0000C301 'For Jumper': 50 mohm max, rated current 1 A, overload current 2 A.
+# MPN example: ERJ3GEY0R00V (tolerance code 0, value R00 per datasheet)
+name = "ERJ-3GE jumper"
+family = "general"
+size_code = "3G"
+case_inch = "0603"
+case_metric = "1608"
+package = "ERJ-0603"
+nrfnd = false
+jumper = true
+mpn_pattern = "ERJ3GEY0R00V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "jumper"
+tcr = "n/a"
+power_W = 0.1
+rated_current_A = 1
+max_overload_current_A = 2
+temp_range = "-55..+155 C"
+r_min = 0
+r_max = 0.05
+e_series = "list"
+values = [0.0]
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C301.pdf"
+
+[series.ERJ-6GEYJ]
+# 6GE general purpose thick film, 5 %.  Datasheet AOA0000C301 (22-Dec-22).
+name = "ERJ-6GE"
+family = "general"
+size_code = "6G"
+case_inch = "0805"
+case_metric = "2012"
+package = "ERJ-0805"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ6GEYJ{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "5%"
+tcr = "-100..+600 (R<10 ohm), +-200 (10 ohm..1 Mohm), -400..+150 (R>1 Mohm)"
+power_W = 0.125
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 150
+max_overload_V = 200
+temp_range = "-55..+155 C"
+r_min = 1
+r_max = 10000000
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C301.pdf"
+
+[series.ERJ-6GEYJ-JUMPER]
+# 6GE jumper (0 ohm), datasheet AOA0000C301 'For Jumper': 50 mohm max, rated current 2 A, overload current 4 A.
+name = "ERJ-6GE jumper"
+family = "general"
+size_code = "6G"
+case_inch = "0805"
+case_metric = "2012"
+package = "ERJ-0805"
+nrfnd = false
+jumper = true
+mpn_pattern = "ERJ6GEY0R00V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "jumper"
+tcr = "n/a"
+power_W = 0.125
+rated_current_A = 2
+max_overload_current_A = 4
+temp_range = "-55..+155 C"
+r_min = 0
+r_max = 0.05
+e_series = "list"
+values = [0.0]
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C301.pdf"
+
+[series.ERJ-8GEYJ]
+# 8GE general purpose thick film, 5 %.  Datasheet AOA0000C301 (22-Dec-22).
+# NRFND: not recommended for new design (datasheet, Oct 2021).
+name = "ERJ-8GE"
+family = "general"
+size_code = "8G"
+case_inch = "1206"
+case_metric = "3216"
+package = "ERJ-1206"
+nrfnd = true
+jumper = false
+mpn_pattern = "ERJ8GEYJ{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "5%"
+tcr = "-100..+600 (R<10 ohm), +-200 (10 ohm..1 Mohm), -400..+150 (R>1 Mohm)"
+power_W = 0.25
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 200
+max_overload_V = 400
+temp_range = "-55..+155 C"
+r_min = 1
+r_max = 10000000
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C301.pdf"
+
+[series.ERJ-8GEYJ-JUMPER]
+# 8GE jumper (0 ohm), datasheet AOA0000C301 'For Jumper': 50 mohm max, rated current 2 A, overload current 4 A.
+name = "ERJ-8GE jumper"
+family = "general"
+size_code = "8G"
+case_inch = "1206"
+case_metric = "3216"
+package = "ERJ-1206"
+nrfnd = true
+jumper = true
+mpn_pattern = "ERJ8GEY0R00V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "jumper"
+tcr = "n/a"
+power_W = 0.25
+rated_current_A = 2
+max_overload_current_A = 4
+temp_range = "-55..+155 C"
+r_min = 0
+r_max = 0.05
+e_series = "list"
+values = [0.0]
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C301.pdf"
+
+[series.ERJ-14YJ]
+# 14 general purpose thick film, 5 %.  Datasheet AOA0000C301 (22-Dec-22).
+# NRFND: not recommended for new design (datasheet, Oct 2021).
+name = "ERJ-14"
+family = "general"
+size_code = "14"
+case_inch = "1210"
+case_metric = "3225"
+package = "ERJ-1210"
+nrfnd = true
+jumper = false
+mpn_pattern = "ERJ14YJ{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "5%"
+tcr = "-100..+600 (R<10 ohm), +-200 (10 ohm..1 Mohm), -400..+150 (R>1 Mohm)"
+power_W = 0.5
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 200
+max_overload_V = 400
+temp_range = "-55..+155 C"
+r_min = 1
+r_max = 10000000
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C301.pdf"
+
+[series.ERJ-14YJ-JUMPER]
+# 14 jumper (0 ohm), datasheet AOA0000C301 'For Jumper': 50 mohm max, rated current 2 A, overload current 4 A.
+name = "ERJ-14 jumper"
+family = "general"
+size_code = "14"
+case_inch = "1210"
+case_metric = "3225"
+package = "ERJ-1210"
+nrfnd = true
+jumper = true
+mpn_pattern = "ERJ14Y0R00U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "jumper"
+tcr = "n/a"
+power_W = 0.5
+rated_current_A = 2
+max_overload_current_A = 4
+temp_range = "-55..+155 C"
+r_min = 0
+r_max = 0.05
+e_series = "list"
+values = [0.0]
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C301.pdf"
+
+[series.ERJ-12YJ]
+# 12 general purpose thick film, 5 %.  Datasheet AOA0000C301 (22-Dec-22).
+# NRFND: not recommended for new design (datasheet, Oct 2021).
+name = "ERJ-12"
+family = "general"
+size_code = "12"
+case_inch = "1812"
+case_metric = "4532"
+package = "ERJ-1812"
+nrfnd = true
+jumper = false
+mpn_pattern = "ERJ12YJ{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "5%"
+tcr = "-100..+600 (R<10 ohm), +-200 (10 ohm..1 Mohm), -400..+150 (R>1 Mohm)"
+power_W = 0.75
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 200
+max_overload_V = 500
+temp_range = "-55..+155 C"
+r_min = 1
+r_max = 10000000
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C301.pdf"
+
+[series.ERJ-12YJ-JUMPER]
+# 12 jumper (0 ohm), datasheet AOA0000C301 'For Jumper': 50 mohm max, rated current 2 A, overload current 4 A.
+name = "ERJ-12 jumper"
+family = "general"
+size_code = "12"
+case_inch = "1812"
+case_metric = "4532"
+package = "ERJ-1812"
+nrfnd = true
+jumper = true
+mpn_pattern = "ERJ12Y0R00U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "jumper"
+tcr = "n/a"
+power_W = 0.75
+rated_current_A = 2
+max_overload_current_A = 4
+temp_range = "-55..+155 C"
+r_min = 0
+r_max = 0.05
+e_series = "list"
+values = [0.0]
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C301.pdf"
+
+[series.ERJ-12ZYJ]
+# 12Z general purpose thick film, 5 %.  Datasheet AOA0000C301 (22-Dec-22).
+# NRFND: not recommended for new design (datasheet, Oct 2021).
+name = "ERJ-12Z"
+family = "general"
+size_code = "12Z"
+case_inch = "2010"
+case_metric = "5025"
+package = "ERJ-2010"
+nrfnd = true
+jumper = false
+mpn_pattern = "ERJ12ZYJ{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "5%"
+tcr = "-100..+600 (R<10 ohm), +-200 (10 ohm..1 Mohm), -400..+150 (R>1 Mohm)"
+power_W = 0.75
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 200
+max_overload_V = 500
+temp_range = "-55..+155 C"
+r_min = 1
+r_max = 10000000
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C301.pdf"
+
+[series.ERJ-12ZYJ-JUMPER]
+# 12Z jumper (0 ohm), datasheet AOA0000C301 'For Jumper': 50 mohm max, rated current 2 A, overload current 4 A.
+name = "ERJ-12Z jumper"
+family = "general"
+size_code = "12Z"
+case_inch = "2010"
+case_metric = "5025"
+package = "ERJ-2010"
+nrfnd = true
+jumper = true
+mpn_pattern = "ERJ12ZY0R00U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "jumper"
+tcr = "n/a"
+power_W = 0.75
+rated_current_A = 2
+max_overload_current_A = 4
+temp_range = "-55..+155 C"
+r_min = 0
+r_max = 0.05
+e_series = "list"
+values = [0.0]
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C301.pdf"
+
+[series.ERJ-1TYJ]
+# 1T general purpose thick film, 5 %.  Datasheet AOA0000C301 (22-Dec-22).
+# NRFND: not recommended for new design (datasheet, Oct 2021).
+name = "ERJ-1T"
+family = "general"
+size_code = "1T"
+case_inch = "2512"
+case_metric = "6432"
+package = "ERJ-2512"
+nrfnd = true
+jumper = false
+mpn_pattern = "ERJ1TYJ{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 4 000 pcs"
+tolerance = "5%"
+tcr = "-100..+600 (R<10 ohm), +-200 (10 ohm..1 Mohm), -400..+150 (R>1 Mohm)"
+power_W = 1
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 200
+max_overload_V = 500
+temp_range = "-55..+155 C"
+r_min = 1
+r_max = 1000000
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C301.pdf"
+
+[series.ERJ-1TYJ-JUMPER]
+# 1T jumper (0 ohm), datasheet AOA0000C301 'For Jumper': 50 mohm max, rated current 2 A, overload current 4 A.
+name = "ERJ-1T jumper"
+family = "general"
+size_code = "1T"
+case_inch = "2512"
+case_metric = "6432"
+package = "ERJ-2512"
+nrfnd = true
+jumper = true
+mpn_pattern = "ERJ1TY0R00U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 4 000 pcs"
+tolerance = "jumper"
+tcr = "n/a"
+power_W = 1
+rated_current_A = 2
+max_overload_current_A = 4
+temp_range = "-55..+155 C"
+r_min = 0
+r_max = 0.05
+e_series = "list"
+values = [0.0]
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C301.pdf"
+
+[series.ERJ-XGNF]
+# XGN precision thick film, 1 %.  Datasheet AOA0000C304 (29-May-25).  4-character resistance code.
+# Datasheet: below 10 ohm 'please contact us' (footnote *4); no AEC-Q200 for XGN / 1GN.
+name = "ERJ-XGN"
+family = "precision"
+size_code = "XG"
+case_inch = "01005"
+case_metric = "0402"
+package = "ERJ-01005"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJXGNF{R}Y"
+packaging_default = "Y"
+packaging_note = "pressed paper W8P2, 20 000 pcs"
+tolerance = "1%"
+tcr = "+-300 (R<100 ohm), +-200 (R>=100 ohm)"
+power_W = 0.031
+power_derating = "linear from 70 C to 0 W at 125 C"
+limiting_voltage_V = 15
+max_overload_V = 30
+temp_range = "-55..+125 C"
+r_min = 10
+r_max = 1000000.0
+e_series = "E24+E96"
+grade = "Commercial"
+aec_q200 = "none"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+
+[series.ERJ-1GNF]
+# 1GN precision thick film, 1 %.  Datasheet AOA0000C304 (29-May-25).  4-character resistance code.
+# Datasheet: below 10 ohm 'please contact us' (footnote *4); no AEC-Q200 for XGN / 1GN.
+name = "ERJ-1GN"
+family = "precision"
+size_code = "1G"
+case_inch = "0201"
+case_metric = "0603"
+package = "ERJ-0201"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ1GNF{R}C"
+packaging_default = "C"
+packaging_note = "pressed paper 2 mm pitch, 15 000 pcs"
+tolerance = "1%"
+tcr = "+-200"
+power_W = 0.05
+power_derating = "linear from 70 C to 0 W at 125 C"
+limiting_voltage_V = 25
+max_overload_V = 50
+temp_range = "-55..+125 C"
+r_min = 10
+r_max = 1000000.0
+e_series = "E24+E96"
+grade = "Commercial"
+aec_q200 = "none"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+
+[series.ERJ-1GJF]
+# 1GJ precision thick film, 1 %.  Datasheet AOA0000C304 (29-May-25).  4-character resistance code.
+# CHECK: 1GJ is the automotive 0201; pattern built from the code table.
+name = "ERJ-1GJ"
+family = "precision"
+size_code = "1G"
+case_inch = "0201"
+case_metric = "0603"
+package = "ERJ-0201"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ1GJF{R}C"
+packaging_default = "C"
+packaging_note = "pressed paper 2 mm pitch, 15 000 pcs"
+tolerance = "1%"
+tcr = "+-200"
+power_W = 0.05
+power_derating = "linear from 70 C to 0 W at 125 C"
+limiting_voltage_V = 25
+max_overload_V = 50
+temp_range = "-55..+125 C"
+r_min = 10
+r_max = 1000000.0
+e_series = "E24+E96"
+grade = "Automotive"
+aec_q200 = "Grade 1"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+
+[series.ERJ-2RCF]
+# 2RC precision thick film, 1 %.  Datasheet AOA0000C304 (29-May-25).  4-character resistance code.
+name = "ERJ-2RC"
+family = "precision"
+size_code = "2R"
+case_inch = "0402"
+case_metric = "1005"
+package = "ERJ-0402"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ2RCF{R}X"
+packaging_default = "X"
+packaging_note = "punched paper 2 mm pitch, 10 000 pcs"
+tolerance = "1%"
+tcr = "-100..+600"
+power_W = 0.1
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 50
+max_overload_V = 100
+temp_range = "-55..+155 C"
+r_min = 1
+r_max = 9.76
+e_series = "E24+E96"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+
+[series.ERJ-2RKF]
+# 2RK precision thick film, 1 %.  Datasheet AOA0000C304 (29-May-25).  4-character resistance code.
+# MPN example: ERJ2RKF2201X (2.2 kohm, 1 %; vendor copy of the Panasonic datasheet)
+name = "ERJ-2RK"
+family = "precision"
+size_code = "2R"
+case_inch = "0402"
+case_metric = "1005"
+package = "ERJ-0402"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ2RKF{R}X"
+packaging_default = "X"
+packaging_note = "punched paper 2 mm pitch, 10 000 pcs"
+tolerance = "1%"
+tcr = "+-100"
+power_W = 0.1
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 50
+max_overload_V = 100
+temp_range = "-55..+155 C"
+r_min = 10
+r_max = 1000000.0
+e_series = "E24+E96"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+
+[series.ERJ-3EKF]
+# 3EK precision thick film, 1 %.  Datasheet AOA0000C304 (29-May-25).  4-character resistance code.
+# MPN example: ERJ3EKF9R76V (9.76 ohm, by code rule), ERJ3EKF1002V
+name = "ERJ-3EK"
+family = "precision"
+size_code = "3E"
+case_inch = "0603"
+case_metric = "1608"
+package = "ERJ-0603"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ3EKF{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1%"
+tcr = "+-100"
+power_W = 0.1
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 75
+max_overload_V = 150
+temp_range = "-55..+155 C"
+r_min = 10
+r_max = 1000000.0
+e_series = "E24+E96"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+
+[series.ERJ-6ENF]
+# 6EN precision thick film, 1 %.  Datasheet AOA0000C304 (29-May-25).  4-character resistance code.
+name = "ERJ-6EN"
+family = "precision"
+size_code = "6E"
+case_inch = "0805"
+case_metric = "2012"
+package = "ERJ-0805"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ6ENF{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1%"
+tcr = "+-100"
+power_W = 0.125
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 150
+max_overload_V = 200
+temp_range = "-55..+155 C"
+r_min = 10
+r_max = 2200000.0
+e_series = "E24+E96"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+
+[series.ERJ-8ENF]
+# 8EN precision thick film, 1 %.  Datasheet AOA0000C304 (29-May-25).  4-character resistance code.
+# NRFND: not recommended for new design.  Packaging letter for 1210/1812/2010 (U, 5 000 pcs) and 2512 (U, 4 000 pcs): CHECK, read from the general-purpose datasheet's packaging table; the precision table was cut off in the render.
+# MPN example: ERJ8ENF1002V (datasheet C304 code table)
+name = "ERJ-8EN"
+family = "precision"
+size_code = "8E"
+case_inch = "1206"
+case_metric = "3216"
+package = "ERJ-1206"
+nrfnd = true
+jumper = false
+mpn_pattern = "ERJ8ENF{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1%"
+tcr = "+-100"
+power_W = 0.25
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 200
+max_overload_V = 400
+temp_range = "-55..+155 C"
+r_min = 10
+r_max = 2200000.0
+e_series = "E24+E96"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+
+[series.ERJ-14NF]
+# 14N precision thick film, 1 %.  Datasheet AOA0000C304 (29-May-25).  4-character resistance code.
+# NRFND: not recommended for new design.  Packaging letter for 1210/1812/2010 (U, 5 000 pcs) and 2512 (U, 4 000 pcs): CHECK, read from the general-purpose datasheet's packaging table; the precision table was cut off in the render.
+name = "ERJ-14N"
+family = "precision"
+size_code = "14"
+case_inch = "1210"
+case_metric = "3225"
+package = "ERJ-1210"
+nrfnd = true
+jumper = false
+mpn_pattern = "ERJ14NF{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "1%"
+tcr = "+-100"
+power_W = 0.5
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 200
+max_overload_V = 400
+temp_range = "-55..+155 C"
+r_min = 10
+r_max = 1000000.0
+e_series = "E24+E96"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+
+[series.ERJ-12NF]
+# 12N precision thick film, 1 %.  Datasheet AOA0000C304 (29-May-25).  4-character resistance code.
+# NRFND: not recommended for new design.  Packaging letter for 1210/1812/2010 (U, 5 000 pcs) and 2512 (U, 4 000 pcs): CHECK, read from the general-purpose datasheet's packaging table; the precision table was cut off in the render.
+name = "ERJ-12N"
+family = "precision"
+size_code = "12"
+case_inch = "1812"
+case_metric = "4532"
+package = "ERJ-1812"
+nrfnd = true
+jumper = false
+mpn_pattern = "ERJ12NF{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "1%"
+tcr = "+-100"
+power_W = 0.75
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 200
+max_overload_V = 500
+temp_range = "-55..+155 C"
+r_min = 10
+r_max = 1000000.0
+e_series = "E24+E96"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+
+[series.ERJ-12SF]
+# 12S precision thick film, 1 %.  Datasheet AOA0000C304 (29-May-25).  4-character resistance code.
+# NRFND: not recommended for new design.  Packaging letter for 1210/1812/2010 (U, 5 000 pcs) and 2512 (U, 4 000 pcs): CHECK, read from the general-purpose datasheet's packaging table; the precision table was cut off in the render.
+name = "ERJ-12S"
+family = "precision"
+size_code = "12Z"
+case_inch = "2010"
+case_metric = "5025"
+package = "ERJ-2010"
+nrfnd = true
+jumper = false
+mpn_pattern = "ERJ12SF{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "1%"
+tcr = "+-100"
+power_W = 0.75
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 200
+max_overload_V = 500
+temp_range = "-55..+155 C"
+r_min = 10
+r_max = 1000000.0
+e_series = "E24+E96"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+
+[series.ERJ-1TNF]
+# 1TN precision thick film, 1 %.  Datasheet AOA0000C304 (29-May-25).  4-character resistance code.
+# NRFND: not recommended for new design.  Packaging letter for 1210/1812/2010 (U, 5 000 pcs) and 2512 (U, 4 000 pcs): CHECK, read from the general-purpose datasheet's packaging table; the precision table was cut off in the render.
+name = "ERJ-1TN"
+family = "precision"
+size_code = "1T"
+case_inch = "2512"
+case_metric = "6432"
+package = "ERJ-2512"
+nrfnd = true
+jumper = false
+mpn_pattern = "ERJ1TNF{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 4 000 pcs"
+tolerance = "1%"
+tcr = "+-100"
+power_W = 1
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 200
+max_overload_V = 500
+temp_range = "-55..+155 C"
+r_min = 10
+r_max = 1000000.0
+e_series = "E24+E96"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+
+[series.ERJ-1RHD]
+# 1RH precision thick film, 0.5 %, TCR code in the MPN (H/B = +-50, K/E = +-100).  Datasheet AOA0000C304 (29-May-25).
+# Datasheet: ERJ1R is not AEC-Q200; category temperature -55..+125 C.
+name = "ERJ-1RH"
+family = "precision"
+size_code = "1R"
+case_inch = "0201"
+case_metric = "0603"
+package = "ERJ-0201"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ1RHD{R}C"
+packaging_default = "C"
+packaging_note = "pressed paper 2 mm pitch, 15 000 pcs"
+tolerance = "0.5%"
+tcr = "+-50"
+power_W = 0.05
+power_derating = "linear from 70 C to 0 W at 125 C"
+limiting_voltage_V = 15
+max_overload_V = 30
+temp_range = "-55..+125 C"
+r_min = 1000.0
+r_max = 1000000.0
+e_series = "E24+E96"
+regions = [
+  { r_min = 1000.0, r_max = 1000000.0 },
+]
+grade = "Commercial"
+aec_q200 = "none"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+
+[series.ERJ-2RHD]
+# 2RH precision thick film, 0.5 %, TCR code in the MPN (H/B = +-50, K/E = +-100).  Datasheet AOA0000C304 (29-May-25).
+name = "ERJ-2RH"
+family = "precision"
+size_code = "2R"
+case_inch = "0402"
+case_metric = "1005"
+package = "ERJ-0402"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ2RHD{R}X"
+packaging_default = "X"
+packaging_note = "punched paper 2 mm pitch, 10 000 pcs"
+tolerance = "0.5%"
+tcr = "+-50"
+power_W = 0.1
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 50
+max_overload_V = 100
+temp_range = "-55..+155 C"
+r_min = 100
+r_max = 100000.0
+e_series = "E24+E96"
+regions = [
+  { r_min = 100, r_max = 100000.0 },
+]
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+
+[series.ERJ-2RKD]
+# 2RK precision thick film, 0.5 %, TCR code in the MPN (H/B = +-50, K/E = +-100).  Datasheet AOA0000C304 (29-May-25).
+# Two disjoint ranges: 10..97.6 ohm and 102 k..1 M ohm (the 100 ohm..100 k range belongs to the +-50 ppm sibling).
+name = "ERJ-2RK"
+family = "precision"
+size_code = "2R"
+case_inch = "0402"
+case_metric = "1005"
+package = "ERJ-0402"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ2RKD{R}X"
+packaging_default = "X"
+packaging_note = "punched paper 2 mm pitch, 10 000 pcs"
+tolerance = "0.5%"
+tcr = "+-100"
+power_W = 0.1
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 50
+max_overload_V = 100
+temp_range = "-55..+155 C"
+r_min = 10
+r_max = 1000000.0
+e_series = "E24+E96"
+regions = [
+  { r_min = 10, r_max = 97.6 },
+  { r_min = 102000.0, r_max = 1000000.0 },
+]
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+
+[series.ERJ-3RBD]
+# 3RB precision thick film, 0.5 %, TCR code in the MPN (H/B = +-50, K/E = +-100).  Datasheet AOA0000C304 (29-May-25).
+# MPN example: ERJ3RBD1002V (datasheet C304 code table)
+name = "ERJ-3RB"
+family = "precision"
+size_code = "3R"
+case_inch = "0603"
+case_metric = "1608"
+package = "ERJ-0603"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ3RBD{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "0.5%"
+tcr = "+-50"
+power_W = 0.1
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 75
+max_overload_V = 150
+temp_range = "-55..+155 C"
+r_min = 100
+r_max = 100000.0
+e_series = "E24+E96"
+regions = [
+  { r_min = 100, r_max = 100000.0 },
+]
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+
+[series.ERJ-3RED]
+# 3RE precision thick film, 0.5 %, TCR code in the MPN (H/B = +-50, K/E = +-100).  Datasheet AOA0000C304 (29-May-25).
+# Two disjoint ranges: 10..97.6 ohm and 102 k..1 M ohm (the 100 ohm..100 k range belongs to the +-50 ppm sibling).
+name = "ERJ-3RE"
+family = "precision"
+size_code = "3R"
+case_inch = "0603"
+case_metric = "1608"
+package = "ERJ-0603"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ3RED{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "0.5%"
+tcr = "+-100"
+power_W = 0.1
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 75
+max_overload_V = 150
+temp_range = "-55..+155 C"
+r_min = 10
+r_max = 1000000.0
+e_series = "E24+E96"
+regions = [
+  { r_min = 10, r_max = 97.6 },
+  { r_min = 102000.0, r_max = 1000000.0 },
+]
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+
+[series.ERJ-6RBD]
+# 6RB precision thick film, 0.5 %, TCR code in the MPN (H/B = +-50, K/E = +-100).  Datasheet AOA0000C304 (29-May-25).
+name = "ERJ-6RB"
+family = "precision"
+size_code = "6R"
+case_inch = "0805"
+case_metric = "2012"
+package = "ERJ-0805"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ6RBD{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "0.5%"
+tcr = "+-50"
+power_W = 0.1
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 150
+max_overload_V = 200
+temp_range = "-55..+155 C"
+r_min = 100
+r_max = 100000.0
+e_series = "E24+E96"
+regions = [
+  { r_min = 100, r_max = 100000.0 },
+]
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+
+[series.ERJ-6RED]
+# 6RE precision thick film, 0.5 %, TCR code in the MPN (H/B = +-50, K/E = +-100).  Datasheet AOA0000C304 (29-May-25).
+# Two disjoint ranges: 10..97.6 ohm and 102 k..1 M ohm (the 100 ohm..100 k range belongs to the +-50 ppm sibling).
+name = "ERJ-6RE"
+family = "precision"
+size_code = "6R"
+case_inch = "0805"
+case_metric = "2012"
+package = "ERJ-0805"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ6RED{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "0.5%"
+tcr = "+-100"
+power_W = 0.1
+power_derating = "linear from 70 C to 0 W at 155 C"
+limiting_voltage_V = 150
+max_overload_V = 200
+temp_range = "-55..+155 C"
+r_min = 10
+r_max = 1000000.0
+e_series = "E24+E96"
+regions = [
+  { r_min = 10, r_max = 97.6 },
+  { r_min = 102000.0, r_max = 1000000.0 },
+]
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+
+[series.ERJ-2LW]
+# ERJ-2LW current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# CHECK: the datasheet says 'please contact us for automotive of ERJ*CW/LW' although the rating table shows AEC-Q200 Grade 1.
+name = "ERJ-2LW"
+family = "current_sense"
+size_code = "2L"
+case_inch = "0402"
+case_metric = "1005"
+package = "ERJ-0402-LW"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ2LW{TOL}{R}X"
+packaging_default = "X"
+packaging_note = "punched paper 2 mm pitch, 10 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "0..+500"
+power_W = 0.2
+power_derating = "linear from 70 C to 0 W at 125 C"
+temp_range = "-55..+125 C"
+r_min = 0.01
+r_max = 0.01
+e_series = "list"
+values = [0.01]
+grade = "Automotive"
+aec_q200 = "Grade 1"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-3LW-5M]
+# ERJ-3LW (5 mohm) current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# The 5 mohm part has terminal a,b = 0.50, the 10 mohm part 0.40, hence two series / packages.
+# CHECK: the datasheet says 'please contact us for automotive of ERJ*CW/LW' although the rating table shows AEC-Q200 Grade 1.
+name = "ERJ-3LW (5 mohm)"
+family = "current_sense"
+size_code = "3L"
+case_inch = "0603"
+case_metric = "1608"
+package = "ERJ-0603-LW5M"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ3LW{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "0..+700"
+power_W = 0.25
+power_derating = "linear from 70 C to 0 W at 125 C"
+temp_range = "-55..+125 C"
+r_min = 0.005
+r_max = 0.005
+e_series = "list"
+values = [0.005]
+grade = "Automotive"
+aec_q200 = "Grade 1"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-3LW-10M]
+# ERJ-3LW (10 mohm) current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# CHECK: the datasheet says 'please contact us for automotive of ERJ*CW/LW' although the rating table shows AEC-Q200 Grade 1.
+name = "ERJ-3LW (10 mohm)"
+family = "current_sense"
+size_code = "3L"
+case_inch = "0603"
+case_metric = "1608"
+package = "ERJ-0603-LW10M"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ3LW{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "0..+300"
+power_W = 0.25
+power_derating = "linear from 70 C to 0 W at 125 C"
+temp_range = "-55..+125 C"
+r_min = 0.01
+r_max = 0.01
+e_series = "list"
+values = [0.01]
+grade = "Automotive"
+aec_q200 = "Grade 1"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-6LW]
+# ERJ-6LW current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# CHECK: the datasheet says 'please contact us for automotive of ERJ*CW/LW' although the rating table shows AEC-Q200 Grade 1.
+name = "ERJ-6LW"
+family = "current_sense"
+size_code = "6L"
+case_inch = "0805"
+case_metric = "2012"
+package = "ERJ-0805-LW"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ6LW{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "0..+300"
+power_W = 0.5
+power_derating = "linear from 70 C to 0 W at 125 C"
+temp_range = "-55..+125 C"
+r_min = 0.005
+r_max = 0.009
+e_series = "list"
+values = [0.005, 0.006, 0.007, 0.008, 0.009]
+grade = "Automotive"
+aec_q200 = "Grade 1"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-2BW]
+# ERJ-2BW current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# Example from the datasheet: ERJ2BWGR047X (G = 2 %, 47 mohm).
+# MPN example: ERJ2BWGR047X (datasheet C313 code table)
+name = "ERJ-2BW"
+family = "current_sense"
+size_code = "2B"
+case_inch = "0402"
+case_metric = "1005"
+package = "ERJ-0402-BW"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ2BW{TOL}{R}X"
+packaging_default = "X"
+packaging_note = "punched paper 2 mm pitch, 10 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "0..+300"
+power_W = 0.25
+power_derating = "linear from 70 C to 0 W at 155 C"
+temp_range = "-55..+155 C"
+r_min = 0.047
+r_max = 0.1
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-3BW]
+# ERJ-3BW current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+name = "ERJ-3BW"
+family = "current_sense"
+size_code = "3B"
+case_inch = "0603"
+case_metric = "1608"
+package = "ERJ-0603-BW"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ3BW{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "0..+250 (20 mohm<=R<39 mohm), 0..+150 (39 mohm<=R<=100 mohm)"
+power_W = 0.33
+power_derating = "linear from 70 C to 0 W at 155 C"
+temp_range = "-55..+155 C"
+r_min = 0.02
+r_max = 0.1
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-6BW]
+# ERJ-6BW current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+name = "ERJ-6BW"
+family = "current_sense"
+size_code = "6B"
+case_inch = "0805"
+case_metric = "2012"
+package = "ERJ-0805-BW"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ6BW{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "0..+300 (10 mohm<=R<15 mohm), 0..+200 (15 mohm<=R<=100 mohm)"
+power_W = 0.5
+power_derating = "linear from 70 C to 0 W at 155 C"
+temp_range = "-55..+155 C"
+r_min = 0.01
+r_max = 0.1
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-8BW]
+# ERJ-8BW current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+name = "ERJ-8BW"
+family = "current_sense"
+size_code = "8B"
+case_inch = "1206"
+case_metric = "3216"
+package = "ERJ-1206-BW"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ8BW{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "0..+200 (10 mohm<=R<20 mohm), 0..+150 (20 mohm<=R<47 mohm), 0..+100 (47 mohm<=R<=100 mohm)"
+power_W = 1.0
+power_derating = "linear from 70 C to 0 W at 155 C"
+temp_range = "-55..+155 C"
+r_min = 0.01
+r_max = 0.1
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-6CW-A]
+# ERJ-6CW (10..13 mohm) current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# Terminal a,b = 0.60 for 10..13 mohm, 0.45 for 15..30 mohm: split in two series.
+# CHECK: the datasheet says 'please contact us for automotive of ERJ*CW/LW' although the rating table shows AEC-Q200 Grade 1.
+name = "ERJ-6CW (10..13 mohm)"
+family = "current_sense"
+size_code = "6C"
+case_inch = "0805"
+case_metric = "2012"
+package = "ERJ-0805-CW-A"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ6CW{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "0.5% / 1% / 2% / 5%"
+tol_codes = { "0.5%" = "D", "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "+-75"
+power_W = 0.5
+power_derating = "linear from 70 C to 0 W at 125 C"
+temp_range = "-55..+125 C"
+r_min = 0.01
+r_max = 0.013
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 1"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-6CW-B]
+# ERJ-6CW (15..30 mohm) current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# CHECK: the datasheet says 'please contact us for automotive of ERJ*CW/LW' although the rating table shows AEC-Q200 Grade 1.
+name = "ERJ-6CW (15..30 mohm)"
+family = "current_sense"
+size_code = "6C"
+case_inch = "0805"
+case_metric = "2012"
+package = "ERJ-0805-CW-B"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ6CW{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "0.5% / 1% / 2% / 5%"
+tol_codes = { "0.5%" = "D", "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "+-75"
+power_W = 0.5
+power_derating = "linear from 70 C to 0 W at 125 C"
+temp_range = "-55..+125 C"
+r_min = 0.015
+r_max = 0.03
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 1"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-8CW-A]
+# ERJ-8CW (10..16 mohm) current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# Terminal a,b = 1.10 and land a = 1.2 for 10..16 mohm; 0.60 and land a = 2.0..2.6 for 18..50 mohm.
+# CHECK: the datasheet says 'please contact us for automotive of ERJ*CW/LW' although the rating table shows AEC-Q200 Grade 1.
+name = "ERJ-8CW (10..16 mohm)"
+family = "current_sense"
+size_code = "8C"
+case_inch = "1206"
+case_metric = "3216"
+package = "ERJ-1206-CW-A"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ8CW{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "+-75"
+power_W = 1.0
+power_derating = "linear from 70 C to 0 W at 125 C"
+temp_range = "-55..+125 C"
+r_min = 0.01
+r_max = 0.016
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 1"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-8CW-B]
+# ERJ-8CW (18..50 mohm) current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# CHECK: the datasheet says 'please contact us for automotive of ERJ*CW/LW' although the rating table shows AEC-Q200 Grade 1.
+name = "ERJ-8CW (18..50 mohm)"
+family = "current_sense"
+size_code = "8C"
+case_inch = "1206"
+case_metric = "3216"
+package = "ERJ-1206-CW-B"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ8CW{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "+-75"
+power_W = 1.0
+power_derating = "linear from 70 C to 0 W at 125 C"
+temp_range = "-55..+125 C"
+r_min = 0.018
+r_max = 0.05
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 1"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-2B]
+# ERJ-2B(S/Q) current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# {REG} = S for 0.10 ohm <= R <= 0.20 ohm, Q for R >= 0.22 ohm (E24, so no overlap).
+name = "ERJ-2B(S/Q)"
+family = "current_sense"
+size_code = "2B"
+case_inch = "0402"
+case_metric = "1005"
+package = "ERJ-0402"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ2B{REG}{TOL}{R}X"
+packaging_default = "X"
+packaging_note = "punched paper 2 mm pitch, 10 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "0.10..0.22 ohm: 0..+300 (S); 0.22..1.0 ohm: 0..+250 (Q)"
+power_W = 0.166
+power_derating = "linear from 70 C to 0 W at 155 C"
+temp_range = "-55..+155 C"
+r_min = 0.1
+r_max = 1.0
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-3B]
+# ERJ-3B(S/Q) current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# {REG} = S for 0.10 ohm <= R <= 0.20 ohm, Q for R >= 0.22 ohm (E24, so no overlap).
+name = "ERJ-3B(S/Q)"
+family = "current_sense"
+size_code = "3B"
+case_inch = "0603"
+case_metric = "1608"
+package = "ERJ-0603"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ3B{REG}{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "0.10..0.22 ohm: 0..+300; 0.22..1.0 ohm: 0..+300; 1.0..9.1 ohm: +-200"
+power_W = 0.25
+power_derating = "linear from 70 C to 0 W at 155 C"
+temp_range = "-55..+155 C"
+r_min = 0.1
+r_max = 9.1
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-6D]
+# ERJ-6D(S/Q) current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# {REG} = S for 0.10 ohm <= R <= 0.20 ohm, Q for R >= 0.22 ohm (E24, so no overlap).
+# Datasheet writes the series as '6DDS/Q' once; the order code table says 6D.  Land: standard 0805 (dimension b in the datasheet is 0.55+-0.25 for 6D).
+name = "ERJ-6D(S/Q)"
+family = "current_sense"
+size_code = "6D"
+case_inch = "0805"
+case_metric = "2012"
+package = "ERJ-0805"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ6D{REG}{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "0.5% / 1% / 2% / 5%"
+tol_codes = { "0.5%" = "D", "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "0.10..0.22 ohm: 0..+150; 0.22..1.0 ohm: 0..+100; 1.0..9.1 ohm: +-100"
+power_W = 0.5
+power_derating = "linear from 70 C to 0 W at 155 C"
+temp_range = "-55..+155 C"
+r_min = 0.1
+r_max = 9.1
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-6B]
+# ERJ-6B(S/Q) current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# {REG} = S for 0.10 ohm <= R <= 0.20 ohm, Q for R >= 0.22 ohm (E24, so no overlap).
+# MPN example: ERJ6BSFR20V (0.20 ohm 1 %, distributor listing)
+name = "ERJ-6B(S/Q)"
+family = "current_sense"
+size_code = "6B"
+case_inch = "0805"
+case_metric = "2012"
+package = "ERJ-0805"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ6B{REG}{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "0.10..0.22 ohm: 0..+250; 0.22..1.0 ohm: 0..+250; 1.0..9.1 ohm: +-200"
+power_W = 0.33
+power_derating = "linear from 70 C to 0 W at 155 C"
+temp_range = "-55..+155 C"
+r_min = 0.1
+r_max = 9.1
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-8B]
+# ERJ-8B(S/Q) current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# {REG} = S for 0.10 ohm <= R <= 0.20 ohm, Q for R >= 0.22 ohm (E24, so no overlap).
+name = "ERJ-8B(S/Q)"
+family = "current_sense"
+size_code = "8B"
+case_inch = "1206"
+case_metric = "3216"
+package = "ERJ-1206"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ8B{REG}{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "0.10..0.22 ohm: 0..+250; 0.22..1.0 ohm: 0..+250; 1.0..9.1 ohm: +-200"
+power_W = 0.5
+power_derating = "linear from 70 C to 0 W at 155 C"
+temp_range = "-55..+155 C"
+r_min = 0.1
+r_max = 9.1
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-14B]
+# ERJ-14B(S/Q) current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# {REG} = S for 0.10 ohm <= R <= 0.20 ohm, Q for R >= 0.22 ohm (E24, so no overlap).
+name = "ERJ-14B(S/Q)"
+family = "current_sense"
+size_code = "14B"
+case_inch = "1210"
+case_metric = "3225"
+package = "ERJ-1210"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ14B{REG}{TOL}{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "0.10..0.22 ohm: 0..+200; 0.22..1.0 ohm: 0..+200; 1.0..9.1 ohm: +-100"
+power_W = 0.5
+power_derating = "linear from 70 C to 0 W at 155 C"
+temp_range = "-55..+155 C"
+r_min = 0.1
+r_max = 9.1
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-3R]
+# ERJ-3R(S/Q) current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# {REG} = S for 0.10 ohm <= R <= 0.20 ohm, Q for R >= 0.22 ohm (E24, so no overlap).
+# 'R' here is the Panasonic standard-type code of this low-ohm family, not the precision ERJ3R series (ERJ3RB/RE) of the same prefix.
+name = "ERJ-3R(S/Q)"
+family = "current_sense"
+size_code = "3R"
+case_inch = "0603"
+case_metric = "1608"
+package = "ERJ-0603"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ3R{REG}{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "0.10..0.22 ohm: 0..+300; 0.22..1.0 ohm: 0..+300; 1.0..9.1 ohm: +-200"
+power_W = 0.1
+power_derating = "linear from 70 C to 0 W at 155 C"
+temp_range = "-55..+155 C"
+r_min = 0.1
+r_max = 9.1
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-6R]
+# ERJ-6R(S/Q) current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# {REG} = S for 0.10 ohm <= R <= 0.20 ohm, Q for R >= 0.22 ohm (E24, so no overlap).
+# Same prefix as the precision ERJ6R series (ERJ6RB/RE); the region letter S/Q distinguishes them.
+name = "ERJ-6R(S/Q)"
+family = "current_sense"
+size_code = "6R"
+case_inch = "0805"
+case_metric = "2012"
+package = "ERJ-0805"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ6R{REG}{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "0.10..0.22 ohm: 0..+250; 0.22..1.0 ohm: 0..+250; 1.0..9.1 ohm: +-200"
+power_W = 0.125
+power_derating = "linear from 70 C to 0 W at 155 C"
+temp_range = "-55..+155 C"
+r_min = 0.1
+r_max = 9.1
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-8R]
+# ERJ-8R(S/Q) current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# {REG} = S for 0.10 ohm <= R <= 0.20 ohm, Q for R >= 0.22 ohm (E24, so no overlap).
+# Datasheet example: ERJ8RQFR22V (0.22 ohm 1 %).
+# MPN example: ERJ8RQFR22V (datasheet C313 code table)
+name = "ERJ-8R(S/Q)"
+family = "current_sense"
+size_code = "8R"
+case_inch = "1206"
+case_metric = "3216"
+package = "ERJ-1206"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ8R{REG}{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "0.10..0.22 ohm: 0..+250; 0.22..1.0 ohm: 0..+250; 1.0..9.1 ohm: +-200"
+power_W = 0.25
+power_derating = "linear from 70 C to 0 W at 155 C"
+temp_range = "-55..+155 C"
+r_min = 0.1
+r_max = 9.1
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-14R]
+# ERJ-14R(S/Q) current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# {REG} = S for 0.10 ohm <= R <= 0.20 ohm, Q for R >= 0.22 ohm (E24, so no overlap).
+name = "ERJ-14R(S/Q)"
+family = "current_sense"
+size_code = "14R"
+case_inch = "1210"
+case_metric = "3225"
+package = "ERJ-1210"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ14R{REG}{TOL}{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "0.10..0.22 ohm: 0..+200; 0.22..1.0 ohm: 0..+200; 1.0..9.1 ohm: +-100"
+power_W = 0.25
+power_derating = "linear from 70 C to 0 W at 155 C"
+temp_range = "-55..+155 C"
+r_min = 0.1
+r_max = 9.1
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-12R]
+# ERJ-12R(S/Q) current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# {REG} = S for 0.10 ohm <= R <= 0.20 ohm, Q for R >= 0.22 ohm (E24, so no overlap).
+name = "ERJ-12R(S/Q)"
+family = "current_sense"
+size_code = "12R"
+case_inch = "1812"
+case_metric = "4532"
+package = "ERJ-1812"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ12R{REG}{TOL}{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "0.10..0.22 ohm: 0..+200; 0.22..1.0 ohm: 0..+200; 1.0..9.1 ohm: +-100"
+power_W = 0.5
+power_derating = "linear from 70 C to 0 W at 155 C"
+temp_range = "-55..+155 C"
+r_min = 0.1
+r_max = 9.1
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-12Z]
+# ERJ-12Z(S/Q) current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# {REG} = S for 0.10 ohm <= R <= 0.20 ohm, Q for R >= 0.22 ohm (E24, so no overlap).
+name = "ERJ-12Z(S/Q)"
+family = "current_sense"
+size_code = "12Z"
+case_inch = "2010"
+case_metric = "5025"
+package = "ERJ-2010"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ12Z{REG}{TOL}{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "0.10..0.22 ohm: 0..+200; 0.22..1.0 ohm: 0..+200; 1.0..9.1 ohm: +-100"
+power_W = 0.5
+power_derating = "linear from 70 C to 0 W at 155 C"
+temp_range = "-55..+155 C"
+r_min = 0.1
+r_max = 9.1
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-1TR]
+# ERJ-1TR(S/Q) current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# {REG} = S for 0.10 ohm <= R <= 0.20 ohm, Q for R >= 0.22 ohm (E24, so no overlap).
+name = "ERJ-1TR(S/Q)"
+family = "current_sense"
+size_code = "1TR"
+case_inch = "2512"
+case_metric = "6432"
+package = "ERJ-2512"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJ1TR{REG}{TOL}{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 4 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "0.10..0.22 ohm: 0..+200; 0.22..1.0 ohm: 0..+200; 1.0..9.1 ohm: +-100"
+power_W = 1.0
+power_derating = "linear from 70 C to 0 W at 155 C"
+temp_range = "-55..+155 C"
+r_min = 0.1
+r_max = 9.1
+e_series = "E24"
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-L03]
+# ERJ-L03 current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# Low-TCR type.  {REG} = K for the standard values, U for custom values (1 mohm step) in [r_min, r_max]; the code is M = mohm (50M = 50 mohm), 10C = 100 mohm.
+# Standard values of the datasheet: 20, 22, 33, 39, 47, 50, 100 mohm (those inside the series range are listed in values).
+name = "ERJ-L03"
+family = "current_sense"
+size_code = "L03"
+case_inch = "0603"
+case_metric = "1608"
+package = "ERJ-0603"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJL03{REG}{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 5%"
+tol_codes = { "1%" = "F", "5%" = "J" }
+tcr = "+-200"
+power_W = 0.2
+power_derating = "linear from 70 C to 0 W at 125 C"
+temp_range = "-55..+125 C"
+r_min = 0.047
+r_max = 0.1
+e_series = "list"
+values = [0.047, 0.05, 0.1]
+custom_step_ohm = 0.001
+grade = "Automotive"
+aec_q200 = "Grade 1"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-L06]
+# ERJ-L06 current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# Low-TCR type.  {REG} = K for the standard values, U for custom values (1 mohm step) in [r_min, r_max]; the code is M = mohm (50M = 50 mohm), 10C = 100 mohm.
+# Standard values of the datasheet: 20, 22, 33, 39, 47, 50, 100 mohm (those inside the series range are listed in values).
+name = "ERJ-L06"
+family = "current_sense"
+size_code = "L06"
+case_inch = "0805"
+case_metric = "2012"
+package = "ERJ-0805"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJL06{REG}{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 5%"
+tol_codes = { "1%" = "F", "5%" = "J" }
+tcr = "+-100"
+power_W = 0.25
+power_derating = "linear from 70 C to 0 W at 125 C"
+temp_range = "-55..+125 C"
+r_min = 0.047
+r_max = 0.1
+e_series = "list"
+values = [0.047, 0.05, 0.1]
+custom_step_ohm = 0.001
+grade = "Automotive"
+aec_q200 = "Grade 1"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-L08]
+# ERJ-L08 current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# Low-TCR type.  {REG} = K for the standard values, U for custom values (1 mohm step) in [r_min, r_max]; the code is M = mohm (50M = 50 mohm), 10C = 100 mohm.
+# Standard values of the datasheet: 20, 22, 33, 39, 47, 50, 100 mohm (those inside the series range are listed in values).
+name = "ERJ-L08"
+family = "current_sense"
+size_code = "L08"
+case_inch = "1206"
+case_metric = "3216"
+package = "ERJ-1206"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJL08{REG}{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 5%"
+tol_codes = { "1%" = "F", "5%" = "J" }
+tcr = "+-100"
+power_W = 0.33
+power_derating = "linear from 70 C to 0 W at 125 C"
+temp_range = "-55..+125 C"
+r_min = 0.047
+r_max = 0.1
+e_series = "list"
+values = [0.047, 0.05, 0.1]
+custom_step_ohm = 0.001
+grade = "Automotive"
+aec_q200 = "Grade 1"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-L14]
+# ERJ-L14 current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# Low-TCR type.  {REG} = K for the standard values, U for custom values (1 mohm step) in [r_min, r_max]; the code is M = mohm (50M = 50 mohm), 10C = 100 mohm.
+# Standard values of the datasheet: 20, 22, 33, 39, 47, 50, 100 mohm (those inside the series range are listed in values).
+# MPN examples: ERJL14KJ50MU (datasheet C313 code table), ERJL14KF20MU (distributor listing)
+name = "ERJ-L14"
+family = "current_sense"
+size_code = "L14"
+case_inch = "1210"
+case_metric = "3225"
+package = "ERJ-1210"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJL14{REG}{TOL}{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 5%"
+tol_codes = { "1%" = "F", "5%" = "J" }
+tcr = "+-300 (R<47 mohm), +-100 (R>=47 mohm)"
+power_W = 0.33
+power_derating = "linear from 70 C to 0 W at 125 C"
+temp_range = "-55..+125 C"
+r_min = 0.02
+r_max = 0.1
+e_series = "list"
+values = [0.02, 0.022, 0.033, 0.039, 0.047, 0.05, 0.1]
+custom_step_ohm = 0.001
+grade = "Automotive"
+aec_q200 = "Grade 1"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-L12]
+# ERJ-L12 current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# Low-TCR type.  {REG} = K for the standard values, U for custom values (1 mohm step) in [r_min, r_max]; the code is M = mohm (50M = 50 mohm), 10C = 100 mohm.
+# Standard values of the datasheet: 20, 22, 33, 39, 47, 50, 100 mohm (those inside the series range are listed in values).
+name = "ERJ-L12"
+family = "current_sense"
+size_code = "L12"
+case_inch = "1812"
+case_metric = "4532"
+package = "ERJ-1812"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJL12{REG}{TOL}{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 5%"
+tol_codes = { "1%" = "F", "5%" = "J" }
+tcr = "+-300 (R<47 mohm), +-100 (R>=47 mohm)"
+power_W = 0.5
+power_derating = "linear from 70 C to 0 W at 125 C"
+temp_range = "-55..+125 C"
+r_min = 0.02
+r_max = 0.1
+e_series = "list"
+values = [0.02, 0.022, 0.033, 0.039, 0.047, 0.05, 0.1]
+custom_step_ohm = 0.001
+grade = "Automotive"
+aec_q200 = "Grade 1"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-L1D]
+# ERJ-L1D current sensing thick film.  Datasheet AOA0000C313 (29-Sep-23).
+# Limiting / overload voltage are not given: RCWV = sqrt(power x R), overload = magnification x RCWV (datasheet notes).
+# Low-TCR type.  {REG} = K for the standard values, U for custom values (1 mohm step) in [r_min, r_max]; the code is M = mohm (50M = 50 mohm), 10C = 100 mohm.
+# Standard values of the datasheet: 20, 22, 33, 39, 47, 50, 100 mohm (those inside the series range are listed in values).
+name = "ERJ-L1D"
+family = "current_sense"
+size_code = "L1D"
+case_inch = "2010"
+case_metric = "5025"
+package = "ERJ-2010"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJL1D{REG}{TOL}{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 5%"
+tol_codes = { "1%" = "F", "5%" = "J" }
+tcr = "+-300 (R<47 mohm), +-100 (R>=47 mohm)"
+power_W = 0.5
+power_derating = "linear from 70 C to 0 W at 125 C"
+temp_range = "-55..+125 C"
+r_min = 0.04
+r_max = 0.1
+e_series = "list"
+values = [0.047, 0.05, 0.1]
+custom_step_ohm = 0.001
+grade = "Automotive"
+aec_q200 = "Grade 1"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+
+[series.ERJ-A1]
+# ERJ-A1 high power chip resistor, wide terminal type.  Datasheet AOA0000C325 (24-Feb-22).
+# Wide terminal: terminals on the two LONG sides of the body (package orientation = terminals_on_long_sides).
+# {REG} = A for R>=10 ohm, B for 0.22<=R<10 ohm, C for 0.01<=R<0.22 ohm, D for 0.005<=R<0.01 ohm; {TOL} = F (1 %), G (2 %), J (5 %).
+# Datasheet example: ERJA1AJ102U (1 kohm, 5 %).  Packaging: embossed 4 000 pcs.
+# MPN examples: ERJA1AJ102U (datasheet C325 code table), ERJA1CFR20U (0.2 ohm 1 %, distributor listing)
+name = "ERJ-A1"
+family = "wide_terminal"
+size_code = "A1"
+case_inch = "1225"
+case_metric = "3264"
+package = "ERJ-1225-WT"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJA1{REG}{TOL}{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 4 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "+-1 %: +-100; +-2/5 %: +-350 (10 mohm<=R<100 mohm), +-200 (100 mohm<=R<=10 kohm)"
+power_W = 1.33
+power_derating = "linear from 70 C ambient to 0 W at 155 C (or from the rated terminal temperature, see regions)"
+limiting_voltage_V = 200
+max_overload_V = 400
+temp_range = "-55..+155 C"
+r_min = 0.01
+r_max = 10000.0
+e_series = "E24"
+regions = [
+  { tolerances = ["1%"], r_min = 0.1, r_max = 10000.0, power_W = 1.33, rated_ambient_C = 70, tcr = "+-100" },
+  { tolerances = ["2%", "5%"], r_min = 0.01, r_max = 10000.0, power_W = 1.33, rated_ambient_C = 70, tcr = "+-350 (R<100 mohm), +-200 (R>=100 mohm)" },
+]
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C325.pdf"
+
+[series.ERJ-B1]
+# ERJ-B1 high power chip resistor, wide terminal type.  Datasheet AOA0000C325 (24-Feb-22).
+# Wide terminal: terminals on the two LONG sides of the body (package orientation = terminals_on_long_sides).
+# {REG} = A for R>=10 ohm, B for 0.22<=R<10 ohm, C for 0.01<=R<0.22 ohm, D for 0.005<=R<0.01 ohm; {TOL} = F (1 %), G (2 %), J (5 %).
+# Embossed 4 mm, 5 000 pcs.  The 2 W rating applies for R <= 10 ohm, 1 W above (terminal temperature 125 C / 95 C).
+name = "ERJ-B1"
+family = "wide_terminal"
+size_code = "B1"
+case_inch = "1020"
+case_metric = "2550"
+package = "ERJ-1020-WT"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJB1{REG}{TOL}{R}U"
+packaging_default = "U"
+packaging_note = "embossed 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "1 %: 10 mohm..22 mohm 0..+350, 22..47 mohm 0..+200, 47..100 mohm 0..+150, 100 mohm..10 kohm +-100; 2/5 %: 10..22 mohm 0..+350, 22 mohm..100 mohm 0..+200, 100 mohm..10 kohm +-200"
+power_W = 2
+power_derating = "linear from 70 C ambient to 0 W at 155 C (or from the rated terminal temperature, see regions)"
+limiting_voltage_V = 200
+max_overload_V = 400
+temp_range = "-55..+155 C"
+r_min = 0.01
+r_max = 10000.0
+e_series = "E24"
+regions = [
+  { tolerances = ["1%", "2%", "5%"], r_min = 0.01, r_max = 10, power_W = 2, rated_ambient_C = 70, rated_terminal_C = 125 },
+  { tolerances = ["1%", "2%", "5%"], r_min = 11, r_max = 10000.0, power_W = 1, rated_ambient_C = 70, rated_terminal_C = 95 },
+]
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C325.pdf"
+
+[series.ERJ-B2]
+# ERJ-B2 high power chip resistor, wide terminal type.  Datasheet AOA0000C325 (24-Feb-22).
+# Wide terminal: terminals on the two LONG sides of the body (package orientation = terminals_on_long_sides).
+# {REG} = A for R>=10 ohm, B for 0.22<=R<10 ohm, C for 0.01<=R<0.22 ohm, D for 0.005<=R<0.01 ohm; {TOL} = F (1 %), G (2 %), J (5 %).
+# CHECK: the datasheet table lists two overlapping rating bases for the same part numbers (1.5 W / 0.75 W at rated TERMINAL temperature, and 1 W / 0.75 W at rated AMBIENT temperature); the datasheet says 'give priority to the rated terminal part temperature' if in doubt.  power_W = 1 is the 70 C ambient rating (R<=10 ohm); power_W_terminal = 1.5 is the rating at rated terminal temperature 125 C (R<=1 kohm).
+# 5 %: additionally 5, 6, 7, 8, 9 mohm (values below the E24 start at 10 mohm).  Packaging: punched paper 4 mm, 5 000 pcs (V).
+# ERJB2 body: 5..10 mohm has a different terminal b = 0.30 / T = 0.65 (see package comment).
+# MPN examples: ERJB2CFR01V (10 mohm 1 %), ERJB2AJ361V (360 ohm 5 %), distributor listings
+name = "ERJ-B2"
+family = "wide_terminal"
+size_code = "B2"
+case_inch = "0612"
+case_metric = "1632"
+package = "ERJ-0612-WT"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJB2{REG}{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "1 %: 10..22 mohm 0..+300, 22..47 mohm 0..+200, 47..100 mohm 0..+150, 100..220 mohm 0..+100, 220 mohm..1 Mohm +-100; 2/5 %: 5..22 mohm 0..+300, 22..47 mohm 0..+200, 47..100 mohm 0..+150, 100..220 mohm 0..+200, 220 mohm..1 Mohm +-200"
+power_W = 1.0
+power_W_terminal = 1.5
+power_derating = "linear from 70 C ambient to 0 W at 155 C (or from the rated terminal temperature, see regions)"
+limiting_voltage_V = 200
+max_overload_V = 400
+temp_range = "-55..+155 C"
+r_min = 0.005
+r_max = 1000000.0
+e_series = "E24"
+regions = [
+  { tolerances = ["1%", "2%", "5%"], r_min = 0.01, r_max = 1000.0, power_W = 1.5, rated_terminal_C = 125 },
+  { tolerances = ["1%", "2%", "5%"], r_min = 1100.0, r_max = 1000000.0, power_W = 0.75, rated_terminal_C = 90 },
+  { tolerances = ["1%", "2%"], r_min = 0.01, r_max = 10, power_W = 1, rated_ambient_C = 70 },
+  { tolerances = ["5%"], r_min = 0.005, r_max = 10, power_W = 1, rated_ambient_C = 70, extra_values = [0.005, 0.006, 0.007, 0.008, 0.009] },
+  { tolerances = ["1%", "2%", "5%"], r_min = 11, r_max = 1000000.0, power_W = 0.75, rated_ambient_C = 70 },
+]
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C325.pdf"
+
+[series.ERJ-B3]
+# ERJ-B3 high power chip resistor, wide terminal type.  Datasheet AOA0000C325 (24-Feb-22).
+# Wide terminal: terminals on the two LONG sides of the body (package orientation = terminals_on_long_sides).
+# {REG} = A for R>=10 ohm, B for 0.22<=R<10 ohm, C for 0.01<=R<0.22 ohm, D for 0.005<=R<0.01 ohm; {TOL} = F (1 %), G (2 %), J (5 %).
+# CHECK: same two rating bases as ERJ-B2: 1 W at rated terminal temperature 105 C, or 0.5 W (R<=1 ohm) / 0.33 W (R>1 ohm) at 70 C ambient.  power_W = 0.5 is the 70 C ambient figure; power_W_terminal = 1.0.
+name = "ERJ-B3"
+family = "wide_terminal"
+size_code = "B3"
+case_inch = "0508"
+case_metric = "1220"
+package = "ERJ-0508-WT"
+nrfnd = false
+jumper = false
+mpn_pattern = "ERJB3{REG}{TOL}{R}V"
+packaging_default = "V"
+packaging_note = "punched paper 4 mm pitch, 5 000 pcs"
+tolerance = "1% / 2% / 5%"
+tol_codes = { "1%" = "F", "2%" = "G", "5%" = "J" }
+tcr = "1 %: 20..47 mohm 0..+300, 47 mohm..1 ohm 0..+200, 1..10 ohm +-100; 2/5 %: 20..47 mohm 0..+300, 47 mohm..1 ohm 0..+200, 1..10 ohm +-200"
+power_W = 0.5
+power_W_terminal = 1.0
+power_derating = "linear from 70 C ambient to 0 W at 155 C (or from the rated terminal temperature, see regions)"
+limiting_voltage_V = 150
+max_overload_V = 200
+temp_range = "-55..+155 C"
+r_min = 0.02
+r_max = 10
+e_series = "E24"
+regions = [
+  { tolerances = ["1%", "2%", "5%"], r_min = 0.02, r_max = 10, power_W = 1, rated_terminal_C = 105 },
+  { tolerances = ["1%", "2%", "5%"], r_min = 0.02, r_max = 1, power_W = 0.5, rated_ambient_C = 70 },
+  { tolerances = ["1%", "2%", "5%"], r_min = 1.1, r_max = 10, power_W = 0.33, rated_ambient_C = 70 },
+]
+grade = "Automotive"
+aec_q200 = "Grade 0"
+datasheet = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C325.pdf"
+
