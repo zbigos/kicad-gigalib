@@ -12,3 +12,6 @@ fp-info-cache
 __pycache__/
 *.pyc
 .venv/
+
+# marked 3D models (parts/resistors/panasonic/mark_models.py)
+marked/

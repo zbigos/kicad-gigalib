@@ -81,6 +81,30 @@ the pads.
 substrate, dark coat, tin end caps, no value marking. A second model adds the solder
 fillets.
 
+## Value markings
+
+The library models are blank. `mark_models.py` makes copies with the resistance code printed
+on top (`105`, `1002`, `R10`), only for the parts you use (needs cadquery-ocp 8):
+
+```sh
+python parts/resistors/panasonic/mark_models.py --mpn ERJ6ENF1002V ERJ8BSFR10V
+    # -> marked/<MPN>.step  (marked/ in the current folder; --out to change)
+
+python parts/resistors/panasonic/mark_models.py --pcb board.kicad_pcb
+    # -> <board folder>/3dmodels/marked/<MPN>.step, and points the footprints at them
+```
+
+Close the board in KiCad before using `--pcb`. The old board is kept as `board.kicad_pcb.bak`.
+Run it again after changing parts. It keeps model files that already exist; delete
+`3dmodels/marked/` to rebuild them.
+
+Not marked, as on the real parts: general purpose up to 0402, precision up to 0603, current
+sense 0402 and all LW, BW and CW (`marking = false` in `data/erj_series.toml`). Jumpers of the
+other sizes (`ERJ3GEY0R00V`, `ERJ6GEY0R00V` and the ERJ-U ones) are left blank too, because
+the datasheets don't say what is printed on them.
+
+The lettering is DejaVu Sans Bold or Arial Bold, not Panasonic's own.
+
 ## What was checked
 
 - The resistance of 10,455 parts was decoded back from the part number and matches.
@@ -104,4 +128,6 @@ fillets.
 - **ERJ-L** lists only Panasonic's standard values. Others exist in 1 mΩ steps to order.
 - **ERJ-B2 and B3 power** has two ratings, by ambient and by terminal temperature. See the notes in
   `data/erj_series.toml` before relying on either.
+- **Wide terminal markings:** the datasheet photo shows marked parts, but the text never says
+  that all four sizes are marked.
 - Other notes are marked `# CHECK:` in `data/`.
