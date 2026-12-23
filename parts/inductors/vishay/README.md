@@ -56,6 +56,9 @@ limit differs per series (`low_l_max_uH`), so changing the value can change the 
 Vishay gives no hole size. The hole is the largest lead + 0.2 mm (IPC-2221 level B), with a
 0.3 mm ring.
 
+**Solder paste.** Pads longer or wider than 5 mm get several rounded paste openings of at most
+5 x 5 mm with 0.75 mm bars between them (`split_paste` in `common/kicad.py`).
+
 **Pin 1** is marked by the filled or thicker silkscreen, or a dot on the smallest sizes. The parts
 aren't polarized; it only matches Vishay's drawings.
 

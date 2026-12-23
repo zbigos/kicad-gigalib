@@ -577,5 +577,38 @@ def with_solder(text: str, model_dir: str, fillet_h: float) -> str:
     return text[: text.rstrip().rfind(")")] + model + ")\n"
 
 
+_PASTE_RE = re.compile(r'(\t\(pad "[^"]*" smd roundrect \(at ([-\d.]+) ([-\d.]+)\) \(size ([\d.]+) ([\d.]+)\)\n'
+                       r'\t\t\(layers "F\.Cu") "F\.Paste"( "F\.Mask"\) \(roundrect_rratio ([\d.]+)\))')
+
+
+def split_paste(text: str, limit: float = 5.0, bar: float = 0.75) -> str:
+    """Replace the paste opening of every pad longer or wider than `limit` by a
+    grid of rounded rectangles no larger than limit x limit, `bar` apart. The
+    grid fills the pad to its edges and the corners keep the pad's radius, so
+    paste never reaches past the copper. Call it last: it adds paste-only pads."""
+    windows = []
+
+    def cells(size: float) -> tuple[list[float], float]:
+        n = math.ceil(round((size + bar) / (limit + bar), 6))
+        w = (size - (n - 1) * bar) / n
+        return [(i - (n - 1) / 2) * (w + bar) for i in range(n)], w
+
+    def split(m: re.Match) -> str:
+        x, y, w, h, ratio = (float(m[i]) for i in (2, 3, 4, 5, 7))
+        if max(w, h) <= limit:
+            return m[0]
+        (xs, cw), (ys, ch) = cells(w), cells(h)
+        r = min(ratio * min(w, h), min(cw, ch) / 2)
+        windows.extend(
+            f"\t(pad \"\" smd roundrect (at {f(x + dx)} {f(y + dy)}) (size {f(cw)} {f(ch)})\n"
+            f"\t\t(layers \"F.Paste\") (roundrect_rratio {r / min(cw, ch):.6g}) (uuid {q(uid())}))\n"
+            for dy in ys for dx in xs)
+        return m[1] + m[6]
+
+    text = _PASTE_RE.sub(split, text)
+    end = text.index("\t(model ") if "\t(model " in text else text.rstrip().rfind(")")
+    return text[:end] + "".join(windows) + text[end:]
+
+
 def write_solder_manifest(path: Path, names) -> None:
     path.write_text(json.dumps({n: SOLDER[n] for n in sorted(names) if n in SOLDER}, indent=1))

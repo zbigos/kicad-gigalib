@@ -178,7 +178,7 @@ def footprint(pkg: g.Package, series: list[str], model_dir: str) -> str:
         + ")\n"
     )
     # leadframe terminals: a low solder fillet
-    return text if pkg.tht else g.with_solder(text, model_dir, min(0.2 * pkg.height, 0.5))
+    return text if pkg.tht else g.split_paste(g.with_solder(text, model_dir, min(0.2 * pkg.height, 0.5)))
 
 
 def main() -> None:
