@@ -34,7 +34,6 @@ FAMILIES = {
     "hybrid": dict(sym="Panasonic_HybridCaps", fp="Panasonic_HybridCapacitors",
                    fp_prefix="CP_Panasonic_Hybrid_", kind="hybrid polymer aluminium electrolytic"),
 }
-PLATE_R = 0.1          # seat plate corner rounding (silk/fab), mm
 
 
 def footprint_name(fam: str, pkg_id: str) -> str:
@@ -91,7 +90,7 @@ def part_symbol(fam: str, row: dict, s: dict) -> str:
 # --------------------------------------------------------------- footprints --
 def plate_shape(pk: dict) -> g.RPoly:
     return g.chamfer_rect(pk["plate_B"] / 2, pk["plate_A"] / 2,
-                          pk.get("seat_plate_chamfer_estimated", 1.0), side=-1, r=PLATE_R)
+                          pk["seat_plate_chamfer"], side=-1, r=pk["seat_plate_corner_r"])
 
 
 def cap_footprint(fam: str, pid: str, pk: dict, model_dir: str) -> str:

@@ -17,12 +17,13 @@ import sys
 import tomllib
 from pathlib import Path
 
+from OCP.BRep import BRep_Tool
 from OCP.BRepAlgoAPI import BRepAlgoAPI_Common, BRepAlgoAPI_Cut
 from OCP.BRepFilletAPI import BRepFilletAPI_MakeFillet
 from OCP.BRepPrimAPI import BRepPrimAPI_MakeCylinder
 from OCP.gp import gp_Ax2, gp_Dir, gp_Pnt
 from OCP.ShapeUpgrade import ShapeUpgrade_UnifySameDomain
-from OCP.TopAbs import TopAbs_EDGE, TopAbs_FACE
+from OCP.TopAbs import TopAbs_EDGE, TopAbs_FACE, TopAbs_VERTEX
 from OCP.TopExp import TopExp_Explorer
 from OCP.TopoDS import TopoDS
 
@@ -71,13 +72,23 @@ def cathode_mark(r: float, z: float):
     return fil.Shape()
 
 
-def build(src: Path, pin1: str = "+X") -> list:
+def build(src: Path, pk: dict, pin1: str = "+X") -> list:
     solids = oriented_solids(src, up="+Y", pin1=pin1)
     top = max(b[5] for _, b in solids)
     can, cb = max(solids, key=lambda sb: (sb[1][5] >= top - 1e-3, sb[1][2] > 0.2))
     rest = [sb for sb in solids if sb[0] is not can]
     # the seat plate (or anti-vibration cage) is the widest of the others
     plate = max(rest, key=lambda sb: (sb[1][3] - sb[1][0]) * (sb[1][4] - sb[1][1]))
+
+    # the seat plate must have the shape the footprint draws
+    e, reach = TopExp_Explorer(plate[0], TopAbs_VERTEX), 0.0
+    while e.More():
+        v = BRep_Tool.Pnt_s(TopoDS.Vertex(e.Current()))
+        reach = max(reach, abs(v.Y()) - v.X())
+        e.Next()
+    chamfer = (pk["plate_A"] + pk["plate_B"]) / 2 - reach
+    if abs(chamfer - pk["seat_plate_chamfer"]) > 0.05:
+        raise SystemExit(f"{src.name}: chamfer is {chamfer:.2f} mm, packages.toml has {pk['seat_plate_chamfer']}")
 
     # Panasonic's files have the cathode print as a patch 1 um proud of the top: use it to
     # check the polarity, then level the top and inlay a print that can be seen
@@ -101,14 +112,14 @@ def main() -> None:
     args = ap.parse_args()
     n = 0
     for fam in generate.FAMILIES:
-        _, rows = generate.load(fam)
+        packages, rows = generate.load(fam)
         models = tomllib.loads((HERE / "data" / fam / "models.toml").read_text())["models"]
         for pid in sorted({r["package"] for r, _ in rows}):
             dst = model_file(fam, pid)
             if dst.exists() and not args.force:
                 continue
             m = models[pid]
-            write(build(HERE / "vendor_step" / f"{m['src']}.stp", m.get("pin1", "+X")), dst)
+            write(build(HERE / "vendor_step" / f"{m['src']}.stp", packages[pid], m.get("pin1", "+X")), dst)
             n += 1
     print(f"{n} can models written")
 

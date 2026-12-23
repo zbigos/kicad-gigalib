@@ -13,6 +13,7 @@
 #   laser-marked variant shows dot + printed code). TPS/TPSF (face-down terminals) drawings are the same. There is no bevel/chamfer on the body.
 
 [packages.B1S]
+outline_L = 3.3   # molded body without the terminals, measured on Panasonic's STEP model
 case_code = "B1S"
 eia_size = ""   # not given by Panasonic
 used_by_series = ["TPS"]
@@ -42,6 +43,7 @@ pad_w = 2.7
 dims_source = "TPS datasheet 09-Jul-21 (S+/-0.3)"
 
 [packages.B2S]
+outline_L = 3.3   # molded body without the terminals, measured on Panasonic's STEP model
 case_code = "B2S"
 eia_size = ""   # not given by Panasonic
 used_by_series = ["TPSF"]
@@ -71,6 +73,7 @@ pad_w = 2.7
 dims_source = "TPSF datasheet 18-Jun-18 (S+/-0.3)"
 
 [packages.B2]
+outline_L = 3.3   # molded body without the terminals, measured on Panasonic's STEP model
 case_code = "B2"
 eia_size = ""   # not given by Panasonic
 used_by_series = ["TCE", "TDC", "TPB", "TPE", "TQC"]
@@ -100,6 +103,7 @@ pad_w = 2.7
 dims_source = "TPE/TPB/TQC/TDC/TC datasheets (identical)"
 
 [packages.D2E]
+outline_L = 7.15   # molded body without the terminals, measured on Panasonic's STEP model
 case_code = "D2E"
 eia_size = ""   # not given by Panasonic
 used_by_series = ["TCE", "TPE"]
@@ -129,6 +133,7 @@ pad_w = 2.9
 dims_source = "TPE/TC datasheets"
 
 [packages.D3L]
+outline_L = 7.2   # molded body without the terminals, measured on Panasonic's STEP model
 case_code = "D3L"
 eia_size = ""   # not given by Panasonic
 used_by_series = ["TCE", "TCF", "TDC", "TPB", "TPE", "TPF", "TQC"]
@@ -158,6 +163,7 @@ pad_w = 2.9
 dims_source = "TPE/TPF/TPB/TC/TQC/TDC datasheets (identical)"
 
 [packages.D4]
+outline_L = 7.1   # molded body without the terminals, measured on Panasonic's STEP model
 case_code = "D4"
 eia_size = ""   # not given by Panasonic
 used_by_series = ["TCE", "TCF", "TPB", "TPE", "TPF"]
@@ -187,6 +193,7 @@ pad_w = 2.9
 dims_source = "TPE/TPF/TPB/TC datasheets (identical)"
 
 [packages.D2]
+outline_L = 7.0   # molded body without the terminals, measured on Panasonic's STEP model
 case_code = "D2"
 eia_size = ""   # not given by Panasonic
 used_by_series = ["TDC", "TPC", "TQC"]
@@ -216,6 +223,7 @@ pad_w = 2.9
 dims_source = "TQC/TDC/TPC datasheets (L+/-0.2)"
 
 [packages.D15]
+outline_L = 7.0   # molded body without the terminals, measured on Panasonic's STEP model
 case_code = "D15"
 eia_size = ""   # not given by Panasonic
 used_by_series = ["TQC"]
@@ -245,6 +253,7 @@ pad_w = 2.9
 dims_source = "TQC datasheet"
 
 [packages.D15S]
+outline_L = 7.2   # molded body without the terminals, measured on Panasonic's STEP model
 case_code = "D15S"
 eia_size = ""   # not given by Panasonic
 used_by_series = ["TQS", "TQT"]
@@ -277,6 +286,7 @@ pad_w = 2.6
 dims_source = "TQS/TQT datasheets (S1 = + side, S2 = - side)"
 
 [packages.D2S]
+outline_L = 7.2   # molded body without the terminals, measured on Panasonic's STEP model
 case_code = "D2S"
 eia_size = ""   # not given by Panasonic
 used_by_series = ["TQS"]

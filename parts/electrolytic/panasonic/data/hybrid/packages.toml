@@ -5,7 +5,7 @@
 # Comparison with the aluminium file (alu_packages.toml): standard dimension tables for C/D/D8/F/G are IDENTICAL to the aluminium D5x5.8 / D6.3x5.8 / D6.3x7.7 / D8x10.2 / D10x10.2;
 #   standard land a/b/c for C,D,D8,F,G are IDENTICAL; vibration-proof lands for F and G are IDENTICAL; vibration-proof land for D/D8 DIFFERS slightly (E 0.95 / F 0.65 here vs 1.0 / 0.7 in
 #   the aluminium file; here F+D+E = B = 3.6, so the alu 'CHECK' inconsistency does not occur). NEW vs aluminium: sizes G12 (10x12.5) and G16 (10x16.5) with their -AV variants
-#   (ZS/ZSU/ZU/ZUU: G12+G16, ZL: G16 only). The seat-plate chamfer values are reused from the aluminium packages (estimated from drawing).
+#   (ZS/ZSU/ZU/ZUU: G12+G16, ZL: G16 only). 
 # Package ids reuse the aluminium naming (D5x5.8 ...); they have the same geometry as the aluminium ones except D6.3x5.8-AV / D6.3x7.7-AV (land E/F) -> keep hybrid footprints in their own library.
 # Hybrid datasheets also print G12/G16 with H = 11.0+/-0.2 (height_H_max below = 11.2), terminal W = 1.2+/-0.2, I = 3.2, P = 4.6 (no K value).
 #
@@ -43,7 +43,8 @@ pad_span = 7.1   # a + 2b
 pad_l = 2.8
 pad_w = 1.6
 pads = [{num="1",x=-2.15,y=0,w=2.8,h=1.6},{num="2",x=2.15,y=0,w=2.8,h=1.6}]
-seat_plate_chamfer_estimated = 0.9   # CHECK: estimated from drawing (reused from the aluminium package D5x5.8), 45 deg, at the two anode(-X) corners
+seat_plate_chamfer = 1.1   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 0.5   # radius of the two cathode corners, same source
 
 [packages."D6.3x5.8"]
 case_code = "D"
@@ -68,7 +69,8 @@ pad_span = 8.2   # a + 2b
 pad_l = 3.2
 pad_w = 1.6
 pads = [{num="1",x=-2.5,y=0,w=3.2,h=1.6},{num="2",x=2.5,y=0,w=3.2,h=1.6}]
-seat_plate_chamfer_estimated = 1.2   # CHECK: estimated from drawing (reused from the aluminium package D6.3x5.8), 45 deg, at the two anode(-X) corners
+seat_plate_chamfer = 1.4   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 0.8   # radius of the two cathode corners, same source
 
 [packages."D6.3x5.8-AV"]
 case_code = "D"
@@ -111,7 +113,8 @@ pads = [
 ]
 pad1_polygon = [[-4.2,-0.6], [-3.55,-0.6], [-3.55,-1.6], [-1.55,-1.6], [-1.55,-0.6], [-0.6,-0.6], [-0.6,0.6], [-1.55,0.6], [-1.55,1.6], [-3.55,1.6], [-3.55,0.6], [-4.2,0.6]]   # cross outline, one copper polygon
 pad2_polygon = [[4.2,-0.6], [3.55,-0.6], [3.55,-1.6], [1.55,-1.6], [1.55,-0.6], [0.6,-0.6], [0.6,0.6], [1.55,0.6], [1.55,1.6], [3.55,1.6], [3.55,0.6], [4.2,0.6]]   # cross outline, one copper polygon
-seat_plate_chamfer_estimated = 1.2   # CHECK: estimated from drawing, at the two anode(-X) corners
+seat_plate_chamfer = 1.0   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 0.5   # radius of the two cathode corners, same source
 
 [packages."D6.3x7.7"]
 case_code = "D8"
@@ -136,7 +139,8 @@ pad_span = 8.2   # a + 2b
 pad_l = 3.2
 pad_w = 1.6
 pads = [{num="1",x=-2.5,y=0,w=3.2,h=1.6},{num="2",x=2.5,y=0,w=3.2,h=1.6}]
-seat_plate_chamfer_estimated = 1.2   # CHECK: estimated from drawing (reused from the aluminium package D6.3x7.7), 45 deg, at the two anode(-X) corners
+seat_plate_chamfer = 1.4   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 0.8   # radius of the two cathode corners, same source
 
 [packages."D6.3x7.7-AV"]
 case_code = "D8"
@@ -179,7 +183,8 @@ pads = [
 ]
 pad1_polygon = [[-4.2,-0.6], [-3.55,-0.6], [-3.55,-1.6], [-1.55,-1.6], [-1.55,-0.6], [-0.6,-0.6], [-0.6,0.6], [-1.55,0.6], [-1.55,1.6], [-3.55,1.6], [-3.55,0.6], [-4.2,0.6]]   # cross outline, one copper polygon
 pad2_polygon = [[4.2,-0.6], [3.55,-0.6], [3.55,-1.6], [1.55,-1.6], [1.55,-0.6], [0.6,-0.6], [0.6,0.6], [1.55,0.6], [1.55,1.6], [3.55,1.6], [3.55,0.6], [4.2,0.6]]   # cross outline, one copper polygon
-seat_plate_chamfer_estimated = 1.2   # CHECK: estimated from drawing, at the two anode(-X) corners
+seat_plate_chamfer = 1.0   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 0.5   # radius of the two cathode corners, same source
 
 [packages."D8x10.2"]
 case_code = "F"
@@ -204,7 +209,8 @@ pad_span = 11.1   # a + 2b
 pad_l = 4
 pad_w = 2
 pads = [{num="1",x=-3.55,y=0,w=4,h=2},{num="2",x=3.55,y=0,w=4,h=2}]
-seat_plate_chamfer_estimated = 1.5   # CHECK: estimated from drawing (reused from the aluminium package D8x10.2), 45 deg, at the two anode(-X) corners
+seat_plate_chamfer = 1.8   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 1.0   # radius of the two cathode corners, same source
 
 [packages."D8x10.2-AV"]
 case_code = "F"
@@ -247,7 +253,8 @@ pads = [
 ]
 pad1_polygon = [[-5.35,-1.25], [-3.65,-1.25], [-3.65,-2.35], [-2.35,-2.35], [-2.35,-1.25], [-1.35,-1.25], [-1.35,1.25], [-2.35,1.25], [-2.35,2.35], [-3.65,2.35], [-3.65,1.25], [-5.35,1.25]]   # cross outline, one copper polygon
 pad2_polygon = [[5.35,-1.25], [3.65,-1.25], [3.65,-2.35], [2.35,-2.35], [2.35,-1.25], [1.35,-1.25], [1.35,1.25], [2.35,1.25], [2.35,2.35], [3.65,2.35], [3.65,1.25], [5.35,1.25]]   # cross outline, one copper polygon
-seat_plate_chamfer_estimated = 1.5   # CHECK: estimated from drawing, at the two anode(-X) corners
+seat_plate_chamfer = 1.5   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 1.0   # radius of the two cathode corners, same source
 
 [packages."D10x10.2"]
 case_code = "G"
@@ -272,7 +279,8 @@ pad_span = 12.8   # a + 2b
 pad_l = 4.1
 pad_w = 2
 pads = [{num="1",x=-4.35,y=0,w=4.1,h=2},{num="2",x=4.35,y=0,w=4.1,h=2}]
-seat_plate_chamfer_estimated = 1.5   # CHECK: estimated from drawing (reused from the aluminium package D10x10.2), 45 deg, at the two anode(-X) corners
+seat_plate_chamfer = 2.2   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 1.0   # radius of the two cathode corners, same source
 
 [packages."D10x10.2-AV"]
 case_code = "G"
@@ -315,7 +323,8 @@ pads = [
 ]
 pad1_polygon = [[-6.35,-1.25], [-4.45,-1.25], [-4.45,-2.35], [-3.15,-2.35], [-3.15,-1.25], [-1.95,-1.25], [-1.95,1.25], [-3.15,1.25], [-3.15,2.35], [-4.45,2.35], [-4.45,1.25], [-6.35,1.25]]   # cross outline, one copper polygon
 pad2_polygon = [[6.35,-1.25], [4.45,-1.25], [4.45,-2.35], [3.15,-2.35], [3.15,-1.25], [1.95,-1.25], [1.95,1.25], [3.15,1.25], [3.15,2.35], [4.45,2.35], [4.45,1.25], [6.35,1.25]]   # cross outline, one copper polygon
-seat_plate_chamfer_estimated = 1.5   # CHECK: estimated from drawing, at the two anode(-X) corners
+seat_plate_chamfer = 1.8   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 1.0   # radius of the two cathode corners, same source
 
 [packages."D10x12.5"]
 case_code = "G12"
@@ -339,7 +348,8 @@ pad_span = 12.8   # a + 2b
 pad_l = 4.1
 pad_w = 2
 pads = [{num="1",x=-4.35,y=0,w=4.1,h=2},{num="2",x=4.35,y=0,w=4.1,h=2}]
-seat_plate_chamfer_estimated = 1.5   # CHECK: estimated from drawing (reused from the aluminium package D10x10.2), 45 deg, at the two anode(-X) corners
+seat_plate_chamfer = 2.2   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 1.0   # radius of the two cathode corners, same source
 
 [packages."D10x12.5-AV"]
 case_code = "G12"
@@ -380,7 +390,8 @@ pads = [
 ]
 pad1_polygon = [[-6.35,-1.25], [-4.45,-1.25], [-4.45,-2.35], [-3.15,-2.35], [-3.15,-1.25], [-1.95,-1.25], [-1.95,1.25], [-3.15,1.25], [-3.15,2.35], [-4.45,2.35], [-4.45,1.25], [-6.35,1.25]]   # cross outline, one copper polygon
 pad2_polygon = [[6.35,-1.25], [4.45,-1.25], [4.45,-2.35], [3.15,-2.35], [3.15,-1.25], [1.95,-1.25], [1.95,1.25], [3.15,1.25], [3.15,2.35], [4.45,2.35], [4.45,1.25], [6.35,1.25]]   # cross outline, one copper polygon
-seat_plate_chamfer_estimated = 1.5   # CHECK: estimated from drawing, at the two anode(-X) corners
+seat_plate_chamfer = 1.8   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 1.0   # radius of the two cathode corners, same source
 
 [packages."D10x16.5"]
 case_code = "G16"
@@ -404,7 +415,8 @@ pad_span = 12.8   # a + 2b
 pad_l = 4.1
 pad_w = 2
 pads = [{num="1",x=-4.35,y=0,w=4.1,h=2},{num="2",x=4.35,y=0,w=4.1,h=2}]
-seat_plate_chamfer_estimated = 1.5   # CHECK: estimated from drawing (reused from the aluminium package D10x10.2), 45 deg, at the two anode(-X) corners
+seat_plate_chamfer = 2.2   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 1.0   # radius of the two cathode corners, same source
 
 [packages."D10x16.5-AV"]
 case_code = "G16"
@@ -445,4 +457,5 @@ pads = [
 ]
 pad1_polygon = [[-6.35,-1.25], [-4.45,-1.25], [-4.45,-2.35], [-3.15,-2.35], [-3.15,-1.25], [-1.95,-1.25], [-1.95,1.25], [-3.15,1.25], [-3.15,2.35], [-4.45,2.35], [-4.45,1.25], [-6.35,1.25]]   # cross outline, one copper polygon
 pad2_polygon = [[6.35,-1.25], [4.45,-1.25], [4.45,-2.35], [3.15,-2.35], [3.15,-1.25], [1.95,-1.25], [1.95,1.25], [3.15,1.25], [3.15,2.35], [4.45,2.35], [4.45,1.25], [6.35,1.25]]   # cross outline, one copper polygon
-seat_plate_chamfer_estimated = 1.5   # CHECK: estimated from drawing, at the two anode(-X) corners
+seat_plate_chamfer = 1.8   # 45 deg, at the two anode (-X) corners; measured on Panasonic's STEP model
+seat_plate_corner_r = 1.0   # radius of the two cathode corners, same source

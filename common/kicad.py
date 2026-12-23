@@ -497,7 +497,7 @@ def chamfer_rect(hx: float, hy: float, c: float, side: int = -1, r: float = 0.0)
     """Rectangle (half sizes, including the radius r) with the two corners on
     `side` (-1 = left, the + terminal) cut off by c."""
     x, y = hx - r, hy - r
-    c = max(0.0, c - r * (math.sqrt(2) - 1))       # keep the visible chamfer size
+    c = max(0.0, c - r * (2 - math.sqrt(2)))       # the rounding cuts this much off the corner itself
     if side < 0:
         v = [(-x + c, -y), (x, -y), (x, y), (-x + c, y), (-x, y - c), (-x, -y + c)]
     else:
@@ -510,7 +510,7 @@ def plus_mark(body, pads: list, sw: float, side: int = -1) -> tuple[str, "RRect 
     electrolytic's seat plate): inside the outline, as near the corner as it
     fits clear of the outline line and of copper; where it doesn't fit inside
     (small cans), just outside the chamfer. Returns the silk and, when it sits
-    outside the body, a box the courtyard has to take in."""
+    outside the body, the box it takes up."""
     arm = round(max(2 * sw, min(0.9, 0.09 * 2 * min(body.hx, body.hy))), 2)
     clr = SILK_CLEAR + sw / 2 + sw                  # clear of copper and of the wrap line round the pad
     edge = 1.5 * sw                                 # keep off the outline silk

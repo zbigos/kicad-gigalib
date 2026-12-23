@@ -45,11 +45,13 @@ def model_file(fam: str, pid: str) -> Path:
     return HERE / "3dmodels" / f"{lib}.3dshapes" / f"{generate.footprint_name(fam, pid)}.step"
 
 
-def build(src: Path, up: str, anode: str, length: float) -> list:
+def build(src: Path, up: str, anode: str, length: float, outline: float) -> list:
     solids = oriented_solids(src, up, anode, center_xy=True)
     body = max(solids, key=lambda sb: (sb[1][3] - sb[1][0]) * (sb[1][4] - sb[1][1]) * (sb[1][5] - sb[1][2]))
     top = max(b[5] for _, b in solids)
     x0, y0, _, x1, y1, _ = body[1]
+    if abs((x1 - x0) - outline) > 0.02:
+        raise SystemExit(f"{src.name}: body is {x1 - x0:.2f} mm long, the footprint draws {outline}")
     xb, w = x0 + 0.12 * (x1 - x0), y1 - y0
     bar = box(xb, y0 + 0.12 * w, top, xb + max(0.25, 0.08 * length), y1 - 0.12 * w, top + 0.012)
     return [(body[0], BODY)] + [(sb[0], TIN) for sb in solids if sb is not body] + [(bar, MARK)]
@@ -69,8 +71,8 @@ def main() -> None:
                 continue
             src = models[pid]["src"]
             up, anode = ORIENT[fam].get(src, ("+Z", "-X"))
-            length = generate.pkg_geom(packages[pid])["L"]
-            write(build(HERE / "vendor_step" / fam / f"{src}.stp", up, anode, length), dst)
+            d = generate.pkg_geom(packages[pid])
+            write(build(HERE / "vendor_step" / fam / f"{src}.stp", up, anode, d["L"], d["outline"]), dst)
             n += 1
     k = build_all(HERE / "data" / "generated" / "solder.json", HERE / "3dmodels", args.force)
     print(f"{n} chip models, {k} solder models written")

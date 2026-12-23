@@ -43,7 +43,8 @@ def pkg_geom(pk: dict) -> dict:
     H = pk.get("body_H_nom", pk.get("H_nom"))
     Hmax = pk.get("body_H_max", pk.get("H_max", H))
     term = pk.get("term_S", pk.get("term_L", 0.8))
-    return dict(L=L, W=W, H=H, Hmax=Hmax, term=term)
+    # L includes the terminals; outline is the molded body alone (drawn on silk and Fab)
+    return dict(L=L, W=W, H=H, Hmax=Hmax, term=term, outline=pk.get("outline_L", L))
 
 
 def pads_of(pk: dict) -> tuple:
@@ -69,8 +70,8 @@ def polymer_footprint(fam: str, pid: str, pk: dict, model_dir: str) -> str:
     g.uid_scope(name)
     d = pkg_geom(pk)
     pads = pads_of(pk)
-    body = g.RRect(0, 0, d["L"] / 2, d["W"] / 2, min(0.15, 0.04 * d["W"]))
-    gp = g.Package(name=pid, body_l=d["L"], body_w=d["W"], height=d["H"], manufacturer="Panasonic", pads=pads)
+    body = g.RRect(0, 0, d["outline"] / 2, d["W"] / 2, min(0.15, 0.04 * d["W"]))
+    gp = g.Package(name=pid, body_l=d["outline"], body_w=d["W"], height=d["H"], manufacturer="Panasonic", pads=pads)
     sw = g.silk_width(gp)
     prr = [g.pad_rrect(p, gp) for p in pads]
     plus, _ = g.plus_mark(body, prr, sw)
@@ -104,7 +105,9 @@ def polymer_footprint(fam: str, pid: str, pk: dict, model_dir: str) -> str:
           f"\t\t(offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))\n"
         + ")\n"
     )
-    return g.with_solder(text, model_dir, min(0.35 * d["H"], 0.6))
+    text = g.with_solder(text, model_dir, min(0.35 * d["H"], 0.6))
+    g.SOLDER[name]["body"] = [-d["L"] / 2, -d["W"] / 2, d["L"] / 2, d["W"] / 2]     # fillets start at the terminals
+    return text
 
 
 def part_symbol(fam: str, row: dict, s: dict, pk: dict, pid: str) -> str:

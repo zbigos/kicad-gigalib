@@ -83,6 +83,8 @@ capacitance, a voltage code with the series, and a lot number.
   product page on Panasonic's site, and none is marked NRFND (2026-12-23).
 - On all 31 models, the chamfered corners are on the + side, the print is on the minus side
   and the terminals sit on copper.
+- The drawn outline matches Panasonic's 3D model to 0.1 mm on every can. The datasheets give no
+  size for the chamfered corners, so it is measured on the models.
 - All footprints pass `tools/check_footprints.py`.
 - Nothing has been opened in KiCad itself yet.
 
@@ -90,7 +92,5 @@ capacitance, a voltage code with the series, and a lot number.
 
 - **6.3 mm anti-vibration aluminium cans:** Panasonic's land dimensions add up to 3.7 mm in one
   place and 3.6 mm in another. The hybrid document has no such conflict.
-- **The seat-plate chamfer is estimated** from the drawings. It only affects the silkscreen
-  and Fab outline; on the largest cans the drawn corner sticks out a little beyond the model's.
 - **On D4x5.8 the "+" is outside the courtyard**, so a close neighbour can cover it.
 - Other notes are marked `# CHECK:` in `data/`.

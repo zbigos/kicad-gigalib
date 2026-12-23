@@ -67,6 +67,8 @@ same Minecraft font. The layout is simplified, not a copy of Panasonic's print.
 
 - Capacitance and voltage of all 426 parts match the codes in the part number, except
   `1CTQC15173F1`, a special part whose 150 uF is not coded the usual way. It is as printed in the datasheet.
+- The drawn outline is the molded body and matches Panasonic's 3D model to 0.1 mm on every case.
+  The datasheet length also counts the terminals.
 - Terminals of all 20 models sit on copper.
 - All footprints pass `tools/check_footprints.py`.
 - Nothing has been opened in KiCad itself yet.
