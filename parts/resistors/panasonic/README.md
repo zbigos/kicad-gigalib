@@ -103,7 +103,8 @@ sense 0402 and all LW, BW and CW (`marking = false` in `data/erj_series.toml`). 
 other sizes (`ERJ3GEY0R00V`, `ERJ6GEY0R00V` and the ERJ-U ones) are left blank too, because
 the datasheets don't say what is printed on them.
 
-The lettering is DejaVu Sans Bold or Arial Bold, not Panasonic's own.
+The lettering is drawn by the script, after the blocky digits in Panasonic's product photos,
+so no font is needed.
 
 ## What was checked
 
