@@ -1,0 +1,23 @@
+# Panasonic's own STEP models (industrial.panasonic.com CAD download, "DS_Hybrid-Alumi_all" zip =
+# https://industrial.panasonic.com/system/files/data/download/cad/DS_Hybrid-Alumi_all_15.zip, fetched 2026-12-18), one per footprint package.
+# Source files: vendor_step/<src>.stp (Panasonic size code; "-V" = vibration-proof). C, D, D-V, D8, D8-V, F, F-V, G, G-V are byte-identical to the
+# aluminium models in vendor_step/; G12, G12-V, G16, G16-V are new (radial "-L" lead-type models in the zip were not used).
+# Raw files are Y-up (height along Y); height = Y extent measured with OpenCascade (mm); like the aluminium ones they need normalising (Z-up, turned 180 deg so + is at -X).
+# CHECK: G, G-V, G12, G12-V raw files sit with their base below Y=0 (about -0.9..-1.0), as the aluminium G models do; the Y extent equals the nominal can height.
+
+# pin1 = direction of the + terminal in the raw file, "+X" unless given: the two G files
+# (10 x 10.2 mm) are the other way round from all the others.
+[models]
+"D5x5.8"          = { src = "C",     height = 5.8 }
+"D6.3x5.8"        = { src = "D",     height = 5.8 }
+"D6.3x5.8-AV"     = { src = "D-V",   height = 6.1 }
+"D6.3x7.7"        = { src = "D8",    height = 7.7 }
+"D6.3x7.7-AV"     = { src = "D8-V",  height = 8.0 }
+"D8x10.2"         = { src = "F",     height = 10.2 }
+"D8x10.2-AV"      = { src = "F-V",   height = 10.5 }
+"D10x10.2"        = { src = "G",     height = 10.2, pin1 = "-X" }
+"D10x10.2-AV"     = { src = "G-V",   height = 10.5, pin1 = "-X" }
+"D10x12.5"        = { src = "G12",   height = 12.5 }
+"D10x12.5-AV"     = { src = "G12-V", height = 12.8 }
+"D10x16.5"        = { src = "G16",   height = 16.5 }
+"D10x16.5-AV"     = { src = "G16-V", height = 16.8 }

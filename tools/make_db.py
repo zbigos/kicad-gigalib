@@ -44,8 +44,10 @@ TABLES = {
                    ["Capacitance", "Tolerance", "Voltage", "Dielectric", "Size", "Operating temperature",
                     "Series", "AEC-Q200"]),
     "PolarizedCapacitors": ("CP_", ["Capacitance", "Voltage", "Size", "ESR"],
-                            ["Capacitance", "Tolerance", "Voltage", "Size", "ESR", "Impedance",
-                             "Ripple current", "Endurance", "Leakage", "Anti-vibration", "AEC-Q200", "Status"]),
+                            ["Capacitance", "Tolerance", "Voltage", "Size", "Height", "ESR", "Impedance",
+                             "Ripple current", "Endurance", "Leakage", "Anti-vibration", "Series", "AEC-Q200"]),
+    "Spacers": ("H_", ["Length", "Thread", "Hole", "Series"],
+                ["Length", "Thread", "Hole", "Outer diameter", "Material", "Packaging", "Series", "Status"]),
     "Regulators": ("U_LDO_", ["Vout", "Iout", "Vin max", "Package"],
                    ["Function", "Vout", "Vin min", "Vin max", "Iout", "Accuracy", "Dropout", "Iq", "Noise", "PSRR",
                     "Package", "Pinout", "Operating temperature", "Series"]),
@@ -139,7 +141,8 @@ def main() -> None:
             keys = list(rec)
             con.execute(f'INSERT INTO "{table}" ({", ".join(chr(34) + k + chr(34) for k in keys)}) '
                         f'VALUES ({", ".join("?" * len(keys))})', [rec[k] for k in keys])
-        order = {"Inductors": "L_uH", "Resistors": "R_ohm", "Regulators": "MPN", "LEDs": "MPN"}.get(table, "C_F")
+        order = {"Inductors": "L_uH", "Resistors": "R_ohm", "Regulators": "MPN", "Spacers": "MPN",
+                 "LEDs": "MPN"}.get(table, "C_F")
         con.execute(f'CREATE INDEX "{table}_order" ON "{table}" ("{order}")')
 
         def field(col, visible=False, chooser_col=False, name=None):

@@ -1,0 +1,31 @@
+# Panasonic POSCAP TPF (ultra-low ESR, large capacitance; D3L/D4), conductive polymer tantalum solid capacitors, SMD molded chip, polarized
+# Source table: datasheet https://industrial.panasonic.com/cdbs/www-data/pdf/AAA8000/AAA8000C38.pdf rev 30-Oct-26 -- Characteristics list (TPF series); part list/status cross-read from industrial.panasonic.com POSCAP model list (fetched 2026-12-18)
+# Conditions: capacitance tolerance +/-20 % (120 Hz/+20 C); ESR = max at esr_freq_Hz/+20 C; ripple_mA = rated ripple current (mA rms) at ripple_freq_Hz and ripple_temp_C (45 C for TPx/TCx, 105 C for TQx/TDC); tan_delta max at 120 Hz/+20 C; leakage_uA max after 5 min at rated V
+# NRFND (not recommended for new design) parts are excluded. endurance_h = guaranteed life at endurance_temp_C (last column; 85 C rated parts exist in TPE/TPB) with rated voltage applied. temp_range = category temperature range in C (min..max)
+mpn,series,voltage_V,capacitance_uF,tolerance,case,L_mm,W_mm,H_mm,esr_mohm,esr_freq_Hz,ripple_mA,ripple_freq_Hz,ripple_temp_C,leakage_uA,tan_delta,endurance_h,temp_range,status,endurance_temp_C
+2R5TPF470M6L,TPF,2.5,470,+/-20%,D3L,7.3,4.3,2.8,6,100000,4400,100000,45,117.5,0.1,2000,-55..105,Active,105
+2R5TPF470M7L,TPF,2.5,470,+/-20%,D3L,7.3,4.3,2.8,7,100000,4400,100000,45,117.5,0.1,2000,-55..105,Active,105
+2R5TPF470M9L,TPF,2.5,470,+/-20%,D3L,7.3,4.3,2.8,9,100000,3850,100000,45,117.5,0.1,2000,-55..105,Active,105
+2R5TPF470ML,TPF,2.5,470,+/-20%,D3L,7.3,4.3,2.8,10,100000,4400,100000,45,117.5,0.1,2000,-55..105,Active,105
+2R5TPF680M6L,TPF,2.5,680,+/-20%,D3L,7.3,4.3,2.8,6,100000,4400,100000,45,170,0.1,2000,-55..105,Active,105
+2R5TPF680M7L,TPF,2.5,680,+/-20%,D3L,7.3,4.3,2.8,7,100000,4400,100000,45,170,0.1,2000,-55..105,Active,105
+2R5TPF680ML,TPF,2.5,680,+/-20%,D3L,7.3,4.3,2.8,10,100000,4400,100000,45,170,0.1,2000,-55..105,Active,105
+ETPF680MPH,TPF,2.5,680,+/-20%,D4,7.3,4.3,3.8,25,100000,2700,100000,45,170,0.1,2000,-55..105,Active,105
+ETPF1000M5H,TPF,2.5,1000,+/-20%,D4,7.3,4.3,3.8,5,100000,6100,100000,45,250,0.1,2000,-55..105,Active,105
+ETPF1000M6H,TPF,2.5,1000,+/-20%,D4,7.3,4.3,3.8,6,100000,5600,100000,45,250,0.1,2000,-55..105,Active,105
+4TPF330M9L,TPF,4,330,+/-20%,D3L,7.3,4.3,2.8,9,100000,3900,100000,45,132,0.1,2000,-55..105,Active,105
+4TPF330MFL,TPF,4,330,+/-20%,D3L,7.3,4.3,2.8,15,100000,3550,100000,45,132,0.1,2000,-55..105,Active,105
+4TPF330ML,TPF,4,330,+/-20%,D3L,7.3,4.3,2.8,12,100000,4000,100000,45,132,0.1,2000,-55..105,Active,105
+4TPF470ML,TPF,4,470,+/-20%,D3L,7.3,4.3,2.8,10,100000,4400,100000,45,188,0.1,2000,-55..105,Active,105
+4TPF680MAH,TPF,4,680,+/-20%,D4,7.3,4.3,3.8,10,100000,4400,100000,45,272,0.1,2000,-55..105,Active,105
+4TPF680MFH,TPF,4,680,+/-20%,D4,7.3,4.3,3.8,15,100000,3550,100000,45,272,0.1,2000,-55..105,Active,105
+4TPF680MZH,TPF,4,680,+/-20%,D4,7.3,4.3,3.8,35,100000,2350,100000,45,272,0.1,2000,-55..105,Active,105
+6TPF150MPL,TPF,6.3,150,+/-20%,D3L,7.3,4.3,2.8,25,100000,2750,100000,45,94.5,0.1,2000,-55..105,Active,105
+6TPF220MFL,TPF,6.3,220,+/-20%,D3L,7.3,4.3,2.8,15,100000,3550,100000,45,138.6,0.1,2000,-55..105,Active,105
+6TPF220ML,TPF,6.3,220,+/-20%,D3L,7.3,4.3,2.8,12,100000,4000,100000,45,138.6,0.1,2000,-55..105,Active,105
+6TPF220MPL,TPF,6.3,220,+/-20%,D3L,7.3,4.3,2.8,25,100000,2750,100000,45,138.6,0.1,2000,-55..105,Active,105
+6TPF330M9L,TPF,6.3,330,+/-20%,D3L,7.3,4.3,2.8,9,100000,3900,100000,45,207.9,0.1,2000,-55..105,Active,105
+6TPF330MAL,TPF,6.3,330,+/-20%,D3L,7.3,4.3,2.8,10,100000,3650,100000,45,207.9,0.1,2000,-55..105,Active,105
+6TPF470MAH,TPF,6.3,470,+/-20%,D4,7.3,4.3,3.8,10,100000,4400,100000,45,296.1,0.1,2000,-55..105,Active,105
+6TPF470MFH,TPF,6.3,470,+/-20%,D4,7.3,4.3,3.8,15,100000,3550,100000,45,296.1,0.1,2000,-55..105,Active,105
+10TPF150ML,TPF,10,150,+/-20%,D3L,7.3,4.3,2.8,15,100000,3600,100000,45,150,0.1,2000,-55..105,Active,105

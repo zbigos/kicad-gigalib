@@ -1,0 +1,30 @@
+# Panasonic SP-Cap (conductive polymer aluminum, molded chip) series CX
+# Source table: ABE0000C49 "Characteristics list" ("2.0 V to 6.3 V" table (the "10 V to 35 V" table is Not Recommended for New Design and was skipped)), datasheet revision 29-May-26; https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ABE0000C49.pdf
+# Conditions: ripple current: 100 kHz / +45 C (mA rms); ESR: 100 kHz / +20 C, max (mOhm); tolerance +/-20 % (120 Hz / +20 C); tan_delta = series spec limit (<= 0.06 at 120 Hz / +20 C), not a per-part value; leakage_uA = 0.1*C*V (uA, 2 min) as in the datasheet spec and the Panasonic model list; endurance_h: +105 C 2000 h (rated voltage)
+# voltage_V / capacitance_uF decoded from the MPN and cross-checked with the table cells and the Panasonic model list (industrial.panasonic.com/ww/products/pt/sp-cap/models); H_mm = datasheet H (nominal; SR/LR: 1.0 max)
+# NRFND parts omitted. Status "active" = listed active or New on the Panasonic model list (fetched 2026-12-18).
+mpn,series,voltage_V,capacitance_uF,tolerance,package,L_mm,W_mm,H_mm,esr_mohm,esr_freq_Hz,ripple_mA,ripple_freq_Hz,ripple_temp_C,leakage_uA,tan_delta,endurance_h,temp_range,status
+EEFCX0D221R,CX,2.0,220,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,44.0,0.06,2000,-55 to 105,active
+EEFCX0D271XR,CX,2.0,270,+/-20%,7343-1.9,7.3,4.3,1.9,12.0,100000,5600,100000,45,54.0,0.06,2000,-55 to 105,active
+EEFCX0D331R,CX,2.0,330,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,66.0,0.06,2000,-55 to 105,active
+EEFCX0D331XR,CX,2.0,330,+/-20%,7343-1.9,7.3,4.3,1.9,12.0,100000,5600,100000,45,66.0,0.06,2000,-55 to 105,active
+EEFCX0D391R,CX,2.0,390,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,78.0,0.06,2000,-55 to 105,active
+EEFCX0D471R,CX,2.0,470,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,94.0,0.06,2000,-55 to 105,active
+EEFCX0D561R,CX,2.0,560,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,112.0,0.06,2000,-55 to 105,active
+EEFCX0E221R,CX,2.5,220,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,55.0,0.06,2000,-55 to 105,active
+EEFCX0E331R,CX,2.5,330,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,82.5,0.06,2000,-55 to 105,active
+EEFCX0E391R,CX,2.5,390,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,97.5,0.06,2000,-55 to 105,active
+EEFCX0E471R,CX,2.5,470,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,117.5,0.06,2000,-55 to 105,active
+EEFCX0G151R,CX,4.0,150,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,60.0,0.06,2000,-55 to 105,active
+EEFCX0G181R,CX,4.0,180,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,72.0,0.06,2000,-55 to 105,active
+EEFCX0G181XR,CX,4.0,180,+/-20%,7343-1.9,7.3,4.3,1.9,12.0,100000,5600,100000,45,72.0,0.06,2000,-55 to 105,active
+EEFCX0G221R,CX,4.0,220,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,88.0,0.06,2000,-55 to 105,active
+EEFCX0G221XR,CX,4.0,220,+/-20%,7343-1.9,7.3,4.3,1.9,12.0,100000,5600,100000,45,88.0,0.06,2000,-55 to 105,active
+EEFCX0G271R,CX,4.0,270,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,108.0,0.06,2000,-55 to 105,active
+EEFCX0G331R,CX,4.0,330,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,132.0,0.06,2000,-55 to 105,active
+EEFCX0J101R,CX,6.3,100,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,63.0,0.06,2000,-55 to 105,active
+EEFCX0J121R,CX,6.3,120,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,75.6,0.06,2000,-55 to 105,active
+EEFCX0J151R,CX,6.3,150,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,94.5,0.06,2000,-55 to 105,active
+EEFCX0J151XR,CX,6.3,150,+/-20%,7343-1.9,7.3,4.3,1.9,12.0,100000,5600,100000,45,94.5,0.06,2000,-55 to 105,active
+EEFCX0J181R,CX,6.3,180,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,113.4,0.06,2000,-55 to 105,active
+EEFCX0J221R,CX,6.3,220,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,138.6,0.06,2000,-55 to 105,active

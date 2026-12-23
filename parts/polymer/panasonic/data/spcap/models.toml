@@ -1,0 +1,41 @@
+# Panasonic's own STEP models of the SP-Cap, from https://industrial.panasonic.com/ww/downloads/cad-download (section "SP-Cap", zips DS_SP_*.zip, fetched 2026-12-18),
+# one per body height / terminal count. Source files: vendor_step/spcap/<src>.stp (copied from the zip, ASCII file names; Panasonic's own names in the comments).
+# All are in mm, Z up (height along Z, bottom of the terminals at Z = zmin), terminals along X, body 7.3 x 4.3 mm (bbox 7.4 x 4.3 incl. 0.05 terminal overhang each end; 3T models 4.4 wide due to the centre terminal stem).
+# No polarity bar/colour marking exists in any model (grey body + silver terminals only; 3 solids per model, 4 for 3-terminal) -> the footprint's 3D must add the marking if wanted (CHECK).
+# ANODE SIDE (raw model coordinates): the anode terminal is the LOW-X end (-X) in every model, i.e. already matches pad 1 = anode at -X (no 180 deg turn needed; only translate to the body centre, see per-model bbox centre).
+#   How decided: 3-terminal models (LR, LS, LT, GX-L_LX): the T-shaped centre terminal has its full-width stem (0.7 wide) 1.09 mm from the LOW-X terminal (= datasheet P2 = 1.1) and its wide part towards the HIGH-X terminal;
+#   in the datasheet drawing the stem/P2 gap sits at the + end and in the land pattern the + pad is next to the stem, so the low-X terminal is the anode. For the 2-terminal models no geometry marks polarity;
+#   by analogy: the low-X terminal solid is identical in volume/length to the 3T models' anode terminal (1.3 mm long, vs 1.26 mm for the high-X one) and all models come from one template -> same side (inferred, CHECK).
+# Normalisation needed by the footprint generator: translate so the body centre is at the origin and zmin = 0 (SR, LR, CY_SY are modelled at arbitrary offsets, see bboxes).
+# bbox = (xmin,ymin,zmin)-(xmax,ymax,zmax) measured with OpenCascade (BRepBndLib), mm.
+[models]
+# 7343-1.0: DS_SP_SR.zip / SR.stp "SR Series (1.0mm height, 2 terminals)"
+#   bbox (-4.474, 1.712, -2.214)-(2.926, 6.012, -1.214); size 7.40 x 4.30 x 1.00; offset model (zmin = -2.214); Z up, anode at -X
+"7343-1.0" = { src = "7343-1.0", height = 1 }
+# 7343-1.0-3T: DS_SP_LR.zip / LR.stp "LR Series (1.0mm height, 3 terminals)"
+#   bbox (-13.099, 15.700, 4.793)-(-5.699, 20.100, 5.793); size 7.40 x 4.40 x 1.00; offset model (zmin = 4.793); Z up, anode at -X
+"7343-1.0-3T" = { src = "7343-1.0-3T", height = 1 }
+# 7343-1.1: DS_SP_CS_SS.zip / CS_SS.stp "CS, SS Series (1.1mm height, 2 terminals)"
+#   bbox (1.400, 0.421, 0)-(8.800, 4.721, 1.100); size 7.40 x 4.30 x 1.10; Z up, anode at -X
+"7343-1.1" = { src = "7343-1.1", height = 1.1 }
+# 7343-1.1-3T: DS_SP_LS.zip / LS.stp "LS Series (1.1mm height, 3 terminals)"
+#   bbox (1.400, 0.371, 0)-(8.800, 4.771, 1.100); size 7.40 x 4.40 x 1.10; Z up, anode at -X
+"7343-1.1-3T" = { src = "7343-1.1-3T", height = 1.1 }
+# 7343-1.4: DS_SP_CT_ST.zip / CT_ST.stp "CT, ST Series (1.4mm height, 2 terminals)"
+#   bbox (1.400, 0.421, 0)-(8.800, 4.721, 1.400); size 7.40 x 4.30 x 1.40; Z up, anode at -X
+"7343-1.4" = { src = "7343-1.4", height = 1.4 }
+# 7343-1.4-3T: DS_SP_LT.zip / LT.stp "LT Series (1.4mm height, 3 terminals)"
+#   bbox (1.400, 0.371, 0)-(8.800, 4.771, 1.400); size 7.40 x 4.40 x 1.40; Z up, anode at -X
+"7343-1.4-3T" = { src = "7343-1.4-3T", height = 1.4 }
+# 7343-1.9: DS_SP_GX_SX_CX_HX_JX_KX_TX_1.zip / GX_SX_CX_HX_JX_KX_TX.stp "GX, SX, CX, HX, JX, KX, TX Series (1.9mm height, 2 terminals)"; also used for AX (no separate AX model on the page, same 1.9 mm 2T drawing)
+#   bbox (1.400, 0.421, 0)-(8.800, 4.721, 1.900); size 7.40 x 4.30 x 1.90; Z up, anode at -X
+"7343-1.9" = { src = "7343-1.9", height = 1.9 }
+# 7343-1.9-3T: DS_SP_GX-L_LX.zip / GX-L_LX.stp "GX-L, LX Series (1.9mm height, 3 terminals)"
+#   bbox (1.400, 0.371, 0)-(8.800, 4.771, 1.900); size 7.40 x 4.40 x 1.90; Z up, anode at -X
+"7343-1.9-3T" = { src = "7343-1.9-3T", height = 1.9 }
+# 7343-2.2: DS_SP_JZ_KZ_TZ_0.zip / JZ_KZ_TZ.stp "JZ, KZ, TZ Series (2.2mm height, 2 terminals)"
+#   bbox (1.400, 0.421, 0)-(8.800, 4.721, 2.200); size 7.40 x 4.30 x 2.20; Z up, anode at -X
+"7343-2.2" = { src = "7343-2.2", height = 2.2 }
+# 7343-2.8: DS_SP_CY_SY.zip / CY_SY.stp "CY, SY, GY Series (2.8mm height, 2 terminals)" (GY is the only active series on it)
+#   bbox (-26.338, -4.590, 2.831)-(-18.938, -0.290, 5.631); size 7.40 x 4.30 x 2.80; offset model (zmin = 2.831); Z up, anode at -X
+"7343-2.8" = { src = "7343-2.8", height = 2.8 }

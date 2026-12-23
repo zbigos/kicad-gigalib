@@ -1,0 +1,316 @@
+# Panasonic POSCAP SMD molded-chip packages: one [packages.<CASE>] per Panasonic size code used by an ACTIVE (non-NRFND) part in parts/*.csv.
+# Sources: dimension tables ('Dimensions (not to scale)') of the series datasheets (AAA8000C34/C36/C38/C62/C65/C68/C74/C80/C83, ast-ind-126744, ast-ind-294479) -- identical per size code across series except where noted;
+# land pattern from Panasonic 'Mounting specifications' https://industrial.panasonic.com/cdbs/www-data/pdf/AAA8000/ast-ind-139507.pdf rev 30-Sep-26 (page rendered and read visually).
+# GEOMETRY CONVENTION (KiCad style, origin = body centre, mm): terminal axis = X, pad 1 = ANODE (+) at -X, pad 2 = CATHODE (-) at +X. Y across the terminals.
+# BODY: L along the terminals, W across, H = height above the board. *_max = nominal + upper tolerance (the datasheets give symmetric +/- tolerances).
+# TERMINALS (datasheet letters, from the side/bottom view): S = terminal foot length measured from the body end (each end; S1 = + side, S2 = - side for D15S/D2S), W1 = terminal width.
+#   term_gap_derived = L_nom - 2*S: the gap between terminal inner ends, NOT given by Panasonic.
+# LAND PATTERN, Panasonic letters (drawing: two equal pads side by side): a = pad LENGTH along the terminal axis, b = pad WIDTH (across), c = GAP between the pads (inner edge to inner edge).
+#   => pad_span (outer edge to outer edge) = 2*a + c; pad_l = a; pad_w = b. Table covers 'B1, B1S, B2, B2S' / 'D15, D2E, D2, D3L, D4' / D15S / D2S. Only ONE recommended pattern per size code (no density levels).
+#   D15S has unequal pad lengths: a = 1.4 on the + (anode) side / 1.7 on the - side -> pad_span = 1.4 + 4.6 + 1.7 = 7.7; pad_l is the ANODE pad length, pad_l_cathode the cathode pad length. Pad inner edges stay at x = -/+ c/2.
+# EIA/metric names: NOT given by Panasonic (size codes only) -> eia_size left empty. Body footprints are 3.5x2.8 ('B') and 7.3x4.3 ('D'), i.e. the usual EIA 3528 / 7343 molded tantalum outlines.
+# ANODE MARKING (datasheet 'Marking' + 'Dimensions' drawings, all sizes): a black filled dot on the top face at the anode (+) end (left half in the datasheet top view), next to the printed '+' polarity marking (UV-ink marking variant shows a '+' sign;
+#   laser-marked variant shows dot + printed code). TPS/TPSF (face-down terminals) drawings are the same. There is no bevel/chamfer on the body.
+
+[packages.B1S]
+outline_L = 3.3   # molded body without the terminals, measured on Panasonic's STEP model
+case_code = "B1S"
+eia_size = ""   # not given by Panasonic
+used_by_series = ["TPS"]
+active_part_count = 5
+body_L_nom = 3.5   # along terminals
+body_L_tol = 0.2
+body_L_max = 3.7
+body_W_nom = 2.8
+body_W_tol = 0.2
+body_W_max = 3
+body_H_nom = 1.1
+body_H_tol = 0.1
+body_H_max = 1.2
+term_S = 0.8   # terminal foot length S (each end) 
+term_S_tol = 0.3
+term_W1 = 2.2   # terminal width
+term_W1_tol = 0.1
+term_gap_derived = 1.9   # L - S1 - S2, derived (not on the datasheet)
+face_down_terminals = true
+anode_marking = "black dot (+ sign next to it) on the top face at the anode end; terminal at the dot end = anode (+)"
+land_a = 1.6   # pad length (anode side)
+land_b = 2.7   # pad width
+land_c = 1.4   # gap between pads
+pad_span = 4.6   # outer edge to outer edge = a_anode + c + a_cathode
+pad_l = 1.6
+pad_w = 2.7
+dims_source = "TPS datasheet 09-Jul-21 (S+/-0.3)"
+
+[packages.B2S]
+outline_L = 3.3   # molded body without the terminals, measured on Panasonic's STEP model
+case_code = "B2S"
+eia_size = ""   # not given by Panasonic
+used_by_series = ["TPSF"]
+active_part_count = 3
+body_L_nom = 3.5   # along terminals
+body_L_tol = 0.2
+body_L_max = 3.7
+body_W_nom = 2.8
+body_W_tol = 0.2
+body_W_max = 3
+body_H_nom = 1.9
+body_H_tol = 0.1
+body_H_max = 2
+term_S = 0.8   # terminal foot length S (each end) 
+term_S_tol = 0.3
+term_W1 = 2.2   # terminal width
+term_W1_tol = 0.1
+term_gap_derived = 1.9   # L - S1 - S2, derived (not on the datasheet)
+face_down_terminals = true
+anode_marking = "black dot (+ sign next to it) on the top face at the anode end; terminal at the dot end = anode (+)"
+land_a = 1.6   # pad length (anode side)
+land_b = 2.7   # pad width
+land_c = 1.4   # gap between pads
+pad_span = 4.6   # outer edge to outer edge = a_anode + c + a_cathode
+pad_l = 1.6
+pad_w = 2.7
+dims_source = "TPSF datasheet 18-Jun-18 (S+/-0.3)"
+
+[packages.B2]
+outline_L = 3.3   # molded body without the terminals, measured on Panasonic's STEP model
+case_code = "B2"
+eia_size = ""   # not given by Panasonic
+used_by_series = ["TCE", "TDC", "TPB", "TPE", "TQC"]
+active_part_count = 49
+body_L_nom = 3.5   # along terminals
+body_L_tol = 0.2
+body_L_max = 3.7
+body_W_nom = 2.8
+body_W_tol = 0.2
+body_W_max = 3
+body_H_nom = 1.9
+body_H_tol = 0.1
+body_H_max = 2
+term_S = 0.8   # terminal foot length S (each end) 
+term_S_tol = 0.2
+term_W1 = 2.2   # terminal width
+term_W1_tol = 0.1
+term_gap_derived = 1.9   # L - S1 - S2, derived (not on the datasheet)
+face_down_terminals = false
+anode_marking = "black dot (+ sign next to it) on the top face at the anode end; terminal at the dot end = anode (+)"
+land_a = 1.6   # pad length (anode side)
+land_b = 2.7   # pad width
+land_c = 1.4   # gap between pads
+pad_span = 4.6   # outer edge to outer edge = a_anode + c + a_cathode
+pad_l = 1.6
+pad_w = 2.7
+dims_source = "TPE/TPB/TQC/TDC/TC datasheets (identical)"
+
+[packages.D2E]
+outline_L = 7.15   # molded body without the terminals, measured on Panasonic's STEP model
+case_code = "D2E"
+eia_size = ""   # not given by Panasonic
+used_by_series = ["TCE", "TPE"]
+active_part_count = 45
+body_L_nom = 7.3   # along terminals
+body_L_tol = 0.3
+body_L_max = 7.6
+body_W_nom = 4.3
+body_W_tol = 0.2
+body_W_max = 4.5
+body_H_nom = 1.8
+body_H_tol = 0.1
+body_H_max = 1.9
+term_S = 1.3   # terminal foot length S (each end) 
+term_S_tol = 0.2
+term_W1 = 2.4   # terminal width
+term_W1_tol = 0.1
+term_gap_derived = 4.7   # L - S1 - S2, derived (not on the datasheet)
+face_down_terminals = false
+anode_marking = "black dot (+ sign next to it) on the top face at the anode end; terminal at the dot end = anode (+)"
+land_a = 2.4   # pad length (anode side)
+land_b = 2.9   # pad width
+land_c = 3.7   # gap between pads
+pad_span = 8.5   # outer edge to outer edge = a_anode + c + a_cathode
+pad_l = 2.4
+pad_w = 2.9
+dims_source = "TPE/TC datasheets"
+
+[packages.D3L]
+outline_L = 7.2   # molded body without the terminals, measured on Panasonic's STEP model
+case_code = "D3L"
+eia_size = ""   # not given by Panasonic
+used_by_series = ["TCE", "TCF", "TDC", "TPB", "TPE", "TPF", "TQC"]
+active_part_count = 67
+body_L_nom = 7.3   # along terminals
+body_L_tol = 0.3
+body_L_max = 7.6
+body_W_nom = 4.3
+body_W_tol = 0.2
+body_W_max = 4.5
+body_H_nom = 2.8
+body_H_tol = 0.2
+body_H_max = 3
+term_S = 1.3   # terminal foot length S (each end) 
+term_S_tol = 0.2
+term_W1 = 2.4   # terminal width
+term_W1_tol = 0.1
+term_gap_derived = 4.7   # L - S1 - S2, derived (not on the datasheet)
+face_down_terminals = false
+anode_marking = "black dot (+ sign next to it) on the top face at the anode end; terminal at the dot end = anode (+)"
+land_a = 2.4   # pad length (anode side)
+land_b = 2.9   # pad width
+land_c = 3.7   # gap between pads
+pad_span = 8.5   # outer edge to outer edge = a_anode + c + a_cathode
+pad_l = 2.4
+pad_w = 2.9
+dims_source = "TPE/TPF/TPB/TC/TQC/TDC datasheets (identical)"
+
+[packages.D4]
+outline_L = 7.1   # molded body without the terminals, measured on Panasonic's STEP model
+case_code = "D4"
+eia_size = ""   # not given by Panasonic
+used_by_series = ["TCE", "TCF", "TPB", "TPE", "TPF"]
+active_part_count = 32
+body_L_nom = 7.3   # along terminals
+body_L_tol = 0.3
+body_L_max = 7.6
+body_W_nom = 4.3
+body_W_tol = 0.2
+body_W_max = 4.5
+body_H_nom = 3.8
+body_H_tol = 0.2
+body_H_max = 4
+term_S = 1.3   # terminal foot length S (each end) 
+term_S_tol = 0.2
+term_W1 = 2.4   # terminal width
+term_W1_tol = 0.1
+term_gap_derived = 4.7   # L - S1 - S2, derived (not on the datasheet)
+face_down_terminals = false
+anode_marking = "black dot (+ sign next to it) on the top face at the anode end; terminal at the dot end = anode (+)"
+land_a = 2.4   # pad length (anode side)
+land_b = 2.9   # pad width
+land_c = 3.7   # gap between pads
+pad_span = 8.5   # outer edge to outer edge = a_anode + c + a_cathode
+pad_l = 2.4
+pad_w = 2.9
+dims_source = "TPE/TPF/TPB/TC datasheets (identical)"
+
+[packages.D2]
+outline_L = 7.0   # molded body without the terminals, measured on Panasonic's STEP model
+case_code = "D2"
+eia_size = ""   # not given by Panasonic
+used_by_series = ["TDC", "TPC", "TQC"]
+active_part_count = 32
+body_L_nom = 7.3   # along terminals
+body_L_tol = 0.2
+body_L_max = 7.5
+body_W_nom = 4.3
+body_W_tol = 0.2
+body_W_max = 4.5
+body_H_nom = 1.9
+body_H_tol = 0.1
+body_H_max = 2
+term_S = 1.3   # terminal foot length S (each end) 
+term_S_tol = 0.2
+term_W1 = 2.4   # terminal width
+term_W1_tol = 0.1
+term_gap_derived = 4.7   # L - S1 - S2, derived (not on the datasheet)
+face_down_terminals = false
+anode_marking = "black dot (+ sign next to it) on the top face at the anode end; terminal at the dot end = anode (+)"
+land_a = 2.4   # pad length (anode side)
+land_b = 2.9   # pad width
+land_c = 3.7   # gap between pads
+pad_span = 8.5   # outer edge to outer edge = a_anode + c + a_cathode
+pad_l = 2.4
+pad_w = 2.9
+dims_source = "TQC/TDC/TPC datasheets (L+/-0.2)"
+
+[packages.D15]
+outline_L = 7.0   # molded body without the terminals, measured on Panasonic's STEP model
+case_code = "D15"
+eia_size = ""   # not given by Panasonic
+used_by_series = ["TQC"]
+active_part_count = 2
+body_L_nom = 7.3   # along terminals
+body_L_tol = 0.2
+body_L_max = 7.5
+body_W_nom = 4.3
+body_W_tol = 0.2
+body_W_max = 4.5
+body_H_nom = 1.4
+body_H_tol = 0.1
+body_H_max = 1.5
+term_S = 1.3   # terminal foot length S (each end) 
+term_S_tol = 0.2
+term_W1 = 2.4   # terminal width
+term_W1_tol = 0.1
+term_gap_derived = 4.7   # L - S1 - S2, derived (not on the datasheet)
+face_down_terminals = false
+anode_marking = "black dot (+ sign next to it) on the top face at the anode end; terminal at the dot end = anode (+)"
+land_a = 2.4   # pad length (anode side)
+land_b = 2.9   # pad width
+land_c = 3.7   # gap between pads
+pad_span = 8.5   # outer edge to outer edge = a_anode + c + a_cathode
+pad_l = 2.4
+pad_w = 2.9
+dims_source = "TQC datasheet"
+
+[packages.D15S]
+outline_L = 7.2   # molded body without the terminals, measured on Panasonic's STEP model
+case_code = "D15S"
+eia_size = ""   # not given by Panasonic
+used_by_series = ["TQS", "TQT"]
+active_part_count = 2
+body_L_nom = 7.3   # along terminals
+body_L_tol = 0.3
+body_L_max = 7.6
+body_W_nom = 4.3
+body_W_tol = 0.2
+body_W_max = 4.5
+body_H_nom = 1.4
+body_H_tol = 0.1
+body_H_max = 1.5
+term_S = 1.1   # terminal foot length S (S1, + side) 
+term_S_cathode = 1.4   # S2, - side
+term_S_tol = 0.2
+term_W1 = 2.4   # terminal width
+term_W1_tol = 0.1
+term_gap_derived = 4.8   # L - S1 - S2, derived (not on the datasheet)
+face_down_terminals = false
+anode_marking = "black dot (+ sign next to it) on the top face at the anode end; terminal at the dot end = anode (+)"
+land_a = 1.4   # pad length (anode side)
+land_a_cathode = 1.7   # pad length, - side
+land_b = 2.6   # pad width
+land_c = 4.6   # gap between pads
+pad_span = 7.7   # outer edge to outer edge = a_anode + c + a_cathode
+pad_l = 1.4
+pad_l_cathode = 1.7
+pad_w = 2.6
+dims_source = "TQS/TQT datasheets (S1 = + side, S2 = - side)"
+
+[packages.D2S]
+outline_L = 7.2   # molded body without the terminals, measured on Panasonic's STEP model
+case_code = "D2S"
+eia_size = ""   # not given by Panasonic
+used_by_series = ["TQS"]
+active_part_count = 1
+body_L_nom = 7.3   # along terminals
+body_L_tol = 0.3
+body_L_max = 7.6
+body_W_nom = 4.3
+body_W_tol = 0.2
+body_W_max = 4.5
+body_H_nom = 1.9
+body_H_tol = 0.1
+body_H_max = 2
+term_S = 1   # terminal foot length S (each end) 
+term_S_tol = 0.2
+term_W1 = 2.4   # terminal width
+term_W1_tol = 0.1
+term_gap_derived = 5.3   # L - S1 - S2, derived (not on the datasheet)
+face_down_terminals = false
+anode_marking = "black dot (+ sign next to it) on the top face at the anode end; terminal at the dot end = anode (+)"
+land_a = 1.4   # pad length (anode side)
+land_b = 2.6   # pad width
+land_c = 5.1   # gap between pads
+pad_span = 7.9   # outer edge to outer edge = a_anode + c + a_cathode
+pad_l = 1.4
+pad_w = 2.6
+dims_source = "TQS datasheet"

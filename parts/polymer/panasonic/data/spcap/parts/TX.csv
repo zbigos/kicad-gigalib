@@ -1,0 +1,23 @@
+# Panasonic SP-Cap (conductive polymer aluminum, molded chip) series TX
+# Source table: ast-ind-273688 "Characteristics list" (Characteristics list), datasheet revision 01-Sep-26; https://industrial.panasonic.com/cdbs/www-data/pdf/ABE0000/ast-ind-273688.pdf
+# Conditions: ripple current: 100 kHz / +45 C (mA rms); ESR: 100 kHz / +20 C, max (mOhm); tolerance +/-20 % (120 Hz / +20 C); tan_delta = series spec limit (<= 0.1 at 120 Hz / +20 C), not a per-part value; leakage_uA = 0.1*C*V (uA, 2 min) as in the datasheet spec and the Panasonic model list; endurance_h: +135 C 5500 h (category voltage)
+# voltage_V / capacitance_uF decoded from the MPN and cross-checked with the table cells and the Panasonic model list (industrial.panasonic.com/ww/products/pt/sp-cap/models); H_mm = datasheet H (nominal; SR/LR: 1.0 max)
+# NRFND parts omitted. Status "active" = listed active or New on the Panasonic model list (fetched 2026-12-18).
+mpn,series,voltage_V,capacitance_uF,tolerance,package,L_mm,W_mm,H_mm,esr_mohm,esr_freq_Hz,ripple_mA,ripple_freq_Hz,ripple_temp_C,leakage_uA,tan_delta,endurance_h,temp_range,status
+EEFTX0D331RE,TX,2.0,330,+/-20%,7343-1.9,7.3,4.3,1.9,9.0,100000,6300,100000,45,66.0,0.1,5500,-55 to 135,active
+EEFTX0D471RE,TX,2.0,470,+/-20%,7343-1.9,7.3,4.3,1.9,9.0,100000,6300,100000,45,94.0,0.1,5500,-55 to 135,active
+EEFTX0D471RC,TX,2.0,470,+/-20%,7343-1.9,7.3,4.3,1.9,4.5,100000,8500,100000,45,94.0,0.1,5500,-55 to 135,active
+EEFTX0D471RB,TX,2.0,470,+/-20%,7343-1.9,7.3,4.3,1.9,3.0,100000,10200,100000,45,94.0,0.1,5500,-55 to 135,active
+EEFTX0E221RE,TX,2.5,220,+/-20%,7343-1.9,7.3,4.3,1.9,9.0,100000,6300,100000,45,55.0,0.1,5500,-55 to 135,active
+EEFTX0E331RE,TX,2.5,330,+/-20%,7343-1.9,7.3,4.3,1.9,9.0,100000,6300,100000,45,82.5,0.1,5500,-55 to 135,active
+EEFTX0E391RE,TX,2.5,390,+/-20%,7343-1.9,7.3,4.3,1.9,9.0,100000,6300,100000,45,97.5,0.1,5500,-55 to 135,active
+EEFTX0E391RC,TX,2.5,390,+/-20%,7343-1.9,7.3,4.3,1.9,4.5,100000,8500,100000,45,97.5,0.1,5500,-55 to 135,active
+EEFTX0E391RB,TX,2.5,390,+/-20%,7343-1.9,7.3,4.3,1.9,3.0,100000,10200,100000,45,97.5,0.1,5500,-55 to 135,active
+EEFTX0G151RF,TX,4.0,150,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,60.0,0.1,5500,-55 to 135,active
+EEFTX0G151RE,TX,4.0,150,+/-20%,7343-1.9,7.3,4.3,1.9,9.0,100000,6300,100000,45,60.0,0.1,5500,-55 to 135,active
+EEFTX0G181RF,TX,4.0,180,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,72.0,0.1,5500,-55 to 135,active
+EEFTX0G181RE,TX,4.0,180,+/-20%,7343-1.9,7.3,4.3,1.9,9.0,100000,6300,100000,45,72.0,0.1,5500,-55 to 135,active
+EEFTX0G221RF,TX,4.0,220,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,88.0,0.1,5500,-55 to 135,active
+EEFTX0G221RE,TX,4.0,220,+/-20%,7343-1.9,7.3,4.3,1.9,9.0,100000,6300,100000,45,88.0,0.1,5500,-55 to 135,active
+EEFTX0J121RF,TX,6.3,120,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,75.6,0.1,5500,-55 to 135,active
+EEFTX0J151RF,TX,6.3,150,+/-20%,7343-1.9,7.3,4.3,1.9,15.0,100000,5100,100000,45,94.5,0.1,5500,-55 to 135,active

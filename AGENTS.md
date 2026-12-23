@@ -20,6 +20,8 @@ conventions. They apply to you too. This file covers what tends to go wrong.
 ```sh
 python parts/mlcc/murata/generate.py
 python parts/resistors/panasonic/generate.py
+python parts/electrolytic/panasonic/generate.py
+python parts/polymer/panasonic/generate.py
 python parts/<type>/<vendor>/make_models.py [--force]
 python tools/check_footprints.py [path/to/lib.pretty]
 python tools/make_db.py
@@ -45,6 +47,10 @@ python tools/make_db.py
   the order of colour records varies. Rebuild only models that changed. Without
   `--force`, `make_models.py` skips existing files, so delete a model (or use
   `--force`) after changing its size or colour.
+- **Check polarity on every vendor model.** Files of one family can face opposite ways:
+  Panasonic's 10 x 10.2 mm cans did, and it looked fine until the marks were compared.
+- **Compare the drawn outline with the 3D model.** A silkscreen can pass every clearance
+  check and still miss the part's real corners.
 - **Solder models** are each footprint's second 3D model. Their faces are kept off
   the planes of pad, board and part so the 3D viewer doesn't flicker.
 - **Same copper, several footprints.** MLCC footprints differ by 3D model as well as
