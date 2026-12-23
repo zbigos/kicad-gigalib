@@ -30,6 +30,7 @@ the standard library. The rest needs:
 | `make_models.py` | `pip install cadquery-ocp` |
 | `tools/check_footprints.py` | `pip install shapely` |
 | `tools/parts_mcp/server.py` | `pip install mcp` (2.x) |
+| `tools/render/` | `pip install cadquery-ocp shapely numpy pillow numba matplotlib` |
 
 ## Adding a vendor or part type
 
@@ -53,18 +54,19 @@ the standard library. The rest needs:
 
 ## What the pull request (MR) must contain
 
-Put these in the description of every PR that adds or changes parts:
+Every PR that adds or changes parts needs these. Counts and status go in its description:
 
 - **Part counts**: parts and footprints per series, and the totals before and after.
 - **Production status**: say whether every part is recommended for new designs, and
   which document or page you checked. Name any series the vendor marks as NRND/NRFND,
   discontinued or obsolete, and confirm that it was left out.
-- **Renders**: a couple of images each of
-  - the footprints on their own (copper, silkscreen, courtyard)
-  - the 3D parts sitting on their footprints
+- **Renders**, made as described in [docs/rendering.md](docs/rendering.md):
+  - the 3D parts sitting on their footprints: **committed** as `docs/renders/<family>.png`
+  - the board with every family at the top of the main README, **with the new parts added**:
+    committed as `docs/renders/all.png`
+  - the footprints on their own (copper, silkscreen, courtyard): attached to the PR, not committed
 
-  Pick the smallest, the largest and anything unusual. Attach the images to the PR;
-  don't commit them.
+  Pick the smallest, the largest and anything unusual.
 
 ## Conventions
 
