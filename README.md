@@ -16,6 +16,8 @@ and 3D model filled in.
 | [Power inductors](parts/inductors/vishay/) | Vishay | IHLP, IHLE (shielded) and IHTH (through hole); 0.047 to 100 uH | 1,480 | 81 |
 | [Ferrite beads](parts/ferrites/murata/) | Murata | High-current BLM15PX, BLM18S, BLM21S, BLM31K/S, BLM41PG, BLE32P/S; 12 to 1000 Ohm, up to 20 A; 0402 to 1806 | 140 | 10 |
 | [LDOs](parts/ldo/ti/) | Texas Instruments | TPS7A20, TPS7A47, TLV767, TLV1117, LM1117, LM3480 | 212 | 13 |
+| [Crystals](parts/crystals/abracon/) | Abracon | ABM8, ABM81, ABM82 (3.2 x 2.5 mm) and ABM10 (2.5 x 2.0 mm); 12 to 114.285 MHz | 258 | 5 |
+| [Oscillators](parts/oscillators/abracon/) | Abracon | CMOS: ASE, ASD, MEMS ASDMB, ASEMB, ASFLMB; ClearClock LVPECL / LVDS / HCSL: AK1B to AX7; 1.544 to 712.52 MHz | 662 | 12 |
 | [Spacers](parts/spacers/wurth/) | Wurth Elektronik | WA-SMST and WA-SMSA SMT spacers, through hole and M3 / M4 | 158 | 85 |
 
 Each vendor folder has a README on what is in it, where the data came from, how
@@ -57,7 +59,7 @@ KiCad 8 or newer.
 
 ### Database library
 
-Instead of 72 symbol libraries, you can have one searchable table per part type:
+Instead of 74 symbol libraries, you can have one searchable table per part type:
 
 ```sh
 python tools/make_db.py          # writes database/ (not in git)

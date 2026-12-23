@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Generate the KiCad libraries for Abracon crystal oscillators.
+"""Generate the KiCad libraries for Abracon clock oscillators: quartz and MEMS
+with CMOS output, ClearClock with differential outputs.
 
 Reads data/series.toml, data/packages.toml and data/parts/*.csv and writes,
 next to this file:
@@ -32,8 +33,6 @@ DATA = HERE / "data"
 LIB = "Abracon_Oscillators"
 BASE = "X_Abracon"
 MODEL_ROOT = f"${{GIGALIB_DIR}}/{HERE.relative_to(REPO).as_posix()}/3dmodels"
-POS = ((1.27, 8.89), (1.27, 6.35), (1.27, -6.35))           # Reference, Value, Spec
-PINOUT = "1:Tri-State 2:GND 3:OUT 4:VDD"
 
 
 def load():
@@ -47,75 +46,179 @@ def load():
 
 
 def decode(mpn: str, series: dict) -> dict:
-    """ASD3-25.000MHZ-L-C-S-T: series and supply, frequency, temperature, stability, duty cycle, packing."""
+    """Ratings of a part number, by the ordering code of its kind of oscillator."""
     def bad(why):
         raise ValueError(f"{mpn}: {why}")
-    m = re.fullmatch(r"((AS[DE])\d?)-(\d+\.\d{3,6})MHZ((?:-[A-Z\d]+)*)", mpn)
-    if not m or m[2] not in series or m[1] not in series[m[2]]["supply"]:
+    for name, s in series.items():
+        if re.match(name + (r"[PDHM][A-D][A-Z]\d-" if s["kind"] == "diff" else r"\d?-" if s["kind"] == "cmos" else "-"), mpn):
+            break
+    else:
         bad("not in the ordering code")
-    s, freq, opt = series[m[2]], float(m[3]), m[4].split("-")[1:]
-    v = s["supply"][m[1]]
-    if not s["freq"][0] <= freq <= s["freq"][1]:
+    p = {"cmos": decode_cmos, "mems": decode_mems, "diff": decode_diff}[s["kind"]](mpn, name, s, bad)
+    if not s["freq"][0] <= p["freq"] <= s["freq"][1]:
         bad("frequency out of range")
-    pack = opt.pop() if opt and opt[-1] in s["packing"] else ""
+    return {"mpn": mpn, "kind": s["kind"], "technology": s["technology"], "package": s["package"],
+            "datasheet": s["datasheet"], **p}
+
+
+def split_code(mpn: str, s: dict, bad) -> tuple[str, float, list, str]:
+    """Series, frequency, options and packing of an AS...-25.000MHZ-L-C-T part number."""
+    m = re.fullmatch(r"([A-Z]+\d?)-(\d+\.\d{3,6})MHZ((?:-[A-Z\d]+)*)", mpn) or bad("not in the ordering code")
+    opt = m[3].split("-")[1:]
+    return m[1], float(m[2]), opt, opt.pop() if opt and opt[-1] in s["packing"] else ""
+
+
+def options(code: str, *tables) -> re.Match | None:
+    """One optional letter out of each table, in this order."""
+    return re.fullmatch("".join(f"([{''.join(k for k in t if k)}]?)" for t in tables), code)
+
+
+def decode_cmos(mpn, name, s, bad) -> dict:
+    """ASD3-25.000MHZ-L-C-S-T: series and supply, frequency, temperature, stability, duty cycle, packing."""
+    ser, freq, opt, pack = split_code(mpn, s, bad)
+    v = s["supply"].get(ser) or bad("unknown supply voltage")
     code = "".join(opt)                                     # both "-L-C" and "-LC" are in use
-    o = re.fullmatch("([{}]?)([{}]?)([{}]?)".format(*("".join(k for k in s[w] if k) or "-" for w in ("temp", "stab", "duty"))), code)
-    if not o:
-        bad(f"options {code}")
+    o = options(code, s["temp"], s["stab"], s["duty"] if len(s["duty"]) > 1 else "-") or bad(f"options {code}")
     temp, stab, duty = o.groups()
     if temp not in s["stab_only"].get(stab, [temp]):
         bad("temperature and stability don't go together")
-    return {"mpn": mpn, "series": m[1], "package": s["package"], "datasheet": s["datasheet"], "freq": freq,
-            "vdd": v["vdd"], "range": v["range"], "idd": c.in_range(v["idd"], freq) or bad("no supply current"),
+    return {"series": ser, "freq": freq, "vdd": f"{g.num(v['vdd'], 1)} V", "range": v["range"], "output": "CMOS",
+            "load": "15 pF max", "idd": f"{g.num(c.in_range(v['idd'], freq) or bad('no supply current'))} mA",
             "temp": s["temp"][temp], "stab": s["stab"][stab], "duty": c.in_range(s["duty"][duty], freq),
-            "standby": s["standby"], "packing": s["packing"][pack]}
+            "standby": s["standby"], "packing": s["packing"][pack], "base": "X_Abracon",
+            "enable": "high or open: running; low: off, output high-Z"}
+
+
+def decode_mems(mpn, name, s, bad) -> dict:
+    """ASEMB-25.000MHZ-LY-40-T: frequency, temperature + stability, load, packing."""
+    _, freq, opt, pack = split_code(mpn, s, bad)
+    load = opt.pop() if opt and opt[-1] in s["load"] else ""
+    if len(opt) > 1:
+        bad("options")
+    o = options("".join(opt), s["temp"], s["stab"]) or bad(f"options {''.join(opt)}")
+    return {"series": name, "freq": freq, "vdd": "1.8 to 3.3 V", "range": "1.65-3.6 V", "output": "CMOS",
+            "load": f"{s['load'][load]} pF", "idd": f"{s['idd'][str(s['load'][load])]} mA, no load", "temp": s["temp"][o[1]],
+            "stab": s["stab"][o[2]], "duty": s["duty"], "standby": s["standby"], "packing": s["packing"][pack],
+            "base": "X_Abracon", "enable": "high or open: running; low: off, output high-Z"}
+
+
+def decode_diff(mpn, name, s, bad) -> dict:
+    """AX3DAF1-156.2500T: output, supply, stability, enable pin, frequency, packing."""
+    m = re.fullmatch(name + r"([A-Z])([A-Z])([A-Z])(\d)-(\d+\.\d{4,6})(T\d?)?", mpn) or bad("not in the ordering code")
+    for key, code in (("output", m[1]), ("vdd", m[2]), ("stab", m[3]), ("oe", m[4]), ("packing", m[6] or "")):
+        if code not in s[key]:
+            bad(f"{key} code {code}")
+    out, freq, (pin, level) = s["output"][m[1]], float(m[5]), s["oe"][m[4]]
+    if out == "LVPECL" and m[2] in s["no_lvpecl"]:
+        bad("no LVPECL at this supply voltage")
+    lo, hi = s.get("freq_only", {}).get(out, s["freq"])
+    if not lo <= freq <= hi:
+        bad(f"frequency out of range for {out}")
+    jit = next((r[1:] for r in s.get("jitter_" + m[2], {}).get(out, []) if r[0] == freq), None)
+    if not jit and m[2] in s.get("jitter_range_supply", s["vdd"]):
+        jit = next((r[2:] for r in s.get("jitter_range", []) if r[0] <= freq <= r[1]), None)
+    run, off = ("high", "low") if level == "high" else ("low", "high")
+    pads = 8 if name in ("AX5", "AX7") else 6
+    return {"series": name, "freq": freq, "vdd": s["vdd"][m[2]][0], "range": s["vdd"][m[2]][1], "output": out,
+            "idd": f"{s['idd'][out]} mA at {s['idd_at']}", "stab": s["stab"][m[3]][0], "temp": s["stab"][m[3]][1],
+            "duty": s["duty"], "packing": s["packing"][m[6] or ""],
+            "jitter": f"{g.num(jit[0])} fs typ, {g.num(jit[1])} fs max (12 kHz to 20 MHz)" if jit else "",
+            "base": f"X_Abracon_Diff{pads}_OE{pin}{'' if level == 'high' else '_Low'}",
+            "enable": f"pin {pin}, {run} or open: running; {off}: off, output high-Z"}
 
 
 def footprint_name(package: str, P: dict) -> str:
     return f"Oscillator_Abracon_{package}_{g.num(P[package]['body_l'], 1)}x{g.num(P[package]['body_w'], 1)}"
 
 
-def base_symbol() -> str:
+# Pins of every base symbol: number -> (name, type, side)
+CMOS_PINS = {"1": ("Tri-State", "input", "L"), "2": ("GND", "power_in", "B"), "3": ("OUT", "output", "R"), "4": ("VDD", "power_in", "T")}
+
+
+def pins_of(base: str) -> dict:
+    m = re.fullmatch(r"X_Abracon_Diff(\d)_OE(\d)(_Low)?", base)
+    if not m:
+        return CMOS_PINS
+    oe, nc = ("OE" if not m[3] else "~{OE}", "input", "L"), ("NC", "no_connect", "NC")
+    pins = {"1": oe if m[2] == "1" else nc, "2": oe if m[2] == "2" else nc, "3": ("GND", "power_in", "B"),
+            "4": ("OUT+", "output", "R"), "5": ("OUT-", "output", "R"), "6": ("VDD", "power_in", "T")}
+    if m[1] == "8":
+        pins |= {"7": nc, "8": nc}
+    return pins
+
+
+def pinout(base: str) -> str:
+    return " ".join(f"{n}:{p[0]}" for n, p in pins_of(base).items())
+
+
+def rows(base: str) -> tuple[dict, float]:
+    """y of every left and right pin, and half the height of the box."""
+    by = {side: [n for n, p in pins_of(base).items() if p[2] == side] for side in ("L", "R", "NC")}
+    if not by["NC"]:
+        return {by["L"][0]: 0.0, by["R"][0]: 0.0}, 5.08
+    half = 5.08 if len(by["NC"]) == 1 else 7.62
+    ys = {by["L"][0]: half - 2.54, by["R"][0]: half - 2.54, by["R"][1]: half - 5.08}
+    ys |= {n: -half + 2.54 * (len(by["NC"]) - i) for i, n in enumerate(by["NC"])}
+    return ys, half
+
+
+def text_pos(base: str) -> tuple:
+    """Reference, Value, Spec."""
+    half = rows(base)[1]
+    return (1.27, half + 3.81), (1.27, half + 1.27), (1.27, -half - 1.27)
+
+
+def base_symbol(base: str) -> str:
     P = g.symbol_property
-    wave = [(3.81, 1.905), (4.445, 1.905), (4.445, 3.175), (5.08, 3.175), (5.08, 1.905), (5.715, 1.905),
-            (5.715, 3.175), (6.35, 3.175)]
-    return (f"\t(symbol {g.q(BASE)}\n\t\t(pin_names (offset 0.508))\n"
+    ys, half = rows(base)
+    pos = text_pos(base)
+    diff = base != BASE
+    wave = [(3.81, 0), (4.445, 0), (4.445, 1.27), (5.08, 1.27), (5.08, 0), (5.715, 0), (5.715, 1.27), (6.35, 1.27)]
+    y0 = -half + 1.27 if diff else half - 3.175
+    pins = ""
+    for n, (name, typ, side) in pins_of(base).items():
+        if side in "TB":
+            pins += c.pin(n, name, typ, 0, half + 2.54 if side == "T" else -half - 2.54, 270 if side == "T" else 90, 2.54)
+        else:
+            right = side == "R"
+            shape = "inverted" if name == "~{OE}" else "line"
+            pins += c.pin(n, name, typ, 10.16 if right else -10.16, ys[n], 180 if right else 0, 2.54, shape)
+    what = "differential clock oscillator" if diff else "CMOS clock oscillator"
+    return (f"\t(symbol {g.q(base)}\n\t\t(pin_names (offset 0.508))\n"
             "\t\t(exclude_from_sim no) (in_bom yes) (on_board yes)\n"
-            + c.text_property("Reference", "X", *POS[0]) + c.text_property("Value", BASE, *POS[1])
+            + c.text_property("Reference", "X", *pos[0]) + c.text_property("Value", base, *pos[1])
             + P("Footprint", "", 0, 0) + P("Datasheet", "~", 0, 0)
-            + P("Description", "Abracon CMOS crystal oscillator, generic", 0, 0)
-            + c.text_property("Spec", "", *POS[2])
-            + P("ki_keywords", "crystal clock oscillator XO Abracon", 0, 0)
+            + P("Description", f"Abracon {what}, generic", 0, 0)
+            + c.text_property("Spec", "", *pos[2])
+            + P("ki_keywords", "clock oscillator XO Abracon", 0, 0)
             + P("ki_fp_filters", "Oscillator_Abracon_*", 0, 0)
-            + f"\t\t(symbol {g.q(BASE + '_0_1')}\n"
-              "\t\t\t(rectangle (start -7.62 5.08) (end 7.62 -5.08)\n"
+            + f"\t\t(symbol {g.q(base + '_0_1')}\n"
+              f"\t\t\t(rectangle (start -7.62 {g.f(half)}) (end 7.62 {g.f(-half)})\n"
               "\t\t\t\t(stroke (width 0.254) (type default)) (fill (type background)))\n"
-              f"\t\t\t(polyline (pts {' '.join(f'(xy {g.f(x)} {g.f(y)})' for x, y in wave)})\n"
+              f"\t\t\t(polyline (pts {' '.join(f'(xy {g.f(x)} {g.f(y + y0)})' for x, y in wave)})\n"
               "\t\t\t\t(stroke (width 0) (type default)) (fill (type none)))\n\t\t)\n"
-            + f"\t\t(symbol {g.q(BASE + '_1_1')}\n"
-            + c.pin("1", "Tri-State", "input", -10.16, 0, 0, 2.54) + c.pin("2", "GND", "power_in", 0, -7.62, 90, 2.54)
-            + c.pin("3", "OUT", "output", 10.16, 0, 180, 2.54) + c.pin("4", "VDD", "power_in", 0, 7.62, 270, 2.54)
-            + "\t\t)\n\t)\n")
+            + f"\t\t(symbol {g.q(base + '_1_1')}\n{pins}\t\t)\n\t)\n")
 
 
 def part_symbol(p: dict, P: dict) -> str:
     k = P[p["package"]]
     mhz = f"{g.f(p['freq']) if round(p['freq'], 3) == p['freq'] else repr(p['freq'])} MHz"
-    vdd = f"{g.num(p['vdd'], 1)} V"
     size = f"{g.num(k['body_l'], 1)}x{g.num(k['body_w'], 1)}x{g.num(k['height'], 1)} mm"
-    fields = [("Manufacturer", "Abracon"), ("MPN", p["mpn"]), ("Frequency", mhz), ("Supply voltage", vdd),
-              ("Supply voltage range", p["range"]), ("Supply current max", f"{g.num(p['idd'])} mA"),
-              ("Stability", f"±{p['stab']} ppm overall"), ("Operating temperature", p["temp"]),
-              ("Output", "CMOS, 15 pF max"), ("Duty cycle", p["duty"]),
-              ("Standby current max", f"{p['standby']} uA"), ("Enable", "high or open: running; low: off, output high-Z"),
-              ("Size", size), ("Pinout", PINOUT), ("Packing", p["packing"]), ("Also written", p["also"]),
-              ("Series", p["series"])]
-    descr = (f"{mhz} CMOS oscillator, {vdd}, ±{p['stab']} ppm over {p['temp']}, {g.num(p['idd'])} mA max, "
-             f"tri-state, {size} Abracon {p['series']}")
-    return c.part_symbol(p["mpn"], BASE, "X", POS, f"{LIB}:{footprint_name(p['package'], P)}", p["datasheet"], descr,
-                         f"{mhz.replace(' ', '')} {vdd.replace(' ', '')}", fields,
-                         " ".join(x for x in (f"crystal clock oscillator XO {mhz.replace(' ', '')} Abracon {p['series']}",
-                                              p["also"]) if x))
+    fields = [("Manufacturer", "Abracon"), ("MPN", p["mpn"]), ("Frequency", mhz), ("Output", p["output"]),
+              ("Output load", p.get("load")), ("Supply voltage", p["vdd"]), ("Supply voltage range", p["range"]),
+              ("Supply current max", p["idd"]), ("Stability", f"±{p['stab']} ppm"), ("Operating temperature", p["temp"]),
+              ("Phase jitter", p.get("jitter")), ("Duty cycle", p["duty"]),
+              ("Standby current max", f"{p['standby']} uA" if "standby" in p else ""), ("Enable", p["enable"]),
+              ("Technology", p["technology"]), ("Size", size), ("Pinout", pinout(p["base"])), ("Packing", p["packing"]),
+              ("Also written", p["also"]), ("Series", p["series"])]
+    descr = (f"{mhz} {p['output']} oscillator, {p['technology']}, {p['vdd']}, ±{p['stab']} ppm over {p['temp']}, "
+             f"max {p['idd']}, {size} Abracon {p['series']}")
+    kind = {"cmos": "", "mems": "", "diff": p["output"]}[p["kind"]]
+    vdd = p["vdd"].replace(" to ", "-").replace(" ", "")
+    return c.part_symbol(p["mpn"], p["base"], "X", text_pos(p["base"]), f"{LIB}:{footprint_name(p['package'], P)}",
+                         p["datasheet"], descr, " ".join(x for x in (mhz.replace(" ", ""), vdd, kind) if x), fields,
+                         " ".join(x for x in (f"clock oscillator XO {mhz.replace(' ', '')} {p['output']} Abracon {p['series']}",
+                                              "MEMS" if p["kind"] == "mems" else "", p["also"]) if x))
 
 
 def main() -> None:
@@ -135,10 +238,10 @@ def main() -> None:
             name, P[k], f"{a.model_root.rstrip('/')}/{LIB}.3dshapes",
             f"Abracon {k} oscillator, {g.num(P[k]['body_l'], 1)} x {g.num(P[k]['body_w'], 1)} mm, "
             f"{g.num(P[k]['height'], 1)} mm high, Abracon recommended land pattern",
-            f"crystal oscillator XO SMD Abracon {k}"))
+            f"clock oscillator XO SMD Abracon {k}"))
     (a.out / "symbols").mkdir(parents=True, exist_ok=True)
     (a.out / "symbols" / f"{LIB}.kicad_sym").write_text(
-        c.library(base_symbol() + "".join(part_symbol(p, P) for p in parts)))
+        c.library("".join(base_symbol(b) for b in sorted({p["base"] for p in parts})) + "".join(part_symbol(p, P) for p in parts)))
     print(f"{len(parts)} oscillators, {len(used)} footprints")
 
 

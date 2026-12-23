@@ -1,7 +1,8 @@
-"""Four-pad ceramic packages with a metal lid (crystals, oscillators): footprint.
+"""Crystal and oscillator packages with 4, 6 or 8 pads: footprint and symbol helpers.
 
 Pin 1 is bottom left seen from the top, then counter-clockwise, the way the
-makers draw these parts.
+makers draw these parts. The 8-pad ones have pins 7 and 8 in the middle of the
+short sides.
 """
 from __future__ import annotations
 
@@ -12,14 +13,27 @@ from common import kicad as g
 SW = 0.12               # silk width
 SILK_OFF = 0.05         # silk line outside the body edge
 MIN_SILK = 0.2          # shorter pieces of outline are left out
-PIN_SIGN = {"1": (-1, 1), "2": (1, 1), "3": (1, -1), "4": (-1, -1)}
+
+
+def places(p: dict, kind: str) -> list[tuple[str, float, float, float, float]]:
+    """(number, x, y, length, width) of the pads (kind "pad") or terminals ("term"), y down.
+    Dimensions are the gaps between the rows and columns, or `pitch_x` where there are three columns."""
+    l, w = p[kind + "_l"], p[kind + "_w"]
+    y = (p[kind + "_gap_y"] + w) / 2
+    if p.get("pads", 4) == 4:
+        x = (p[kind + "_gap_x"] + l) / 2
+        cols = [-x, x]
+    else:
+        cols = [-p[kind + "_pitch_x"], 0.0, p[kind + "_pitch_x"]]
+    out = [(x, y) for x in cols] + [(x, -y) for x in reversed(cols)]
+    pads = [(str(i), x, y_, l, w) for i, (x, y_) in enumerate(out, 1)]
+    if p.get("pads") == 8:
+        pads += [(n, s * p[kind + "_side_x"], 0.0, p[kind + "_side_l"], p[kind + "_side_w"]) for n, s in (("7", -1), ("8", 1))]
+    return pads
 
 
 def pads_of(p: dict) -> list[tuple[str, g.RRect]]:
-    """Land pattern from the pad size and the gaps between the pads."""
-    r = round(0.126 * min(p["pad_l"], p["pad_w"]), 3)
-    x, y = (p["pad_gap_x"] + p["pad_l"]) / 2, (p["pad_gap_y"] + p["pad_w"]) / 2
-    return [(n, g.RRect(sx * x, sy * y, p["pad_l"] / 2, p["pad_w"] / 2, r)) for n, (sx, sy) in PIN_SIGN.items()]
+    return [(n, g.RRect(x, y, l / 2, w / 2, round(0.126 * min(l, w), 3))) for n, x, y, l, w in places(p, "pad")]
 
 
 def pin1_triangle(tip: float, y: float, h: float) -> str:
@@ -51,8 +65,7 @@ def footprint(name: str, p: dict, model_dir: str, descr: str, tags: str) -> str:
     crt = g.RRect(0, 0, ex, ey, pads[0][1].r).grow(g.CRT_MARGIN)
     silk += pin1_triangle(-crt.hx - g.CRT_W, pads[0][1].cy, 0.4)
 
-    fs = 0.4 if p["body_l"] < 3 else 0.5
-    ratio = pads[0][1].r / min(p["pad_l"], p["pad_w"])
+    fs = 0.4 if p["body_l"] < 3 else 0.5 if p["body_l"] < 4 else 0.8
     return (f"(footprint {g.q(name)}\n\t(version {g.FP_VERSION})\n\t(generator {g.q(g.GENERATOR)})\n"
             f"\t(generator_version \"1.0\")\n\t(layer \"F.Cu\")\n\t(descr {g.q(descr)})\n\t(tags {g.q(tags)})\n\t(attr smd)\n"
             + g.fp_text("Reference", "REF**", -crt.hy - 0.8, "F.SilkS")
@@ -60,8 +73,8 @@ def footprint(name: str, p: dict, model_dir: str, descr: str, tags: str) -> str:
             + g.fp_text("user", "${REFERENCE}", 0, "F.Fab").replace("(size 0.8 0.8) (thickness 0.12)",
                                                                    f"(size {fs:g} {fs:g}) (thickness {fs * 0.15:g})")
             + fab + silk + g.draw(g.chain(*g.as_items(crt.prims())), "F.CrtYd", g.CRT_W)
-            + "".join(f"\t(pad \"{n}\" smd roundrect (at {g.f(b.cx)} {g.f(b.cy)}) (size {g.f(p['pad_l'])} {g.f(p['pad_w'])})\n"
-                      f"\t\t(layers \"F.Cu\" \"F.Paste\" \"F.Mask\") (roundrect_rratio {ratio:.6g}) (uuid {g.q(g.uid())}))\n"
+            + "".join(f"\t(pad \"{n}\" smd roundrect (at {g.f(b.cx)} {g.f(b.cy)}) (size {g.f(2 * b.hx)} {g.f(2 * b.hy)})\n"
+                      f"\t\t(layers \"F.Cu\" \"F.Paste\" \"F.Mask\") (roundrect_rratio {b.r / (2 * min(b.hx, b.hy)):.6g}) (uuid {g.q(g.uid())}))\n"
                       for n, b in pads)
             + f"\t(model {g.q(model_dir.rstrip('/') + '/' + name + '.step')}\n"
               f"\t\t(offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))\n)\n")
@@ -73,8 +86,8 @@ def text_property(key: str, value: str, x: float, y: float) -> str:
             f"\t\t\t(effects (font (size 1.27 1.27)) (justify left))\n\t\t)\n")
 
 
-def pin(num: str, name: str, typ: str, x: float, y: float, rot: int, length: float) -> str:
-    return (f"\t\t\t(pin {typ} line (at {g.f(x)} {g.f(y)} {rot}) (length {g.f(length)})\n"
+def pin(num: str, name: str, typ: str, x: float, y: float, rot: int, length: float, shape: str = "line") -> str:
+    return (f"\t\t\t(pin {typ} {shape} (at {g.f(x)} {g.f(y)} {rot}) (length {g.f(length)})\n"
             f"\t\t\t\t(name {g.q(name)} (effects (font (size 1.27 1.27))))\n"
             f"\t\t\t\t(number {g.q(num)} (effects (font (size 1.27 1.27)))))\n")
 

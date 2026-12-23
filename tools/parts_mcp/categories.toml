@@ -139,10 +139,14 @@ bases = ["X_"]
 package = "Footprint"
 params = [
   { name = "Frequency", field = "Frequency", unit = "Hz", rule = "equal", tol = 0.0, weight = 4, required = true },
+  { name = "Output", field = "Output", unit = "text", rule = "same", weight = 4, required = true },
   { name = "Supply voltage", field = "Supply voltage", unit = "V", rule = "equal", tol = 0.0, weight = 4, required = true },
+  { name = "Supply range", field = "Supply voltage range", unit = "text", rule = "same", weight = 4, required = true },
   { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4, required = true },
   { name = "Stability", field = "Stability", unit = "", pattern = '([\d.]+) ppm', rule = "max", weight = 1.5 },
   { name = "Supply current", field = "Supply current max", unit = "A", rule = "max", weight = 0.5 },
+  { name = "Phase jitter", field = "Phase jitter", unit = "", pattern = '([\d.]+) fs max', rule = "max", weight = 1 },
+  { name = "Technology", field = "Technology", unit = "text", rule = "info" },
   { name = "Duty cycle", field = "Duty cycle", unit = "text", rule = "info" },
   { name = "Height", field = "Size", unit = "mm", pattern = 'x([\d.]+) mm$', rule = "max", weight = 0.5 },
   { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },

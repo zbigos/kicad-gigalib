@@ -4,7 +4,7 @@
 	(generator_version "1.0")
 	(layer "F.Cu")
 	(descr "Abracon ASD oscillator, 2.5 x 2.0 mm, 1.0 mm high, Abracon recommended land pattern")
-	(tags "crystal oscillator XO SMD Abracon ASD")
+	(tags "clock oscillator XO SMD Abracon ASD")
 	(attr smd)
 	(property "Reference" "REF**" (at 0 -2.125 0) (layer "F.SilkS") (uuid "9edd09bf-4c12-500e-bddd-7ae926946ccc")
 		(effects (font (size 1 1) (thickness 0.15))))

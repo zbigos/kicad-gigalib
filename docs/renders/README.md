@@ -33,3 +33,11 @@
 ## LDOs
 
 ![LDOs](ldos.png)
+
+## Crystals
+
+![Crystals](crystals.png)
+
+## Oscillators
+
+![Oscillators](oscillators.png)
