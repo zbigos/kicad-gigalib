@@ -1,0 +1,4458 @@
+(kicad_symbol_lib
+	(version 20231120)
+	(generator "gigalib")
+	(generator_version "1.0")
+	(symbol "U_Flash_Winbond_QSPI_8"
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "U_Flash_Winbond_QSPI_8"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "U_Flash_Winbond_QSPI_8_1_1"
+			(rectangle (start -8.89 2.54) (end 8.89 -15.24)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+			(pin input line (at -11.43 0 0) (length 2.54)
+				(name "~{CS}" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27))))
+			)
+			(pin input line (at -11.43 -2.54 0) (length 2.54)
+				(name "CLK" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27))))
+			)
+			(pin bidirectional line (at -11.43 -5.08 0) (length 2.54)
+				(name "IO0" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27))))
+			)
+			(pin bidirectional line (at -11.43 -7.62 0) (length 2.54)
+				(name "IO1" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+			(pin bidirectional line (at -11.43 -10.16 0) (length 2.54)
+				(name "IO2" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+			(pin bidirectional line (at -11.43 -12.7 0) (length 2.54)
+				(name "IO3" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27))))
+			)
+			(pin power_in line (at 11.43 0 180) (length 2.54)
+				(name "VCC" (effects (font (size 1.27 1.27))))
+				(number "8" (effects (font (size 1.27 1.27))))
+			)
+			(pin power_in line (at 11.43 -12.7 180) (length 2.54)
+				(name "GND" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27))))
+			)
+		)
+	)
+	(symbol "U_Flash_Winbond_QSPI_8_EP"
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "U_Flash_Winbond_QSPI_8_EP"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "U_Flash_Winbond_QSPI_8_EP_1_1"
+			(rectangle (start -8.89 2.54) (end 8.89 -15.24)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+			(pin input line (at -11.43 0 0) (length 2.54)
+				(name "~{CS}" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27))))
+			)
+			(pin input line (at -11.43 -2.54 0) (length 2.54)
+				(name "CLK" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27))))
+			)
+			(pin bidirectional line (at -11.43 -5.08 0) (length 2.54)
+				(name "IO0" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27))))
+			)
+			(pin bidirectional line (at -11.43 -7.62 0) (length 2.54)
+				(name "IO1" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+			(pin bidirectional line (at -11.43 -10.16 0) (length 2.54)
+				(name "IO2" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+			(pin bidirectional line (at -11.43 -12.7 0) (length 2.54)
+				(name "IO3" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27))))
+			)
+			(pin power_in line (at 11.43 0 180) (length 2.54)
+				(name "VCC" (effects (font (size 1.27 1.27))))
+				(number "8" (effects (font (size 1.27 1.27))))
+			)
+			(pin power_in line (at 11.43 -12.7 180) (length 2.54)
+				(name "GND" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 11.43 -10.16 180) (length 2.54)
+				(name "EP" (effects (font (size 1.27 1.27))))
+				(number "9" (effects (font (size 1.27 1.27))))
+			)
+		)
+	)
+	(symbol "W25Q16JVSNIQ"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q16JVSNIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-150mil_Winbond_SN"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q16JV%20SPI%20RevI%2012242024%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "16 Mbit QSPI NOR flash, 2.7-3.6 V, SOIC-8 150mil, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "16 Mbit 3.3V SOIC-8 150mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q16JVSNIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "16 Mbit (2 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "2.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "3.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 150mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q16JV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q16JVSSIQ"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q16JVSSIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-208mil_Winbond_SS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q16JV%20SPI%20RevI%2012242024%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "16 Mbit QSPI NOR flash, 2.7-3.6 V, SOIC-8 208mil, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "16 Mbit 3.3V SOIC-8 208mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q16JVSSIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "16 Mbit (2 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "2.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "3.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 208mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q16JV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q16JVZPIQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q16JVZPIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:WSON-8-6x5_Winbond_ZP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q16JV%20SPI%20RevI%2012242024%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "16 Mbit QSPI NOR flash, 2.7-3.6 V, WSON-8 6x5, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "16 Mbit 3.3V WSON-8 6x5"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q16JVZPIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "16 Mbit (2 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "2.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "3.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "WSON-8 6x5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q16JV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q16JVUXIQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q16JVUXIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:USON-8-2x3_Winbond_UX"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q16JV%20SPI%20RevI%2012242024%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "16 Mbit QSPI NOR flash, 2.7-3.6 V, USON-8 2x3, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "16 Mbit 3.3V USON-8 2x3"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q16JVUXIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "16 Mbit (2 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "2.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "3.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "USON-8 2x3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q16JV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q16JVUUIQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q16JVUUIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:USON-8-4x3_Winbond_UU"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q16JV%20SPI%20RevI%2012242024%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "16 Mbit QSPI NOR flash, 2.7-3.6 V, USON-8 4x3, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "16 Mbit 3.3V USON-8 4x3"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q16JVUUIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "16 Mbit (2 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "2.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "3.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "USON-8 4x3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q16JV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q32JVSNIQ"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q32JVSNIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-150mil_Winbond_SN"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q32JV%20RevK%2004272026%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "32 Mbit QSPI NOR flash, 2.7-3.6 V, SOIC-8 150mil, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "32 Mbit 3.3V SOIC-8 150mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q32JVSNIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "32 Mbit (4 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "2.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "3.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 150mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q32JV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q32JVSSIQ"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q32JVSSIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-208mil_Winbond_SS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q32JV%20RevK%2004272026%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "32 Mbit QSPI NOR flash, 2.7-3.6 V, SOIC-8 208mil, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "32 Mbit 3.3V SOIC-8 208mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q32JVSSIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "32 Mbit (4 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "2.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "3.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 208mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q32JV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q32JVZPIQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q32JVZPIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:WSON-8-6x5_Winbond_ZP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q32JV%20RevK%2004272026%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "32 Mbit QSPI NOR flash, 2.7-3.6 V, WSON-8 6x5, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "32 Mbit 3.3V WSON-8 6x5"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q32JVZPIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "32 Mbit (4 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "2.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "3.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "WSON-8 6x5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q32JV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q64JVSSIQ"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q64JVSSIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-208mil_Winbond_SS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q64JV%20RevK%2003102021%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "64 Mbit QSPI NOR flash, 2.7-3.6 V, SOIC-8 208mil, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "64 Mbit 3.3V SOIC-8 208mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q64JVSSIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "64 Mbit (8 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "2.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "3.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 208mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q64JV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q64JVZPIQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q64JVZPIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:WSON-8-6x5_Winbond_ZP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q64JV%20RevK%2003102021%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "64 Mbit QSPI NOR flash, 2.7-3.6 V, WSON-8 6x5, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "64 Mbit 3.3V WSON-8 6x5"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q64JVZPIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "64 Mbit (8 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "2.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "3.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "WSON-8 6x5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q64JV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q128JVSIQ"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q128JVSIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-208mil_Winbond_SS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q128JV%20RevH%2003102021%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "128 Mbit QSPI NOR flash, 2.7-3.6 V, SOIC-8 208mil, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "128 Mbit 3.3V SOIC-8 208mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q128JVSIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "128 Mbit (16 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "2.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "3.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 208mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q128JV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q128JVPIQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q128JVPIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:WSON-8-6x5_Winbond_ZP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q128JV%20RevH%2003102021%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "128 Mbit QSPI NOR flash, 2.7-3.6 V, WSON-8 6x5, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "128 Mbit 3.3V WSON-8 6x5"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q128JVPIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "128 Mbit (16 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "2.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "3.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "WSON-8 6x5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q128JV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q16JWSNIQ"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q16JWSNIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-150mil_Winbond_SN"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q16JW%20RevD%2001152020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "16 Mbit QSPI NOR flash, 1.65-1.95 V, SOIC-8 150mil, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "16 Mbit 1.8V SOIC-8 150mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q16JWSNIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "16 Mbit (2 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 150mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q16JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q16JWSSIQ"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q16JWSSIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-208mil_Winbond_SS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q16JW%20RevD%2001152020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "16 Mbit QSPI NOR flash, 1.65-1.95 V, SOIC-8 208mil, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "16 Mbit 1.8V SOIC-8 208mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q16JWSSIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "16 Mbit (2 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 208mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q16JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q16JWZPIQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q16JWZPIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:WSON-8-6x5_Winbond_ZP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q16JW%20RevD%2001152020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "16 Mbit QSPI NOR flash, 1.65-1.95 V, WSON-8 6x5, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "16 Mbit 1.8V WSON-8 6x5"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q16JWZPIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "16 Mbit (2 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "WSON-8 6x5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q16JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q16JWXHIQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q16JWXHIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:XSON-8-2x3_Winbond_XH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q16JW%20RevD%2001152020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "16 Mbit QSPI NOR flash, 1.65-1.95 V, XSON-8 2x3, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "16 Mbit 1.8V XSON-8 2x3"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q16JWXHIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "16 Mbit (2 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "XSON-8 2x3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q16JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q16JWSNJQ"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q16JWSNJQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-150mil_Winbond_SN"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q16JW%20RevD%2001152020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "16 Mbit QSPI NOR flash, 1.65-1.95 V, SOIC-8 150mil, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "16 Mbit 1.8V SOIC-8 150mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q16JWSNJQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "16 Mbit (2 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 150mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q16JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q16JWSSJQ"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q16JWSSJQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-208mil_Winbond_SS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q16JW%20RevD%2001152020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "16 Mbit QSPI NOR flash, 1.65-1.95 V, SOIC-8 208mil, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "16 Mbit 1.8V SOIC-8 208mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q16JWSSJQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "16 Mbit (2 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 208mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q16JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q16JWZPJQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q16JWZPJQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:WSON-8-6x5_Winbond_ZP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q16JW%20RevD%2001152020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "16 Mbit QSPI NOR flash, 1.65-1.95 V, WSON-8 6x5, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "16 Mbit 1.8V WSON-8 6x5"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q16JWZPJQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "16 Mbit (2 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "WSON-8 6x5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q16JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q16JWXHJQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q16JWXHJQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:XSON-8-2x3_Winbond_XH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q16JW%20RevD%2001152020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "16 Mbit QSPI NOR flash, 1.65-1.95 V, XSON-8 2x3, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "16 Mbit 1.8V XSON-8 2x3"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q16JWXHJQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "16 Mbit (2 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "XSON-8 2x3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q16JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q16JWSNIM"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q16JWSNIM"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-150mil_Winbond_SN"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q16JW%20RevD%2001152020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "16 Mbit QSPI NOR flash, 1.65-1.95 V, SOIC-8 150mil, Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "16 Mbit 1.8V SOIC-8 150mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q16JWSNIM"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "16 Mbit (2 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 150mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q16JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q16JWSSIM"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q16JWSSIM"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-208mil_Winbond_SS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q16JW%20RevD%2001152020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "16 Mbit QSPI NOR flash, 1.65-1.95 V, SOIC-8 208mil, Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "16 Mbit 1.8V SOIC-8 208mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q16JWSSIM"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "16 Mbit (2 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 208mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q16JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q16JWZPIM"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q16JWZPIM"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:WSON-8-6x5_Winbond_ZP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q16JW%20RevD%2001152020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "16 Mbit QSPI NOR flash, 1.65-1.95 V, WSON-8 6x5, Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "16 Mbit 1.8V WSON-8 6x5"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q16JWZPIM"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "16 Mbit (2 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "WSON-8 6x5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q16JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q16JWXHIM"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q16JWXHIM"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:XSON-8-2x3_Winbond_XH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q16JW%20RevD%2001152020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "16 Mbit QSPI NOR flash, 1.65-1.95 V, XSON-8 2x3, Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "16 Mbit 1.8V XSON-8 2x3"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q16JWXHIM"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "16 Mbit (2 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "XSON-8 2x3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q16JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q32JWSNIQ"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q32JWSNIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-150mil_Winbond_SN"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q32JW%20SPI%20RevH%2003172020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "32 Mbit QSPI NOR flash, 1.7-1.95 V, SOIC-8 150mil, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "32 Mbit 1.8V SOIC-8 150mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q32JWSNIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "32 Mbit (4 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 150mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q32JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q32JWSSIQ"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q32JWSSIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-208mil_Winbond_SS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q32JW%20SPI%20RevH%2003172020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "32 Mbit QSPI NOR flash, 1.7-1.95 V, SOIC-8 208mil, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "32 Mbit 1.8V SOIC-8 208mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q32JWSSIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "32 Mbit (4 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 208mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q32JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q32JWZPIQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q32JWZPIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:WSON-8-6x5_Winbond_ZP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q32JW%20SPI%20RevH%2003172020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "32 Mbit QSPI NOR flash, 1.7-1.95 V, WSON-8 6x5, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "32 Mbit 1.8V WSON-8 6x5"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q32JWZPIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "32 Mbit (4 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "WSON-8 6x5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q32JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q32JWXGIQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q32JWXGIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:XSON-8-4x4_Winbond_XG"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q32JW%20SPI%20RevH%2003172020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "32 Mbit QSPI NOR flash, 1.7-1.95 V, XSON-8 4x4, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "32 Mbit 1.8V XSON-8 4x4"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q32JWXGIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "32 Mbit (4 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "XSON-8 4x4"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q32JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q32JWUUIQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q32JWUUIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:USON-8-4x3_Winbond_UU"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q32JW%20SPI%20RevH%2003172020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "32 Mbit QSPI NOR flash, 1.7-1.95 V, USON-8 4x3, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "32 Mbit 1.8V USON-8 4x3"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q32JWUUIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "32 Mbit (4 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "USON-8 4x3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q32JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q32JWSNJQ"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q32JWSNJQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-150mil_Winbond_SN"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q32JW%20SPI%20RevH%2003172020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "32 Mbit QSPI NOR flash, 1.7-1.95 V, SOIC-8 150mil, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "32 Mbit 1.8V SOIC-8 150mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q32JWSNJQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "32 Mbit (4 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 150mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q32JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q32JWSSJQ"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q32JWSSJQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-208mil_Winbond_SS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q32JW%20SPI%20RevH%2003172020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "32 Mbit QSPI NOR flash, 1.7-1.95 V, SOIC-8 208mil, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "32 Mbit 1.8V SOIC-8 208mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q32JWSSJQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "32 Mbit (4 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 208mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q32JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q32JWZPJQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q32JWZPJQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:WSON-8-6x5_Winbond_ZP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q32JW%20SPI%20RevH%2003172020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "32 Mbit QSPI NOR flash, 1.7-1.95 V, WSON-8 6x5, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "32 Mbit 1.8V WSON-8 6x5"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q32JWZPJQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "32 Mbit (4 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "WSON-8 6x5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q32JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q32JWXGJQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q32JWXGJQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:XSON-8-4x4_Winbond_XG"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q32JW%20SPI%20RevH%2003172020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "32 Mbit QSPI NOR flash, 1.7-1.95 V, XSON-8 4x4, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "32 Mbit 1.8V XSON-8 4x4"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q32JWXGJQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "32 Mbit (4 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "XSON-8 4x4"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q32JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q32JWUUJQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q32JWUUJQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:USON-8-4x3_Winbond_UU"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q32JW%20SPI%20RevH%2003172020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "32 Mbit QSPI NOR flash, 1.7-1.95 V, USON-8 4x3, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "32 Mbit 1.8V USON-8 4x3"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q32JWUUJQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "32 Mbit (4 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "USON-8 4x3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q32JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q32JWSNIM"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q32JWSNIM"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-150mil_Winbond_SN"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q32JW%20SPI%20RevH%2003172020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "32 Mbit QSPI NOR flash, 1.7-1.95 V, SOIC-8 150mil, Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "32 Mbit 1.8V SOIC-8 150mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q32JWSNIM"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "32 Mbit (4 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 150mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q32JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q32JWSSIM"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q32JWSSIM"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-208mil_Winbond_SS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q32JW%20SPI%20RevH%2003172020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "32 Mbit QSPI NOR flash, 1.7-1.95 V, SOIC-8 208mil, Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "32 Mbit 1.8V SOIC-8 208mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q32JWSSIM"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "32 Mbit (4 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 208mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q32JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q32JWZPIM"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q32JWZPIM"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:WSON-8-6x5_Winbond_ZP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q32JW%20SPI%20RevH%2003172020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "32 Mbit QSPI NOR flash, 1.7-1.95 V, WSON-8 6x5, Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "32 Mbit 1.8V WSON-8 6x5"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q32JWZPIM"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "32 Mbit (4 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "WSON-8 6x5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q32JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q32JWXGIM"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q32JWXGIM"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:XSON-8-4x4_Winbond_XG"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q32JW%20SPI%20RevH%2003172020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "32 Mbit QSPI NOR flash, 1.7-1.95 V, XSON-8 4x4, Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "32 Mbit 1.8V XSON-8 4x4"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q32JWXGIM"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "32 Mbit (4 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "XSON-8 4x4"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q32JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q32JWUUIM"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q32JWUUIM"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:USON-8-4x3_Winbond_UU"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q32JW%20SPI%20RevH%2003172020%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "32 Mbit QSPI NOR flash, 1.7-1.95 V, USON-8 4x3, Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "32 Mbit 1.8V USON-8 4x3"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q32JWUUIM"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "32 Mbit (4 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "USON-8 4x3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q32JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q64JWSSIQ"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q64JWSSIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-208mil_Winbond_SS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q64JW%20RevE%2003102021%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "64 Mbit QSPI NOR flash, 1.7-1.95 V, SOIC-8 208mil, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "64 Mbit 1.8V SOIC-8 208mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q64JWSSIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "64 Mbit (8 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 208mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q64JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q64JWZPIQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q64JWZPIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:WSON-8-6x5_Winbond_ZP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q64JW%20RevE%2003102021%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "64 Mbit QSPI NOR flash, 1.7-1.95 V, WSON-8 6x5, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "64 Mbit 1.8V WSON-8 6x5"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q64JWZPIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "64 Mbit (8 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "WSON-8 6x5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q64JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q64JWZEIQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q64JWZEIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:WSON-8-8x6_Winbond_ZE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q64JW%20RevE%2003102021%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "64 Mbit QSPI NOR flash, 1.7-1.95 V, WSON-8 8x6, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "64 Mbit 1.8V WSON-8 8x6"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q64JWZEIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "64 Mbit (8 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "WSON-8 8x6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q64JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q64JWUUIQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q64JWUUIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:USON-8-4x3_Winbond_UU"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q64JW%20RevE%2003102021%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "64 Mbit QSPI NOR flash, 1.7-1.95 V, USON-8 4x3, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "64 Mbit 1.8V USON-8 4x3"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q64JWUUIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "64 Mbit (8 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "USON-8 4x3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q64JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q64JWXGIQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q64JWXGIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:XSON-8-4x4_Winbond_XG"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q64JW%20RevE%2003102021%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "64 Mbit QSPI NOR flash, 1.7-1.95 V, XSON-8 4x4, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "64 Mbit 1.8V XSON-8 4x4"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q64JWXGIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "64 Mbit (8 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "XSON-8 4x4"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q64JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q64JWSSIN"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q64JWSSIN"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-208mil_Winbond_SS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q64JW%20RevE%2003102021%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "64 Mbit QSPI NOR flash, 1.7-1.95 V, SOIC-8 208mil, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "64 Mbit 1.8V SOIC-8 208mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q64JWSSIN"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "64 Mbit (8 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 208mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q64JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q64JWZPIN"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q64JWZPIN"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:WSON-8-6x5_Winbond_ZP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q64JW%20RevE%2003102021%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "64 Mbit QSPI NOR flash, 1.7-1.95 V, WSON-8 6x5, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "64 Mbit 1.8V WSON-8 6x5"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q64JWZPIN"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "64 Mbit (8 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "WSON-8 6x5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q64JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q64JWSSJQ"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q64JWSSJQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-208mil_Winbond_SS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q64JW%20RevE%2003102021%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "64 Mbit QSPI NOR flash, 1.7-1.95 V, SOIC-8 208mil, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "64 Mbit 1.8V SOIC-8 208mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q64JWSSJQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "64 Mbit (8 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 208mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q64JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q64JWZPJQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q64JWZPJQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:WSON-8-6x5_Winbond_ZP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q64JW%20RevE%2003102021%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "64 Mbit QSPI NOR flash, 1.7-1.95 V, WSON-8 6x5, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "64 Mbit 1.8V WSON-8 6x5"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q64JWZPJQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "64 Mbit (8 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "WSON-8 6x5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q64JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q64JWZEJQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q64JWZEJQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:WSON-8-8x6_Winbond_ZE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q64JW%20RevE%2003102021%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "64 Mbit QSPI NOR flash, 1.7-1.95 V, WSON-8 8x6, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "64 Mbit 1.8V WSON-8 8x6"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q64JWZEJQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "64 Mbit (8 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "WSON-8 8x6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q64JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q64JWUUJQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q64JWUUJQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:USON-8-4x3_Winbond_UU"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q64JW%20RevE%2003102021%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "64 Mbit QSPI NOR flash, 1.7-1.95 V, USON-8 4x3, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "64 Mbit 1.8V USON-8 4x3"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q64JWUUJQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "64 Mbit (8 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "USON-8 4x3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q64JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q64JWXGJQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q64JWXGJQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:XSON-8-4x4_Winbond_XG"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q64JW%20RevE%2003102021%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "64 Mbit QSPI NOR flash, 1.7-1.95 V, XSON-8 4x4, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "64 Mbit 1.8V XSON-8 4x4"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q64JWXGJQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "64 Mbit (8 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "XSON-8 4x4"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q64JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q64JWSSIM"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q64JWSSIM"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-208mil_Winbond_SS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q64JW%20RevE%2003102021%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "64 Mbit QSPI NOR flash, 1.7-1.95 V, SOIC-8 208mil, Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "64 Mbit 1.8V SOIC-8 208mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q64JWSSIM"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "64 Mbit (8 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 208mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q64JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q64JWUUIM"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q64JWUUIM"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:USON-8-4x3_Winbond_UU"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q64JW%20RevE%2003102021%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "64 Mbit QSPI NOR flash, 1.7-1.95 V, USON-8 4x3, Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "64 Mbit 1.8V USON-8 4x3"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q64JWUUIM"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "64 Mbit (8 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "USON-8 4x3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q64JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q64JWXGIM"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q64JWXGIM"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:XSON-8-4x4_Winbond_XG"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q64JW%20RevE%2003102021%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "64 Mbit QSPI NOR flash, 1.7-1.95 V, XSON-8 4x4, Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "64 Mbit 1.8V XSON-8 4x4"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q64JWXGIM"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "64 Mbit (8 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "XSON-8 4x4"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q64JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q64JWZPIM"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q64JWZPIM"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:WSON-8-6x5_Winbond_ZP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q64JW%20RevE%2003102021%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "64 Mbit QSPI NOR flash, 1.7-1.95 V, WSON-8 6x5, Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "64 Mbit 1.8V WSON-8 6x5"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q64JWZPIM"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "64 Mbit (8 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "WSON-8 6x5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q64JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q64JWZEIM"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q64JWZEIM"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:WSON-8-8x6_Winbond_ZE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q64JW%20RevE%2003102021%20Plus.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "64 Mbit QSPI NOR flash, 1.7-1.95 V, WSON-8 8x6, Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "64 Mbit 1.8V WSON-8 8x6"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q64JWZEIM"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "64 Mbit (8 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "WSON-8 8x6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q64JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q128JWSIQ"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q128JWSIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-208mil_Winbond_SS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q128JW_RevB_11042019.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "128 Mbit QSPI NOR flash, 1.7-1.95 V, SOIC-8 208mil, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "128 Mbit 1.8V SOIC-8 208mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q128JWSIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "128 Mbit (16 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 208mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q128JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q128JWPIQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q128JWPIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:WSON-8-6x5_Winbond_ZP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q128JW_RevB_11042019.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "128 Mbit QSPI NOR flash, 1.7-1.95 V, WSON-8 6x5, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "128 Mbit 1.8V WSON-8 6x5"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q128JWPIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "128 Mbit (16 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "WSON-8 6x5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q128JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q128JWEIQ"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q128JWEIQ"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:WSON-8-8x6_Winbond_E"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q128JW_RevB_11042019.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "128 Mbit QSPI NOR flash, 1.7-1.95 V, WSON-8 8x6, Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "128 Mbit 1.8V WSON-8 8x6"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q128JWEIQ"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "128 Mbit (16 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "WSON-8 8x6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q128JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q128JWSIM"
+		(extends "U_Flash_Winbond_QSPI_8")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q128JWSIM"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-208mil_Winbond_SS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q128JW_RevB_11042019.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "128 Mbit QSPI NOR flash, 1.7-1.95 V, SOIC-8 208mil, Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "128 Mbit 1.8V SOIC-8 208mil"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q128JWSIM"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "128 Mbit (16 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 208mil"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q128JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "W25Q128JWPIM"
+		(extends "U_Flash_Winbond_QSPI_8_EP")
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "W25Q128JWPIM"
+			(at 0 -17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Winbond_Packages:WSON-8-6x5_Winbond_ZP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q128JW_RevB_11042019.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "128 Mbit QSPI NOR flash, 1.7-1.95 V, WSON-8 6x5, Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "128 Mbit 1.8V WSON-8 6x5"
+			(at 0 -20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "W25Q128JWPIM"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC 9:EP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacity" "128 Mbit (16 MB)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "1.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "WSON-8 6x5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Quad enable" "Quad NOT enabled at factory (QE=0)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "W25Q128JW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+)
