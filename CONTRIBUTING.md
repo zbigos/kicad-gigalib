@@ -77,7 +77,8 @@ Put these in the description of every PR that adds or changes parts:
 **Footprints**
 - Copper is the manufacturer's recommended land pattern. Where they give a
   range, use the midpoint.
-- Silkscreen stays 0.2 mm from copper. Courtyard is 0.25 mm around body and pads,
+- Silkscreen stays 0.2 mm from copper. On two-terminal chips it is only drawn between the pads:
+  a box from 0805 up, a solid bar on 0603, nothing on 0402 and smaller. Courtyard is 0.25 mm around body and pads,
   and does not grow for a "+" or pin-1 mark.
 - `F.Fab` shows the real body outline.
 

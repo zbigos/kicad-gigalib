@@ -84,10 +84,13 @@ def load(data: Path) -> tuple[dict, list[dict]]:
             z = quantity(z, "Ω")
             if z != int(m[1][:2]) * 10 ** int(m[1][2]):
                 raise SystemExit(f"{base}: impedance {z} does not match the part number")
+            z_min = next((v for k, v in s.get("z_min", {}).items() if base.startswith(k)), None)
+            if (tol == "Typ.") != (z_min is not None):
+                raise SystemExit(f"{base}: tolerance {tol!r} does not fit z_min in series.toml")
             parts.append({
                 "mpn": base + s["packaging"], "series": series, "grade": meta["grades"][m[3]],
                 "key": key, "pkg": pkg, "fp": footprint_name(pkg), "z": z, "ztext": ohm_text(z),
-                "tol": tol.replace("Ω", "Ohm"),
+                "tol": "" if z_min else tol.replace("Ω", "Ohm"), "zmin": ohm_text(z_min) if z_min else "",
                 "i": quantity(r["Rated Current"], "A"), "i125": quantity(r["Rated Current (at 125℃)"], "A"),
                 "i150": quantity(r["Rated Current (at 150℃)"], "A"),
                 "dcr": g.num(round(quantity(r["DC Resistance(max.)"], "Ω") * 1000, 4)) + " mOhm",
@@ -136,7 +139,7 @@ def part_symbol(p: dict) -> str:
     k = p["pkg"]
     size = f"{g.num(k['L'])}x{g.num(k['W'])}x{g.num(k['T'])}"
     fields = [("Manufacturer", "Murata"), ("MPN", p["mpn"]), ("Impedance", f"{p['ztext']} at 100 MHz"),
-              ("Tolerance", p["tol"]), ("Rated current", amp_text(p["i"])),
+              ("Tolerance", p["tol"]), ("Impedance min", p["zmin"]), ("Rated current", amp_text(p["i"])),
               ("Rated current 125C", amp_text(p["i125"])), ("Rated current 150C", amp_text(p["i150"])),
               ("DCR max", p["dcr"]), ("Size", f"{k['case_inch']} ({size} mm)"),
               ("Operating temperature", p["temp"]), ("Series", f"{p['series']} ({p['grade']})"),
@@ -147,7 +150,7 @@ def part_symbol(p: dict) -> str:
         + P("Value", p["mpn"], 0, VALUE_Y, hidden=False)
         + P("Footprint", f"{LIB}:{p['fp']}", 0, 0)
         + P("Datasheet", p["datasheet"], 0, 0)
-        + P("Description", f"{p['ztext']} {p['tol']} at 100 MHz, {amp_text(p['i'])}, {p['dcr']} max, "
+        + P("Description", f"{p['ztext']} {p['tol'] or 'typ, ' + p['zmin'] + ' min'} at 100 MHz, {amp_text(p['i'])}, {p['dcr']} max, "
                            f"{k['case_inch']} Murata {p['series']} ferrite bead ({p['grade']}), {size} mm", 0, 0)
         + P("Spec", f"{p['ztext']} {amp_text(p['i']).replace(' ', '')}", 0, SPEC_Y, hidden=False)
         + "".join(P(n, v, 0, 0) for n, v in fields if v)
@@ -192,7 +195,7 @@ def main() -> None:
             pkg, mdir, name=name,
             descr=f"Murata chip ferrite bead {k['case_inch']} ({g.num(k['L'])}x{g.num(k['W'])} mm), thickness "
                   f"{g.num(k['T'])} mm, {', '.join(series)}, Murata recommended reflow land",
-            tags=f"ferrite bead Murata {k['case_inch']} {' '.join(series)}", compact=True)
+            tags=f"ferrite bead Murata {k['case_inch']} {' '.join(series)}")
         (fpdir / f"{name}.kicad_mod").write_text(g.with_solder(text, mdir, 0.45 * k["T"]))
         manifest[name] = {x: k[x] for x in ("L", "W", "T", "e")}
     (gen / "models.json").write_text(json.dumps(manifest, indent=1, sort_keys=True))

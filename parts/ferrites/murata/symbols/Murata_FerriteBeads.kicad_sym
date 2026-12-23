@@ -9890,4 +9890,1169 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 	)
+	(symbol "BLM41PG600SH1L"
+		(extends "FB_Murata")
+		(property "Reference" "FB"
+			(at 0 4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BLM41PG600SH1L"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Murata_FerriteBeads:FB_Murata_1806_4516Metric_T1.6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ferriteBeadInductortypefilter/QNFA9106_PDF_FERRITEBEADINDUCTORTYPEFILTER"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "60Ohm typ, 30Ohm min at 100 MHz, 6 A, 9 mOhm max, 1806 Murata BLM41PG ferrite bead (automotive powertrain/safety), 4.5x1.6x1.6 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60Ohm 6A"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BLM41PG600SH1L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "60Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "30Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "3.7 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "9 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "1806 (4.5x1.6x1.6 mm)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BLM41PG (automotive powertrain/safety)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Applications" "Automotive infotainment/comfort equipment, Automotive powertrain/safety equipment, Medical equipment [GHTF A/B/C] except for implant & surgery & auto injector"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "ferrite bead EMI filter Murata BLM41PG 1806 AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BLM41PG600SN1L"
+		(extends "FB_Murata")
+		(property "Reference" "FB"
+			(at 0 4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BLM41PG600SN1L"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Murata_FerriteBeads:FB_Murata_1806_4516Metric_T1.6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ferriteBeadInductortypefilter/ENFA0007_PDF_FERRITEBEADINDUCTORTYPEFILTER"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "60Ohm typ, 30Ohm min at 100 MHz, 6 A, 9 mOhm max, 1806 Murata BLM41PG ferrite bead (consumer and industrial), 4.5x1.6x1.6 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60Ohm 6A"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BLM41PG600SN1L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "60Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "30Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "3.7 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "9 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "1806 (4.5x1.6x1.6 mm)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BLM41PG (consumer and industrial)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Applications" "Consumer equipment, Industrial equipment except for transportation & facility & energy equipment, Medical equipment [GHTF A/B/C] except for implant & surgery & auto injector"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "ferrite bead EMI filter Murata BLM41PG 1806"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BLM41PG600SZ1L"
+		(extends "FB_Murata")
+		(property "Reference" "FB"
+			(at 0 4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BLM41PG600SZ1L"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Murata_FerriteBeads:FB_Murata_1806_4516Metric_T1.6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ferriteBeadInductortypefilter/QNFA9116_PDF_FERRITEBEADINDUCTORTYPEFILTER"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "60Ohm typ, 30Ohm min at 100 MHz, 6 A, 9 mOhm max, 1806 Murata BLM41PG ferrite bead (automotive infotainment/comfort), 4.5x1.6x1.6 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60Ohm 6A"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BLM41PG600SZ1L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "60Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "30Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "3.7 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "9 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "1806 (4.5x1.6x1.6 mm)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BLM41PG (automotive infotainment/comfort)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Applications" "Automotive infotainment/comfort equipment, Consumer equipment, Industrial equipment except for transportation & facility & energy equipment, Medical equipment [GHTF A/B/C] except for implant & surgery & auto injector"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "ferrite bead EMI filter Murata BLM41PG 1806 AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BLM41PG750SH1L"
+		(extends "FB_Murata")
+		(property "Reference" "FB"
+			(at 0 4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BLM41PG750SH1L"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Murata_FerriteBeads:FB_Murata_1806_4516Metric_T1.6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ferriteBeadInductortypefilter/QNFA9106_PDF_FERRITEBEADINDUCTORTYPEFILTER"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "75Ohm typ, 45Ohm min at 100 MHz, 3.5 A, 15 mOhm max, 1806 Murata BLM41PG ferrite bead (automotive powertrain/safety), 4.5x1.6x1.6 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "75Ohm 3.5A"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BLM41PG750SH1L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "75Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "45Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "3.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "2.45 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "15 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "1806 (4.5x1.6x1.6 mm)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BLM41PG (automotive powertrain/safety)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Applications" "Automotive infotainment/comfort equipment, Automotive powertrain/safety equipment, Medical equipment [GHTF A/B/C] except for implant & surgery & auto injector"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "ferrite bead EMI filter Murata BLM41PG 1806 AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BLM41PG750SN1L"
+		(extends "FB_Murata")
+		(property "Reference" "FB"
+			(at 0 4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BLM41PG750SN1L"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Murata_FerriteBeads:FB_Murata_1806_4516Metric_T1.6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ferriteBeadInductortypefilter/ENFA0007_PDF_FERRITEBEADINDUCTORTYPEFILTER"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "75Ohm typ, 45Ohm min at 100 MHz, 3.5 A, 15 mOhm max, 1806 Murata BLM41PG ferrite bead (consumer and industrial), 4.5x1.6x1.6 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "75Ohm 3.5A"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BLM41PG750SN1L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "75Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "45Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "3.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "2.45 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "15 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "1806 (4.5x1.6x1.6 mm)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BLM41PG (consumer and industrial)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Applications" "Consumer equipment, Industrial equipment except for transportation & facility & energy equipment, Medical equipment [GHTF A/B/C] except for implant & surgery & auto injector"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "ferrite bead EMI filter Murata BLM41PG 1806"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BLM41PG750SZ1L"
+		(extends "FB_Murata")
+		(property "Reference" "FB"
+			(at 0 4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BLM41PG750SZ1L"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Murata_FerriteBeads:FB_Murata_1806_4516Metric_T1.6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ferriteBeadInductortypefilter/QNFA9116_PDF_FERRITEBEADINDUCTORTYPEFILTER"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "75Ohm typ, 45Ohm min at 100 MHz, 3.5 A, 15 mOhm max, 1806 Murata BLM41PG ferrite bead (automotive infotainment/comfort), 4.5x1.6x1.6 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "75Ohm 3.5A"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BLM41PG750SZ1L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "75Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "45Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "3.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "2.45 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "15 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "1806 (4.5x1.6x1.6 mm)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BLM41PG (automotive infotainment/comfort)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Applications" "Automotive infotainment/comfort equipment, Consumer equipment, Industrial equipment except for transportation & facility & energy equipment, Medical equipment [GHTF A/B/C] except for implant & surgery & auto injector"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "ferrite bead EMI filter Murata BLM41PG 1806 AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BLM41PG181SH1L"
+		(extends "FB_Murata")
+		(property "Reference" "FB"
+			(at 0 4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BLM41PG181SH1L"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Murata_FerriteBeads:FB_Murata_1806_4516Metric_T1.6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ferriteBeadInductortypefilter/QNFA9106_PDF_FERRITEBEADINDUCTORTYPEFILTER"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "180Ohm ±25% at 100 MHz, 3.5 A, 20 mOhm max, 1806 Murata BLM41PG ferrite bead (automotive powertrain/safety), 4.5x1.6x1.6 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "180Ohm 3.5A"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BLM41PG181SH1L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "180Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tolerance" "±25%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "3.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "2.1 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "20 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "1806 (4.5x1.6x1.6 mm)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BLM41PG (automotive powertrain/safety)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Applications" "Automotive infotainment/comfort equipment, Automotive powertrain/safety equipment, Medical equipment [GHTF A/B/C] except for implant & surgery & auto injector"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "ferrite bead EMI filter Murata BLM41PG 1806 AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BLM41PG181SN1L"
+		(extends "FB_Murata")
+		(property "Reference" "FB"
+			(at 0 4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BLM41PG181SN1L"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Murata_FerriteBeads:FB_Murata_1806_4516Metric_T1.6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ferriteBeadInductortypefilter/ENFA0007_PDF_FERRITEBEADINDUCTORTYPEFILTER"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "180Ohm ±25% at 100 MHz, 3.5 A, 20 mOhm max, 1806 Murata BLM41PG ferrite bead (consumer and industrial), 4.5x1.6x1.6 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "180Ohm 3.5A"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BLM41PG181SN1L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "180Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tolerance" "±25%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "3.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "2.1 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "20 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "1806 (4.5x1.6x1.6 mm)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BLM41PG (consumer and industrial)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Applications" "Consumer equipment, Industrial equipment except for transportation & facility & energy equipment, Medical equipment [GHTF A/B/C] except for implant & surgery & auto injector"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "ferrite bead EMI filter Murata BLM41PG 1806"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BLM41PG181SZ1L"
+		(extends "FB_Murata")
+		(property "Reference" "FB"
+			(at 0 4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BLM41PG181SZ1L"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Murata_FerriteBeads:FB_Murata_1806_4516Metric_T1.6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ferriteBeadInductortypefilter/QNFA9116_PDF_FERRITEBEADINDUCTORTYPEFILTER"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "180Ohm ±25% at 100 MHz, 3.5 A, 20 mOhm max, 1806 Murata BLM41PG ferrite bead (automotive infotainment/comfort), 4.5x1.6x1.6 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "180Ohm 3.5A"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BLM41PG181SZ1L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "180Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tolerance" "±25%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "3.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "2.1 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "20 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "1806 (4.5x1.6x1.6 mm)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BLM41PG (automotive infotainment/comfort)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Applications" "Automotive infotainment/comfort equipment, Consumer equipment, Industrial equipment except for transportation & facility & energy equipment, Medical equipment [GHTF A/B/C] except for implant & surgery & auto injector"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "ferrite bead EMI filter Murata BLM41PG 1806 AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BLM41PG471SH1L"
+		(extends "FB_Murata")
+		(property "Reference" "FB"
+			(at 0 4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BLM41PG471SH1L"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Murata_FerriteBeads:FB_Murata_1806_4516Metric_T1.6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ferriteBeadInductortypefilter/QNFA9106_PDF_FERRITEBEADINDUCTORTYPEFILTER"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "470Ohm ±25% at 100 MHz, 2 A, 50 mOhm max, 1806 Murata BLM41PG ferrite bead (automotive powertrain/safety), 4.5x1.6x1.6 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "470Ohm 2A"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BLM41PG471SH1L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "470Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tolerance" "±25%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "2 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "1.35 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "50 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "1806 (4.5x1.6x1.6 mm)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BLM41PG (automotive powertrain/safety)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Applications" "Automotive infotainment/comfort equipment, Automotive powertrain/safety equipment, Medical equipment [GHTF A/B/C] except for implant & surgery & auto injector"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "ferrite bead EMI filter Murata BLM41PG 1806 AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BLM41PG471SN1L"
+		(extends "FB_Murata")
+		(property "Reference" "FB"
+			(at 0 4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BLM41PG471SN1L"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Murata_FerriteBeads:FB_Murata_1806_4516Metric_T1.6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ferriteBeadInductortypefilter/ENFA0007_PDF_FERRITEBEADINDUCTORTYPEFILTER"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "470Ohm ±25% at 100 MHz, 2 A, 50 mOhm max, 1806 Murata BLM41PG ferrite bead (consumer and industrial), 4.5x1.6x1.6 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "470Ohm 2A"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BLM41PG471SN1L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "470Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tolerance" "±25%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "2 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "1.35 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "50 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "1806 (4.5x1.6x1.6 mm)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BLM41PG (consumer and industrial)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Applications" "Consumer equipment, Industrial equipment except for transportation & facility & energy equipment, Medical equipment [GHTF A/B/C] except for implant & surgery & auto injector"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "ferrite bead EMI filter Murata BLM41PG 1806"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BLM41PG471SZ1L"
+		(extends "FB_Murata")
+		(property "Reference" "FB"
+			(at 0 4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BLM41PG471SZ1L"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Murata_FerriteBeads:FB_Murata_1806_4516Metric_T1.6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ferriteBeadInductortypefilter/QNFA9116_PDF_FERRITEBEADINDUCTORTYPEFILTER"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "470Ohm ±25% at 100 MHz, 2 A, 50 mOhm max, 1806 Murata BLM41PG ferrite bead (automotive infotainment/comfort), 4.5x1.6x1.6 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "470Ohm 2A"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BLM41PG471SZ1L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "470Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tolerance" "±25%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "2 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "1.35 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "50 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "1806 (4.5x1.6x1.6 mm)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BLM41PG (automotive infotainment/comfort)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Applications" "Automotive infotainment/comfort equipment, Consumer equipment, Industrial equipment except for transportation & facility & energy equipment, Medical equipment [GHTF A/B/C] except for implant & surgery & auto injector"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "ferrite bead EMI filter Murata BLM41PG 1806 AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BLM41PG102SH1L"
+		(extends "FB_Murata")
+		(property "Reference" "FB"
+			(at 0 4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BLM41PG102SH1L"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Murata_FerriteBeads:FB_Murata_1806_4516Metric_T1.6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ferriteBeadInductortypefilter/QNFA9106_PDF_FERRITEBEADINDUCTORTYPEFILTER"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "1kOhm ±25% at 100 MHz, 1.5 A, 90 mOhm max, 1806 Murata BLM41PG ferrite bead (automotive powertrain/safety), 4.5x1.6x1.6 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "1kOhm 1.5A"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BLM41PG102SH1L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "1kOhm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tolerance" "±25%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "1.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "1 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "90 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "1806 (4.5x1.6x1.6 mm)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BLM41PG (automotive powertrain/safety)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Applications" "Automotive infotainment/comfort equipment, Automotive powertrain/safety equipment, Medical equipment [GHTF A/B/C] except for implant & surgery & auto injector"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "ferrite bead EMI filter Murata BLM41PG 1806 AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BLM41PG102SN1L"
+		(extends "FB_Murata")
+		(property "Reference" "FB"
+			(at 0 4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BLM41PG102SN1L"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Murata_FerriteBeads:FB_Murata_1806_4516Metric_T1.6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ferriteBeadInductortypefilter/ENFA0007_PDF_FERRITEBEADINDUCTORTYPEFILTER"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "1kOhm ±25% at 100 MHz, 1.5 A, 90 mOhm max, 1806 Murata BLM41PG ferrite bead (consumer and industrial), 4.5x1.6x1.6 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "1kOhm 1.5A"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BLM41PG102SN1L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "1kOhm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tolerance" "±25%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "1.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "1 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "90 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "1806 (4.5x1.6x1.6 mm)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BLM41PG (consumer and industrial)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Applications" "Consumer equipment, Industrial equipment except for transportation & facility & energy equipment, Medical equipment [GHTF A/B/C] except for implant & surgery & auto injector"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "ferrite bead EMI filter Murata BLM41PG 1806"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BLM41PG102SZ1L"
+		(extends "FB_Murata")
+		(property "Reference" "FB"
+			(at 0 4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BLM41PG102SZ1L"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Murata_FerriteBeads:FB_Murata_1806_4516Metric_T1.6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ferriteBeadInductortypefilter/QNFA9116_PDF_FERRITEBEADINDUCTORTYPEFILTER"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "1kOhm ±25% at 100 MHz, 1.5 A, 90 mOhm max, 1806 Murata BLM41PG ferrite bead (automotive infotainment/comfort), 4.5x1.6x1.6 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "1kOhm 1.5A"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BLM41PG102SZ1L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "1kOhm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tolerance" "±25%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "1.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "1 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "90 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "1806 (4.5x1.6x1.6 mm)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BLM41PG (automotive infotainment/comfort)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Applications" "Automotive infotainment/comfort equipment, Consumer equipment, Industrial equipment except for transportation & facility & energy equipment, Medical equipment [GHTF A/B/C] except for implant & surgery & auto injector"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "ferrite bead EMI filter Murata BLM41PG 1806 AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
 )

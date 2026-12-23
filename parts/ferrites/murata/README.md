@@ -1,8 +1,8 @@
 # Murata high-current ferrite beads
 
-125 chip ferrite beads for power lines: every part "In Production" in the nine series of
+140 chip ferrite beads for power lines: every part "In Production" in the nine series of
 Murata's chart [Lineup of Ferrite Beads That Support Large Currents up to 20A](https://www.murata.com/en-global/products/emc/emifil/overview/lineup/bl),
-December 2026.
+plus the 1806 series BLM41PG, December 2026.
 
 | Series | Size | Impedance at 100 MHz | Rated current | Parts |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ December 2026.
 | BLM21SN | 0805 | 30 Ω | 8.5 A | 3 |
 | BLM31KN | 1206 | 120 to 1000 Ω | 6 to 1.4 A | 24 |
 | BLM31SN | 1206 | 50 Ω | 12 A | 4 |
+| BLM41PG | 1806 | 60 to 1000 Ω | 6 to 1.5 A | 15 |
 | BLE32PN | 1210 | 26 and 30 Ω | 10 A | 6 |
 | BLE32SN | 1210 | 12 Ω | 20 A | 5 |
 
@@ -24,6 +25,7 @@ December 2026.
 |---|---|
 | Spec (visible) | 110Ohm 5A |
 | Impedance, Tolerance | 110Ohm at 100 MHz, ±25% |
+| Impedance min | only on the 60 and 75 Ω BLM41PG, instead of a tolerance |
 | Rated current | 5 A, up to 85 °C ambient |
 | Rated current 125C | 3.3 A |
 | Rated current 150C | only on 150 °C parts |
@@ -53,7 +55,7 @@ type  size  series  impedance  performance  grade  circuits  packaging
 | `data/parts/<series>.csv` | Murata's product search, the "Get CSV" export. `fetch_parts.py` downloads it again. |
 | `data/packages.toml` | Body, electrodes and reflow land, read from the reference specifications. The file names document and page. |
 | `data/series.toml` | Package, packaging letter and reference specification of each series and grade. |
-| `datasheets/` | All 27 reference specifications, one per series and grade, downloaded 2026-12-23. |
+| `datasheets/` | All 30 reference specifications, one per series and grade, downloaded 2026-12-23. |
 
 ## How it is generated
 
@@ -74,12 +76,12 @@ fillets.
 
 ## What was checked
 
-- All 125 part numbers, with their packaging letter, are printed in the reference specifications.
-- Impedance, tolerance, rated currents and DC resistance of all 125 symbols match those documents.
+- All 140 part numbers, with their packaging letter, are printed in the reference specifications.
+- Impedance, tolerance, rated currents and DC resistance of all 140 symbols match those documents.
 - The consumer and automotive documents of each series give the same body and the same land.
 - Production status: Murata's product search flags parts as NRND, To Be Discontinued or
-  Discontinued. None of the parts in these nine series has such a flag.
-- All 9 footprints pass `tools/check_footprints.py`.
+  Discontinued. None of the parts in these ten series has such a flag.
+- All 10 footprints pass `tools/check_footprints.py`.
 - Nothing has been opened in KiCad itself yet, or compared with distributor stock.
 
 ## Check before use
@@ -100,6 +102,9 @@ fillets.
   | BLM31KN | 2.5 to 2.9 A | 2.4 mm | 1.8 mm | 1.8 mm |
   | BLM31KN | 4 to 6 A | 6.4 mm | 3.3 mm | 1.8 mm |
   | BLM31SN | 12 A | | 9.8 mm | 4.9 mm |
+  | BLM41PG | 1.5 to 2 A | 1.2 mm | 1.2 mm | 1.2 mm |
+  | BLM41PG | 3.5 A | 2.4 mm | 1.2 mm | 1.2 mm |
+  | BLM41PG | 6 A | 6.4 mm | 3.3 mm | 1.65 mm |
   | BLE32PN | 10 A | | 4 mm to 85 °C, 8 mm to 125 °C | |
 
   Blank: Murata gives no value. **BLE32SN (20 A) is specified only with 38 mm of 210 μm copper.**
@@ -107,6 +112,7 @@ fillets.
   Parts for 150 °C carry only 10 mA there.
 - **BLM31KN...BH1L:** Murata rates these at 125 and 150 °C only, so "Rated current" repeats the
   125 °C value. The SN, SZ and SH versions of the same bead allow more up to 85 °C.
+- **BLM41PG 60 and 75 Ω have a wide spread:** Murata guarantees only 30 and 45 Ω.
 - **DC bias is not included.** Impedance is measured without DC current and drops as the current
   rises. Look at Murata's curves (SimSurfing).
 - **Reflow only:** BLM15 and BLM31KN. The others may be flow soldered, but Murata gives a

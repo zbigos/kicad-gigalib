@@ -80,6 +80,16 @@ T = 1.6
 e = 0.7
 land = { a = 2.0, b = 4.3, c = 1.8 }
 
+# BLM41PG: ENFA0007 p.2 (body), p.6 (land; one table for flow and reflow)
+[packages."1806_T1.6"]
+case_inch = "1806"
+case_metric = "4516"
+L = 4.5
+W = 1.6
+T = 1.6
+e = 0.7
+land = { a = 3.0, b = 6.0, c = 1.2 }
+
 # BLE32PN: ENFA0047 p.2 (body), p.7 (land). BLE32SN: ENFA0106 p.2, p.7
 [packages."1210_T1.5"]              # BLE32PN260 (T = 1.5 +0.1/-0.2)
 case_inch = "1210"
