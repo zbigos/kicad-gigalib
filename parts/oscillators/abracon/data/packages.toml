@@ -1,0 +1,48 @@
+# Abracon four-pad ceramic oscillators. All dimensions in mm.
+# body, term_*, pad_*: "Mechanical dimensions" / "Outline drawing" and "Recommended land pattern".
+# pad_gap_*, term_gap_*: free gap BETWEEN the pads.
+# lid_*, corner_r, side_notch_r, dot_*: scaled off the drawing where not dimensioned, 3D model only.
+
+[ASE]                       # ASEseries.pdf, revised 02-18-22, page 5
+body_l = 3.2
+body_w = 2.5
+height = 1.2                # maximum; no nominal given
+pad_l = 1.3
+pad_w = 1.1
+pad_gap_x = 0.8             # printed as pitch: 2.10 - 1.3
+pad_gap_y = 0.55            # printed as pitch: 1.65 - 1.1
+term_l = 0.9
+term_w = 0.65
+term_gap_x = 1.2
+term_gap_y = 1.0
+lid_t = 0.24
+lid_inset_x = 0.2
+lid_inset_y = 0.2
+lid_r = 0.25
+corner_r = 0.18
+side_notch_r = 0.15
+dot_x = 0.55
+dot_y = 0.75
+dot_r = 0.10
+
+[ASD]                       # ASDseries.pdf, revised 01.19.15, page 3
+body_l = 2.5
+body_w = 2.0
+height = 1.0                # maximum; no nominal given
+pad_l = 0.9
+pad_w = 0.8
+pad_gap_x = 0.85
+pad_gap_y = 0.55
+term_l = 0.72               # drawn slightly inside the 0.78 to the body edge
+term_w = 0.62               # drawn slightly inside the 0.68 to the body edge
+term_gap_x = 0.95
+term_gap_y = 0.65
+lid_t = 0.30
+lid_inset_x = 0.13
+lid_inset_y = 0.15
+lid_r = 0.18
+corner_r = 0.14
+side_notch_r = 0.12
+dot_x = 0.46
+dot_y = 0.59
+dot_r = 0.08

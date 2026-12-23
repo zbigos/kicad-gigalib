@@ -118,6 +118,36 @@ params = [
   { name = "Case", field = "Case", unit = "text", rule = "info" },
 ]
 
+[crystal]
+bases = ["Y_"]
+package = "Footprint"
+params = [
+  { name = "Frequency", field = "Frequency", unit = "Hz", rule = "equal", tol = 0.0, weight = 4, required = true },
+  { name = "Load capacitance", field = "Load capacitance", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "ESR", field = "ESR max", unit = "Ohm", rule = "max", weight = 1.5 },
+  { name = "Tolerance", field = "Tolerance", unit = "", pattern = '([\d.]+) ppm', rule = "max", weight = 1 },
+  { name = "Stability", field = "Stability", unit = "", pattern = '([\d.]+) ppm', rule = "max", weight = 1 },
+  { name = "Drive level", field = "Drive level", unit = "W", rule = "min", weight = 0.5 },
+  { name = "Mode", field = "Mode", unit = "text", rule = "same", weight = 2 },
+  { name = "Height", field = "Size", unit = "mm", pattern = 'x([\d.]+) mm$', rule = "max", weight = 0.5 },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
+
+[oscillator]
+bases = ["X_"]
+package = "Footprint"
+params = [
+  { name = "Frequency", field = "Frequency", unit = "Hz", rule = "equal", tol = 0.0, weight = 4, required = true },
+  { name = "Supply voltage", field = "Supply voltage", unit = "V", rule = "equal", tol = 0.0, weight = 4, required = true },
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Stability", field = "Stability", unit = "", pattern = '([\d.]+) ppm', rule = "max", weight = 1.5 },
+  { name = "Supply current", field = "Supply current max", unit = "A", rule = "max", weight = 0.5 },
+  { name = "Duty cycle", field = "Duty cycle", unit = "text", rule = "info" },
+  { name = "Height", field = "Size", unit = "mm", pattern = 'x([\d.]+) mm$', rule = "max", weight = 0.5 },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
+
 [mosfet]
 bases = ["Q_"]
 package = "Footprint"

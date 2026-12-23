@@ -48,6 +48,8 @@ rows = [
   ],
   [
     "R_Panasonic_ERJ-2512 @ ERJU1TD45R3U",
+    "Oscillator_Abracon_ASE_3.2x2.5",
+    "Crystal_Abracon_ABM8_3.2x2.5",
     "R_Panasonic_ERJ-1812 @ ERJU12D42R2U",
     "C_Murata_1812_4532Metric_T2_X7R",
     "FB_Murata_1210_3225Metric_T2",
@@ -65,6 +67,8 @@ rows = [
     "C_Murata_1206_3216Metric_T0.85_CH",
     "C_Murata_1206_3216Metric_T1.15_X8L",
     "HVSSOP-8-PowerPAD_TI_DGN0008G",
+    "Oscillator_Abracon_ASD_2.5x2.0",
+    "Crystal_Abracon_ABM10_2.5x2.0",
     "L_Vishay_IHLP-1616BZ",
     "L_Vishay_IHLP-1212BZ",
   ],
@@ -437,5 +441,28 @@ rows = [
     "Spacer_Wurth_D2.7_L1.5",
     "Spacer_Wurth_D2.25_L4.5",
     "Spacer_Wurth_D2.25_L1.5",
+  ],
+]
+
+[crystals]
+gap = 1
+margin = 1
+rows = [
+  [
+    "Crystal_Abracon_ABM8_3.2x2.5 @ ABM8-12.000MHZ-B2-T",
+    "Crystal_Abracon_ABM81_3.2x2.5 @ ABM81-12.000MHZ-10-B1U-T3",
+    "Crystal_Abracon_ABM82_3.2x2.5 @ ABM82-25.000MHZ-D4Y-T",
+    "Crystal_Abracon_ABM10-166_2.5x2.0 @ ABM10-166-12.000MHZ-T3",
+    "Crystal_Abracon_ABM10_2.5x2.0 @ ABM10-25.000MHZ-D30-T",
+  ],
+]
+
+[oscillators]
+gap = 1
+margin = 1
+rows = [
+  [
+    "Oscillator_Abracon_ASE_3.2x2.5 @ ASE-12.000MHZ-L-C-T",
+    "Oscillator_Abracon_ASD_2.5x2.0 @ ASD1-12.000MHZ-EC-T",
   ],
 ]

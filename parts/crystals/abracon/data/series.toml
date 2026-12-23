@@ -1,0 +1,70 @@
+# Ratings and ordering codes, page 1 of each datasheet.
+# esr: [from MHz, to MHz, Ohm max]. A frequency outside every row has no ESR in the datasheet.
+# temp_*, tol_*, stab_*: ordering code -> value; "" is the standard part.
+
+[ABM8]                      # ABM8.pdf, revised 07-29-20
+datasheet = "https://abracon.com/Resonators/ABM8.pdf"
+variants = ["ABM8", "ABM81", "ABM82"]
+freq = [8.0, 125.0]
+cl = 18
+cl_min = 6
+c0 = 3.0
+drive = 100
+aging = 2
+overtone_from = 64.0        # 3rd overtone from here up, fundamental up to 54 MHz
+esr = [[8.0, 9.9999, 400], [10.0, 11.9999, 200], [12.0, 15.9999, 120], [16.0, 19.9999, 70], [20.0, 29.9999, 50],
+       [30.0, 39.9999, 40], [40.0, 54.0, 35], [64.0, 80.0, 120], [98.304, 125.0, 80]]
+temp = { "" = "-10 to +60 C", E = "0 to +70 C", B = "-20 to +70 C", C = "-30 to +70 C", N = "-30 to +85 C", D = "-40 to +85 C", J = "-40 to +105 C", K = "-40 to +125 C" }
+tol = { "" = 50, 1 = 10, 7 = 15, 2 = 20, 3 = 25, 4 = 30 }
+stab = { "" = 50, U = 10, G = 15, X = 20, W = 25, Y = 30, H = 35, Q = 100 }
+# "Option E, B, and -10 to +60 only"; "Frequency stability +-50ppm and +-100 ppm"
+stab_only = { U = ["", "E", "B"] }
+temp_only = { J = ["", "Q"], K = ["", "Q"] }
+packing = { "" = "bulk", T = "reel 1000", T2 = "reel 250", T3 = "reel 3000" }
+
+[ABM10]                     # ABM10.pdf
+datasheet = "https://abracon.com/datasheets/ABM10.pdf"
+variants = ["ABM10"]
+freq = [12.0, 55.0]
+cl = 10
+cl_min = 8
+c0 = 7.0
+drive = 100
+aging = 5
+esr = [[12.0, 15.9999, 250], [16.0, 19.9999, 150], [20.0, 29.9999, 100], [30.0, 55.0, 70]]
+temp = { "" = "-10 to +60 C", I = "0 to +50 C", A = "-10 to +60 C", E = "-20 to +70 C", C = "-30 to +70 C", N = "-30 to +85 C", D = "-40 to +85 C", J = "-40 to +105 C", K = "-40 to +125 C" }
+tol = { "" = 20, 1 = 10, 7 = 15, 3 = 25, 4 = 30 }
+# ABM10 writes stability as a number behind the temperature letter (D30); standard is +-30 ppm
+stab = { "" = 30, 10 = 10, 15 = 15, 20 = 20, 30 = 30, 50 = 50, 100 = 100 }
+stab_only = { 10 = ["I", "A", "E", "C", "N"], 15 = ["I", "A", "E", "C", "N"], 20 = ["I", "A", "E", "C", "N", "D"], 30 = ["I", "E", "C", "N", "D"] }
+temp_only = { J = ["50", "100"], K = ["50", "100"] }
+packing = { "" = "bulk", T = "reel 1000", T3 = "reel 3000" }
+
+# Parts with a drawing of their own, not covered by the ordering code.
+[special.ABM8-272-T3]       # Abracon drawing 456603, 16 November 2023, page 1
+datasheet = "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6128/ABM8-272-T3.pdf"
+package = "ABM8"
+freq = 12.0
+cl = 10
+esr = 50
+tol = 30
+stab = 30
+temp = "-40 to +85 C"
+c0 = 3.0
+drive = 200
+aging = 5
+packing = "reel 3000"
+
+[special."ABM10-166-12.000MHZ-T3"]      # ABM10-166-12.000MHz datasheet, revised 06/21/2016, pages 1 and 2
+datasheet = "https://www.farnell.com/datasheets/2581417.pdf"
+package = "ABM10-166"
+freq = 12.0
+cl = 8
+esr = 125
+tol = 10
+stab = 10
+temp = "-20 to +70 C"
+c0 = 2.0
+drive = 100
+aging = 3
+packing = "reel 3000"
