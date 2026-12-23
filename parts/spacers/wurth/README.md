@@ -31,8 +31,8 @@ both use the same footprint.
 **3D models** are Wuerth's own, from
 [their KiCad library](https://github.com/WurthElektronik/KiCad-Library). They are
 not committed (see its licence terms); `fetch_models.py` downloads them, and
-`data/wurth_models.json` says which file each footprint uses. Some show the tape
-flap, including on `RX` parts, which have none. The one footprint Wuerth has no
+`data/wurth_models.json` says which file each footprint uses.
+The one footprint Wuerth has no
 model for (`D2.7_L2.7`) uses a drawn one.
 
 ## How it is generated
