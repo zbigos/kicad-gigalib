@@ -7,6 +7,8 @@ from dataclasses import dataclass
 from common import kicad as g
 
 _SILK_RE = re.compile(r'\t\(fp_(?:line|arc|poly|circle) [^\n]*\n[^\n]*\(layer "F\.SilkS"\)[^\n]*\n')
+SMALL = 1.7            # body size up to 0603, mm
+SMALL_CRT_R = 0.1      # courtyard corner radius of those
 
 
 @dataclass(frozen=True)
@@ -38,7 +40,8 @@ def size_text(p: ChipPackage) -> str:
 def chip_footprint(p: ChipPackage, model_dir: str, name: str = "", descr: str = "", tags: str = "") -> str:
     """Two-terminal chip: silk box between the pads, 0.2 mm from copper, never
     outside them (none when it doesn't fit); Fab = body with the end caps;
-    courtyard = body and pads + 0.25 mm, corners concentric; no pin-1 mark."""
+    courtyard = body and pads + 0.25 mm, corners concentric; up to 0603
+    a plain box with 0.1 mm corners; no pin-1 mark."""
     name = name or p.footprint
     g.uid_scope(name)
     hx, hy = p.body_l / 2, p.body_w / 2
@@ -54,7 +57,11 @@ def chip_footprint(p: ChipPackage, model_dir: str, name: str = "", descr: str = 
     sw = g.silk_width(gp)
     clr = g.SILK_CLEAR + sw / 2
     edge = 2 * (p.pad_x - p.pad_l / 2 - clr) if p.pad_w / 2 + clr > hy else p.body_l
-    graphics, cy = g.multi_wrap_graphics(gp, pin1=False)
+    if max(p.body_l, p.body_w) <= SMALL:      # corners that suit bigger parts would make these look oval
+        body = g.RRect(0, 0, hx, hy, round(max(0.02, 0.05 * p.body_w), 3))
+        graphics, cy = g.multi_wrap_graphics(gp, pin1=False, body=body, crt_r=SMALL_CRT_R)
+    else:
+        graphics, cy = g.multi_wrap_graphics(gp, pin1=False)
     if edge < 0.5 * sw:
         graphics = _SILK_RE.sub("", graphics)
     elif edge < 2 * sw:
