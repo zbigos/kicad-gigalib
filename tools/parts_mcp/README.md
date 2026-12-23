@@ -34,7 +34,7 @@ variants that differ only in 3D model colour count as the same land. Ranked by
 a score (0 = equivalent; small = slightly over-specified; +2 = different land
 pattern when `footprint="any"`), each with notes on what differs.
 
-**Not compared:** AEC-Q200 qualification, temperature range, TCR, NRFND status and the
+**Not compared:** AEC-Q200 qualification, temperature range, TCR and the
 DC-bias derating of MLCCs. Check those yourself. A replacement for an automotive part can be a
 non-automotive one.
 

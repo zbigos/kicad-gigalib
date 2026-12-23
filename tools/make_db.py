@@ -39,7 +39,7 @@ TABLES = {
     "Inductors": ("L_", ["Inductance", "Isat", "Iheat", "DCR typ", "Manufacturer"],
                   ["Inductance", "Isat", "Iheat", "DCR typ", "DCR max", "SRF"]),
     "Resistors": ("R_", ["Resistance", "Tolerance", "Power", "Case"],
-                  ["Resistance", "Tolerance", "Power", "TCR", "Voltage", "Case", "Max current", "AEC-Q200", "Status"]),
+                  ["Resistance", "Tolerance", "Power", "TCR", "Voltage", "Case", "Max current", "AEC-Q200"]),
     "Capacitors": ("C_", ["Capacitance", "Voltage", "Dielectric", "Size"],
                    ["Capacitance", "Tolerance", "Voltage", "Dielectric", "Size", "Operating temperature",
                     "Series", "AEC-Q200"]),

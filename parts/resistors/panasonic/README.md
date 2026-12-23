@@ -1,11 +1,15 @@
 # Panasonic ERJ chip resistors
 
-14,230 thick film chip resistors: every standard value of the ERJ families below.
+10,513 thick film chip resistors: every standard value of the ERJ families below.
+
+**General purpose and precision parts stop at 0805.** Panasonic marks the larger ones
+(1206 to 2512) "not recommended for new design", so they are left out. In 1206 and up
+you'll find only current sense and wide terminal parts.
 
 | Family | Series | Sizes | Parts | Datasheet |
 |---|---|---|---|---|
-| General purpose, 5 %, and 0 Ω jumpers | XG, 1G, 2G, 3G, 6G, 8G, 14, 12, 12Z, 1T | 01005 to 2512 | 1,822 | `AOA0000C301` |
-| Precision, 0.5 % and 1 % | XG, 1G, 1R, 2R, 3R, 6R, 3E, 6E, 8E, 14, 12, 1T | 01005 to 2512 | 8,523 | `AOA0000C304` |
+| General purpose, 5 %, and 0 Ω jumpers | XG, 1G, 2G, 3G, 6G | 01005 to 0805 | 996 | `AOA0000C301` |
+| Precision, 0.5 % and 1 % | XG, 1G, 1R, 2R, 3R, 6R, 3E, 6E | 01005 to 0805 | 5,632 | `AOA0000C304` |
 | Current sense / low resistance | LW, BW, CW, B, D, R, L | 0402 to 2512 | 2,257 | `AOA0000C313` |
 | Wide terminal, high power | A1, B1, B2, B3 | 0508, 0612, 1020, 1225 | 1,628 | `AOA0000C325` |
 
@@ -23,7 +27,6 @@
 | Case | 0603 (1608) |
 | AEC-Q200 | Grade 0, Grade 1, or absent |
 | Max current | jumpers only |
-| Status | `NRFND` where Panasonic says "not recommended for new design" |
 
 There is one symbol library per case size: `symbols/Panasonic_ERJ_<case>.kicad_sym`. The
 symbol is the rectangular (IEC) resistor.
@@ -38,7 +41,8 @@ symbol is the rectangular (IEC) resistor.
 
 There is no part list to download. `generate.py` builds the part numbers instead: it
 takes every E24 or E96 value in a series' range, or an explicit list, and encodes it
-by Panasonic's rules.
+by Panasonic's rules. Series marked `nrfnd = true` in `data/erj_series.toml` are skipped;
+their data stays there as a record.
 
 ### Part numbers
 
@@ -77,22 +81,18 @@ fillets.
 
 ## What was checked
 
-- The resistance of 14,167 parts was decoded back from the part number and matches.
-  The other 63 were not covered by that check; 11 of them are the 0 Ω jumpers.
+- The resistance of 10,455 parts was decoded back from the part number and matches.
+  The other 58 were not covered by that check; 6 of them are the 0 Ω jumpers.
 - All 26 footprints pass `tools/check_footprints.py`.
 - Nothing has been opened in KiCad itself yet, or compared with distributor stock.
 
 ## Check before use
 
-- **3,717 parts are NRFND**: general purpose and precision parts in 1206 and larger.
-  They are kept, with the `Status` field set and "NRFND" in the description.
 - **The land patterns come from a 2012 document.** A newer one may exist.
 - **LW and 0805 CW lands are borrowed** from the BW parts of the same size, because Panasonic's
   table has no row for them. This matters for current sensing.
 - **LW and CW automotive use:** the table says AEC-Q200 Grade 1, but a note says to
   contact Panasonic for automotive use.
-- **Packaging letter of precision parts in 1210 and larger** was read from the general
-  purpose datasheet.
 - **ERJ-L** lists only Panasonic's standard values. Others exist in 1 mΩ steps to order.
 - **ERJ-B2 and B3 power** has two ratings, by ambient and by terminal temperature. See the notes in
   `data/erj_series.toml` before relying on either.

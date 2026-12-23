@@ -63,6 +63,8 @@ the standard library. The rest needs:
 - `F.Fab` shows the real body outline.
 
 **Data**
+- Only parts in production. Leave out anything the vendor marks as not recommended
+  for new design, discontinued or obsolete.
 - Every number comes from a document in `datasheets/` or a named web source.
 - Mark guesses, conflicts and readings you're unsure of with `# CHECK:`, and
   list the ones that matter in the vendor README under "Check before use".

@@ -39,7 +39,7 @@ its footprint.
   "different land pattern"). Replacements are never worse on any rated
   parameter (voltage, power, tolerance, dielectric stability, height...);
   lower score = closer to the original. Not checked: AEC-Q200 qualification,
-  temperature range, TCR, NRFND status and MLCC DC-bias derating. Compare those
+  temperature range, TCR and MLCC DC-bias derating. Compare those
   yourself with get_part / compare_parts and the datasheet.
 """
 

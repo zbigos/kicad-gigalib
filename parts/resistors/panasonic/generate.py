@@ -174,6 +174,8 @@ def load(data_dir: Path) -> tuple[dict[str, ChipPackage], list[Resistor]]:
     series = tomllib.loads((data_dir / "erj_series.toml").read_text())["series"]
     parts: list[Resistor] = []
     for key, s in series.items():
+        if s.get("nrfnd"):                        # not recommended for new design: left out
+            continue
         pkg = packages[s["package"]]
         if s.get("jumper"):
             parts.append(Resistor(s["mpn_pattern"], 0.0, s.get("name", key), s, pkg))
@@ -265,9 +267,6 @@ def part_symbol(r: Resistor) -> str:
         fields.append(("Max current", f"{s['rated_current_A']} A"))
     if s.get("aec_q200") and str(s["aec_q200"]).lower() not in ("none", "n/a"):
         fields.append(("AEC-Q200", s["aec_q200"]))
-    if s.get("nrfnd"):
-        fields.append(("Status", "NRFND (not recommended for new designs)"))
-        desc = "NRFND " + desc
     return (
         f"\t(symbol {g.q(r.mpn)}\n\t\t(extends {g.q(BASE)})\n"
         + P("Reference", "R", 0, 3.81, hidden=False)
