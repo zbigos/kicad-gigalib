@@ -244,7 +244,7 @@ def part_symbol(r: dict, base: str, p: dict) -> str:
     if r["vgs_max_V"]:
         lo, hi = r["vgs_min_V"].lstrip("-"), r["vgs_max_V"].lstrip("+")
         vgs = f"+-{hi} V" if lo == hi else f"-{lo}/+{hi} V"
-    th = "/".join(v.lstrip("-") or "?" for v in (r["vgsth_min_V"], r["vgsth_typ_V"], r["vgsth_max_V"]))
+    th = "/".join(v.lstrip("-") or "-" for v in (r["vgsth_min_V"], r["vgsth_typ_V"], r["vgsth_max_V"]))
     fields = [("Manufacturer", "Infineon"), ("MPN", r["mpn"]), ("Channel", r["channel"]), ("Vds", unit(r["vds_V"], "V")),
               ("Id", unit(r["id_A"], "A")), ("Rds(on)", unit(r["rds_on_mOhm"], "mOhm")), ("Vgs max", vgs),
               ("Vgs(th)", unit(r["vgsth_typ_V"].lstrip("-"), "V")),

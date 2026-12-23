@@ -2,9 +2,9 @@
 
 The parts come in batches, one symbol library each. So far:
 
-| Library | Parts | Footprints |
-|---|---|---|
-| `Infineon_MOSFETs_P` | 57 P-channel, 20 to 250 V, 33 of them automotive | 19 |
+| Library | Parts | | Footprints |
+|---|---|---|---|
+| `Infineon_MOSFETs_P` | 85 | P-channel, 20 to 250 V, 51 of them automotive | 25 |
 
 All are "active and preferred" at Infineon on 2026-12-23, surface mount, one silicon transistor per package. The
 footprints are in one library, `Infineon_MOSFETs`. A footprint's name ends in Infineon's own package name:
@@ -23,12 +23,10 @@ the first shows.
 
 | File | Source |
 |---|---|
-| `data/parts.csv` | Infineon's product table (Excel export, 2026-12-23) for the ratings; datasheets for pinout and gate voltages |
+| `data/parts.csv` | Infineon's product table (Excel export, 2026-12-23) for the ratings; each part's datasheet for pinout and gate voltages, see `read_datasheets.py` |
 | `data/lands.json` | Infineon's footprint drawings, `datasheets/*_fpd.jpg` |
 | `data/outlines.json` | Infineon's package outline drawings, `datasheets/*_spo.jpg` |
 | `data/packages.csv` | Which drawings each package uses |
-
-`pinout_read_from` in `parts.csv` is the part whose datasheet the pinout was read from.
 
 ## How it is generated
 
@@ -58,17 +56,16 @@ The lettering reads with pin 1 at the lower left. It isn't what Infineon prints 
 - Every pad against Infineon's footprint drawing, by laying one over the other.
 - Every model: its metal sits on the pads.
 - Every package: the function of each pad (gate, large pad) against the pinout.
-- The 20 datasheets at hand as PDF: no pinout or gate voltage in the table disagrees with them.
+- Pinouts and gate voltages: values that came from OCR or from a picture were compared with the datasheet by eye. For 30
+  parts there were two independent readings, and they agree.
 - All footprints pass `tools/check_footprints.py`.
 - Nothing has been opened in KiCad itself yet.
 
 ## Check before use
 
-- **Pinouts:** 19 were read from the part's own datasheet. The other 38 are taken from a part with the same package
-  and polarity, see `pinout_read_from`.
-- **Vgs max and Vgs(th) are missing on 36 parts.** The product table doesn't have them. Rds(on) and Qg at 10 V are
-  missing on 3 and Id on 1.
+- **Rds(on) and Qg at 10 V are missing** on 6 and 6 parts, most of them not rated at 10 V, and Id on 2. Infineon's table
+  doesn't have them.
 - **PG-SOT323-3-3, PG-TDSON-8-58, PG-TO252-3-1:** no outline drawing; the model is that of the nearest variant.
 
-Left out: 29 P-channel parts whose pinout couldn't be read from the datasheet, most in SOT-223, and 5 without a
-package drawing.
+Left out: BSR315P, BSR316P, BSR92P (SC-59) and BSV236SP (SOT-363) without a package drawing, BSZ086P03NS3E G with an
+unclear package variant, and the dual BSL308PE.
