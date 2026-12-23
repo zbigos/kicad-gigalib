@@ -27,7 +27,7 @@ def amps(text: str) -> str:
     return text if "." in text else text + ".0"
 
 
-def base_symbol(maker: str, shield: bool = False) -> str:
+def base_symbol(maker: str, shield: bool = False, polarized: bool = False) -> str:
     """The L_Small drawing turned horizontal, fields above/below like:
 
             L6
@@ -36,8 +36,9 @@ def base_symbol(maker: str, shield: bool = False) -> str:
        0.10uH 5A
 
     shield: with an e-field shield under the coil on pins 3 and 4 (stacked,
-    one connection), and all fields above."""
-    name = base_name(maker, shield)
+    one connection), and all fields above.
+    polarized: with a dot at pin 1, for parts that mark one end."""
+    name = base_name(maker, shield, polarized)
     ref, val, spec = field_rows(shield)
     font = "(effects (font (size 1.27 1.27)))"
 
@@ -50,6 +51,9 @@ def base_symbol(maker: str, shield: bool = False) -> str:
         f"\t\t\t\t(stroke (width 0) (type default)) (fill (type none)))\n"
         for x in (-2.032, -1.016, 0, 1.016)
     )
+    if polarized:
+        art += ("\t\t\t(circle (center -2.159 0.762) (radius 0.254)\n"
+                "\t\t\t\t(stroke (width 0) (type default)) (fill (type outline)))\n")
     pins = pin("1", "~", -2.54, 0, 0, 0.508) + pin("2", "~", 2.54, 0, 180, 0.508)
     if shield:
         art += ("\t\t\t(polyline (pts (xy -2.032 -0.762) (xy 2.032 -0.762))\n"
@@ -64,7 +68,8 @@ def base_symbol(maker: str, shield: bool = False) -> str:
         + symbol_property("Value", name, 0, val, hidden=False)
         + symbol_property("Footprint", "", 0, 0)
         + symbol_property("Datasheet", "~", 0, 0)
-        + symbol_property("Description", f"{maker} power inductor, generic" + (", with e-field shield" if shield else ""),
+        + symbol_property("Description", f"{maker} power inductor, generic" + (", with e-field shield" if shield else "")
+                          + (", polarized, dot = pin 1" if polarized else ""),
                           0, 0)
         + symbol_property("Spec", "", 0, spec, hidden=False)
         + symbol_property("ki_keywords", f"inductor choke {maker}", 0, 0)
@@ -75,8 +80,8 @@ def base_symbol(maker: str, shield: bool = False) -> str:
     )
 
 
-def base_name(maker: str, shield: bool = False) -> str:
-    return f"L_{maker}" + ("_Shield" if shield else "")
+def base_name(maker: str, shield: bool = False, polarized: bool = False) -> str:
+    return f"L_{maker}" + ("_Shield" if shield else "") + ("_Polarized" if polarized else "")
 
 
 def field_rows(shield: bool = False) -> tuple[float, float, float]:
