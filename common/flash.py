@@ -69,10 +69,10 @@ def footprint(name: str, p: dict, vendor: str, model_dir: str) -> str:
     pts = [(x0 + c, y0), (x1, y0), (x1, y1), (x0, y1), (x0, y0 + c)]
     fab = "".join(g.line(*pts[i], *pts[(i + 1) % 5], "F.Fab", g.FAB_W) for i in range(5))
     rects = ti.occupied((x0, x1, y0, y1), None, pads, boxes)
-    crt = g.draw(ti.grown_outline(ti.union_outline(rects), g.CRT_MARGIN, ti.CRT_FILLET), "F.CrtYd", g.CRT_W)
+    crt = g.draw(g.grown_outline(g.union_outline(rects), g.CRT_MARGIN, g.CRT_FILLET), "F.CrtYd", g.CRT_W)
     cx0 = min(r[0] for r in rects) - g.CRT_MARGIN
     cy0, cy1 = min(r[1] for r in rects) - g.CRT_MARGIN, max(r[3] for r in rects) + g.CRT_MARGIN
-    silk += ti.pin1_triangle(cx0 - g.CRT_W, boxes[0].cy, min(0.6, max(0.4, 0.15 * min(bx, by))))
+    silk += g.pin1_triangle(cx0 - g.CRT_W, boxes[0].cy, min(0.6, max(0.4, 0.15 * min(bx, by))))
     fs = 0.5 if bx <= 3 else 0.8
     ref = g.fp_text("user", "${REFERENCE}", 0, "F.Fab").replace(
         "(size 0.8 0.8) (thickness 0.12)", f"(size {fs:g} {fs:g}) (thickness {fs * 0.15:g})")

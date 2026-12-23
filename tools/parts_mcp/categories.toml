@@ -21,7 +21,7 @@
 #
 # Adding MOSFETs or ICs = adding a block here; nothing in the server changes.
 
-# Categories without parts in the repository yet (mosfet, ic) are ready for them.
+# Categories without parts in the repository yet (ic) are ready for them.
 
 [spacer]
 bases = ["H_"]

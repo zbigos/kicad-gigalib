@@ -24,6 +24,7 @@ from numba import njit
 from OCP.BRep import BRep_Tool
 from OCP.BRepMesh import BRepMesh_IncrementalMesh
 from OCP.IFSelect import IFSelect_RetDone
+from OCP.Message import Message, Message_Gravity
 from OCP.Quantity import Quantity_ColorRGBA
 from OCP.STEPCAFControl import STEPCAFControl_Reader
 from OCP.TCollection import TCollection_ExtendedString
@@ -44,6 +45,7 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
 sys.path[:0] = [str(REPO), str(REPO / "tools")]
 import check_footprints as cf  # noqa: E402
+from make_db import read_symbols  # noqa: E402
 
 WORK = HERE / "marked"                                      # not in git: marked copies, drawn stand-ins
 MASK, EDGE = (0.045, 0.23, 0.13), (0.42, 0.40, 0.26)
@@ -143,6 +145,66 @@ def marked_model(library_model: Path, mpn: str) -> Path:
     return dst
 
 
+def everything(skip: dict) -> list[str]:
+    """Every footprint in the repository as an entry, with a part number where the vendor's models can be marked.
+    skip = {library: share to leave out}."""
+    entries = []
+    for lib in sorted(REPO.glob("parts/*/*/footprints/*.pretty")):
+        folder, names = lib.parents[1], sorted((p.stem for p in lib.glob("*.kicad_mod")), key=natural)
+        keep = max(1, round(len(names) * (1 - skip.get(lib.stem, 0))))
+        names = [names[i * len(names) // keep] for i in range(keep)]
+        marks: dict[str, list[str]] = {}
+        if (folder / "mark_models.py").exists():
+            users: dict[str, list[str]] = {}
+            for sym in sorted(folder.glob("symbols/*.kicad_sym")):
+                for part in read_symbols(sym)[1]:
+                    users.setdefault(part["Footprint"].partition(":")[2], []).append(part["MPN"])
+            for n in names:                                 # a few to choose from: some parts carry no marking
+                u = users.get(n, [])
+                marks[n] = list(dict.fromkeys(u[i * (len(u) - 1) // 2] for i in (1, 0, 2))) if u else []
+            made = lambda m: (WORK / f"{m}.step").exists()  # noqa: E731
+            for turn in range(3):
+                todo = [ms[turn] for ms in marks.values() if turn < len(ms) and not any(map(made, ms))]
+                if todo:
+                    subprocess.run([sys.executable, folder / "mark_models.py", "--out", WORK, "--mpn", *todo],
+                                   stdout=subprocess.DEVNULL)
+        for n in names:
+            mpn = next((m for m in marks.get(n, []) if (WORK / f"{m}.step").exists()), "")
+            entries.append(f"{n} @ {mpn}" if mpn else n)
+    return entries
+
+
+def natural(name: str) -> list:
+    """Sort key that puts D8 before D10."""
+    return [float(t) if i % 2 else t for i, t in enumerate(re.split(r"(\d+(?:\.\d+)?)", name))]
+
+
+def into_rows(parts: list, count: int, gap: float) -> list[list]:
+    """Parts as (entry, bounds, triangles), tall and big ones first, in rows that are about equally full."""
+    def rank(p):
+        tall = max((V[:, :, 2].max() for sets in p[2] for V, _, _ in sets if len(V)), default=0)
+        return -round(max(p[1][3] - p[1][1], 1.5 * tall), 1), -round(p[1][2] - p[1][0], 1), natural(p[0])
+
+    parts = sorted(parts, key=rank)
+    size = lambda p: p[1][2] - p[1][0] + gap                # noqa: E731
+
+    def fill(width):
+        rows, used = [[]], 0.0
+        for p in parts:
+            if used + size(p) > width and rows[-1]:
+                rows.append([])
+                used = 0.0
+            rows[-1].append(p)
+            used += size(p)
+        return rows
+
+    lo, hi = max(map(size, parts)), sum(map(size, parts))
+    while hi - lo > 0.1:                                    # narrowest board that needs no more rows
+        mid = (lo + hi) / 2
+        lo, hi = (lo, mid) if len(fill(mid)) <= count else (mid, hi)
+    return fill(hi)
+
+
 def stand_in(name: str) -> Path:
     """The Wuerth spacers' own models aren't in the repository: draw one from its dimensions."""
     m = re.match(r"Spacer_Wurth_(D[\d.]+|M\d)_L([\d.]+)$", name)
@@ -226,7 +288,7 @@ def place(entry: str, x: float, y: float):
                 N = (N / s) @ M.T
                 target.append(((V * s) @ M.T + np.array([x + ox, y + oy, oz]),
                                N / np.maximum(np.linalg.norm(N, axis=2, keepdims=True), 1e-9), K))
-    return opaque, clear
+    return [[tuple(q.astype(np.float32) for q in t) for t in sets] for sets in (opaque, clear)]
 
 
 # --------------------------------------------------------------- picture --
@@ -273,6 +335,7 @@ def picture(tris, board, ss: int = 2) -> np.ndarray:
     V, N, K = join([flat(board, 0.0, MASK),
                     (np.array([s[0] for s in side]), np.array([s[1] for s in side]), np.tile(EDGE, (len(side), 1))),
                     *tris])
+    V, N, K = (q.astype(np.float32) for q in (V, N, K))
 
     a, e = math.radians(AZIMUTH), math.radians(ELEVATION)
     look = np.array([-math.cos(e) * math.cos(a), -math.cos(e) * math.sin(a), -math.sin(e)])
@@ -285,7 +348,8 @@ def picture(tris, board, ss: int = 2) -> np.ndarray:
     cen = (lo + hi) / 2
     s = min(W / (hi[0] - lo[0]), H / (hi[1] - lo[1])) * 0.94
     P = np.stack([(Q[..., 0] - cen[0]) * s + W / 2, H / 2 - (Q[..., 1] - cen[1]) * s, Q[..., 2]], -1)
-    Z, ID, Nn = raster(P.astype(np.float32), N.astype(np.float32), W, H, True)
+    Z, ID, Nn = raster(P.astype(np.float32), N, W, H, True)
+    del P, Q
 
     # shadows: how far the sun sees
     L = np.array(SUN) / np.linalg.norm(SUN)
@@ -297,32 +361,33 @@ def picture(tris, board, ss: int = 2) -> np.ndarray:
     lo, hi = QL.reshape(-1, 3).min(0), QL.reshape(-1, 3).max(0)
     ks = S * 0.98 / max(hi[0] - lo[0], hi[1] - lo[1])
     PL = np.stack([(QL[..., 0] - lo[0]) * ks + 10, (QL[..., 1] - lo[1]) * ks + 10, QL[..., 2]], -1)
-    ZL = raster(PL.astype(np.float32), N.astype(np.float32), S, S, False)[0].reshape(S, S)
+    ZL = raster(PL.astype(np.float32), N, S, S, False)[0].reshape(S, S)
 
-    hit = np.where(ID >= 0)[0]
-    px, py = hit % W + 0.5, hit // W + 0.5
-    world = np.stack([(px - W / 2) / s + cen[0], (H / 2 - py) / s + cen[1], Z[hit]], -1) @ M
-    n = Nn[hit]
-    n = n / np.maximum(np.linalg.norm(n, axis=1, keepdims=True), 1e-9)
-    n[(n @ -look) < 0] *= -1
-    q = (world + n * 0.02) @ LM.T
-    lx, ly = (q[:, 0] - lo[0]) * ks + 10, (q[:, 1] - lo[1]) * ks + 10
-    lit, spread = np.zeros(len(hit)), max(2, 0.12 * ks)
-    for t in range(24):                                     # soft edge
-        r, g = spread * math.sqrt((t + 0.5) / 24), t * 2.39996
-        ix = np.clip((lx + r * math.cos(g)).astype(int), 0, S - 1)
-        iy = np.clip((ly + r * math.sin(g)).astype(int), 0, S - 1)
-        lit += ZL[iy, ix] < q[:, 2] + 0.05
-    lit /= 24
-
-    k = K[ID[hit]]
     half = L - look
     half /= np.linalg.norm(half)
-    shine = np.where(k.min(1) > 0.6, 0.35, 0.10) * np.clip(n @ half, 0, 1) ** 40 * lit
-    light = 0.30 + 0.24 * (0.5 + 0.5 * n[:, 2]) + 0.62 * np.clip(n @ L, 0, 1) * lit
-    img = np.zeros((H * W, 4))
-    img[hit, :3] = np.clip(k * light[:, None] + shine[:, None], 0, 1)
-    img[hit, 3] = 1
+    img = np.zeros((H * W, 4), np.float32)
+    seen = np.where(ID >= 0)[0]
+    for hit in np.array_split(seen, len(seen) // 1_000_000 + 1):            # in pieces, to save memory
+        px, py = hit % W + 0.5, hit // W + 0.5
+        world = np.stack([(px - W / 2) / s + cen[0], (H / 2 - py) / s + cen[1], Z[hit]], -1) @ M
+        n = Nn[hit]
+        n = n / np.maximum(np.linalg.norm(n, axis=1, keepdims=True), 1e-9)
+        n[(n @ -look) < 0] *= -1
+        q = (world + n * 0.02) @ LM.T
+        lx, ly = (q[:, 0] - lo[0]) * ks + 10, (q[:, 1] - lo[1]) * ks + 10
+        lit, spread = np.zeros(len(hit)), max(2, 0.12 * ks)
+        for t in range(24):                                     # soft edge
+            r, g = spread * math.sqrt((t + 0.5) / 24), t * 2.39996
+            ix = np.clip((lx + r * math.cos(g)).astype(int), 0, S - 1)
+            iy = np.clip((ly + r * math.sin(g)).astype(int), 0, S - 1)
+            lit += ZL[iy, ix] < q[:, 2] + 0.05
+        lit /= 24
+
+        k = K[ID[hit]]
+        shine = np.where(k.min(1) > 0.6, 0.35, 0.10) * np.clip(n @ half, 0, 1) ** 40 * lit
+        light = 0.30 + 0.24 * (0.5 + 0.5 * n[:, 2]) + 0.62 * np.clip(n @ L, 0, 1) * lit
+        img[hit, :3] = np.clip(k * light[:, None] + shine[:, None], 0, 1)
+        img[hit, 3] = 1
     img = img.reshape(H // ss, ss, W // ss, ss, 4).mean((1, 3))
     img[..., :3] /= np.maximum(img[..., 3:], 1e-6)
     return img.clip(0, 1)
@@ -330,20 +395,26 @@ def picture(tris, board, ss: int = 2) -> np.ndarray:
 
 def render(scene: dict, dst: Path) -> None:
     """Rows from back to front; each is centred on a line and spread over the same width."""
+    global WIDTH, HEIGHT
     gap, margin = scene.get("gap", 1.0), scene.get("margin", 1.0)
-    rows = [[(e, outline(find(e.partition("@")[0].strip()))) for e in row] for row in scene["rows"]]
-    widths = [sum(b[2] - b[0] for _, b in row) for row in rows]
+    WIDTH, HEIGHT = scene.get("size", (1800, 1400))
+    sized = lambda e: (e, outline(find(e.partition("@")[0].strip())), place(e, 0, 0))   # noqa: E731
+    if scene.get("every"):
+        rows = into_rows([sized(e) for e in everything(scene.get("skip", {}))], scene["every"], gap)
+    else:
+        rows = [[sized(e) for e in row] for row in scene["rows"]]
+    widths = [sum(b[2] - b[0] for _, b, _ in row) for row in rows]
     width = max(w + gap * (len(r) - 1) for w, r in zip(widths, rows))
     opaque, clear, y = [], [], 0.0
     for row, w in zip(rows, widths):
-        h = max(b[3] - b[1] for _, b in row)
+        h = max(b[3] - b[1] for _, b, _ in row)
         y -= h / 2
         step = (width - w) / max(1, len(row) - 1)
         x = 0.0
-        for entry, b in row:
-            o, c = place(entry, x - b[0], y - (b[1] + b[3]) / 2)
-            opaque += o
-            clear += c
+        for _, b, sets in row:
+            shift = np.array([x - b[0], y - (b[1] + b[3]) / 2, 0], np.float32)
+            for target, tris in zip((opaque, clear), sets):
+                target += [(V + shift, N, K) for V, N, K in tris]
             x += b[2] - b[0] + step
         y -= h / 2 + gap
     board = box(-margin, y + gap - margin, width + margin, margin)
@@ -372,6 +443,8 @@ def main() -> None:
         if name not in scenes:
             ap.error(f"no [{name}] in scenes.toml; there are: {', '.join(scenes)}")
     WORK.mkdir(exist_ok=True)
+    for printer in Message.DefaultMessenger_s().Printers():        # no STEP writer statistics
+        printer.SetTraceLevel(Message_Gravity.Message_Fail)
     for name in args.names or scenes:
         render(scenes[name], args.out / f"{name}.png")
 

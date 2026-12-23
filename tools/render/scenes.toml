@@ -2,121 +2,18 @@
 #
 # rows   = rows of parts from back to front, big parts at the back
 #          "footprint", or "footprint @ part number" to print the part's marking on it
+# every  = instead of rows: every footprint in the repository, in this many rows, biggest at the back
+# skip   = with every: share of a library to leave out
+# size   = pixels before the empty border is cut off
 # gap    = mm between parts and rows
 # margin = mm of board around them
 
 [all]
-gap = 2
+gap = 1.5
 margin = 2
-rows = [
-  [
-    "L_Vishay_IHTH-1125KZ_10uH",
-    "L_Vishay_IHLP-8787MZ",
-    "L_Vishay_IHTH-0750IZ_4.7uH",
-    "CP_Panasonic_D16x16.5 @ EEVFK1C332M",
-    "L_Vishay_IHLP-6767GZ",
-  ],
-  [
-    "CP_Panasonic_Hybrid_D10x16.5_AntiVibration @ EEHZS1H271UV",
-    "L_Vishay_IHLP-5050FD",
-    "L_Vishay_IHLE-5050FH",
-    "CP_Panasonic_D10x10.2 @ EEEFK1C681P",
-    "L_Vishay_IHLP-4040DZ",
-    "CP_Panasonic_D8x10.2 @ EEEFK1V101P",
-    "L_Vishay_IHLE-4040DD",
-    "TO-263-3_TI_KTT0003B",
-    "TO-263-5_TI_KTT0005B",
-    "Spacer_Wurth_D4.5_L8",
-    "Spacer_Wurth_M4_L9",
-  ],
-  [
-    "Spacer_Wurth_M3_L12",
-    "L_Vishay_IHLP-3232DZ",
-    "CP_Panasonic_Hybrid_D6.3x7.7 @ EEHZA1E101XP",
-    "CP_Panasonic_POSCAP_D4 @ 2R5TPE1500MF",
-    "L_Vishay_IHLE-2525CD",
-    "CP_Panasonic_POSCAP_D2E @ 6TPE150MI",
-    "Spacer_Wurth_D3.3_L5",
-    "CP_Panasonic_SPCap_7343-1.9-3T @ EEFLX0D471R4",
-    "TO-252-3_TI_NDP0003B",
-    "L_Vishay_IHLP-2525CZ",
-    "CP_Panasonic_D4x5.8 @ EEEFK0J220R",
-    "CP_Panasonic_POSCAP_D3L @ 4TPE470MCL",
-    "Spacer_Wurth_D2.7_L1.5",
-    "SOT-223-4_TI_DCY0004A",
-    "Oscillator_Abracon_AX7_7.0x5.0 @ AX7PAF1-644.53125",
-    "L_Vishay_IHLP-2020BZ",
-    "C_Murata_2220_5750Metric_T2_U2J",
-  ],
-  [
-    "R_Panasonic_ERJ-2512 @ ERJU1TD45R3U",
-    "Oscillator_Abracon_AK5_5.0x3.2 @ AK5DAF1-125.0000T",
-    "Crystal_Abracon_ABM8_3.2x2.5 @ ABM8-12.000MHZ-B2-T",
-    "R_Panasonic_ERJ-1812 @ ERJU12D42R2U",
-    "C_Murata_1812_4532Metric_T2_X7R",
-    "FB_Murata_1210_3225Metric_T2",
-    "R_Panasonic_ERJ-2010 @ ERJU1DD7321U",
-    "C_Murata_1210_3225Metric_T2.5_X7U",
-    "R_Panasonic_ERJ-1225-WT @ ERJA1BJ1R6U",
-    "C_Murata_1210_3225Metric_T2.5_U2J",
-    "R_Panasonic_ERJ-1210 @ ERJU14D4701U",
-    "CP_Panasonic_POSCAP_B2 @ ETCE330M9GB",
-    "C_Murata_1210_3225Metric_T2_X7R",
-    "FB_Murata_1806_4516Metric_T1.6",
-    "R_Panasonic_ERJ-1206 @ ERJU08D4751V",
-    "VQFN-20-5x5_TI_RGW0020A",
-    "R_Panasonic_ERJ-1020-WT @ ERJB1AJ101U",
-    "C_Murata_1206_3216Metric_T0.85_CH",
-    "C_Murata_1206_3216Metric_T1.15_X8L",
-    "HVSSOP-8-PowerPAD_TI_DGN0008G",
-    "Oscillator_Abracon_ASEMB_3.2x2.5 @ ASEMB-12.000MHZ-LC-T",
-    "Crystal_Abracon_ABM10_2.5x2.0 @ ABM10-25.000MHZ-D30-T",
-    "L_Vishay_IHLP-1616BZ",
-    "L_Vishay_IHLP-1212BZ",
-  ],
-  [
-    "D_Wurth_1206_Red",
-    "D_Wurth_1206_SuperRed",
-    "D_Wurth_1206_Amber",
-    "D_Wurth_1206_Yellow",
-    "D_Wurth_1206_BrightGreen",
-    "D_Wurth_1206_Green",
-    "D_Wurth_1206_Blue",
-    "R_Panasonic_ERJ-0805 @ ERJ6ENF2701V",
-    "R_Panasonic_ERJ-0805 @ ERJ6RQG3R3V",
-    "C_Murata_0805_2012Metric_T0.85_X6S_Tol0.15",
-    "C_Murata_0805_2012Metric_T0.85_X5R_Tol0.2",
-    "C_Murata_0805_2012Metric_T0.85_X7R_Tol0.15",
-    "C_Murata_0805_2012Metric_T0.85_X7R",
-    "C_Murata_0805_2012Metric_T0.85_HIGHQ_X8G_GQM",
-    "FB_Murata_0805_2012Metric_T0.85",
-    "SOT-23-5_TI_DBV0005A",
-    "R_Panasonic_ERJ-1206-BW",
-    "R_Panasonic_ERJ-0805-LW",
-    "R_Panasonic_ERJ-0612-WT @ ERJB2BF4R3V",
-    "SOT-23-3_TI_DBZ0003A",
-    "L_Abracon_AOTA-B201610S3R3-101-T",
-    "D_Wurth_0603_Red",
-    "D_Wurth_0603_SuperRed",
-    "D_Wurth_0603_Amber",
-    "D_Wurth_0603_Yellow",
-    "D_Wurth_0603_BrightGreen",
-    "D_Wurth_0603_Green",
-    "FB_Murata_0603_1608Metric_T0.8",
-    "WSON-6-2x2_TI_DRV0006A",
-    "X2SON-4_TI_DQN0004A",
-    "C_Murata_0603_1608Metric_T0.7_HIGHQ_Tol0.15",
-    "C_Murata_0201_0603Metric_T0.3_X7T_Tol0.09",
-    "C_Murata_0603_1608Metric_T0.8_X8M_Tol0.2",
-    "C_Murata_0201_0603Metric_T0.3_X6S_Tol0.09",
-  ],
-  [
-    "WSON-8-8x6_Winbond_E @ W25Q128JWEIQ",
-    "SOIC-8-208mil_GigaDevice_SOP8 @ GD25Q128ESIG",
-    "SOIC-8-150mil_Macronix_M1 @ MX25L3233FM1I-08G",
-    "USON-8-2x3_ISSI_U @ IS25LP016D-JULE",
-  ],
-]
+every = 18
+size = [2600, 2000]
+skip = { Vishay_Inductors = 0.8 }
 
 [leds]
 gap = 0.8
@@ -430,6 +327,44 @@ rows = [
     "DSBGA-4_TI_YCK0004-C01",
   ],
 ]
+
+[mosfets]
+gap = 1.5
+margin = 1.5
+rows = [
+  [
+    "D2PAK_Infineon_PG-TO263-3-2 @ IPB720P15LM",
+    "D2PAK-7_Infineon_PG-TO263-7-3 @ IPB180P04P4L-02",
+    "TOLL_Infineon_PG-HSOF-8-1 @ IPT004N03L",
+    "mTOLG_Infineon_PG-HSOG-4-1 @ IAUMN04S7N005G",
+    "PQFN-6.0x8.0_Infineon_PG-TSON-12-1 @ IQFH36N04NM6",
+    "sTOLL_Infineon_PG-HSOF-5-2 @ IST006N04NM6",
+    "DPAK_Infineon_PG-TO252-3-313 @ SPD15P10PL G",
+    "SSO10T_Infineon_PG-LHDSO-10-1 @ IAUCN04S7N006T",
+  ],
+  [
+    "PQFN-5x6_Infineon_PG-TDSON-8-33 @ IAUCP04P4N020",
+    "PQFN-5x6_Infineon_PG-TDSON-8-7 @ ISC800P06LM",
+    "PQFN-5x6_Infineon_PG-WHTFN-9-2 @ IQDH29NE2LM5CGSC",
+    "PQFN-5x6_Infineon_PG-WSON-8-2 @ BSC007N04LS6SC",
+    "PQFN-5x6_Infineon_PG-WHSON-8-2 @ IQDH35N03LM5SC",
+    "SSO4G_Infineon_PG-THSOG-4-1 @ IAUCN04S7N010G",
+    "SOT-223_Infineon_PG-SOT223-4-21 @ BSP171I",
+    "PQFN-3.3x3.3_Infineon_PG-TSDSON-8-2 @ BSZ120P03NS3 G",
+  ],
+  [
+    "PQFN-3.3x3.3_Infineon_PG-TSDSON-8-26 @ ISZ75DP15LM",
+    "PQFN-3.3x3.3_Infineon_PG-WHSON-8-1 @ IQE004NE1LM7SC",
+    "PQFN-3.3x3.3_Infineon_PG-WHTFN-9-4 @ IQE012N03LM5CGSC",
+    "PQFN-3.3x3.3_Infineon_PG-TTFN-9-3 @ IQE004NE1LM7CG",
+    "SOT-89_Infineon_PG-SOT89-4-2 @ BSS192P",
+    "TSOP-6_Infineon_PG-TSOP6-6-6 @ BSL307SP",
+    "SOT-23_Infineon_PG-SOT23-3-5 @ BSS84I",
+    "PQFN-2x2_Infineon_PG-VSON-6-1 @ ISK018NE1LM7",
+    "SOT-323_Infineon_PG-SOT323-3-2 @ BSS84PW",
+  ],
+]
+
 
 [spacers]
 gap = 2
