@@ -6,6 +6,8 @@ from dataclasses import dataclass
 
 from common import kicad as g
 
+_SILK_RE = re.compile(r'\t\(fp_(?:line|arc|poly|circle) [^\n]*\n[^\n]*\(layer "F\.SilkS"\)[^\n]*\n')
+
 
 @dataclass(frozen=True)
 class ChipPackage:
@@ -33,10 +35,13 @@ def size_text(p: ChipPackage) -> str:
     return f"{g.num(p.body_l, 1)}x{g.num(p.body_w, 1)}x{g.num(p.height, 1)}"
 
 
-def chip_footprint(p: ChipPackage, model_dir: str, name: str = "", descr: str = "", tags: str = "") -> str:
+def chip_footprint(p: ChipPackage, model_dir: str, name: str = "", descr: str = "", tags: str = "",
+                   compact: bool = False) -> str:
     """Chip resistor: two silk lines on the long body edges, cut back 0.2 mm
     from copper (dropped when too short); Fab = body with the end caps;
-    courtyard = body and pads + 0.25 mm, corners concentric; no pin-1 mark."""
+    courtyard = body and pads + 0.25 mm, corners concentric; no pin-1 mark.
+    compact: silk only between the pads, never outside them; none where it
+    doesn't fit, so the courtyard stays tight to the part."""
     name = name or p.footprint
     g.uid_scope(name)
     hx, hy = p.body_l / 2, p.body_w / 2
@@ -54,14 +59,19 @@ def chip_footprint(p: ChipPackage, model_dir: str, name: str = "", descr: str = 
     sw = g.silk_width(gp)
     clr = g.SILK_CLEAR + sw / 2
     edge = 2 * (p.pad_x - p.pad_l / 2 - clr) if p.pad_w / 2 + clr > hy else p.body_l
-    if edge >= max(0.4, 4 * sw):
+    if edge >= (0.5 * sw if compact else max(0.4, 4 * sw)):
         graphics, cy = g.multi_wrap_graphics(gp, pin1=False)
+        if edge < 2 * sw:                             # no room inside the box: fill it to a solid bar
+            graphics += g.line(0, -hy, 0, hy, "F.SilkS", sw)
+    elif compact:
+        graphics, cy = g.multi_wrap_graphics(gp, pin1=False)
+        graphics = _SILK_RE.sub("", graphics)
     else:
         ys = max(hy, p.pad_w / 2) + clr
         xs = max(hx, p.pad_x + p.pad_l / 2) - rp
         band = g.RRect(0, 0, xs + sw / 2, ys + sw / 2, sw / 2)
         graphics, cy = g.multi_wrap_graphics(gp, pin1=False, extra_crt=(band,))
-        graphics = re.sub(r'\t\(fp_(?:line|arc|poly|circle) [^\n]*\n[^\n]*\(layer "F\.SilkS"\)[^\n]*\n', "", graphics)
+        graphics = _SILK_RE.sub("", graphics)
         graphics += g.line(-xs, -ys, xs, -ys, "F.SilkS", sw) + g.line(-xs, ys, xs, ys, "F.SilkS", sw)
     if p.terminal_l and p.terminal_l < hx:            # end caps on Fab
         xt = hx - p.terminal_l

@@ -65,9 +65,10 @@ python parts/ferrites/murata/make_models.py     # missing 3D models (needs cadqu
 
 **Footprints**: one per case size and thickness, `FB_Murata_<inch>_<metric>Metric_T<thickness>`.
 The copper is Murata's reflow land and depends only on the size; the thickness changes the 3D
-model.
+model. Silkscreen is only drawn between the pads: a box from 0805 up, a solid 0.3 mm bar on 0603
+(the gap is too narrow for an open box), nothing on 0402.
 
-**3D models** are drawn from the datasheet dimensions, not supplied by Murata: dark ferrite
+**3D models** are drawn from the datasheet dimensions, not supplied by Murata: grey ferrite
 body, tin end caps, no marking (the real parts have none). A second model adds the solder
 fillets.
 

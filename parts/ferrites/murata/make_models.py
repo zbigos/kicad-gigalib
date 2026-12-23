@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the Murata ferrite bead 3D models and their solder models.
 
-Not vendor models: a dark ferrite body with five-sided tin end terminations,
+Not vendor models: a grey ferrite body with five-sided tin end terminations,
 at the datasheet size. Run generate.py first; it writes the lists this reads
 (data/generated/models.json, solder.json).
 
@@ -24,7 +24,7 @@ from common.solder import build_all  # noqa: E402
 from common.step import box, rounded, write  # noqa: E402
 
 TIN = (0.80, 0.80, 0.82)
-FERRITE = (0.23, 0.23, 0.24)       # dark grey, as in the pictures of Murata's lineup chart
+FERRITE = (0.52, 0.52, 0.54)       # mid grey, a free choice: Murata's documents give no colour
 
 
 def build(L: float, W: float, T: float, e: float) -> list:

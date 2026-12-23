@@ -192,7 +192,7 @@ def main() -> None:
             pkg, mdir, name=name,
             descr=f"Murata chip ferrite bead {k['case_inch']} ({g.num(k['L'])}x{g.num(k['W'])} mm), thickness "
                   f"{g.num(k['T'])} mm, {', '.join(series)}, Murata recommended reflow land",
-            tags=f"ferrite bead Murata {k['case_inch']} {' '.join(series)}")
+            tags=f"ferrite bead Murata {k['case_inch']} {' '.join(series)}", compact=True)
         (fpdir / f"{name}.kicad_mod").write_text(g.with_solder(text, mdir, 0.45 * k["T"]))
         manifest[name] = {x: k[x] for x in ("L", "W", "T", "e")}
     (gen / "models.json").write_text(json.dumps(manifest, indent=1, sort_keys=True))
