@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Draw the spacer 3D models from data/generated/models.json (cadquery-ocp).
+"""Draw the models Wuerth doesn't provide, from data/generated/models.json
+(cadquery-ocp). The rest come from fetch_models.py.
 
     python parts/spacers/wurth/make_models.py [--force]
 """

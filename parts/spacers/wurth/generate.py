@@ -70,7 +70,7 @@ def ring(r: float, layer: str, width: float) -> str:
     return out
 
 
-def footprint(geo: dict, length: float) -> str:
+def footprint(geo: dict, length: float, vendor: str = "") -> str:
     name = fp_name(geo, length)
     g.uid_scope(name)
     pad_r, silk_w = geo["pad"] / 2, 0.12
@@ -93,7 +93,8 @@ def footprint(geo: dict, length: float) -> str:
     for k in range(4):
         out += custom_pad("", geo["paste_in"] / 2, geo["paste_out"] / 2, 45 + 90 * k,
                           [(90 * k, 90 * k + 90)], geo["web"], '"F.Paste"')
-    out += (f"\t(model {g.q(f'{MODEL_DIR}/{name}.step')}\n"
+    model = f"wurth/{vendor}" if vendor else f"{name}.step"
+    out += (f"\t(model {g.q(f'{MODEL_DIR}/{model}')}\n"
             "\t\t(offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))\n)\n")
     return out
 
@@ -150,15 +151,19 @@ def main() -> None:
         d.mkdir(parents=True, exist_ok=True)
     for old in [*symdir.glob("*.kicad_sym"), *fpdir.glob("*.kicad_mod")]:
         old.unlink()
+    vendor = json.loads((HERE / "data" / "wurth_models.json").read_text())
     libs: dict[str, str] = {}
     models = {}
+    done: set[str] = set()
     for row in rows:
         geo = geos["g" + row["order_code"].rstrip("RX")[-3:]]
         length = float(row["L_mm"])
         libs[row["series"]] = libs.get(row["series"], "") + part_symbol(row, geo)
         name = fp_name(geo, length)
-        if name not in models:
-            (fpdir / f"{name}.kicad_mod").write_text(footprint(geo, length))
+        if name not in done:
+            done.add(name)
+            (fpdir / f"{name}.kicad_mod").write_text(footprint(geo, length, vendor.get(name, "")))
+        if name not in vendor:                       # no Wuerth model: draw one
             models[name] = {"od": geo["od"], "spigot": geo["spigot"], "depth": geos["spigot_depth"],
                             "bore": geo.get("minor", geo.get("hole")), "L": length}
     for series, body in libs.items():
@@ -166,7 +171,7 @@ def main() -> None:
             f"(kicad_symbol_lib\n\t(version {g.SYM_VERSION})\n\t(generator {g.q(g.GENERATOR)})\n"
             f'\t(generator_version "1.0")\n{base_symbol()}{body})\n')
     (gen / "models.json").write_text(json.dumps(dict(sorted(models.items())), indent=1) + "\n")
-    print(f"{len(rows)} spacers in {len(libs)} symbol libraries, {len(models)} footprints")
+    print(f"{len(rows)} spacers in {len(libs)} symbol libraries, {len(done)} footprints")
 
 
 if __name__ == "__main__":

@@ -27,13 +27,20 @@ both use the same footprint.
 | `data/geometry.toml` | Diameters, lands and stencil from one datasheet per size, named there. |
 
 `datasheets/` is missing: the PDFs could not be downloaded where this was built.
-Wuerth's STEP models could not be downloaded either, so the models are drawn here.
+
+**3D models** are Wuerth's own, from
+[their KiCad library](https://github.com/WurthElektronik/KiCad-Library). They are
+not committed (see its licence terms); `fetch_models.py` downloads them, and
+`data/wurth_models.json` says which file each footprint uses. Some show the tape
+flap, including on `RX` parts, which have none. The one footprint Wuerth has no
+model for (`D2.7_L2.7`) uses a drawn one.
 
 ## How it is generated
 
 ```sh
 python parts/spacers/wurth/generate.py
-python parts/spacers/wurth/make_models.py     # needs cadquery-ocp
+python parts/spacers/wurth/fetch_models.py    # Wuerth's models, needed once
+python parts/spacers/wurth/make_models.py     # the drawn one (needs cadquery-ocp)
 ```
 
 **Footprints** are shared by size and length. Each has a non-plated hole for the
@@ -41,14 +48,11 @@ spigot, a ring pad (pin 1) and four paste segments. No solder model.
 
 ## Check before use
 
-- **Read through a text extraction, not from the drawings.** Compare each size's
-  land with its datasheet before ordering boards.
-- **Paste segments**: the stencil's third value (0.6 / 0.65 / 0.8) is read as the
-  gap between four segments, with the gaps on the X and Y axes.
-- **M4** (`78614xxx482`): land and stencil are from the sibling WA-SMSI M4 sheets.
-- **`78614xxx982`**: land and stencil are from the WA-SMST 4.5 sheet.
-- **Spigot depth** 1.4 mm (3D model only) is the drawing label "1,4".
-- **Thread** is modelled as a plain bore at the ISO minor diameter.
+- **Read through a text extraction, not from the drawings.** Lands, hole sizes and
+  the four-segment paste were then compared with Wuerth's KiCad footprints for
+  the parts they cover (all `R` codes except 9774027951R, and SMSA): they agree
+  within 0.01 mm, except the next point.
+- **D2.25 paste** outer diameter is 5.2 (datasheet text); Wuerth's footprint has 5.1.
 - **RX rows** on the product page have blank or odd diameters (for example
   9774027951RX has hole and ID swapped), so they take the geometry of their `R`
   size code.
