@@ -18,6 +18,7 @@ Python 3.11+, standard library only.
 from __future__ import annotations
 
 import argparse
+import re
 import csv
 import sys
 import tomllib
@@ -149,11 +150,12 @@ def footprint(size: str, colour: str, p: dict, model_dir: str) -> str:
     sw = g.silk_width(pk)
     graphics, cy = g.multi_wrap_graphics(pk, pin1=False)
     if p["body_l"] >= INSIDE_MARK_FROM:
-        # filled arrow between the pads, its tip on the cathode side silk line
-        x = px - p["pad_l"] / 2 - (g.SILK_CLEAR + sw / 2)    # that line's centre
+        # no silk outline on these, only a filled arrow between the pads,
+        # centred and pointing at the cathode
+        graphics = re.sub(r'\t\(fp_(?:line|arc) [^\n]*\n[^\n]*\(layer "F\.SilkS"\)[^\n]*\n', "", graphics)
+        x = px - p["pad_l"] / 2 - g.SILK_CLEAR - 0.1         # half length of the arrow
         h = 0.6 * hy
-        base = x - sw / 2 - 0.1 - 0.05                       # 0.1 mm short of the other line
-        graphics += silk_triangle((-x, 0), (base, -h), (base, h), 0.1)
+        graphics += silk_triangle((-x, 0), (x, -h), (x, h), 0.1)
     else:
         # dot left of pad 1, just outside the courtyard
         x = px + p["pad_l"] / 2 + g.CRT_MARGIN + DOT_D / 2 + 0.05
