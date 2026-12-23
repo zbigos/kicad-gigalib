@@ -1,0 +1,31 @@
+# Abracon AOTA-B201610S3R3-101-T, datasheet revision A, 9/13/2024:
+# https://abracon.com/datasheets/AOTA-B201610S3R3-101-T.pdf
+# Read on screen on 2026-12-23. Dimensions in mm.
+
+[parts."AOTA-B201610S3R3-101-T"]
+series = "AOTA-B201610S"             # abracon.com product page, status Active
+datasheet = "https://abracon.com/datasheets/AOTA-B201610S3R3-101-T.pdf"
+# p.1. The "Max" columns of Isat and Irms are the lower, guaranteed currents.
+inductance_uH = 3.3
+tolerance = "20%"
+isat_A = "2.4"                       # 30 % drop in inductance
+isat_typ_A = "2.8"
+iheat_A = "2.1"                      # Irms, 40 C rise
+iheat_typ_A = "2.3"
+dcr_typ_mOhm = "115"
+dcr_max_mOhm = "140"
+srf_MHz = "21"                       # min
+voltage_V = "20"
+temp = "-40 to +125 C"
+# p.4, mechanical drawing
+body_l = 2.0
+body_w = 1.6
+height = 1.0                         # max
+terminal_l = 0.6                     # full body width, underneath only
+# p.4, recommended land pattern: pad 1.00, gap 1.00, pad 1.00; 1.60 wide
+pad_span = 3.0
+pad_l = 1.0
+pad_w = 1.6
+# White polarity dot, from the part's centre, with the marked end on the left (pin 1).
+# CHECK: not dimensioned; scaled off the top view on p.4. Y is up, as in the 3D model.
+dot = { x = -0.61, y = -0.39, d = 0.45 }

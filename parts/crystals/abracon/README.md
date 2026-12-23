@@ -66,7 +66,7 @@ lid is scaled off the drawing. There is no solder model: the terminals are under
 - Production status: no discontinuation notice found for ABM8 or ABM10. DigiKey lists ABM8-16.000MHZ-B2-T and
   ABM10-24.576MHZ-E20-T as active, Abracon lists ABM10-16.000MHZ-E20-T as active. The other parts were not looked up
   one by one.
-- All symbols and footprints load in KiCad 7.0.11, as copies with the older file version. Not tried in KiCad 8 or 9.
+- All symbols and footprints load in KiCad 7.0.11, as copies converted to its older file format. Not tried in KiCad 8 or 9.
 
 ## Check before use
 

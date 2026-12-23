@@ -84,7 +84,7 @@ the terminals are underneath.
   |---|---|
   | ASE, ASD, ASD3, ASDMB, ASEMB, ASFLMB, AK2, AK3A, AK5, AK7, AX5 | ASD1, ASD2, AK1B, AK2A, AX3, AX7 |
 
-- All symbols and footprints load in KiCad 7.0.11, as copies with the older file version. Not tried in KiCad 8 or 9.
+- All symbols and footprints load in KiCad 7.0.11, as copies converted to its older file format. Not tried in KiCad 8 or 9.
 
 ## Check before use
 
