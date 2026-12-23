@@ -790,3 +790,429 @@ type = "power_in"
 num = "3"
 name = "GND"
 type = "power_in"
+
+# ---- negative regulators: every voltage negative, currents as magnitudes ----
+
+[series.TPS7A30]
+datasheet_url = "https://www.ti.com/lit/ds/symlink/tps7a30.pdf"
+doc_number = "SBVS125"
+revision = "D"
+revision_date = "June 2015"
+function = "LDO"
+description = "200 mA ultra-low-noise negative LDO"
+vin_min = -3
+vin_max = -35
+iout_max_A = 0.2
+dropout_typ_mV = 325
+iq_typ_uA = 55
+noise_uVrms = 15.1
+psrr_dB = 72
+
+[series.TPS7A30.pinout]
+
+# PowerPAD to GND (section 11)
+[series.TPS7A30.pinout.DGN8D]
+
+[[series.TPS7A30.pinout.DGN8D.pins]]
+num = "1"
+name = "OUT"
+type = "power_out"
+
+[[series.TPS7A30.pinout.DGN8D.pins]]
+num = "2"
+name = "FB"
+type = "input"
+
+[[series.TPS7A30.pinout.DGN8D.pins]]
+num = "3"
+name = "NC"
+type = "no_connect"
+
+[[series.TPS7A30.pinout.DGN8D.pins]]
+num = "4"
+name = "GND"
+type = "power_in"
+
+[[series.TPS7A30.pinout.DGN8D.pins]]
+num = "5"
+name = "EN"
+type = "input"
+
+[[series.TPS7A30.pinout.DGN8D.pins]]
+num = "6"
+name = "NR/SS"
+type = "passive"
+
+[[series.TPS7A30.pinout.DGN8D.pins]]
+num = "7"
+name = "DNC"
+type = "no_connect"
+
+[[series.TPS7A30.pinout.DGN8D.pins]]
+num = "8"
+name = "IN"
+type = "power_in"
+
+[[series.TPS7A30.pinout.DGN8D.pins]]
+num = "9"
+name = "GND"
+type = "power_in"
+
+[series.TPS7A30.pinout.DRB8]
+
+[[series.TPS7A30.pinout.DRB8.pins]]
+num = "1"
+name = "OUT"
+type = "power_out"
+
+[[series.TPS7A30.pinout.DRB8.pins]]
+num = "2"
+name = "FB"
+type = "input"
+
+[[series.TPS7A30.pinout.DRB8.pins]]
+num = "3"
+name = "NC"
+type = "no_connect"
+
+[[series.TPS7A30.pinout.DRB8.pins]]
+num = "4"
+name = "GND"
+type = "power_in"
+
+[[series.TPS7A30.pinout.DRB8.pins]]
+num = "5"
+name = "EN"
+type = "input"
+
+[[series.TPS7A30.pinout.DRB8.pins]]
+num = "6"
+name = "NR/SS"
+type = "passive"
+
+[[series.TPS7A30.pinout.DRB8.pins]]
+num = "7"
+name = "DNC"
+type = "no_connect"
+
+[[series.TPS7A30.pinout.DRB8.pins]]
+num = "8"
+name = "IN"
+type = "power_in"
+
+[[series.TPS7A30.pinout.DRB8.pins]]
+num = "9"
+name = "GND"
+type = "power_in"
+
+[series.TPS7A33]
+datasheet_url = "https://www.ti.com/lit/ds/symlink/tps7a33.pdf"
+doc_number = "SBVS169"
+revision = "D"
+revision_date = "April 2015"
+function = "LDO"
+description = "1 A ultra-low-noise negative LDO"
+# page 1 says -36 V, the electrical table -35 V
+vin_min = -3
+vin_max = -35
+iout_max_A = 1.0
+dropout_typ_mV = 325
+iq_typ_uA = 210
+noise_uVrms = 16
+psrr_dB = 72
+
+[series.TPS7A33.pinout]
+
+# thermal pad is GND (pin table)
+[series.TPS7A33.pinout.RGW20]
+
+[[series.TPS7A33.pinout.RGW20.pins]]
+num = "1"
+name = "OUT"
+type = "power_out"
+
+[[series.TPS7A33.pinout.RGW20.pins]]
+num = "2"
+name = "NC"
+type = "no_connect"
+
+[[series.TPS7A33.pinout.RGW20.pins]]
+num = "3"
+name = "FB"
+type = "input"
+
+[[series.TPS7A33.pinout.RGW20.pins]]
+num = "4"
+name = "NC"
+type = "no_connect"
+
+[[series.TPS7A33.pinout.RGW20.pins]]
+num = "5"
+name = "NC"
+type = "no_connect"
+
+[[series.TPS7A33.pinout.RGW20.pins]]
+num = "6"
+name = "NC"
+type = "no_connect"
+
+[[series.TPS7A33.pinout.RGW20.pins]]
+num = "7"
+name = "GND"
+type = "power_in"
+
+[[series.TPS7A33.pinout.RGW20.pins]]
+num = "8"
+name = "NC"
+type = "no_connect"
+
+[[series.TPS7A33.pinout.RGW20.pins]]
+num = "9"
+name = "NC"
+type = "no_connect"
+
+[[series.TPS7A33.pinout.RGW20.pins]]
+num = "10"
+name = "NC"
+type = "no_connect"
+
+[[series.TPS7A33.pinout.RGW20.pins]]
+num = "11"
+name = "NC"
+type = "no_connect"
+
+[[series.TPS7A33.pinout.RGW20.pins]]
+num = "12"
+name = "NC"
+type = "no_connect"
+
+[[series.TPS7A33.pinout.RGW20.pins]]
+num = "13"
+name = "EN"
+type = "input"
+
+[[series.TPS7A33.pinout.RGW20.pins]]
+num = "14"
+name = "NR/SS"
+type = "passive"
+
+[[series.TPS7A33.pinout.RGW20.pins]]
+num = "15"
+name = "IN"
+type = "power_in"
+
+[[series.TPS7A33.pinout.RGW20.pins]]
+num = "16"
+name = "IN"
+type = "power_in"
+
+[[series.TPS7A33.pinout.RGW20.pins]]
+num = "17"
+name = "NC"
+type = "no_connect"
+
+[[series.TPS7A33.pinout.RGW20.pins]]
+num = "18"
+name = "NC"
+type = "no_connect"
+
+[[series.TPS7A33.pinout.RGW20.pins]]
+num = "19"
+name = "NC"
+type = "no_connect"
+
+[[series.TPS7A33.pinout.RGW20.pins]]
+num = "20"
+name = "OUT"
+type = "power_out"
+
+[[series.TPS7A33.pinout.RGW20.pins]]
+num = "21"
+name = "GND"
+type = "power_in"
+
+[series.TPS723]
+datasheet_url = "https://www.ti.com/lit/ds/symlink/tps723.pdf"
+doc_number = "SLVS346"
+revision = "E"
+revision_date = "March 2026"
+function = "LDO"
+description = "200 mA low-noise negative LDO"
+# TI ships a new and a legacy chip under one part number; dropout and Iq are the worse, legacy ones
+vin_min = -2.7
+vin_max = -10
+iout_max_A = 0.2
+dropout_typ_mV = 280
+iq_typ_uA = 130
+noise_uVrms = 60
+psrr_dB = 65
+
+[series.TPS723.pinout]
+
+[series.TPS723.pinout.DBV5_adj]
+
+[[series.TPS723.pinout.DBV5_adj.pins]]
+num = "1"
+name = "GND"
+type = "power_in"
+
+[[series.TPS723.pinout.DBV5_adj.pins]]
+num = "2"
+name = "IN"
+type = "power_in"
+
+[[series.TPS723.pinout.DBV5_adj.pins]]
+num = "3"
+name = "EN"
+type = "input"
+
+[[series.TPS723.pinout.DBV5_adj.pins]]
+num = "4"
+name = "FB"
+type = "input"
+
+[[series.TPS723.pinout.DBV5_adj.pins]]
+num = "5"
+name = "OUT"
+type = "power_out"
+
+[series.TPS723.pinout.DBV5_fixed]
+
+[[series.TPS723.pinout.DBV5_fixed.pins]]
+num = "1"
+name = "GND"
+type = "power_in"
+
+[[series.TPS723.pinout.DBV5_fixed.pins]]
+num = "2"
+name = "IN"
+type = "power_in"
+
+[[series.TPS723.pinout.DBV5_fixed.pins]]
+num = "3"
+name = "EN"
+type = "input"
+
+[[series.TPS723.pinout.DBV5_fixed.pins]]
+num = "4"
+name = "NR"
+type = "passive"
+
+[[series.TPS723.pinout.DBV5_fixed.pins]]
+num = "5"
+name = "OUT"
+type = "power_out"
+
+[series.TPS723.pinout.DDC5_adj]
+
+[[series.TPS723.pinout.DDC5_adj.pins]]
+num = "1"
+name = "GND"
+type = "power_in"
+
+[[series.TPS723.pinout.DDC5_adj.pins]]
+num = "2"
+name = "IN"
+type = "power_in"
+
+[[series.TPS723.pinout.DDC5_adj.pins]]
+num = "3"
+name = "EN"
+type = "input"
+
+[[series.TPS723.pinout.DDC5_adj.pins]]
+num = "4"
+name = "FB"
+type = "input"
+
+[[series.TPS723.pinout.DDC5_adj.pins]]
+num = "5"
+name = "OUT"
+type = "power_out"
+
+# CHECK: the datasheet doesn't say what the thermal pad connects to
+[series.TPS723.pinout.DRV6_adj]
+
+[[series.TPS723.pinout.DRV6_adj.pins]]
+num = "1"
+name = "OUT"
+type = "power_out"
+
+[[series.TPS723.pinout.DRV6_adj.pins]]
+num = "2"
+name = "FB"
+type = "input"
+
+[[series.TPS723.pinout.DRV6_adj.pins]]
+num = "3"
+name = "NC"
+type = "no_connect"
+
+[[series.TPS723.pinout.DRV6_adj.pins]]
+num = "4"
+name = "EN"
+type = "input"
+
+[[series.TPS723.pinout.DRV6_adj.pins]]
+num = "5"
+name = "GND"
+type = "power_in"
+
+[[series.TPS723.pinout.DRV6_adj.pins]]
+num = "6"
+name = "IN"
+type = "power_in"
+
+[[series.TPS723.pinout.DRV6_adj.pins]]
+num = "7"
+name = "EP"
+type = "passive"
+
+[series.LM2991]
+datasheet_url = "https://www.ti.com/lit/ds/symlink/lm2991.pdf"
+doc_number = "SNVS099"
+revision = "I"
+revision_date = "October 2016"
+function = "LDO"
+description = "1 A adjustable negative LDO"
+vin_max = -26
+iout_max_A = 1.0
+dropout_typ_mV = 600
+iq_typ_uA = 700
+noise_uVrms = 200
+psrr_dB = 60
+
+[series.LM2991.pinout]
+
+# ON/OFF high switches it off (7.3.1). Pad 6 is the tab, at input potential.
+[series.LM2991.pinout.KTT5]
+
+[[series.LM2991.pinout.KTT5.pins]]
+num = "1"
+name = "ADJ"
+type = "input"
+
+[[series.LM2991.pinout.KTT5.pins]]
+num = "2"
+name = "~{ON}/OFF"
+type = "input"
+
+[[series.LM2991.pinout.KTT5.pins]]
+num = "3"
+name = "IN"
+type = "power_in"
+
+[[series.LM2991.pinout.KTT5.pins]]
+num = "4"
+name = "GND"
+type = "power_in"
+
+[[series.LM2991.pinout.KTT5.pins]]
+num = "5"
+name = "OUT"
+type = "power_out"
+
+[[series.LM2991.pinout.KTT5.pins]]
+num = "6"
+name = "IN"
+type = "power_in"
