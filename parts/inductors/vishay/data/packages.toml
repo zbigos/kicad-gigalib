@@ -750,7 +750,8 @@ model_rotate = 90   # Vishay model has its leads along model Y
 # Dim: dia 1.125 [28.575] x 0.423 [10.744] max; leads 0.165 [4.191] +-0.030 below a 0.050 [1.21 / 1.27] standoff.
 # Two power leads (pitch A depends on L) and, for 68 uH and higher, a third 1.016 mm 'no connection' support lead
 # on the centre line, 0.482 [12.243] from the body edge = 14.2875 - 12.243 = 2.04 mm off-centre.
-# CHECK: Vishay's 68 and 100 uH STEP files put the third lead 2.54 mm off-centre; the datasheet's 2.04 mm is used here.
+# Vishay's 68 and 100 uH STEP files put the third lead 2.54 mm off-centre. They are for looks only, so the
+# datasheet's 2.04 mm is used and make_models.py moves the lead in the model.
 tht = true
 body_l = 28.575   # round body, diameter
 body_w = 28.575

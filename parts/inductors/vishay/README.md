@@ -63,7 +63,8 @@ Vishay gives no hole size. The hole is the largest lead + 0.2 mm (IPC-2221 level
 aren't polarized; it only matches Vishay's drawings.
 
 **3D models** are Vishay's, turned upright and given one body and one terminal colour, because
-Vishay's own colours differ from file to file. These have no STEP file of their own:
+Vishay's own colours differ from file to file. On IHTH-1125KZ 68 and 100 uH the support lead was moved
+0.5 mm to where the datasheet has it. These have no STEP file of their own:
 
 | Package | Shown as |
 |---|---|
@@ -79,14 +80,12 @@ Vishay's own colours differ from file to file. These have no STEP file of their 
   from seven 1.0 uH parts that table doesn't list. It has only filler values for IHTH.
 - Every land dimension is printed in the series' own datasheet, except the cases listed below.
 - The terminals of all Vishay SMD models sit on copper, and the IHTH leads are within 0.05 mm
-  of their holes, except as listed below.
+  of their holes.
 - All footprints pass `tools/check_footprints.py`.
 - Nothing has been opened in KiCad itself yet.
 
 ## Check before use
 
-- **IHTH-1125KZ, 68 and 100 uH:** the datasheet puts the support lead 2.04 mm off-centre, Vishay's
-  STEP model 2.54 mm. The footprint follows the datasheet. Measure a part before ordering boards.
 - **IHLP-5050CE-A1 up to 0.6 uH:** its datasheet draws 3.0 mm terminals for all values; the sister
   series -01, -06 and -07 have 4.7 mm ones there. The datasheet is followed.
 - **IHLP-5050FD-01:** its datasheet still shows a shorter land with no room for a fillet. The land

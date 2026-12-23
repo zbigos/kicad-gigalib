@@ -15,6 +15,7 @@ IHLP-1212 EZ has no STEP file and is drawn from its dimensions.
 from __future__ import annotations
 
 import argparse
+import math
 import re
 import sys
 import tomllib
@@ -102,16 +103,40 @@ def convert(src: Path, dst: Path, lead: float) -> None:
     dst.write_text(out, encoding="latin-1")
 
 
-def paint_leads(path: Path) -> None:
-    """IHTH: one solid, one colour. Split it at the board and paint the leads."""
+def finish_leads(path: Path, pkg: g.Package) -> None:
+    """IHTH: one solid, one colour. Split it at the board, paint the leads and
+    move any lead that is not where the datasheet has it (the support lead of
+    IHTH-1125KZ). Vishay's models are for looks; the datasheet is the reference."""
     from OCP.BRepAlgoAPI import BRepAlgoAPI_Common, BRepAlgoAPI_Cut
+    from OCP.BRepBuilderAPI import BRepBuilderAPI_Transform
+    from OCP.gp import gp_Trsf, gp_Vec
+    from OCP.TopAbs import TopAbs_SOLID
+    from OCP.TopExp import TopExp_Explorer
 
     from common.step import box, write
-    from common.vendor_step import read_coloured
-    below = box(-50, -50, -20, 50, 50, 0)
-    shapes = [s for s, _ in read_coloured(path)]
-    write([(BRepAlgoAPI_Cut(s, below).Shape(), BODY) for s in shapes]
-          + [(BRepAlgoAPI_Common(s, below).Shape(), TIN) for s in shapes], path)
+    from common.vendor_step import bbox, read_coloured
+    below = box(-50, -50, -20, 50, 50, -0.01)         # the 1500 bodies dip 5 um below the board plane
+    # pad positions in the model's frame: undo the footprint's model rotation, Y up
+    a = math.radians(pkg.model_rotate)
+    pads = [(p["x"] * math.cos(a) - p["y"] * math.sin(a), -p["x"] * math.sin(a) - p["y"] * math.cos(a))
+            for p in g.pad_list(pkg)]
+    out = []
+    for shape, _ in read_coloured(path):
+        out.append((BRepAlgoAPI_Cut(shape, below).Shape(), BODY))
+        e = TopExp_Explorer(BRepAlgoAPI_Common(shape, below).Shape(), TopAbs_SOLID)
+        while e.More():
+            lead = e.Current()
+            b = bbox([lead])
+            x, y = (b[0] + b[3]) / 2, (b[1] + b[4]) / 2
+            px, py = min(pads, key=lambda q: math.dist(q, (x, y)))
+            if math.dist((px, py), (x, y)) > 0.1:
+                print(f"{pkg.name}: lead moved {math.dist((px, py), (x, y)):.2f} mm to the datasheet position")
+                t = gp_Trsf()
+                t.SetTranslation(gp_Vec(px - x, py - y, 0))
+                lead = BRepBuilderAPI_Transform(lead, t, True).Shape()
+            out.append((lead, TIN))
+            e.Next()
+    write(out, path)
 
 
 def draw_model(pkg: g.Package, terminal: list, dst: Path) -> None:
@@ -148,7 +173,7 @@ def main() -> None:
             lead = LEADS.get(pkg.name.split("_")[0], 0.0)
             convert(src, dst, lead)
             if lead:
-                paint_leads(dst)
+                finish_leads(dst, pkg)
         else:
             print(f"{pkg.name}: no STEP from Vishay, drawn from the dimensions")
             draw_model(pkg, raw[pkg.name]["terminal"], dst)
