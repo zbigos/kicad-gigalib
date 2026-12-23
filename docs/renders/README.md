@@ -22,6 +22,10 @@
 
 ![Power inductors](inductors.png)
 
+## Ferrite beads
+
+![Ferrite beads](ferrites.png)
+
 ## Spacers
 
 ![Spacers](spacers.png)

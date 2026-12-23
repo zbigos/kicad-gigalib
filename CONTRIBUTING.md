@@ -72,15 +72,17 @@ Every PR that adds or changes parts needs these. Counts and status go in its des
 
 **Symbols**
 - One symbol per orderable part number, extending one base symbol per vendor.
-  The base name's prefix sets the category: `R_`, `C_`, `L_`, `CP_`, `Q_`, `U_`.
+  The base name's prefix sets the category: `R_`, `C_`, `L_`, `FB_`, `CP_`, `Q_`, `U_`.
 - `Value` is the part number. `Spec` is the short visible summary. Everything
   else is a hidden field with its unit in the text (`25 V`, `10uF`).
 
 **Footprints**
 - Copper is the manufacturer's recommended land pattern. Where they give a
   range, use the midpoint.
-- Silkscreen stays 0.2 mm from copper. Courtyard is 0.25 mm around body and pads,
-  and does not grow for a "+" or pin-1 mark.
+- Silkscreen stays 0.2 mm from copper. On two-terminal chips it is only drawn between the pads:
+  a box from 0805 up, a solid bar on 0603, nothing on 0402 and smaller.
+- Courtyard is 0.25 mm around body and pads, and does not grow for a "+" or pin-1 mark. On chips
+  up to 0603 it is a plain box with 0.1 mm corners.
 - `F.Fab` shows the real body outline.
 
 **Data**

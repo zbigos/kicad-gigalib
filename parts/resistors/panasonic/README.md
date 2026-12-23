@@ -73,9 +73,9 @@ python parts/resistors/panasonic/make_models.py    # missing 3D models (needs ca
 
 **Footprints**: one per case size and body variant, `R_Panasonic_ERJ-<case>[-<variant>]`.
 Panasonic gives ranges for the land pattern; the midpoint is used. Wide terminal parts
-have their terminals on the long sides, so they stand upright in the footprint. On small
-chips the pads leave no room for silkscreen between them, so the lines run outside
-the pads.
+have their terminals on the long sides, so they stand upright in the footprint. Silkscreen
+is only drawn between the pads: a box from 0805 up, a solid bar on 0603 and 0612, nothing on
+0402 and smaller or where the gap is too narrow (0508, 1020, 1225).
 
 **3D models** are drawn from the datasheet dimensions, not supplied by Panasonic: white
 substrate, dark coat, tin end caps, no value marking. A second model adds the solder

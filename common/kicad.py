@@ -354,12 +354,13 @@ def order_loop(segs: list[Seg]) -> list[Seg]:
 
 
 def multi_wrap_graphics(pkg: Package, pin1: bool = True, extra_crt: tuple = (),
-                        body=None) -> tuple[str, float]:
+                        body=None, crt_r: float | None = None) -> tuple[str, float]:
     """wrap_graphics for any pad list (three-terminal SER, through-hole):
     silk on the body outline, wrapping round the inner side of every pad
     that crosses the body edge; pin 1 marked with the double-width "C" round
     its pad, or with the outward band when pad 1 is under the body;
-    courtyard = body and pads grown by CRT_MARGIN."""
+    courtyard = body and pads grown by CRT_MARGIN; crt_r: one plain
+    box around them instead, with this corner radius."""
     if body is None:
         ox, oy, r = outline_of(pkg)
         body = RRect(0, 0, ox / 2, oy / 2, r)
@@ -406,6 +407,9 @@ def multi_wrap_graphics(pkg: Package, pin1: bool = True, extra_crt: tuple = (),
     m = CRT_MARGIN
     base = body
     bg, pg = base.grow(m), [pd.grow(m) for pd in [*pads, *extra_crt]]
+    if crt_r is not None:
+        bx = RRect(0, 0, max(abs(rr.cx) + rr.hx for rr in (bg, *pg)), max(abs(rr.cy) + rr.hy for rr in (bg, *pg)), crt_r)
+        return fab + silk + draw(chain(*as_items(bx.prims())), "F.CrtYd", CRT_W), bx.hy
     # edges shared by two outlines go to the body (then to the lower-numbered pad)
     eps = 1e-6
     crt = clip_path(bg.prims(), lambda pt: min(g_.sdf(pt) for g_ in pg) + eps, min_len=0.005)

@@ -52,6 +52,9 @@ TABLES = {
     "Regulators": ("U_LDO_", ["Vout", "Iout", "Vin max", "Package"],
                    ["Function", "Vout", "Vin min", "Vin max", "Iout", "Accuracy", "Dropout", "Iq", "Noise", "PSRR",
                     "Package", "Pinout", "Operating temperature", "Series"]),
+    "FerriteBeads": ("FB_", ["Impedance", "Rated current", "DCR max", "Size"],
+                     ["Impedance", "Tolerance", "Impedance min", "Rated current", "Rated current 125C",
+                      "Rated current 150C", "DCR max", "Size", "Operating temperature", "Series", "AEC-Q200"]),
     "LEDs": ("D_Wurth_LED", ["Colour", "Case", "Luminous intensity", "Forward voltage"],
              ["Colour", "Dominant wavelength", "Luminous intensity", "Forward voltage", "Forward current max",
               "Reverse voltage max", "Viewing angle", "Case", "Series", "Operating temperature"]),
@@ -143,7 +146,7 @@ def main() -> None:
             con.execute(f'INSERT INTO "{table}" ({", ".join(chr(34) + k + chr(34) for k in keys)}) '
                         f'VALUES ({", ".join("?" * len(keys))})', [rec[k] for k in keys])
         order = {"Inductors": "L_uH", "Resistors": "R_ohm", "Regulators": "MPN", "Spacers": "MPN",
-                 "LEDs": "MPN"}.get(table, "C_F")
+                 "LEDs": "MPN", "FerriteBeads": "MPN"}.get(table, "C_F")
         con.execute(f'CREATE INDEX "{table}_order" ON "{table}" ("{order}")')
 
         def field(col, visible=False, chooser_col=False, name=None):
