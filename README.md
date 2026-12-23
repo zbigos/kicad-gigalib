@@ -6,6 +6,7 @@ and 3D model filled in.
 
 | Part type | Vendor | Contents | Parts | Footprints |
 |---|---|---|---|---|
+| [LEDs](parts/leds/wurth/) | Würth Elektronik | WL-SMCC and WL-SMCW chip LEDs, 7 colours; 0402 to 1206 | 28 | 28 |
 | [MLCC](parts/mlcc/murata/) | Murata | GRM, GRT, GCM, GJM, GQM, GCJ, GRJ; 008004 to 2220 | 22,259 | 290 |
 | [Resistors](parts/resistors/panasonic/) | Panasonic | ERJ thick film: general, precision, anti-sulfur, current sense, wide terminal; 01005 to 2512 | 18,213 | 26 |
 
@@ -38,14 +39,14 @@ KiCad 8 or newer.
 2. **Preferences → Configure Paths**: add `GIGALIB_DIR`, pointing at the
    repository root. The footprints find their 3D models through it.
 3. **Preferences → Manage Footprint Libraries**: add the `.pretty` folders. Keep
-   the folder name as nickname (`Murata_MLCC`, `Panasonic_Resistors`), because
+   the folder name as nickname (`Murata_MLCC`, `Panasonic_Resistors`, `Wurth_LEDs`), because
    the symbols refer to them by it.
 4. **Preferences → Manage Symbol Libraries**: add the `.kicad_sym` files you
    want, or use the database library below to get everything at once.
 
 ### Database library
 
-Instead of 62 symbol libraries, you can have one searchable table per part type:
+Instead of 63 symbol libraries, you can have one searchable table per part type:
 
 ```sh
 python tools/make_db.py          # writes database/ (not in git)

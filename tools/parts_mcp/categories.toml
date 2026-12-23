@@ -80,6 +80,19 @@ params = [
   { name = "Leakage", field = "Leakage", unit = "A", rule = "max", weight = 0.3 },
 ]
 
+[led]
+bases = ["D_Wurth_LED"]
+package = "Case"
+params = [
+  { name = "Colour", field = "Colour", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Wavelength", field = "Dominant wavelength", unit = "m", rule = "equal", tol = 0.02, weight = 2 },
+  { name = "Intensity", field = "Luminous intensity", unit = "", pattern = '^([\d.]+) mcd', rule = "min", weight = 1.5 },
+  { name = "Vf", field = "Forward voltage", unit = "", pattern = '^([\d.]+) V', rule = "max", weight = 1 },
+  { name = "If max", field = "Forward current max", unit = "A", rule = "min", weight = 1 },
+  { name = "Viewing angle", field = "Viewing angle", unit = "text", rule = "info" },
+  { name = "Case", field = "Case", unit = "text", rule = "info" },
+]
+
 [mosfet]
 bases = ["Q_"]
 package = "Footprint"

@@ -7,7 +7,7 @@ from OCP.BRepFilletAPI import BRepFilletAPI_MakeFillet
 from OCP.BRepPrimAPI import BRepPrimAPI_MakeBox
 from OCP.gp import gp_Pnt
 from OCP.Interface import Interface_Static
-from OCP.Quantity import Quantity_Color, Quantity_TOC_RGB
+from OCP.Quantity import Quantity_Color, Quantity_ColorRGBA, Quantity_TOC_RGB
 from OCP.STEPCAFControl import STEPCAFControl_Writer
 from OCP.STEPControl import STEPControl_AsIs
 from OCP.TCollection import TCollection_ExtendedString
@@ -40,14 +40,20 @@ def rounded(shape, r):
 
 
 def write(shapes, dst: Path) -> None:
-    """Write [(shape, (r, g, b)), ...] as one coloured STEP assembly."""
+    """Write [(shape, (r, g, b)), ...] as one coloured STEP assembly.
+
+    A fourth value is an opacity (alpha), for see-through parts.
+    """
     doc = TDocStd_Document(TCollection_ExtendedString("XmlOcaf"))
     st = XCAFDoc_DocumentTool.ShapeTool_s(doc.Main())
     ct = XCAFDoc_DocumentTool.ColorTool_s(doc.Main())
     asm = st.NewShape()
     for shp, rgb in shapes:
         lab = st.AddShape(shp, False)
-        ct.SetColor(lab, Quantity_Color(*rgb, Quantity_TOC_RGB), XCAFDoc_ColorSurf)
+        col = Quantity_Color(*rgb[:3], Quantity_TOC_RGB)
+        if len(rgb) == 4:
+            col = Quantity_ColorRGBA(col, rgb[3])
+        ct.SetColor(lab, col, XCAFDoc_ColorSurf)
         st.AddComponent(asm, lab, TopLoc_Location())
     st.UpdateAssemblies()
     Interface_Static.SetCVal_s("write.step.schema", "AP214IS")
