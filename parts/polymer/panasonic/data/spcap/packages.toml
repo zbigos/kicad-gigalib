@@ -10,8 +10,8 @@
 #   rated-voltage code letter and lot number are printed on the rest of the top face (AX also a 2D code).
 # DIMENSION LETTERS (datasheet): L = body length along terminals (+/-0.2); W1 = body width (+/-0.2); W2 = terminal width across (+/-0.1); H = height (+/-0.1, GY +/-0.2; SR/LR "1.0 max");
 #   P (2-terminal) = terminal length along X from the end of the body (+/-0.3), so inner gap between terminals = L - 2P.
-#   3-terminal letters (L*, GX-L): P1 = outer terminal length (1.3), P2 = gap between the anode terminal's inner edge and the centre terminal (1.1), P3 (0.7) and P4 (1.4) = dimensions of the
-#   T-shaped centre cathode terminal (P3 = width of the full-width stem, P4 = length of the wide part; meaning read from the drawing and checked against the Panasonic STEP model: stem 0.7 wide, wide part ~2.1 long) -> CHECK.
+#   3-terminal letters (L*, GX-L): P1 = outer terminal length (1.3), P2 = gap between the anode terminal's inner edge and the centre terminal (1.1), P3 (0.7) = stem of the T-shaped centre
+#   cathode terminal, which runs across the full body width; P4 (1.4) = how far its wide part extends beyond the stem, towards the cathode end.
 # RECOMMENDED LAND PATTERN, 2-terminal ("For standard terminal C*, S*, G*, J*, K*, T*, HX"), letters as drawn: 8.8 = overall length outer edge to outer edge;
 #   4.0 = gap between the two pads (inner edge to inner edge); 2.8 = pad width (across the terminals). Pad length is NOT dimensioned: pad_l = (8.8 - 4.0)/2 = 2.4.
 #   CHECK: the drawing is "typical", not to scale (drawn proportions suggest ~2.1 pad / 4.6 gap and 2.3 width); the labelled dimensions are used.
@@ -65,7 +65,7 @@ term_L_tol = 0.3
 term_P1 = 1.3
 term_P2 = 1.1   # +/-0.1, anode terminal inner edge to centre terminal
 term_P3 = 0.7   # +/-0.2, centre terminal stem width
-term_P4 = 1.4   # +/-0.2, centre terminal wide part
+term_P4 = 1.4   # +/-0.2, how far the wide part of the centre terminal extends beyond the stem
 terminal_gap_inner = 4.7   # L - 2*P1 between the two end terminals (reference)
 anode_marking = "Black polarity bar on the top face at the anode (+) end (datasheet Marking drawing: Polarity bar (Positive)); + terminal on the right in the dimension view, pad 1 at -X here"
 anode_side = "-X"   # in this file/library convention
@@ -120,7 +120,7 @@ term_L_tol = 0.3
 term_P1 = 1.3
 term_P2 = 1.1   # +/-0.1, anode terminal inner edge to centre terminal
 term_P3 = 0.7   # +/-0.2, centre terminal stem width
-term_P4 = 1.4   # +/-0.2, centre terminal wide part
+term_P4 = 1.4   # +/-0.2, how far the wide part of the centre terminal extends beyond the stem
 terminal_gap_inner = 4.7   # L - 2*P1 between the two end terminals (reference)
 anode_marking = "Black polarity bar on the top face at the anode (+) end (datasheet Marking drawing: Polarity bar (Positive)); + terminal on the right in the dimension view, pad 1 at -X here"
 anode_side = "-X"   # in this file/library convention
@@ -175,7 +175,7 @@ term_L_tol = 0.3
 term_P1 = 1.3
 term_P2 = 1.1   # +/-0.1, anode terminal inner edge to centre terminal
 term_P3 = 0.7   # +/-0.2, centre terminal stem width
-term_P4 = 1.4   # +/-0.2, centre terminal wide part
+term_P4 = 1.4   # +/-0.2, how far the wide part of the centre terminal extends beyond the stem
 terminal_gap_inner = 4.7   # L - 2*P1 between the two end terminals (reference)
 anode_marking = "Black polarity bar on the top face at the anode (+) end (datasheet Marking drawing: Polarity bar (Positive)); + terminal on the right in the dimension view, pad 1 at -X here"
 anode_side = "-X"   # in this file/library convention
@@ -230,7 +230,7 @@ term_L_tol = 0.3
 term_P1 = 1.3
 term_P2 = 1.1   # +/-0.1, anode terminal inner edge to centre terminal
 term_P3 = 0.7   # +/-0.2, centre terminal stem width
-term_P4 = 1.4   # +/-0.2, centre terminal wide part
+term_P4 = 1.4   # +/-0.2, how far the wide part of the centre terminal extends beyond the stem
 terminal_gap_inner = 4.7   # L - 2*P1 between the two end terminals (reference)
 anode_marking = "Black polarity bar on the top face at the anode (+) end (datasheet Marking drawing: Polarity bar (Positive)); + terminal on the right in the dimension view, pad 1 at -X here"
 anode_side = "-X"   # in this file/library convention

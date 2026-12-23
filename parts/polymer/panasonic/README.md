@@ -70,14 +70,14 @@ same Minecraft font. The layout is simplified, not a copy of Panasonic's print.
 - The drawn outline is the molded body and matches Panasonic's 3D model to 0.1 mm on every case.
   The datasheet length also counts the terminals.
 - Terminals of all 20 models sit on copper.
+- The 3-terminal SP-Cap land matches every dimension in Panasonic's land drawing, and all
+  three terminals of its 3D model lie fully on their pads.
 - All footprints pass `tools/check_footprints.py`.
 - Nothing has been opened in KiCad itself yet.
 
 ## Check before use
 
 - **SP-Cap land length** comes from a drawing Panasonic calls "typical".
-- **3-terminal SP-Caps:** the meaning of two land dimensions (P3, P4) was inferred from the drawing
-  and the STEP model. Compare with the datasheet before you order boards.
 - **Anode end of the 3D models:** most of Panasonic's files carry no polarity mark. The end was
   chosen to match pad 1; the copper and silkscreen don't depend on it.
 - **LR series:** for two parts the site and the datasheet disagree. The datasheet is used.
