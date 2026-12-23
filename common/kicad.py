@@ -417,6 +417,137 @@ def multi_wrap_graphics(pkg: Package, pin1: bool = True, extra_crt: tuple = (),
     return fab + silk + crt_txt, ext
 
 
+@dataclass(frozen=True)
+class RPoly:
+    """Convex polygon with rounded corners: the points `verts` (clockwise on
+    screen, KiCad y-down) grown by r. Same interface as RRect, so the outline
+    code works on chamfered seat plates too."""
+    verts: tuple
+    r: float = 0.0
+    cx: float = 0.0
+    cy: float = 0.0
+
+    @property
+    def hx(self) -> float:
+        return max(abs(x) for x, _ in self.verts) + self.r
+
+    @property
+    def hy(self) -> float:
+        return max(abs(y) for _, y in self.verts) + self.r
+
+    def grow(self, d: float) -> "RPoly":
+        if self.r + d >= 0:
+            return RPoly(self.verts, self.r + d)
+        # shrink below the corner radius: move every edge inwards and re-intersect
+        k = -(self.r + d)
+        n = len(self.verts)
+        lines = []
+        for i in range(n):
+            (x0, y0), (x1, y1) = self.verts[i], self.verts[(i + 1) % n]
+            nx, ny = self._normal(i)
+            lines.append(((x0 - nx * k, y0 - ny * k), (x1 - x0, y1 - y0)))
+        out = []
+        for i in range(n):
+            (p, u), (q, v) = lines[i - 1], lines[i]
+            den = u[0] * v[1] - u[1] * v[0]
+            t = ((q[0] - p[0]) * v[1] - (q[1] - p[1]) * v[0]) / den
+            out.append((p[0] + u[0] * t, p[1] + u[1] * t))
+        return RPoly(tuple(out), 0.0)
+
+    def _normal(self, i: int) -> Pt:
+        (x0, y0), (x1, y1) = self.verts[i], self.verts[(i + 1) % len(self.verts)]
+        L = math.hypot(x1 - x0, y1 - y0)
+        return ((y1 - y0) / L, -(x1 - x0) / L)
+
+    def sdf(self, p: Pt) -> float:
+        n = len(self.verts)
+        inside, best = True, -1e9
+        dmin = 1e9
+        for i in range(n):
+            a, b = self.verts[i], self.verts[(i + 1) % n]
+            nx, ny = self._normal(i)
+            s = nx * (p[0] - a[0]) + ny * (p[1] - a[1])
+            best = max(best, s)
+            if s > 0:
+                inside = False
+            ux, uy = b[0] - a[0], b[1] - a[1]
+            t = max(0.0, min(1.0, ((p[0] - a[0]) * ux + (p[1] - a[1]) * uy) / (ux * ux + uy * uy)))
+            dmin = min(dmin, math.hypot(p[0] - a[0] - ux * t, p[1] - a[1] - uy * t))
+        return (best if inside else dmin) - self.r
+
+    def prims(self) -> list:
+        n, r, out = len(self.verts), self.r, []
+        for i in range(n):
+            a, b = self.verts[i], self.verts[(i + 1) % n]
+            nx, ny = self._normal(i)
+            out.append(("L", (a[0] + nx * r, a[1] + ny * r), (b[0] + nx * r, b[1] + ny * r)))
+            if r > 1e-9:
+                mx, my = self._normal((i + 1) % n)
+                a0 = math.degrees(math.atan2(ny, nx))
+                a1 = math.degrees(math.atan2(my, mx))
+                while a1 <= a0:
+                    a1 += 360
+                out.append(("A", b, r, a0, a1))
+        return [pr for pr in out
+                if (pr[0] == "A" and pr[2] > 1e-9 and pr[4] - pr[3] > 1e-6)
+                or (pr[0] == "L" and math.dist(pr[1], pr[2]) > 1e-9)]
+
+
+def chamfer_rect(hx: float, hy: float, c: float, side: int = -1, r: float = 0.0) -> RPoly:
+    """Rectangle (half sizes, including the radius r) with the two corners on
+    `side` (-1 = left, the + terminal) cut off by c."""
+    x, y = hx - r, hy - r
+    c = max(0.0, c - r * (math.sqrt(2) - 1))       # keep the visible chamfer size
+    if side < 0:
+        v = [(-x + c, -y), (x, -y), (x, y), (-x + c, y), (-x, y - c), (-x, -y + c)]
+    else:
+        v = [(-x, -y), (x - c, -y), (x, -y + c), (x, y - c), (x - c, y), (-x, y)]
+    return RPoly(tuple(v), r)
+
+
+def plus_mark(body, pads: list, sw: float, side: int = -1) -> tuple[str, "RRect | None"]:
+    """A "+" in the top corner on `side` (the chamfered + corner of an
+    electrolytic's seat plate): inside the outline, as near the corner as it
+    fits clear of the outline line and of copper; where it doesn't fit inside
+    (small cans), just outside the chamfer. Returns the silk and, when it sits
+    outside the body, a box the courtyard has to take in."""
+    arm = round(max(2 * sw, min(0.9, 0.09 * 2 * min(body.hx, body.hy))), 2)
+    clr = SILK_CLEAR + sw / 2 + sw                  # clear of copper and of the wrap line round the pad
+    edge = 1.5 * sw                                 # keep off the outline silk
+
+    def pts(cx, cy):
+        return [(cx + dx, cy + dy) for dx, dy in ((-arm, 0), (arm, 0), (0, -arm), (0, arm), (0, 0))]
+
+    def clear(ps):
+        return all(pd.sdf(p) >= clr for pd in pads for p in ps)
+
+    corner = (side * body.hx, -body.hy)
+    step = 0.05
+    best = None
+    for outside in (False, True):
+        for i in range(-int(2 * arm / step), int(body.hx / step)):
+            for j in range(-int(2 * arm / step), int(body.hy / step)):
+                cx, cy = side * (body.hx - i * step), -(body.hy - j * step)
+                ps = pts(cx, cy)
+                if outside:
+                    ok = all(body.sdf(p) >= edge + sw / 2 for p in ps)
+                else:
+                    ok = all(body.sdf(p) <= -(edge + sw / 2) for p in ps)
+                if ok and clear(ps):
+                    d = math.dist((cx, cy), corner)
+                    if best is None or d < best[0]:
+                        best = (d, cx, cy)
+        if best:
+            break
+    if best is None:
+        return "", None
+    _, cx, cy = best
+    silk = (line(cx - arm, cy, cx + arm, cy, "F.SilkS", sw)
+            + line(cx, cy - arm, cx, cy + arm, "F.SilkS", sw))
+    box_ = RRect(cx, cy, arm + sw / 2, arm + sw / 2, sw / 2) if outside else None
+    return silk, box_
+
+
 SOLDER: dict[str, dict] = {}      # footprint name -> what common/solder.py needs
 _PAD_RE = re.compile(r'\(pad "[^"]*" smd \w+ \(at ([-\d.]+) ([-\d.]+)(?: [-\d.]+)?\) \(size ([\d.]+) ([\d.]+)\)')
 _FAB_RE = re.compile(r'\((?:start|end|mid|xy|center) ([-\d.]+) ([-\d.]+)\)')

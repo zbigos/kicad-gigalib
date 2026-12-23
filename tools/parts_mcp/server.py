@@ -25,8 +25,8 @@ from partsdb import REPO, PartsDB  # noqa: E402
 from mcp.server.mcpserver import MCPServer  # noqa: E402
 
 INSTRUCTIONS = """\
-Parts in this KiCad library (MLCCs and chip resistors now, more types as they
-are added). Every result names the KiCad symbol ("Library:MPN") to place and
+Parts in this KiCad library (MLCCs, chip resistors, aluminium, hybrid and polymer
+capacitors). Every result names the KiCad symbol ("Library:MPN") to place and
 its footprint.
 
 - Start with list_categories to see each category's parameter names.

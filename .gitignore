@@ -13,5 +13,5 @@ __pycache__/
 *.pyc
 .venv/
 
-# marked 3D models (parts/resistors/panasonic/mark_models.py)
+# marked 3D models (mark_models.py)
 marked/
