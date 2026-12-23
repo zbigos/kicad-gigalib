@@ -166,8 +166,8 @@
 		(layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.127536) (uuid "206820e7-c345-5872-a58e-3d7a332a3436"))
 	(pad "4" smd roundrect (at 0 2.388) (size 2.29 1.725)
 		(layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.127536) (uuid "98b317c4-1f17-500d-ab0c-b9a6460b969f"))
-	(model "${GIGALIB_DIR}/parts/inductors/vishay/3dmodels/Vishay_Inductors.3dshapes/L_Vishay_IHLE-2020CD.step"
-		(offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+	(model "${GIGALIB_DIR}/parts/inductors/vishay/3dmodels/Vishay_Inductors.3dshapes/L_Vishay_IHLE-2525CD.step"
+		(offset (xyz 0 0 0)) (scale (xyz 0.844 0.772 1.006)) (rotate (xyz 0 0 0)))
 	(model "${GIGALIB_DIR}/parts/inductors/vishay/3dmodels/Vishay_Inductors.3dshapes/L_Vishay_IHLE-2020CD_solder.step"
 		(offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )

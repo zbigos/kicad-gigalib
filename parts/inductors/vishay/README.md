@@ -26,7 +26,8 @@ Left out: series Vishay marks "Not for New Designs" (IHLP-1212AB/AE/BZ-11), tin-
 | Size, Operating temperature, Series, AEC-Q200 | from the datasheet |
 
 **IHLE** parts use a symbol with a third connection, the shield (pins 3 and 4). Vishay says
-to connect it to ground. It is rated for 50 V to the inductor.
+to connect it to ground. It is rated for 50 V to the inductor
+(100 V on the 4040DDEW).
 
 **IHTH** pads 3 and 4 are mechanical support leads. They have no symbol pin: leave them unconnected.
 
@@ -58,13 +59,13 @@ Vishay gives no hole size. The hole is the largest lead + 0.2 mm (IPC-2221 level
 **Pin 1** is marked by the filled or thicker silkscreen, or a dot on the smallest sizes. The parts
 aren't polarized; it only matches Vishay's drawings.
 
-**3D models** are Vishay's, turned upright. Where Vishay left a surface in its CAD default lavender it
-is recoloured. These have no STEP file of their own:
+**3D models** are Vishay's, turned upright and given one body and one terminal colour, because
+Vishay's own colours differ from file to file. These have no STEP file of their own:
 
 | Package | Shown as |
 |---|---|
-| IHLP-1212 ABEZ, AEEZ, BZEZ; IHLE-2020CD, IHLE-4040DDEW | plain body from the dimensions |
-| IHLP-1212AZ, 1212BZ, 1210ABEZ, 5050DC, 505WFD, 7575JZ | the closest size, scaled to the right height |
+| IHLP-1212 ABEZ, AEEZ, BZEZ | drawn from the datasheet dimensions |
+| IHLP-1212AZ, 1212BZ, 1210ABEZ, 5050DC, 505WFD, 7575JZ; IHLE-2020CD, IHLE-4040DDEW | the closest size, stretched to the right dimensions |
 | IHLP-4W40DZ | the 4.7 mm terminal model; the real terminals are 7.6 mm wide |
 
 ## What was checked

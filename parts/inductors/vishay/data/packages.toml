@@ -15,7 +15,7 @@
 # outline         moulded body without terminals; the silkscreen sits on it (measured on Vishay's STEP model)
 # outline_radius  corner radius of the moulded body (same source)
 # terminal_w      width of the terminals sticking out of the body ends
-# terminal        [length, width] of the terminal feet, for models drawn by make_models.py
+# terminal        [foot length, width, height up the end face], for models drawn by make_models.py
 #
 # "_W4.7" packages: some sizes are built with 4.7 mm wide terminals for low inductances and
 # 3.0 mm wide ones above, each with its own land. The limit differs per series, see
@@ -109,7 +109,7 @@ pad_w = 1.2
 model = "L_Vishay_IHLP-1212ABEZ.step"      # no STEP published: drawn from the dimensions
 outline = 3.0
 outline_radius = 0.1
-terminal = [0.8, 0.9]
+terminal = [0.8, 0.9, 0.8]
 
 [packages.IHLP-1212AEEZ]
 body_l = 3.0
@@ -121,7 +121,7 @@ pad_w = 1.2
 model = "L_Vishay_IHLP-1212AEEZ.step"      # no STEP published: drawn from the dimensions
 outline = 3.0
 outline_radius = 0.1
-terminal = [0.8, 0.9]
+terminal = [0.8, 0.9, 0.8]
 
 [packages.IHLP-1212BZEZ]
 body_l = 3.0
@@ -133,7 +133,7 @@ pad_w = 1.2
 model = "L_Vishay_IHLP-1212BZEZ.step"      # no STEP published: drawn from the dimensions
 outline = 3.0
 outline_radius = 0.1
-terminal = [0.8, 0.9]
+terminal = [0.8, 0.9, 0.8]
 
 # ------------------------------------------------- remaining IHLP sizes --
 # Packages below were added from the "Dimensions" and "Typical pad layout"
@@ -477,7 +477,7 @@ outline_radius = 1.895
 # ------------------------------------------------------------------ IHLE --
 # Four pads: 1 and 2 are the inductor (wide pads, orientation mark side), 3 and 4 the
 # e-field shield. The datasheets say the shield works best tied to ground, and rate the
-# isolation from inductor to shield at 50 V. Tie 3 and 4 together to GND or another quiet
+# isolation from inductor to shield at 50 V (4040DDEW: 100 V). Tie 3 and 4 together to GND or another quiet
 # DC node, never to the switching node. The datasheets draw the inductor pads top and
 # bottom; here they are left and right.
 
@@ -495,7 +495,8 @@ pads = [
     {num = "3", x = 0, y = -2.3875, w = 2.29, h = 1.725},   # Shield (tie to GND)
     {num = "4", x = 0, y = 2.3875, w = 2.29, h = 1.725},    # Shield (tie to GND)
 ]
-model = "L_Vishay_IHLE-2020CD.step"
+model = "L_Vishay_IHLE-2525CD.step"      # same construction, stretched
+model_scale = [0.844, 0.772, 1.006]
 
 [packages.IHLE-2525CD]
 # Dim: 0.280 [7.117] x 0.284 [7.214] x 0.128 [3.25] max. Pad layout: 0.330 [8.39] x 0.330 [8.39]; gaps 0.150 [3.82]; Ind pad 0.135 [3.43] wide; shield pad 0.094 [2.39] high.
@@ -564,7 +565,6 @@ model = "L_Vishay_IHLE-4040DD.step"
 # Dim: 0.429 [10.897] x 0.429 [10.896] x 0.167 [4.242] max. Unlike the other IHLE parts this datasheet draws the pad layout with Ind LEFT/RIGHT
 # and Shield TOP/BOTTOM and labels the pads, so no rotation is needed here.
 # Pad layout: 0.440 [11.18] / 0.230 [5.84] (Ind pads, x), 0.469 [11.91] / 0.259 [6.58] (Shield pads, y); all pads 0.128 [3.25] across.
-# No STEP published (the IHLE-4040DD one is a different body).
 body_l = 10.897
 body_w = 10.896
 height = 4.242
@@ -576,7 +576,8 @@ pads = [
     {num = "3", x = 0, y = -4.6225, w = 3.25, h = 2.665},   # Shield (tie to GND)
     {num = "4", x = 0, y = 4.6225, w = 3.25, h = 2.665},    # Shield (tie to GND)
 ]
-model = "L_Vishay_IHLE-4040DDEW.step"
+model = "L_Vishay_IHLE-4040DD.step"      # same construction, stretched
+model_scale = [1.026, 1.007, 1.027]
 
 [packages.IHLE-5050FH]
 # Dim: 0.550 [13.970] x 0.535 [13.589] x 0.258 [6.546] max. Pad layout (labelled Ind./Shield in the datasheet): 0.580 [14.73] / 0.323 [8.20] (Ind),
