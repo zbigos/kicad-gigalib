@@ -6,7 +6,7 @@ The parts come in batches, one symbol library each. So far:
 |---|---|---|---|
 | `Infineon_MOSFETs_P` | 85 | P-channel, 20 to 250 V, 51 of them automotive | 13 |
 | `Infineon_MOSFETs_N_40V` | 112 | N-channel, 15 to 40 V | 24 |
-| `Infineon_MOSFETs_N_Auto` | 14 | N-channel, 20 to 30 V, automotive | 4 |
+| `Infineon_MOSFETs_N_Auto` | 106 | N-channel, 20 to 40 V, automotive | 13 |
 
 All are "active and preferred" at Infineon on 2026-12-23, surface mount, one silicon transistor per package.
 
@@ -85,4 +85,5 @@ BSZ086P03NS3E G with an unclear package variant, and the dual BSL308PE.
 
 Left out of the N-channel parts up to 40 V: BSR802N (SC-59), BSC022N04LS6 and ISC028N04NM5 (PG-TDSON-8-37) without a
 package drawing, BSZ065N03LS, IQDH29NE2LM5CG, IQDH35N03LM5CG, IQD005N04NM6CG and IQDH45N04LM6CG with an unclear package
-variant, and the duals ISG0613N04NM6H and ISG0613N04NM6HSC. Automotive parts are included up to 30 V.
+variant, and the duals: ISG0613N04NM6H, ISG0613N04NM6HSC, ITD50N04S4L-07 and the seven automotive half bridges
+(IAUCN04S7L023H, L025AH, L037H, L050H and IAUCN04S7N024H, N040H, N054H).

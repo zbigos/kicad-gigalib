@@ -3,7 +3,7 @@
 	(generator "gigalib")
 	(generator_version "1.0")
 	(layer "F.Cu")
-	(descr "Infineon PG-HSOF-5-2, PG-HSOF-5-4, sTOLL, Infineon's recommended footprint, solder-mask defined")
+	(descr "Infineon PG-HSOF-5-2, PG-HSOF-5-1, PG-HSOF-5-4, PG-HSOF-5-5, sTOLL, Infineon's recommended footprint, solder-mask defined")
 	(tags "Infineon MOSFET sTOLL")
 	(attr smd)
 	(property "Reference" "REF**" (at 0 -4.7 0) (layer "F.SilkS") (uuid "4d173549-c1db-509e-b823-551ed7021ca5")
