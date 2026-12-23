@@ -52,19 +52,30 @@ TABLES = {
     "Regulators": ("U_LDO_", ["Vout", "Iout", "Vin max", "Package"],
                    ["Function", "Vout", "Vin min", "Vin max", "Iout", "Accuracy", "Dropout", "Iq", "Noise", "PSRR",
                     "Package", "Pinout", "Operating temperature", "Series"]),
+    "Flash": ("U_Flash_", ["Capacity", "Package", "Quad enable", "Manufacturer"],
+              ["Function", "Capacity", "Vin min", "Vin max", "Package", "Quad enable", "Pinout",
+               "Operating temperature", "Series"]),
     "FerriteBeads": ("FB_", ["Impedance", "Rated current", "DCR max", "Size"],
                      ["Impedance", "Tolerance", "Impedance min", "Rated current", "Rated current 125C",
                       "Rated current 150C", "DCR max", "Size", "Operating temperature", "Series", "AEC-Q200"]),
     "MOSFETs": ("Q_", ["Channel", "Vds", "Id", "Rds(on)", "Package"],
                 ["Channel", "Vds", "Id", "Rds(on)", "Vgs max", "Vgs(th)", "Qg", "Package", "Pinout",
                  "Technology", "Features", "Qualification", "Operating temperature"]),
+    "Crystals": ("Y_", ["Frequency", "Load capacitance", "ESR max", "Size"],
+                 ["Frequency", "Load capacitance", "ESR max", "Tolerance", "Stability", "Operating temperature", "Mode",
+                  "Shunt capacitance", "Drive level", "Aging", "Size", "Pinout", "Packing", "Series"]),
+    "Oscillators": ("X_", ["Frequency", "Output", "Supply voltage", "Stability", "Size"],
+                    ["Frequency", "Supply voltage", "Supply voltage range", "Supply current max", "Stability",
+                     "Operating temperature", "Output", "Output load", "Phase jitter", "Duty cycle",
+                     "Standby current max", "Enable", "Technology", "Size", "Pinout", "Packing", "Series"]),
     "LEDs": ("D_Wurth_LED", ["Colour", "Case", "Luminous intensity", "Forward voltage"],
              ["Colour", "Dominant wavelength", "Luminous intensity", "Forward voltage", "Forward current max",
               "Reverse voltage max", "Viewing angle", "Case", "Series", "Operating temperature"]),
 }
 COMMON = ["MPN", "Symbol", "Footprint", "Value", "Spec", "Description", "Keywords",
           "Datasheet", "Manufacturer"]
-NUMERIC = {"Inductance": "L_uH", "Resistance": "R_ohm", "Capacitance": "C_F"}   # sortable copies
+NUMERIC = {"Inductance": "L_uH", "Resistance": "R_ohm", "Capacitance": "C_F",
+           "Frequency": "F_Hz"}   # sortable copies
 
 SI = {"p": 1e-12, "n": 1e-9, "u": 1e-6, "m": 1e-3, "": 1.0, "k": 1e3, "M": 1e6, "G": 1e9}
 
@@ -142,14 +153,15 @@ def main() -> None:
             rec["Keywords"] = p.get("ki_keywords", "")
             for c, n in NUMERIC.items():
                 if n in num:
-                    rec[n] = si_value(p.get(c, ""), {"Inductance": "H", "Resistance": "Ohm", "Capacitance": "F"}[c])
+                    rec[n] = si_value(p.get(c, ""), {"Inductance": "H", "Resistance": "Ohm", "Capacitance": "F",
+                                                          "Frequency": "Hz"}[c])
                     if n == "R_ohm" and rec[n] is None and "jumper" in p.get(c, ""):
                         rec[n] = 0.0
             keys = list(rec)
             con.execute(f'INSERT INTO "{table}" ({", ".join(chr(34) + k + chr(34) for k in keys)}) '
                         f'VALUES ({", ".join("?" * len(keys))})', [rec[k] for k in keys])
         order = {"Inductors": "L_uH", "Resistors": "R_ohm", "Regulators": "MPN", "Spacers": "MPN",
-                 "LEDs": "MPN", "FerriteBeads": "MPN"}.get(table, "C_F")
+                 "LEDs": "MPN", "FerriteBeads": "MPN", "Crystals": "F_Hz", "Oscillators": "F_Hz"}.get(table, "C_F")
         con.execute(f'CREATE INDEX "{table}_order" ON "{table}" ("{order}")')
 
         def field(col, visible=False, chooser_col=False, name=None):

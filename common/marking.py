@@ -1,6 +1,6 @@
 """Marked copies of 3D models: raised lettering, and pointing the parts on a
-board at their copies. Used by the mark_models.py scripts of the capacitors and
-MOSFETs (pip install cadquery-ocp).
+board at their copies. Used by the mark_models.py scripts of the capacitors,
+crystals, oscillators and MOSFETs (pip install cadquery-ocp).
 """
 from __future__ import annotations
 
@@ -20,7 +20,7 @@ from OCP.ShapeUpgrade import ShapeUpgrade_UnifySameDomain
 
 THICK = 0.006                # lettering height, mm
 
-# Minecraft's default font, so no font file is needed: capitals, digits, ".", "-" and space, from
+# Minecraft's default font, so no font file is needed: capitals, "z", digits, ".", "-" and space, from
 # fonts/ascii.png in https://github.com/zbigos/mc2kicad. Seven pixel rows, top first. The
 # resistors' mark_models.py has the same glyphs for its characters.
 GLYPHS = {
@@ -60,8 +60,9 @@ GLYPHS = {
     "X": "#...# .#.#. ..#.. .#.#. #...# #...# #...#",
     "Y": "#...# .#.#. ..#.. ..#.. ..#.. ..#.. ..#..",
     "Z": "##### ....# ...#. ..#.. .#... #.... #####",
-    ".": ". . . . . . #",
+    "z": "..... ..... ##### ...#. ..#.. .#... #####",
     " ": "... ... ... ... ... ... ...",
+    ".": ". . . . . . #",
     "-": "..... ..... ..... ##### ..... ..... .....",
 }
 MARKED = "${KIPRJMOD}/3dmodels/marked"
@@ -154,14 +155,29 @@ def patch_pcb(pcb: Path, footprints: dict[str, str], mark: Callable[[str, Path],
     print(f"{len(built)} marked models in {outdir}, {changed} footprints changed on {pcb.name}")
 
 
-def run(what: str, footprints: dict[str, str], mark: Callable[[str, Path], None]) -> None:
-    """The command line shared by the mark_models.py scripts."""
+def run(what: str, footprints: dict[str, str], mark: Callable[..., None], mhz: dict[str, float] | None = None) -> None:
+    """The command line shared by the mark_models.py scripts.
+    mhz ({part number: frequency}) adds --mhz, to pick parts by frequency, and --text, to print
+    something else; mark then takes the lines of text as a third argument (None: the usual marking)."""
     ap = argparse.ArgumentParser(description=f"Make marked copies of the {what} 3D models.")
     mode = ap.add_mutually_exclusive_group(required=True)
     mode.add_argument("--mpn", nargs="+", help="part numbers to make a marked model of")
     mode.add_argument("--pcb", type=Path, help="board to make models for and patch")
+    if mhz:
+        mode.add_argument("--mhz", nargs="+", type=float, help="make a marked model of every part with these frequencies")
+        ap.add_argument("--text", nargs="+", metavar="LINE", help="print these lines instead of the usual marking")
     ap.add_argument("--out", type=Path, help="folder for --mpn models (default: marked)")
     args = ap.parse_args()
+    if mhz:
+        bad = sorted({c for ln in args.text or [] for c in ln if c not in GLYPHS})
+        if bad or not all(ln.strip() for ln in args.text or []):
+            ap.error(f"--text can't print {' '.join(bad)}" if bad else "--text has an empty line")
+        make = mark
+        mark = lambda mpn, dst: make(mpn, dst, args.text)  # noqa: E731
+        if args.mhz:
+            args.mpn = [m for m, v in mhz.items() if v in args.mhz]
+            if not args.mpn:
+                ap.error("no part with that frequency")
     if args.pcb and args.out:
         ap.error("--out goes with --mpn; --pcb writes to <board folder>/3dmodels/marked")
     if args.pcb and not args.pcb.is_file():

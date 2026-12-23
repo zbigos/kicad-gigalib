@@ -1,0 +1,378 @@
+manufacturer = "GigaDevice"
+prefix = "GigaDevice"
+symbol_lib = "GigaDevice_Flash"
+footprint_lib = "GigaDevice_Packages"
+# status register section: QE defaults to 0
+quad = "Quad NOT enabled at factory (QE=0)"
+
+# GD25Q16E Rev1.3, 32E Rev1.5, 64E Rev1.6, 128E Rev1.4 section 10 (same tables)
+[packages.T]
+z = [0.15, 1.6]
+t = 0.2
+lead_z = 0.85
+name = "SOIC-8-150mil_GigaDevice_SOP8"
+package = "SOIC-8 150mil"
+drawing = "SOP8 150MIL"
+style = "gullwing"
+span = [5.8, 6.2]
+foot = [0.4, 0.9]
+b = [0.31, 0.51]
+body = [3.9, 4.9]
+pitch = 1.27
+
+[packages.S]
+z = [0.15, 1.95]
+t = 0.2
+lead_z = 1.05
+name = "SOIC-8-208mil_GigaDevice_SOP8"
+package = "SOIC-8 208mil"
+drawing = "SOP8 208MIL"
+style = "gullwing"
+span = [7.7, 8.1]
+foot = [0.5, 0.85]
+b = [0.31, 0.51]
+body = [5.28, 5.23]
+pitch = 1.27
+
+[packages.W]
+z = [0.02, 0.75]
+t = 0.2
+name = "WSON-8-6x5_GigaDevice_WSON8"
+package = "WSON-8 6x5"
+drawing = "WSON8 6x5"
+style = "nolead"
+span = [5.9, 6.1]
+foot = [0.5, 0.75]
+b = [0.35, 0.5]
+body = [6.0, 5.0]
+pitch = 1.27
+ep = [[0, 0, 3.4, 4.0]]   # x, y, w, h
+
+# Rev1.3 9.1. CHECK: no current datasheet link
+[packages.E3x2]
+name = "USON-8-3x2_GigaDevice_E"
+package = "USON-8 3x2"
+drawing = "E"
+style = "nolead"
+span = [2.9, 3.1]
+foot = [0.4, 0.5]
+b = [0.2, 0.3]
+body = [3.0, 2.0]
+pitch = 0.5
+z = [0.02, 0.45]
+t = 0.15
+ep = [[0, 0, 0.2, 1.6]]   # x, y, w, h
+
+[packages.E4]
+name = "USON-8-3x2_GigaDevice_E4"
+package = "USON-8 3x2, 0.4 mm"
+drawing = "E4"
+style = "nolead"
+span = [2.9, 3.1]
+foot = [0.4, 0.5]
+b = [0.2, 0.3]
+body = [3.0, 2.0]
+pitch = 0.5
+z = [0.02, 0.4]
+t = 0.13
+ep = [[0, 0, 0.2, 1.6]]   # x, y, w, h
+
+[packages.N]
+name = "USON-8-3x4_GigaDevice_N"
+package = "USON-8 3x4"
+drawing = "N"
+style = "nolead"
+span = [2.9, 3.1]
+foot = [0.5, 0.7]
+b = [0.25, 0.35]
+body = [3.0, 4.0]
+pitch = 0.8
+z = [0.02, 0.55]
+t = 0.15
+ep = [[0, -0.8, 0.2, 0.8], [0, 0.8, 0.2, 0.8]]   # x, y, w, h
+
+[packages.Q]
+name = "USON-8-4x4_GigaDevice_Q"
+package = "USON-8 4x4"
+drawing = "Q"
+style = "nolead"
+span = [3.9, 4.1]
+foot = [0.35, 0.45]
+b = [0.25, 0.35]
+body = [4.0, 4.0]
+pitch = 0.8
+z = [0.02, 0.45]
+t = 0.15
+ep = [[0, 0, 2.3, 3.0]]   # x, y, w, h
+
+[packages.Y]
+name = "WSON-8-8x6_GigaDevice_Y"
+package = "WSON-8 8x6"
+drawing = "Y"
+style = "nolead"
+span = [7.9, 8.1]
+foot = [0.45, 0.55]
+b = [0.35, 0.45]
+body = [8.0, 6.0]
+pitch = 1.27
+z = [0.02, 0.75]
+t = 0.2
+ep = [[0, 0, 3.4, 4.3]]   # x, y, w, h
+
+[packages.V]
+name = "VSOP-8-208mil_GigaDevice_V"
+package = "VSOP-8 208mil"
+drawing = "V"
+style = "gullwing"
+span = [7.7, 8.1]
+foot = [0.5, 0.8]
+b = [0.35, 0.5]
+body = [5.28, 5.28]
+pitch = 1.27
+z = [0.1, 1.0]
+t = 0.15
+lead_z = 0.5
+
+[[series]]
+name = "GD25Q16E"
+mbit = 16
+datasheet_url = "~"
+[series.parts]
+GD25Q16ETIG = "T"
+GD25Q16ESIG = "S"
+GD25Q16EWIG = "W"
+
+# Rev1.5 9.1
+[[series]]
+name = "GD25Q32E"
+mbit = 32
+datasheet_url = "https://gigadevice.com/product/flash/product-series/spi-nor-flash/gd25q32e"
+[series.parts]
+GD25Q32ETIG = "T"
+GD25Q32ESIG = "S"
+GD25Q32EWIG = "W"
+
+# Rev1.6 9.1 and 10.4-10.6
+[[series]]
+name = "GD25Q64E"
+mbit = 64
+datasheet_url = "https://download.gigadevice.com/Datasheet/DS-00484-GD25Q64E-Rev1.6.pdf"
+[series.parts]
+GD25Q64ETIG = "T"
+GD25Q64ESIG = "S"
+GD25Q64EWIG = "W"
+
+# Rev1.4 9.1
+[[series]]
+name = "GD25Q128E"
+mbit = 128
+datasheet_url = "https://www.gigadevice.com/product/flash/product-series/spi-nor-flash/gd25q128e"
+[series.parts]
+GD25Q128ESIG = "S"
+GD25Q128EWIG = "W"
+
+
+# GD25LQ, 1.8 V
+[[series]]
+name = "GD25LQ16E"
+mbit = 16
+datasheet_url = "https://download.gigadevice.com/Datasheet/DS-00576-GD25LQ16E-Rev1.4.pdf"
+vmin = "1.65 V"
+vmax = "2.1 V"
+temp = "-40 to +85 C"
+[series.parts]
+"GD25LQ16EEIG" = "E3x2"
+"GD25LQ16EE4IG" = "E4"
+"GD25LQ16ENIG" = "N"
+"GD25LQ16ETIG" = "T"
+"GD25LQ16EWIG" = "W"
+"GD25LQ16ESIG" = "S"
+
+[[series]]
+name = "GD25LQ16E"
+mbit = 16
+datasheet_url = "https://download.gigadevice.com/Datasheet/DS-00576-GD25LQ16E-Rev1.4.pdf"
+vmin = "1.65 V"
+vmax = "2.1 V"
+temp = "-40 to +105 C"
+[series.parts]
+"GD25LQ16EEJG" = "E3x2"
+"GD25LQ16EE4JG" = "E4"
+"GD25LQ16ENJG" = "N"
+"GD25LQ16ETJG" = "T"
+"GD25LQ16EWJG" = "W"
+"GD25LQ16ESJG" = "S"
+
+[[series]]
+name = "GD25LQ16E"
+mbit = 16
+datasheet_url = "https://download.gigadevice.com/Datasheet/DS-00576-GD25LQ16E-Rev1.4.pdf"
+vmin = "1.65 V"
+vmax = "2.1 V"
+temp = "-40 to +125 C"
+[series.parts]
+"GD25LQ16EEEG" = "E3x2"
+"GD25LQ16EE4EG" = "E4"
+"GD25LQ16ENEG" = "N"
+"GD25LQ16ETEG" = "T"
+"GD25LQ16EWEG" = "W"
+"GD25LQ16ESEG" = "S"
+
+[[series]]
+name = "GD25LQ32E"
+mbit = 32
+datasheet_url = "https://download.gigadevice.com/Datasheet/DS-00543-GD25LQ32E-Rev1.6.pdf"
+vmin = "1.65 V"
+vmax = "2.0 V"
+temp = "-40 to +85 C"
+[series.parts]
+"GD25LQ32EEIG" = "E3x2"
+"GD25LQ32EE4IG" = "E4"
+"GD25LQ32ENIG" = "N"
+"GD25LQ32EQIG" = "Q"
+"GD25LQ32ETIG" = "T"
+"GD25LQ32EWIG" = "W"
+"GD25LQ32ESIG" = "S"
+
+[[series]]
+name = "GD25LQ32E"
+mbit = 32
+datasheet_url = "https://download.gigadevice.com/Datasheet/DS-00543-GD25LQ32E-Rev1.6.pdf"
+vmin = "1.65 V"
+vmax = "2.0 V"
+temp = "-40 to +105 C"
+[series.parts]
+"GD25LQ32EEJG" = "E3x2"
+"GD25LQ32EE4JG" = "E4"
+"GD25LQ32ENJG" = "N"
+"GD25LQ32EQJG" = "Q"
+"GD25LQ32ETJG" = "T"
+"GD25LQ32EWJG" = "W"
+"GD25LQ32ESJG" = "S"
+
+[[series]]
+name = "GD25LQ32E"
+mbit = 32
+datasheet_url = "https://download.gigadevice.com/Datasheet/DS-00543-GD25LQ32E-Rev1.6.pdf"
+vmin = "1.65 V"
+vmax = "2.0 V"
+temp = "-40 to +125 C"
+[series.parts]
+"GD25LQ32EEEG" = "E3x2"
+"GD25LQ32EE4EG" = "E4"
+"GD25LQ32ENEG" = "N"
+"GD25LQ32EQEG" = "Q"
+"GD25LQ32ETEG" = "T"
+"GD25LQ32EWEG" = "W"
+"GD25LQ32ESEG" = "S"
+
+[[series]]
+name = "GD25LQ64E"
+mbit = 64
+datasheet_url = "https://www.gigadevice.com/product/flash/spi-nor-flash/gd25lq64e"
+vmin = "1.65 V"
+vmax = "2.0 V"
+temp = "-40 to +85 C"
+[series.parts]
+"GD25LQ64ETIG" = "T"
+"GD25LQ64ETIS" = "T"
+"GD25LQ64ESIG" = "S"
+"GD25LQ64ESIS" = "S"
+"GD25LQ64ENIG" = "N"
+"GD25LQ64ENIS" = "N"
+"GD25LQ64EQIG" = "Q"
+"GD25LQ64EQIS" = "Q"
+"GD25LQ64EWIG" = "W"
+"GD25LQ64EWIS" = "W"
+
+[[series]]
+name = "GD25LQ64E"
+mbit = 64
+datasheet_url = "https://www.gigadevice.com/product/flash/spi-nor-flash/gd25lq64e"
+vmin = "1.65 V"
+vmax = "2.0 V"
+temp = "-40 to +105 C"
+[series.parts]
+"GD25LQ64ETJG" = "T"
+"GD25LQ64ETJS" = "T"
+"GD25LQ64ESJG" = "S"
+"GD25LQ64ESJS" = "S"
+"GD25LQ64ENJG" = "N"
+"GD25LQ64ENJS" = "N"
+"GD25LQ64EQJG" = "Q"
+"GD25LQ64EQJS" = "Q"
+"GD25LQ64EWJG" = "W"
+"GD25LQ64EWJS" = "W"
+
+[[series]]
+name = "GD25LQ64E"
+mbit = 64
+datasheet_url = "https://www.gigadevice.com/product/flash/spi-nor-flash/gd25lq64e"
+vmin = "1.65 V"
+vmax = "2.0 V"
+temp = "-40 to +125 C"
+[series.parts]
+"GD25LQ64ESEG" = "S"
+"GD25LQ64ESES" = "S"
+"GD25LQ64ENEG" = "N"
+"GD25LQ64ENES" = "N"
+"GD25LQ64EQEG" = "Q"
+"GD25LQ64EQES" = "Q"
+
+[[series]]
+name = "GD25LQ128E"
+mbit = 128
+datasheet_url = "https://www.gigadevice.com.cn/Public/Uploads/uploadfile/files/20230926/DS-00533-GD25LQ128E-Rev1.1.pdf"
+vmin = "1.65 V"
+vmax = "2.0 V"
+temp = "-40 to +85 C"
+[series.parts]
+"GD25LQ128ESIG" = "S"
+"GD25LQ128ESIS" = "S"
+"GD25LQ128EVIG" = "V"
+"GD25LQ128EVIS" = "V"
+"GD25LQ128EQIG" = "Q"
+"GD25LQ128EQIS" = "Q"
+"GD25LQ128EWIG" = "W"
+"GD25LQ128EWIS" = "W"
+"GD25LQ128EYIG" = "Y"
+"GD25LQ128EYIS" = "Y"
+
+[[series]]
+name = "GD25LQ128E"
+mbit = 128
+datasheet_url = "https://www.gigadevice.com.cn/Public/Uploads/uploadfile/files/20230926/DS-00533-GD25LQ128E-Rev1.1.pdf"
+vmin = "1.65 V"
+vmax = "2.0 V"
+temp = "-40 to +105 C"
+[series.parts]
+"GD25LQ128ESJG" = "S"
+"GD25LQ128ESJS" = "S"
+"GD25LQ128EVJG" = "V"
+"GD25LQ128EVJS" = "V"
+"GD25LQ128EQJG" = "Q"
+"GD25LQ128EQJS" = "Q"
+"GD25LQ128EWJG" = "W"
+"GD25LQ128EWJS" = "W"
+"GD25LQ128EYJG" = "Y"
+"GD25LQ128EYJS" = "Y"
+
+[[series]]
+name = "GD25LQ128E"
+mbit = 128
+datasheet_url = "https://www.gigadevice.com.cn/Public/Uploads/uploadfile/files/20230926/DS-00533-GD25LQ128E-Rev1.1.pdf"
+vmin = "1.65 V"
+vmax = "2.0 V"
+temp = "-40 to +125 C"
+[series.parts]
+"GD25LQ128ESEG" = "S"
+"GD25LQ128ESES" = "S"
+"GD25LQ128EVEG" = "V"
+"GD25LQ128EVES" = "V"
+"GD25LQ128EQEG" = "Q"
+"GD25LQ128EQES" = "Q"
+"GD25LQ128EWEG" = "W"
+"GD25LQ128EWES" = "W"
+"GD25LQ128EYEG" = "Y"
+"GD25LQ128EYES" = "Y"
+

@@ -46,6 +46,7 @@ BODY = {
     "KTT3": (-2.9, 5.74, -5.08, 5.08, 4.55, (7.0, 5.08)),           # D2PAK
 }
 BODY["KTT3A"] = BODY["KTT3"]
+BODY["KTT5"] = BODY["KTT3"]
 
 
 # ------------------------------------------------------------------ data --
@@ -114,7 +115,7 @@ def pins_for(s, key, adj, pads) -> list[dict]:
 
 def side(name: str, typ: str) -> str:
     n = name.upper()
-    if n.startswith("IN") or n.startswith("EN"):
+    if n.startswith(("IN", "EN", "~{ON}")):
         return "L"
     if n.startswith("OUT") or n in ("FB", "SNS", "SENSE/FB", "NR", "ADJ"):
         return "R" if n != "ADJ" else "B"
@@ -127,9 +128,14 @@ def side(name: str, typ: str) -> str:
 
 def base_symbol(name: str, pins: list[dict]) -> str:
     G = 2.54
+    neg = "_NEG_" in name
     groups = {"L": [], "R": [], "B": [], "NC": []}
     for p in pins:
         groups[side(p["name"], p["type"])].append(p)
+    if neg:                                        # IN above EN / ~{ON}
+        groups["L"].sort(key=lambda p: not p["name"].upper().startswith("IN"))
+        # right side: OUT, then FB; the NR capacitor pin goes to the bottom right
+        groups["R"].sort(key=lambda p: 0 if p["name"].startswith("OUT") else 1 if p["name"] == "FB" else 2)
 
     def stack(lst):
         """Same-name pins stack on one position (first visible)."""
@@ -143,12 +149,23 @@ def base_symbol(name: str, pins: list[dict]) -> str:
         return order
 
     L, R, B = stack(groups["L"]), stack(groups["R"]), stack(groups["B"])
-    nc = groups["NC"]
+    # negative regulators keep their unconnected pins hidden (TPS7A33 has 12)
+    nc = [] if neg else groups["NC"]
+    hidden_nc = groups["NC"] if neg else []
     rows = max(len(L) + (len(nc) and len(nc) + 1), len(R), 2)
     lw = max([len(x[0]["name"]) for x in L] + [0])
     rw = max([len(x[0]["name"]) for x in R] + [0])
     half_w = max(math.ceil(((lw + rw) * 0.7 + 2.5) / 2 / G) * G, math.ceil(len(B) * G / 2 / G + 0.5) * G, 2 * G)
+    xs = [(k - (len(B) - 1) / 2) * 2 * G for k in range(len(B))]
     top = math.ceil(rows / 2) * G
+    if neg:        # compact: 3 rows (the third is for NR), just wide enough that no names meet
+        rows = 3
+        plain = lambda grps: max([len(x[0]["name"].replace("~{", "").replace("}", "")) for x in grps] + [0])
+        need = ((plain(L) + plain(R[:2])) * 1.1 + 2.0) / 2
+        half_w = max(math.ceil(need / G) * G, 2 * G)
+        if any(x[0]["name"] == "NR/SS" for x in R):
+            xs = [-G]                  # GND moves left to make room for the long label
+        top = 2 * G
     bot = top - (rows + 1) * G
     POS[name] = (top + 1.27 + G * 0.5, bot - 2 * G)
     out = [f"\t(symbol {g.q(name)}\n\t\t(exclude_from_sim no) (in_bom yes) (on_board yes)\n",
@@ -156,8 +173,8 @@ def base_symbol(name: str, pins: list[dict]) -> str:
            g.symbol_property("Value", name, 0, bot - 2 * G, hidden=False),
            g.symbol_property("Footprint", "", 0, 0),
            g.symbol_property("Datasheet", "~", 0, 0),
-           g.symbol_property("Description", "Linear regulator (LDO)", 0, 0),
-           g.symbol_property("ki_keywords", "LDO regulator linear", 0, 0),
+           g.symbol_property("Description", "Negative linear regulator (LDO)" if neg else "Linear regulator (LDO)", 0, 0),
+           g.symbol_property("ki_keywords", "LDO regulator linear" + (" negative" if neg else ""), 0, 0),
            f"\t\t(symbol {g.q(name + '_0_1')}\n"
            f"\t\t\t(rectangle (start {g.f(-half_w)} {g.f(top)}) (end {g.f(half_w)} {g.f(bot)})\n"
            f"\t\t\t\t(stroke (width 0.254) (type default)) (fill (type background)))\n\t\t)\n",
@@ -181,15 +198,15 @@ def base_symbol(name: str, pins: list[dict]) -> str:
             y -= G
     y = top - G
     for grp in R:
+        at = bot + G if neg and grp[0]["name"].startswith("NR") else y
         for i, p in enumerate(grp):
-            out.append(pin(p, half_w + G, y, 180, hide=i > 0))
+            out.append(pin(p, half_w + G, at, 180, hide=i > 0))
         y -= G
-    xs = [(k - (len(B) - 1) / 2) * 2 * G for k in range(len(B))]
-    if len(B) == 1:
-        xs = [0.0]
     for x, grp in zip(xs, B):
         for i, p in enumerate(grp):
             out.append(pin(p, x, bot - G, 90, hide=i > 0))
+    for p in hidden_nc:
+        out.append(pin(p | {"type": "no_connect"}, -half_w, bot + G, 0, hide=False).replace(" (length 2.54)", " (length 2.54) hide"))
     out.append("\t\t)\n\t)\n")
     return "".join(out)
 
@@ -212,11 +229,13 @@ def part_symbol(r, s, base, P) -> str:
     else:
         vout = fmt_v(float(r["vout_V"]))
     iout = s["iout_max_A"]
+    neg = s["vin_max"] < 0
     vmin = s.get("vin_min_fixed", {}).get(r["vout_V"], s.get("vin_min"))
     pk = P[r["package"]]
-    spec = f"{('ANY-OUT' if r['vout_V'].upper() == 'ANY-OUT' else 'ADJ') if adj else g.num(float(r['vout_V'])) + 'V'} {g.num(iout * 1000) + 'mA' if iout < 1 else g.num(iout) + 'A'} LDO"
+    spec = f"{('ANY-OUT' if r['vout_V'].upper() == 'ANY-OUT' else 'ADJ') if adj else g.num(float(r['vout_V'])) + 'V'} {g.num(iout * 1000) + 'mA' if iout < 1 else g.num(iout) + 'A'}{' neg' if neg and adj else ''} LDO"
     desc = ", ".join(x for x in (
-        f"{s['description']}", f"Vout {vout}", f"Vin {g.num(vmin) + '-' if vmin else 'up to '}{g.num(s['vin_max'])} V",
+        f"{s['description']}", f"Vout {vout}", (f"Vin {'' if vmin else 'up to '}{g.num(s['vin_max'])}{' to ' + g.num(vmin) if vmin else ''} V" if neg
+         else f"Vin {g.num(vmin) + '-' if vmin else 'up to '}{g.num(s['vin_max'])} V"),
         f"{pk['name']}", r["notes"]) if x)
     fields = [("Manufacturer", "Texas Instruments"), ("MPN", r["mpn"]), ("Function", "LDO"),
               ("Pinout", PINOUT_TXT[base]), ("Vout", vout), ("Vin min", fmt_v(vmin) if vmin else ""),
@@ -239,7 +258,7 @@ def part_symbol(r, s, base, P) -> str:
         + Pp("Description", desc, 0, 0)
         + Pp("Spec", spec, 0, POS[base][1] - 2.54, hidden=False)
         + "".join(Pp(k, v, 0, 0) for k, v in fields if v)
-        + Pp("ki_keywords", f"LDO regulator linear TI {r['series']} {pk['name']}", 0, 0)
+        + Pp("ki_keywords", f"LDO regulator linear {'negative ' if neg else ''}TI {r['series']} {pk['name']}", 0, 0)
         + "\t)\n")
 
 
@@ -332,6 +351,9 @@ def pad_text(p, pk) -> str:
                 f"\t\t(primitives (gr_poly (pts {pts}) (width 0) (fill yes)))\n\t\t(uuid {U()}))\n"
                 + paste_grid(x, y, 6.99, 8.33, 3))
     rr = pad_r(p) / min(w, h)
+    if kind == "stub":      # bare copper past the thermal pad; its paste is listed with that pad
+        return (f"\t(pad {num} smd roundrect (at {g.f(x)} {g.f(y)}) (size {g.f(w)} {g.f(h)})\n"
+                f"\t\t(layers \"F.Cu\" \"F.Mask\") (roundrect_rratio {rr:.4g}) (uuid {U()}))\n")
     big = w * h > 6
     if kind == "thermal" and p.get("mask_opening_w"):
         mw, mh = p["mask_opening_w"], p["mask_opening_h"]
@@ -365,7 +387,7 @@ def body_of(key, pk):
 def style_of(key, pk) -> str:
     if any(p.get("shape") == "circle" for p in pk["pads"]):
         return "bga"
-    if pk["name"].split("-")[0] in ("X2SON", "WSON", "VQFN"):
+    if pk["name"].split("-")[0] in ("X2SON", "WSON", "VSON", "VQFN"):
         return "nolead"
     return "gullwing"
 
@@ -454,7 +476,7 @@ def footprint(key: str, pk: dict, model_dir: str) -> tuple[str, dict]:
 
     # lead positions for make_models.py; everything else is in data/outlines.toml
     spec = {"leads": [(p["x"], p["y"]) for p in pads
-                      if p.get("pad_type", "smd") != "thermal"
+                      if p.get("pad_type", "smd") not in ("thermal", "stub")
                       and not (p.get("pad_type") == "tab" and key in BODY and BODY[key][5])]}
     return text, spec
 
@@ -490,7 +512,7 @@ def main() -> None:
         key = pinout_key(s, r)
         adj = is_adj(r)
         has_adjpin = any(p["name"] == "ADJ/GND" for p in s["pinout"][key]["pins"])
-        base = f"U_LDO_{r['series']}_{key.split('_')[0]}" + (("_ADJ" if adj else "_FIXED") if has_adjpin or "_" in key else "")
+        base = f"U_LDO_{'NEG_' if s['vin_max'] < 0 else ''}{r['series']}_{key.split('_')[0]}" + (("_ADJ" if adj else "_FIXED") if has_adjpin or "_" in key else "")
         if base not in bases:
             padnums = {p["num"] for p in P[r["package"]]["pads"]}
             pins = pins_for(s, key, adj, padnums)

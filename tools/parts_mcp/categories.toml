@@ -118,6 +118,40 @@ params = [
   { name = "Case", field = "Case", unit = "text", rule = "info" },
 ]
 
+[crystal]
+bases = ["Y_"]
+package = "Footprint"
+params = [
+  { name = "Frequency", field = "Frequency", unit = "Hz", rule = "equal", tol = 0.0, weight = 4, required = true },
+  { name = "Load capacitance", field = "Load capacitance", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "ESR", field = "ESR max", unit = "Ohm", rule = "max", weight = 1.5 },
+  { name = "Tolerance", field = "Tolerance", unit = "", pattern = '([\d.]+) ppm', rule = "max", weight = 1 },
+  { name = "Stability", field = "Stability", unit = "", pattern = '([\d.]+) ppm', rule = "max", weight = 1 },
+  { name = "Drive level", field = "Drive level", unit = "W", rule = "min", weight = 0.5 },
+  { name = "Mode", field = "Mode", unit = "text", rule = "same", weight = 2 },
+  { name = "Height", field = "Size", unit = "mm", pattern = 'x([\d.]+) mm$', rule = "max", weight = 0.5 },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
+
+[oscillator]
+bases = ["X_"]
+package = "Footprint"
+params = [
+  { name = "Frequency", field = "Frequency", unit = "Hz", rule = "equal", tol = 0.0, weight = 4, required = true },
+  { name = "Output", field = "Output", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Supply voltage", field = "Supply voltage", unit = "V", rule = "equal", tol = 0.0, weight = 4, required = true },
+  { name = "Supply range", field = "Supply voltage range", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Stability", field = "Stability", unit = "", pattern = '([\d.]+) ppm', rule = "max", weight = 1.5 },
+  { name = "Supply current", field = "Supply current max", unit = "A", rule = "max", weight = 0.5 },
+  { name = "Phase jitter", field = "Phase jitter", unit = "", pattern = '([\d.]+) fs max', rule = "max", weight = 1 },
+  { name = "Technology", field = "Technology", unit = "text", rule = "info" },
+  { name = "Duty cycle", field = "Duty cycle", unit = "text", rule = "info" },
+  { name = "Height", field = "Size", unit = "mm", pattern = 'x([\d.]+) mm$', rule = "max", weight = 0.5 },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
+
 [mosfet]
 bases = ["Q_"]
 package = "Footprint"
@@ -130,6 +164,20 @@ params = [
   { name = "Vgs max", field = "Vgs max", unit = "V", rule = "min", weight = 1 },
   { name = "Qg", field = "Qg", unit = "C", rule = "max", weight = 1 },
   { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4 },
+]
+
+[ldo_neg]
+# Negative LDOs (U_LDO_NEG_ base symbols). Before [ldo]. Voltages are negative, so a part
+# that takes a larger input has the smaller "Vin max".
+bases = ["U_LDO_NEG_"]
+package = "Footprint"
+params = [
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Vout", field = "Vout", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Vin max", field = "Vin max", unit = "V", rule = "max", weight = 2 },
+  { name = "Iout", field = "Iout", unit = "A", rule = "min", weight = 3 },
+  { name = "Noise", field = "Noise", unit = "Vrms", rule = "info" },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
 ]
 
 [ldo]

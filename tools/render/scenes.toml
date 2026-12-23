@@ -303,6 +303,12 @@ gap = 1.5
 margin = 1.2
 rows = [
   [
+    "TO-263-5_TI_KTT0005B",
+    "HVSSOP-8-PowerPAD_TI_DGN0008D",
+    "VSON-8-3x3_TI_DRB0008A",
+    "SOT-23-THIN-5_TI_DDC0005A",
+  ],
+  [
     "TO-263-3_TI_KTT0003B",
     "TO-252-3_TI_NDP0003B",
     "TO-252-3_TI_KVU0003A",
@@ -381,4 +387,54 @@ rows = [
     "Spacer_Wurth_D2.25_L4.5",
     "Spacer_Wurth_D2.25_L1.5",
   ],
+]
+
+[crystals]
+gap = 1
+margin = 1
+rows = [
+  [
+    "Crystal_Abracon_ABM8_3.2x2.5 @ ABM8-12.000MHZ-B2-T",
+    "Crystal_Abracon_ABM81_3.2x2.5 @ ABM81-12.000MHZ-10-B1U-T3",
+    "Crystal_Abracon_ABM82_3.2x2.5 @ ABM82-25.000MHZ-D4Y-T",
+    "Crystal_Abracon_ABM10-166_2.5x2.0 @ ABM10-166-12.000MHZ-T3",
+    "Crystal_Abracon_ABM10_2.5x2.0 @ ABM10-25.000MHZ-D30-T",
+  ],
+]
+
+[oscillators]
+gap = 1.2
+margin = 1.2
+rows = [
+  [
+    "Oscillator_Abracon_AX7_7.0x5.0 @ AX7PAF1-644.53125",
+    "Oscillator_Abracon_AK7_7.0x5.0 @ AK7DAF1-156.2500T",
+  ],
+  [
+    "Oscillator_Abracon_AX5_5.0x3.2 @ AX5PAF1-622.0800",
+    "Oscillator_Abracon_AK5_5.0x3.2 @ AK5DAF1-125.0000T",
+    "Oscillator_Abracon_ASFLMB_5.0x3.2 @ ASFLMB-12.000MHZ-LC-T",
+  ],
+  [
+    "Oscillator_Abracon_AX3_3.2x2.5 @ AX3HAF1-100.0000T",
+    "Oscillator_Abracon_ASE_3.2x2.5 @ ASE-12.000MHZ-L-C-T",
+    "Oscillator_Abracon_ASEMB_3.2x2.5 @ ASEMB-12.000MHZ-LC-T",
+    "Oscillator_Abracon_AK2_2.5x2.0 @ AK2APAF1-200.0000T",
+  ],
+  [
+    "Oscillator_Abracon_ASD_2.5x2.0 @ ASD1-12.000MHZ-EC-T",
+    "Oscillator_Abracon_ASDMB_2.5x2.0 @ ASDMB-12.000MHZ-LC-T",
+    "Oscillator_Abracon_AK1B_2.0x1.6 @ AK1BPDS1-156.2500T3",
+  ],
+]
+
+[flash]
+gap = 1.5
+margin = 1.2
+rows = [
+  ["SOIC-8-150mil_Winbond_SN @ W25Q32JVSNIQ", "SOIC-8-208mil_Winbond_SS @ W25Q128JVSIQ", "WSON-8-6x5_Winbond_ZP @ W25Q128JVPIQ", "USON-8-2x3_Winbond_UX @ W25Q16JVUXIQ", "USON-8-4x3_Winbond_UU @ W25Q64JWUUIQ", "WSON-8-8x6_Winbond_ZE @ W25Q64JWZEIQ", "WSON-8-8x6_Winbond_E @ W25Q128JWEIQ", "XSON-8-4x4_Winbond_XG @ W25Q64JWXGIQ"],
+  ["XSON-8-2x3_Winbond_XH @ W25Q16JWXHIQ", "SOIC-8-150mil_GigaDevice_SOP8 @ GD25Q64ETIG", "SOIC-8-208mil_GigaDevice_SOP8 @ GD25Q128ESIG", "WSON-8-6x5_GigaDevice_WSON8 @ GD25Q128EWIG", "USON-8-3x2_GigaDevice_E @ GD25LQ32EEIG", "USON-8-3x2_GigaDevice_E4 @ GD25LQ32EE4IG", "USON-8-3x4_GigaDevice_N @ GD25LQ64ENIG", "USON-8-4x4_GigaDevice_Q @ GD25LQ128EQIG"],
+  ["WSON-8-8x6_GigaDevice_Y @ GD25LQ128EYIG", "VSOP-8-208mil_GigaDevice_V @ GD25LQ128EVIG", "SOIC-8-208mil_ISSI_B @ IS25LP128F-JBLE", "SOIC-8-150mil_ISSI_N @ IS25LP032D-JNLE", "VVSOP-8-150mil_ISSI_V @ IS25LP016D-JVLE", "WSON-8-6x5_ISSI_K @ IS25LP128F-JKLE", "WSON-8-8x6_ISSI_L @ IS25LP128F-JLLE", "WSON-8-8x6_ISSI_J @ IS25LP064D-JJLE"],
+  ["USON-8-4x3_ISSI_T @ IS25LP032D-JTLE", "USON-8-2x3_ISSI_U @ IS25LP016D-JULE", "XSON-8-4x4_ISSI_E @ IS25LP064D-JELE", "SOIC-8-150mil_Macronix_M1 @ MX25L3233FM1I-08G", "SOIC-8-208mil_Macronix_M2 @ MX25L12833FM2I-10G", "WSON-8-6x5_Macronix_ZN @ MX25L12833FZNI-10G", "WSON-8-8x6_Macronix_Z2 @ MX25L12833FZ2I-10G", "USON-8-4x3_Macronix_ZB @ MX25L6433FZBI-08G"],
+  ["XSON-8-4x4_Macronix_ZC @ MX25L6433FZCI-08Q", "USON-8-4x4_Macronix_ZU @ MX25L1606EZUI-12G", "USON-8-2x3_Macronix_ZU @ MX25U1632FZUI02", "VSOP-8-150mil_Macronix_MD @ MX25U1632FMDI02", "WSON-8-8x6_Macronix_Z4 @ MX25U12832FZ4I02"],
 ]
