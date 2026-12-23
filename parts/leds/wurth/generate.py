@@ -118,6 +118,22 @@ def part_symbol(r: dict, p: dict) -> str:
 
 
 # --------------------------------------------------------------- footprints --
+INSIDE_MARK_FROM = 2.0   # body length, mm: 0805 and up are marked between the pads
+DOT_D = 0.3              # cathode dot diameter on the smaller sizes, mm
+
+
+def silk_triangle(a: tuple, b: tuple, c: tuple, width: float) -> str:
+    pts = " ".join(f"(xy {g.f(x)} {g.f(y)})" for x, y in (a, b, c))
+    return (f"\t(fp_poly (pts {pts})\n"
+            f"\t\t(stroke (width {g.f(width)}) (type solid)) (fill solid) (layer \"F.SilkS\") (uuid {g.q(g.uid())}))\n")
+
+
+def silk_dot(x: float, y: float, d: float) -> str:
+    w = d / 2                                            # stroke and radius add up to d
+    return (f"\t(fp_circle (center {g.f(x)} {g.f(y)}) (end {g.f(x + d / 4)} {g.f(y)})\n"
+            f"\t\t(stroke (width {g.f(w)}) (type solid)) (fill solid) (layer \"F.SilkS\") (uuid {g.q(g.uid())}))\n")
+
+
 def footprint(size: str, colour: str, p: dict, model_dir: str) -> str:
     """Polar two-pad chip in the library's "wrap" style; pin 1 (cathode) marked."""
     name = footprint_name(size, colour)
@@ -128,17 +144,20 @@ def footprint(size: str, colour: str, p: dict, model_dir: str) -> str:
                    pad_span=p["pad_span"], pad_l=p["pad_l"], pad_w=p["pad_w"], manufacturer="Wurth",
                    pads=tuple({"num": n, "x": x, "y": 0.0, "w": p["pad_l"], "h": p["pad_w"]}
                               for n, x in (("1", -px), ("2", px))))
-    # the library's "wrap" style, plus a bracket past pad 1: both pads cross the
-    # body, so the usual pin-1 "C" would sit between them and read as symmetric
+    # the library's "wrap" style, which is symmetric; the cathode mark is added
+    # afterwards so that it has no say in the courtyard
     sw = g.silk_width(pk)
-    clr = g.SILK_CLEAR + sw / 2
-    xs = max(hx, px + p["pad_l"] / 2) + clr                  # bracket spine
-    ys = max(hy, p["pad_w"] / 2) + clr                       # bracket arms
-    band = g.RRect(-(xs + px) / 2, 0, (xs - px + sw) / 2, ys + sw / 2, sw / 2)
-    graphics, cy = g.multi_wrap_graphics(pk, pin1=False, extra_crt=(band,))
-    graphics += (g.line(-xs, -ys, -xs, ys, "F.SilkS", sw)
-                 + g.line(-xs, -ys, -px, -ys, "F.SilkS", sw)
-                 + g.line(-xs, ys, -px, ys, "F.SilkS", sw))
+    graphics, cy = g.multi_wrap_graphics(pk, pin1=False)
+    if p["body_l"] >= INSIDE_MARK_FROM:
+        # filled arrow between the pads, its tip on the cathode side silk line
+        x = px - p["pad_l"] / 2 - (g.SILK_CLEAR + sw / 2)    # that line's centre
+        h = 0.6 * hy
+        base = x - sw / 2 - 0.1 - 0.05                       # 0.1 mm short of the other line
+        graphics += silk_triangle((-x, 0), (base, -h), (base, h), 0.1)
+    else:
+        # dot left of pad 1, just outside the courtyard
+        x = px + p["pad_l"] / 2 + g.CRT_MARGIN + DOT_D / 2 + 0.05
+        graphics += silk_dot(-x, 0, DOT_D)
     ratio = 0.126
     pad_txt = "".join(
         f"\t(pad \"{n}\" smd roundrect (at {g.f(x)} 0) (size {g.f(p['pad_l'])} {g.f(p['pad_w'])})\n"

@@ -37,7 +37,9 @@ python parts/leds/wurth/make_models.py    # missing 3D models (needs cadquery-oc
 ```
 
 **Footprints**: `D_Wurth_<size>_<colour>`. The colours of a size have identical copper; each has
-its own footprint so that it carries its own 3D model. Cathode marked on the silkscreen.
+its own footprint so that it carries its own 3D model. Cathode (pin 1) on the silkscreen:
+0805 and 1206 have a filled arrow between the pads pointing at it; 0402 and 0603 have a dot left
+of pad 1, just outside the courtyard. The mark does not change the courtyard.
 
 **3D models** are drawn from the datasheet dimensions, not supplied by Würth: white substrate, tin
 terminals, a green cathode mark, a **clear see-through lens** and inside it a **square block in
