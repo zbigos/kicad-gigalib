@@ -41,8 +41,8 @@ python parts/ldo/ti/generate.py       # symbols, footprints
 python parts/ldo/ti/make_models.py    # missing 3D models (needs cadquery-ocp)
 ```
 
-**Courtyard** is the convex hull of body, pads and tab plus 0.25 mm, with rounded corners. The pin 1
-triangle sits just outside it.
+**Courtyard** hugs the part at 0.25 mm, with rounded corners. The space between the legs counts as part
+of it; the notches beside pads and tabs stay free. The pin 1 triangle sits just outside.
 
 **3D models** are drawn from TI's outline drawings, at the middle of the tolerances. Bend radii, draft
 angles and the height of the leads at the body are scaled off the drawing. TO-263 (KTT0003A) uses the

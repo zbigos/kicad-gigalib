@@ -16,7 +16,7 @@ import re
 import sys
 from pathlib import Path
 
-from shapely.geometry import LineString, MultiPoint, Point, Polygon, box
+from shapely.geometry import LineString, Point, Polygon, box
 from shapely.ops import unary_union
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -110,10 +110,10 @@ def check(path: Path) -> list[str]:
         return ["no courtyard"]
     crt = Polygon(ring).buffer(0)
     pads = copper(text)
-    fab = MultiPoint([p for k, l, w, pp in items if l == "F.Fab" for p in pp]).convex_hull
+    fab = unary_union([LineString(pp) for k, l, w, pp in items if l == "F.Fab" and len(pp) > 1])
     silk = unary_union([Polygon(pp).buffer(w / 2) if k == "poly" else LineString(pp).buffer(w / 2)
                         for k, l, w, pp in items if l == "F.SilkS" and len(pp) > 1])
-    if fab.difference(crt).area > 1e-4:
+    if fab.difference(crt).length > 1e-3:
         probs.append("Fab outside courtyard")
     if pads.difference(crt).area > 1e-4:
         probs.append("pads outside courtyard")

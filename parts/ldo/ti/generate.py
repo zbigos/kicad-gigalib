@@ -34,6 +34,7 @@ LIB = "TI_LDO"
 FPLIB = "TI_Packages"
 SW = 0.12            # silk width
 CLEAR = 0.2          # silk to copper, as in the passives
+CRT_FILLET = 0.1     # radius of the inner courtyard corners, as on the inductors
 MASK_OVER = 0.05     # copper under the solder mask on mask-defined pads (TI: 0.05 min)
 
 # Package body in footprint coordinates where TI's body_x/body_y don't map
@@ -370,33 +371,132 @@ def style_of(key, pk) -> str:
     return "gullwing"
 
 
-def rounded_hull(pts: list, m: float) -> list:
-    """Outline of the convex hull of pts grown by m: straight sides, arcs of radius m."""
-    pts = sorted(set((round(x, 4), round(y, 4)) for x, y in pts))
+def occupied(body: tuple, tab, pads: list, boxes: list) -> list:
+    """Rectangles (x0, y0, x1, y1) the part takes up: body, tab, single pads, and for each side
+    of the body one rectangle from its outermost pads back to the body, legs and gaps included."""
+    x0, x1, y0, y1 = body
+    rects = [(x0, y0, x1, y1)]
+    if tab:
+        rects.append((x1, -tab[1], tab[0], tab[1]))
+    sides = {}
+    for p, b in zip(pads, boxes):
+        poly = p.get("polygon")
+        if poly:                                            # stepped tab pad: one rectangle per step
+            xs = sorted({x for x, _ in poly})
+            for a, c in zip(xs, xs[1:]):
+                ys = [y for (xa, y), (xb, yb) in zip(poly, poly[1:] + poly[:1])
+                      if y == yb and min(xa, xb) <= a and max(xa, xb) >= c]
+                rects.append((a, min(ys), c, max(ys)))
+            continue
+        box = (b.cx - b.hx, b.cy - b.hy, b.cx + b.hx, b.cy + b.hy)
+        rects.append(box)
+        for side, out in (("l", box[0] < x0), ("r", box[2] > x1), ("t", box[1] < y0), ("b", box[3] > y1)):
+            if out:
+                sides.setdefault(side, []).append(box)
+    for side, bs in sides.items():
+        a, b, c, d = min(q[0] for q in bs), min(q[1] for q in bs), max(q[2] for q in bs), max(q[3] for q in bs)
+        rects.append({"l": (a, b, max(c, x0), d), "r": (min(a, x1), b, c, d),
+                      "t": (a, b, c, max(d, y0)), "b": (a, min(b, y1), c, d)}[side])
+    return [tuple(round(v, 4) for v in r) for r in rects]
 
-    def half(seq):
-        out = []
-        for p in seq:
-            while len(out) > 1 and ((out[-1][0] - out[-2][0]) * (p[1] - out[-2][1])
-                                    - (out[-1][1] - out[-2][1]) * (p[0] - out[-2][0])) <= 1e-9:
-                out.pop()
-            out.append(p)
-        return out[:-1]
 
-    hull = half(pts) + half(pts[::-1])
-    normals = []
-    for (ax, ay), (bx, by) in zip(hull, hull[1:] + hull[:1]):
-        d = math.hypot(bx - ax, by - ay)
-        normals.append(((by - ay) / d, -(bx - ax) / d))
+def union_outline(rects: list) -> list:
+    """Corners of the union of rects, as one closed loop with the inside on the left (y up)."""
+    xs, ys = sorted({v for r in rects for v in (r[0], r[2])}), sorted({v for r in rects for v in (r[1], r[3])})
+
+    def full(i, j):
+        if not (0 <= i < len(xs) - 1 and 0 <= j < len(ys) - 1):
+            return False
+        x, y = (xs[i] + xs[i + 1]) / 2, (ys[j] + ys[j + 1]) / 2
+        return any(r[0] < x < r[2] and r[1] < y < r[3] for r in rects)
+
+    step = {}
+    for i in range(len(xs) - 1):
+        for j in range(len(ys) - 1):
+            if full(i, j):
+                a, b, c, d = (xs[i], ys[j]), (xs[i + 1], ys[j]), (xs[i + 1], ys[j + 1]), (xs[i], ys[j + 1])
+                for free, u, v in ((not full(i, j - 1), a, b), (not full(i + 1, j), b, c),
+                                   (not full(i, j + 1), c, d), (not full(i - 1, j), d, a)):
+                    if free:
+                        assert u not in step, "courtyard outline touches itself"
+                        step[u] = v
+    start = min(step)
+    loop, q = [start], step.pop(start)
+    while q != start:
+        loop.append(q)
+        q = step.pop(q)
+    assert not step, "courtyard is not one closed outline"
+    n = len(loop)
+    return [loop[k] for k in range(n)
+            if not (loop[k - 1][0] == loop[k][0] == loop[(k + 1) % n][0]
+                    or loop[k - 1][1] == loop[k][1] == loop[(k + 1) % n][1])]
+
+
+def grown_outline(poly: list, m: float, r: float) -> list:
+    """Outline m outside a right-angled polygon; outer corners have radius m, inner ones r."""
+    n, big = len(poly), m + r
+    d = [((poly[(i + 1) % n][0] - x) / math.dist(poly[i], poly[(i + 1) % n]),
+          (poly[(i + 1) % n][1] - y) / math.dist(poly[i], poly[(i + 1) % n])) for i, (x, y) in enumerate(poly)]
+    nor = [(uy, -ux) for ux, uy in d]                       # pointing out
+    size = [math.dist(poly[i], poly[(i + 1) % n]) for i in range(n)]
+    convex = [d[i - 1][0] * d[i][1] - d[i - 1][1] * d[i][0] > 0 for i in range(n)]
+
+    # Grow by m + r first. Every inner corner then is a point: the fillet centre.
+    centre = {}
+    for i in range(n):
+        if convex[i]:
+            continue
+        e, k = (i - 1) % n, i                               # edges before and after the corner
+        x, y = poly[i]
+        se, sk = size[e] < big, size[k] < big               # too short: the next corner's arc is there
+        if se and sk:                                       # the arcs of both neighbours meet
+            a, b = poly[e], poly[(i + 1) % n]
+            w = math.dist(a, b)
+            h = math.sqrt(big ** 2 - w ** 2 / 4)
+            u = ((b[1] - a[1]) / w, -(b[0] - a[0]) / w)
+            c = ((a[0] + b[0]) / 2 + h * u[0], (a[1] + b[1]) / 2 + h * u[1])
+        elif se:                                            # arc round the start of e, line of k
+            a = math.sqrt(big ** 2 - (big - size[e]) ** 2)
+            c = (x + nor[k][0] * big + nor[e][0] * a, y + nor[k][1] * big + nor[e][1] * a)
+        elif sk:
+            a = math.sqrt(big ** 2 - (big - size[k]) ** 2)
+            c = (x + nor[e][0] * big + nor[k][0] * a, y + nor[e][1] * big + nor[k][1] * a)
+        else:
+            c = (x + big * (nor[e][0] + nor[k][0]), y + big * (nor[e][1] + nor[k][1]))
+        centre[i] = (c, se, sk)
+
+    def toward(a, b, dist):
+        s = dist / math.dist(a, b)
+        return (a[0] + (b[0] - a[0]) * s, a[1] + (b[1] - a[1]) * s)
+
     segs = []
-    for i, (x, y) in enumerate(hull):
-        (ux, uy), (vx, vy) = normals[i - 1], normals[i]
-        k = m / math.hypot(ux + vx, uy + vy)
-        nx, ny = hull[(i + 1) % len(hull)]
-        end = (x + m * vx, y + m * vy)
-        segs.append(("arc", (x + m * ux, y + m * uy), (x + k * (ux + vx), y + k * (uy + vy)), end))
-        segs.append(("line", end, (nx + m * vx, ny + m * vy)))
-    return segs
+    for i in range(n):
+        e, k = (i - 1) % n, i
+        x, y = poly[i]
+        if convex[i]:
+            a = (x + m * nor[e][0], y + m * nor[e][1])
+            b = (x + m * nor[k][0], y + m * nor[k][1])
+            if e in centre and centre[e][2]:                # starts at the fillet of a short edge
+                a = toward(poly[i], centre[e][0], m)
+            nxt = (i + 1) % n
+            if nxt in centre and centre[nxt][1]:
+                b = toward(poly[i], centre[nxt][0], m)
+            mid = ((a[0] + b[0]) / 2 - x, (a[1] + b[1]) / 2 - y)
+            q = m / math.hypot(*mid)
+            segs.append(("arc", a, (x + mid[0] * q, y + mid[1] * q), b))
+        else:
+            c, se, sk = centre[i]
+            a = toward(c, poly[e], r) if se else (c[0] - r * nor[e][0], c[1] - r * nor[e][1])
+            b = toward(c, poly[(i + 1) % n], r) if sk else (c[0] - r * nor[k][0], c[1] - r * nor[k][1])
+            mid = ((a[0] + b[0]) / 2 - c[0], (a[1] + b[1]) / 2 - c[1])
+            q = r / math.hypot(*mid)
+            segs.append(("arc", a, (c[0] + mid[0] * q, c[1] + mid[1] * q), b))
+    out = []
+    for sg, nx in zip(segs, segs[1:] + segs[:1]):
+        out.append(sg)
+        if math.dist(sg[3], nx[1]) > 1e-6:
+            out.append(("line", sg[3], nx[1]))
+    return out
 
 
 def pin1_triangle(tip: float, y: float, h: float) -> str:
@@ -434,17 +534,12 @@ def footprint(key: str, pk: dict, model_dir: str) -> tuple[str, dict]:
         fab += (g.line(x1, -ty, tx, -ty, "F.Fab", g.FAB_W) + g.line(tx, -ty, tx, ty, "F.Fab", g.FAB_W)
                 + g.line(tx, ty, x1, ty, "F.Fab", g.FAB_W))
 
-    # courtyard: convex hull of body, pads and tab, grown by the margin, corners rounded
+    # courtyard: hugs the part; only the space between the legs is filled in
     m = g.CRT_MARGIN
-    pts = [(x, y) for x in (x0, x1) for y in (y0, y1)]
-    for b, p in zip(boxes, pads):
-        pts += [tuple(q) for q in p.get("polygon", ())] or [(b.cx + i * b.hx, b.cy + j * b.hy)
-                                                            for i in (-1, 1) for j in (-1, 1)]
-    if tab:
-        pts += [(tab[0], -tab[1]), (tab[0], tab[1])]
-    crt = g.draw(rounded_hull(pts, m), "F.CrtYd", g.CRT_W)
-    cx0 = min(x for x, _ in pts) - m
-    cy0, cy1 = min(y for _, y in pts) - m, max(y for _, y in pts) + m
+    rects = occupied((x0, x1, y0, y1), tab, pads, boxes)
+    crt = g.draw(grown_outline(union_outline(rects), m, CRT_FILLET), "F.CrtYd", g.CRT_W)
+    cx0 = min(r[0] for r in rects) - m
+    cy0, cy1 = min(r[1] for r in rects) - m, max(r[3] for r in rects) + m
 
     # pin 1: rounded triangle just outside the courtyard, pointing at the pad
     p1 = next(b for b, p in zip(boxes, pads) if p["num"] in ("1", "A1"))
