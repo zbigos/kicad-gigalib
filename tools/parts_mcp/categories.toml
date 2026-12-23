@@ -24,6 +24,16 @@
 # Categories without parts in the repository yet (inductor, polarized_capacitor,
 # mosfet, ldo, ic) are ready for them.
 
+[spacer]
+bases = ["H_"]
+package = "Footprint"
+params = [
+  { name = "Length", field = "Length", unit = "m", rule = "equal", tol = 0.0, weight = 4, required = true },
+  { name = "Thread", field = "Thread", unit = "text", rule = "same", weight = 4 },
+  { name = "Hole", field = "Hole", unit = "text", rule = "same", weight = 4 },
+  { name = "Outer diameter", field = "Outer diameter", unit = "m", rule = "max", weight = 1 },
+]
+
 [inductor]
 bases = ["L_"]
 package = "Footprint"

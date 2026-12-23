@@ -1,0 +1,70 @@
+# Spacer geometry, keyed by the last three digits of the order code (before R/RX).
+# Read from Wuerth datasheets (www.we-online.com/components/products/datasheet/<code>.pdf)
+# through a text extraction on 2026-12-23; the PDFs are not in datasheets/.
+#   od, spigot : body and spigot diameter          npth, pad  : recommended land pattern
+#   paste_in/out, web : stencil suggestion         hole : through hole f, or thread
+# CHECK: the spigot depth (drawing label "1,4") and the meaning of the stencil's
+#        third value (read as the gap between paste segments) are interpretations.
+spigot_depth = 1.4
+
+[g943]  # 9774010943R rev 001.004
+hole = 2.25
+od = 4.35
+spigot = 2.8
+npth = 3.0
+pad = 5.3
+paste_in = 3.1
+paste_out = 5.2
+web = 0.6
+
+[g951]  # 9774010951R rev 001.002
+hole = 2.7
+od = 5.1
+spigot = 3.5
+npth = 3.7
+pad = 6.0
+paste_in = 3.8
+paste_out = 5.9
+web = 0.65
+
+[g960]  # 9774010960R rev 001.002
+hole = 3.3
+od = 6.0
+spigot = 4.2
+npth = 4.4
+pad = 7.4
+paste_in = 4.5
+paste_out = 7.3
+web = 0.8
+
+[g982]  # 9774010982R rev 001.003; also used for 78614xxx982, see CHECK in README
+hole = 4.5
+od = 8.2
+spigot = 5.2
+npth = 5.4
+pad = 9.4
+paste_in = 5.5
+paste_out = 9.3
+web = 0.8
+
+[g360]  # 78614050360 rev 001.003
+thread = "M3"
+minor = 2.459          # ISO 724 M3x0.5 minor diameter, 3D model only
+od = 6.0
+spigot = 4.2
+npth = 4.4
+pad = 7.4
+paste_in = 4.48
+paste_out = 7.27
+web = 0.8
+
+[g482]  # CHECK: from the WA-SMSI M4 sheets (e.g. 9774080482RX), same diameters; 78614xxx482 not read
+thread = "M4"
+minor = 3.242          # ISO 724 M4x0.7 minor diameter, 3D model only
+od = 8.2
+spigot = 5.2
+npth = 5.4
+pad = 9.4
+paste_in = 5.5
+paste_out = 9.3
+web = 0.8
