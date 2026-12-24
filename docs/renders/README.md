@@ -1,6 +1,6 @@
 ## ADCs
 
-![ADCs](adcs.png)
+![ADCs](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/adcs.png)
 
 ## LEDs
 
