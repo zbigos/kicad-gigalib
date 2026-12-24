@@ -55,12 +55,35 @@ TABLES = {
     "ADCs": ("U_ADC_", ["Channels", "Resolution", "Data rate", "Package"],
              ["Function", "Channels", "Resolution", "Data rate", "Input noise", "AVDD", "DVDD", "Package", "Pinout",
               "Operating temperature", "Series"]),
+    "OpAmps": ("U_OPA_", ["Channels", "GBW", "Noise", "Package"],
+               ["Function", "Channels", "GBW", "Noise", "Vin min", "Vin max", "Rail to rail", "Package", "Pinout",
+                "Operating temperature", "Series"]),
+    "References": ("U_REF_", ["Vout", "Accuracy", "Temperature coefficient", "Package"],
+                   ["Function", "Vout", "Accuracy", "Temperature coefficient", "Vin max", "Iout", "Package", "Pinout",
+                    "Operating temperature", "Series"]),
+    "ClockBuffers": ("U_CLK_", ["Outputs", "Supply voltage", "Frequency max", "Package"],
+                     ["Function", "Outputs", "Output type", "Supply voltage", "Input max", "Frequency max",
+                      "Output impedance", "Package", "Pinout", "Operating temperature", "Series"]),
+    "AnalogMuxes": ("U_MUX_", ["Configuration", "Supply voltage", "On-resistance", "Package"],
+                    ["Function", "Configuration", "Supply voltage", "VSS min", "On-resistance", "Leakage max", "On capacitance",
+                     "Charge injection", "Package", "Pinout", "Operating temperature", "Series"]),
     "Flash": ("U_Flash_", ["Capacity", "Package", "Quad enable", "Manufacturer"],
               ["Function", "Capacity", "Vin min", "Vin max", "Package", "Quad enable", "Pinout",
                "Operating temperature", "Series"]),
+    "EEPROMs": ("U_EEPROM_", ["Capacity", "Organization", "Vin min", "Package"],
+                ["Function", "Capacity", "Organization", "Vin min", "Vin max", "Package", "Pinout", "Packing",
+                 "Operating temperature", "Series"]),
+    "UsbICs": ("U_USB_", ["Function", "Package", "Manufacturer"],
+               ["Function", "Vin min", "Vin max", "Vio", "Package", "Pinout", "Packing", "Operating temperature", "Series"]),
+    "UsbConnectors": ("J_USB_", ["Type", "Contacts", "Voltage", "Current"],
+                      ["Type", "Contacts", "Voltage", "Current", "Mating cycles", "Contact plating", "Termination", "PCB thickness",
+                       "Operating temperature", "Series"]),
     "FerriteBeads": ("FB_", ["Impedance", "Rated current", "DCR max", "Size"],
                      ["Impedance", "Tolerance", "Impedance min", "Rated current", "Rated current 125C",
                       "Rated current 150C", "DCR max", "Size", "Operating temperature", "Series", "AEC-Q200"]),
+    "CommonModeChokes": ("FL_CMC_", ["Impedance", "Rated current", "DCR max", "Leakage inductance"],
+                         ["Impedance", "Peak impedance", "Inductance", "Leakage inductance", "Rated current", "DCR max",
+                          "Voltage", "Winding", "Pinout", "Size", "Operating temperature", "Series", "AEC-Q200"]),
     "MOSFETs": ("Q_", ["Channel", "Vds", "Id", "Rds(on)", "Package"],
                 ["Channel", "Vds", "Id", "Rds(on)", "Vgs max", "Vgs(th)", "Qg", "Package", "Pinout",
                  "Technology", "Features", "Qualification", "Operating temperature"]),
@@ -78,6 +101,20 @@ TABLES = {
     "LEDs": ("D_Wurth_LED", ["Colour", "Case", "Luminous intensity", "Forward voltage"],
              ["Colour", "Dominant wavelength", "Luminous intensity", "Forward voltage", "Forward current max",
               "Reverse voltage max", "Viewing angle", "Case", "Series", "Operating temperature"]),
+    "TVS": ("D_TVS_", ["Direction", "Vrwm", "Ppp 10/1000us", "Package"],
+            ["Direction", "Vrwm", "Vbr min", "Vbr typ", "Vbr max", "Vclamp max", "Ipp 10/1000us", "Ipp 8/20us",
+             "Ppp 10/1000us", "ESD IEC61000-4-2", "Ir max", "Tj max", "Package", "Pinout", "Qualification", "Status"]),
+    "ESD": ("D_ESD_", ["Direction", "Vrwm", "Cd typ", "Package"],
+            ["Direction", "Vrwm", "Cd typ", "Ipp max", "ESD", "Package", "Pinout", "Qualification", "Status"]),
+    "Schottky": ("D_Schottky_", ["Configuration", "Vr max", "If(AV) max", "Package"],
+                 ["Configuration", "Vr max", "If(AV) max", "If max", "Vf max", "Ir max", "Ifsm max", "Cd", "Package",
+                  "Pinout", "Qualification"]),
+    "Zener": ("D_Zener_", ["Vz", "Tolerance", "Ptot max", "Configuration", "Package"],
+              ["Configuration", "Vz", "Tolerance", "Vz min", "Vz max", "Iz test", "If max", "Ptot max", "Pzsm max",
+               "Package", "Pinout", "Qualification"]),
+    "Switching": ("D_Switching_", ["Configuration", "Vr max", "If max", "Package"],
+                  ["Configuration", "Vr max", "If max", "Ifsm max", "Ifrm max", "Vf max", "Ir max", "trr max", "Cd max",
+                   "Package", "Pinout", "Qualification"]),
 }
 COMMON = ["MPN", "Symbol", "Footprint", "Value", "Spec", "Description", "Keywords",
           "Datasheet", "Manufacturer"]
@@ -153,7 +190,8 @@ def main() -> None:
         cols = COMMON + [c for c in extra if c not in COMMON]
         num = [NUMERIC[c] for c in extra if c in NUMERIC]
         coldefs = ", ".join(f'"{c}" TEXT' for c in cols) + "".join(f', "{n}" REAL' for n in num)
-        con.execute(f'CREATE TABLE "{table}" ({coldefs}, PRIMARY KEY ("MPN"))')
+        con.execute(f'CREATE TABLE "{table}" ({coldefs}, "Key" TEXT, PRIMARY KEY ("Key"))')
+        keys_used = set()
         for p in rows[table]:
             rec = {c: p.get(c, "") for c in cols}
             rec["Symbol"] = f"{DB_LIB}:{p['_base']}"
@@ -164,12 +202,15 @@ def main() -> None:
                                                           "Frequency": "Hz"}[c])
                     if n == "R_ohm" and rec[n] is None and "jumper" in p.get(c, ""):
                         rec[n] = 0.0
+            # two makers can sell the same part number (2N7002): the later one gets the maker in its key
+            rec["Key"] = rec["MPN"] if rec["MPN"] not in keys_used else f'{rec["MPN"]} ({p.get("Manufacturer", "")})'
+            keys_used.add(rec["Key"])
             keys = list(rec)
             con.execute(f'INSERT INTO "{table}" ({", ".join(chr(34) + k + chr(34) for k in keys)}) '
                         f'VALUES ({", ".join("?" * len(keys))})', [rec[k] for k in keys])
         order = {"Inductors": "L_uH", "Resistors": "R_ohm", "Regulators": "MPN", "ADCs": "MPN", "Spacers": "MPN",
                  "SfpCages": "MPN", "SfpConnectors": "MPN",
-                 "LEDs": "MPN", "FerriteBeads": "MPN", "Crystals": "F_Hz", "Oscillators": "F_Hz"}.get(table, "C_F")
+                 "LEDs": "MPN", "OpAmps": "MPN", "References": "MPN", "FerriteBeads": "MPN", "Crystals": "F_Hz", "Oscillators": "F_Hz"}.get(table, "C_F")
         con.execute(f'CREATE INDEX "{table}_order" ON "{table}" ("{order}")')
 
         def field(col, visible=False, chooser_col=False, name=None):
@@ -183,7 +224,7 @@ def main() -> None:
         dbl_libs.append({
             "name": table,
             "table": table,
-            "key": "MPN",
+            "key": "Key",
             "symbols": "Symbol",
             "footprints": "Footprint",
             "fields": fields,

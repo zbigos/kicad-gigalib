@@ -23,14 +23,25 @@ python parts/resistors/panasonic/generate.py
 python parts/electrolytic/panasonic/generate.py
 python parts/polymer/panasonic/generate.py
 python parts/inductors/vishay/generate.py
+python parts/inductors/murata/generate.py
 python parts/ferrites/murata/generate.py
+python parts/common_mode_chokes/wurth/generate.py
+python parts/common_mode_chokes/tdk/generate.py
 python parts/ldo/ti/generate.py
 python parts/adc/ti/generate.py
+python parts/clock/ti/generate.py
+python parts/mux/ti/generate.py
+python parts/opamp/ti/generate.py
+python parts/reference/ti/generate.py
 python parts/crystals/abracon/generate.py
 python parts/oscillators/abracon/generate.py
 python parts/mosfets/infineon/generate.py
 python parts/connectors/amphenol/generate.py
 python parts/connectors/te/generate.py
+python parts/connectors/samesky/generate.py
+python parts/usb/ti/generate.py
+python parts/usb/ftdi/generate.py
+python parts/eeprom/microchip/generate.py
 python parts/<type>/<vendor>/make_models.py [--force]
 python tools/check_footprints.py [path/to/lib.pretty]
 python tools/make_db.py
@@ -48,6 +59,7 @@ python tools/render/render.py <family>
    count and geometry check still passed.
 5. Parts added or changed: draw the family's picture and look at it ([docs/rendering.md](docs/rendering.md)).
    Don't commit pictures: GitHub Actions redraws them all after the merge.
+6. Don't edit the table in the main README. Edit the folder's `row.toml`; GitHub Actions rebuilds the table.
 
 ## Things to know
 

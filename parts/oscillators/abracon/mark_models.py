@@ -28,10 +28,9 @@ PARTS = {p["mpn"]: p for p in _parts}
 
 def mark(mpn: str, dst: Path, text: list[str] | None = None) -> None:
     p = PARTS[mpn]
-    write(marked(PACKAGES[p["package"]], text or ["OSCILLATOR", f"{p['freq']:g}MHz" if p["freq"] == round(p["freq"], 2)
-                                                  else f"{p['freq']!r}MHz"]), dst)
+    write(marked(PACKAGES[p["package"]], text or ["OSCILLATOR", generate.mhz_text(p["freq"])]), dst)
 
 
 if __name__ == "__main__":
-    run("Abracon oscillator", {m: generate.footprint_name(p["package"], PACKAGES) for m, p in PARTS.items()}, mark,
+    run("Abracon oscillator", {m: generate.part_footprint(p, PACKAGES) for m, p in PARTS.items()}, mark,
         {m: p["freq"] for m, p in PARTS.items()})

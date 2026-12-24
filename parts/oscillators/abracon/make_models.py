@@ -14,6 +14,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE), str(HERE.parents[2])]
 import generate  # noqa: E402
+from common.ceramic_mark import marked  # noqa: E402
 from common.ceramic_step import build  # noqa: E402
 from common.step import write  # noqa: E402
 
@@ -28,7 +29,8 @@ def main() -> None:
         dst = HERE / "3dmodels" / f"{generate.LIB}.3dshapes" / f"{f.stem}.step"
         if dst.exists() and not args.force:
             continue
-        write(build(packages[f.stem.split("_")[2]]), dst)
+        _, _, k, _, *mhz = f.stem.split("_")          # a marked part's name ends in its frequency
+        write(marked(packages[k], ["OSCILLATOR", *mhz]) if mhz else build(packages[k]), dst)
         n += 1
     print(f"{n} models written")
 

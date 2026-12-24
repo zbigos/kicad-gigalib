@@ -1,0 +1,3 @@
+type = "SPI NOR flash"
+vendor = "Winbond"
+contents = "W25Q..JV (3.3 V) and W25Q..JW (1.8 V); 16 to 128 Mbit, 8-pin"

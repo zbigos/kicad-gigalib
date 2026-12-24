@@ -41,8 +41,8 @@ the standard library. The rest needs:
 3. Write `generate.py`. `common/kicad.py` has the file writers and the silk and
    courtyard geometry; `common/chip.py` draws any two-terminal chip;
    `common/polarized.py` has the polarized-capacitor symbol; `common/inductor.py` the
-   inductor symbol and two-pad silkscreen; `common/ceramic.py` draws crystal and
-   oscillator packages with 4, 6 or 8 pads.
+   inductor symbol and two-pad silkscreen; `common/choke.py` common mode chokes; `common/ceramic.py` draws crystal and
+   oscillator packages with 4, 6 or 8 pads; `common/ic.py` does symbols, footprints and models of ICs in standard packages.
 4. Write `make_models.py`. Prefer the vendor's STEP model where you can get one
    (`common/vendor_step.py` turns it to KiCad's axes).
    Otherwise draw the part from its dimensions with `common/step.py`.
@@ -51,7 +51,9 @@ the standard library. The rest needs:
    in `TABLES` in `tools/make_db.py`. Both already have entries for inductors,
    polarized capacitors, LDOs and MOSFETs, and `categories.toml` has one for ICs.
 6. Write the folder's `README.md` with the same sections as the existing ones,
-   and add a row to the table in the main README.
+   and a `row.toml` (`type`, `vendor`, `contents`)
+   for the table in the main README. Don't edit that table: GitHub Actions rebuilds it after the
+   merge, counts included. Change `row.toml` when the contents change.
 
 ## What the pull request (MR) must contain
 
@@ -73,7 +75,7 @@ Every PR that adds or changes parts needs these. Counts and status go in its des
 
 **Symbols**
 - One symbol per orderable part number, extending one base symbol per vendor.
-  The base name's prefix sets the category: `R_`, `C_`, `L_`, `FB_`, `CP_`, `Q_`, `U_`, `Y_`, `X_`.
+  The base name's prefix sets the category: `R_`, `C_`, `L_`, `FB_`, `FL_`, `CP_`, `Q_`, `U_`, `Y_`, `X_`.
 - `Value` is the part number. `Spec` is the short visible summary. Everything
   else is a hidden field with its unit in the text (`25 V`, `10uF`).
 

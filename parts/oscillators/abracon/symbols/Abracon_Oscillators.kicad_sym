@@ -19529,6 +19529,113 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 	)
+	(symbol "ASE-2.048MHZ-L-C-T"
+		(extends "X_Abracon")
+		(property "Reference" "X"
+			(at -7.62 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "ASE-2.048MHZ-L-C-T"
+			(at -7.62 5.715 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Abracon_Oscillators:Oscillator_Abracon_ASE_3.2x2.5_2.048MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://abracon.com/Oscillators/ASEseries.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "2.048 MHz CMOS oscillator, quartz crystal, 3.3 V, ±50 ppm over -40 to +85 C, max 7 mA, 3.2x2.5x1.2 mm Abracon ASE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "2.048MHz 3.3V"
+			(at -7.62 -5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Abracon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "ASE-2.048MHZ-L-C-T"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "2.048 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Output" "CMOS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Output load" "15 pF max"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Supply voltage" "3.3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Supply voltage range" "3.135-3.465 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Supply current max" "7 mA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Stability" "±50 ppm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Duty cycle" "45-55 %"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Standby current max" "10 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Enable" "high or open: running; low: off, output high-Z"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "quartz crystal"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "3.2x2.5x1.2 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:EN 2:GND 3:OUT 4:VDD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "reel 1000"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Also written" "ASE-2.048MHZ-LC-T"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "ASE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "clock oscillator XO 2.048MHz CMOS Abracon ASE ASE-2.048MHZ-LC-T"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
 	(symbol "ASE-3.6864MHZ-LC-T"
 		(extends "X_Abracon")
 		(property "Reference" "X"

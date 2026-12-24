@@ -28,9 +28,10 @@ def main() -> None:
         parts = {r["mpn"]: r["package"] for r in csv.DictReader(fh)}
 
     def mark(mpn: str, dst: Path) -> None:
-        write(make_models.build(parts[mpn], packages[parts[mpn]], mpn), dst, compact=True)
+        land = gen.ALIAS.get(parts[mpn], parts[mpn])
+        write(make_models.build(land, packages[land], mpn), dst, compact=True)
 
-    marking.run("Nexperia MOSFET", {m: gen.footprint_name(k, packages[k]) for m, k in parts.items()}, mark)
+    marking.run("Nexperia MOSFET", {m: gen.footprint_name(gen.ALIAS.get(k, k), packages[gen.ALIAS.get(k, k)]) for m, k in parts.items()}, mark)
 
 
 if __name__ == "__main__":

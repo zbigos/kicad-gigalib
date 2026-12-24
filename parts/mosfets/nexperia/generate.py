@@ -23,7 +23,9 @@ LIB = "Nexperia_MOSFETs"
 MODELS = f"${{GIGALIB_DIR}}/{HERE.relative_to(REPO).as_posix()}/3dmodels/{LIB}.3dshapes"
 SW = 0.12            # silk width
 BESIDE = 0.08        # silk to the body, so that no line runs under the part
+ALIAS = {"SOT1220-4": "SOT1220-2"}     # the same body and reflow footprint under two package numbers
 Pt = tuple[float, float]
+KIND = {"N": "Dual N-channel MOSFET", "P": "Dual P-channel MOSFET", "N/P": "N- and P-channel MOSFET pair"}
 
 
 def points(shape: dict) -> list[Pt]:
@@ -190,7 +192,10 @@ def pin_map(pinout: str, p: dict) -> dict[str, str]:
         out[q["pin"]] = does.pop()
     if len(tabs) > 1:
         raise SystemExit(f"{p['name']}: pads {sorted(tabs)} have no pin in {pinout}")
-    if not {"G", "D", "S"} <= set(out.values()):
+    wanted = [{"G", "D", "S"}]
+    if any(v[-1] in "12" for v in out.values()):            # two transistors, or a half-bridge of them
+        wanted = [{"G1", "D1", "S1", "G2", "D2", "S2"}, {"G1", "D1", "S1/D2", "G2", "S2"}]
+    if not any(w <= set(out.values()) for w in wanted):
         raise SystemExit(f"{p['name']}: no complete transistor in {out}")
     return out
 
@@ -203,58 +208,110 @@ def symbol_name(channel: str, pins: dict[str, str]) -> str:
     groups = {}
     for n in sorted(pins, key=by_number):
         groups.setdefault(pins[n], []).append(n)
-    return f"Q_{channel}MOS_" + "_".join(k + "-".join(v) for k, v in sorted(groups.items()))
+    tail = "_".join(k.replace("/", "") + "-".join(v) for k, v in sorted(groups.items()))
+    if "S1/D2" in groups:
+        return "Q_HalfBridge_NMOS_" + tail
+    if "G1" in groups:
+        return f"Q_Dual_{channel.replace('/', '') if '/' in channel else channel * 2}MOS_" + tail
+    return f"Q_{channel}MOS_" + tail
 
 
-def base_symbol(name: str, channel: str, pins: dict[str, str]) -> str:
-    """MOSFET with body diode. Pads with the same function share one place, only the first shows."""
-    kelvin = "KS" in pins.values()
-    foot = -7.62 if kelvin else -5.08                       # room for the driver source's branch
-    line = lambda *pts, fill="none": (                      # noqa: E731
-        "\t\t\t(polyline (pts " + " ".join(f"(xy {g.f(x)} {g.f(y)})" for x, y in pts)
-        + f")\n\t\t\t\t(stroke (width 0.254) (type default)) (fill (type {fill})))\n")
-    dot = lambda x, y: (f"\t\t\t(circle (center {g.f(x)} {g.f(y)}) (radius 0.254)\n"           # noqa: E731
-                        "\t\t\t\t(stroke (width 0) (type default)) (fill (type outline)))\n")
-    n = channel == "N"
+def poly(*pts: Pt, fill: str = "none") -> str:
+    return ("\t\t\t(polyline (pts " + " ".join(f"(xy {g.f(x)} {g.f(y)})" for x, y in pts)
+            + f")\n\t\t\t\t(stroke (width 0.254) (type default)) (fill (type {fill})))\n")
+
+
+def dot(x: float, y: float) -> str:
+    return (f"\t\t\t(circle (center {g.f(x)} {g.f(y)}) (radius 0.254)\n"
+            "\t\t\t\t(stroke (width 0) (type default)) (fill (type outline)))\n")
+
+
+def transistor(n: bool, foot: float = -5.08, dy: float = 0) -> str:
+    """One MOSFET with body diode, its middle at height dy."""
+    line = lambda *pts, fill="none": poly(*((x, y + dy) for x, y in pts), fill=fill)      # noqa: E731
     a, b = (1.016, 2.032) if n else (2.286, 1.27)           # arrow: into the channel for N
     c, d = (0.381, -0.508) if n else (-0.508, 0.381)        # diode: bar towards the drain for N
-    art = (line((0.254, 1.905), (0.254, -1.905)) + line((0.254, 0), (-2.54, 0))
-           + line((0.762, 2.286), (0.762, 1.27)) + line((0.762, 0.508), (0.762, -0.508))
-           + line((0.762, -1.27), (0.762, -2.286))
-           + line((0.762, 1.778), (3.302, 1.778), (3.302, -1.778), (0.762, -1.778))
-           + line((2.54, 2.54), (2.54, 1.778)) + line((2.54, foot + 2.54), (2.54, 0), (0.762, 0))
-           + line((a, 0), (b, 0.381), (b, -0.381), (a, 0), fill="outline")
-           + line((2.921, c), (3.683, c)) + line((3.302, c), (2.921, d), (3.683, d), (3.302, c))
-           + "\t\t\t(circle (center 1.651 0) (radius 2.794)\n"
-             "\t\t\t\t(stroke (width 0.254) (type default)) (fill (type none)))\n"
-           + dot(2.54, 1.778) + dot(2.54, -1.778))
-    if kelvin:
-        art += line((-2.54, -5.08), (2.54, -5.08)) + dot(2.54, -5.08)
-    if "TS" in pins.values():
-        art += ("\t\t\t(text \"TS\" (at -1.143 5.08 0)\n\t\t\t\t(effects (font (size 1.27 1.27))))\n")
-    where = {"G": (-5.08, 0, 0, "input"), "D": (2.54, 5.08, 270, "passive"), "S": (2.54, foot, 90, "passive"),
-             "KS": (-5.08, -5.08, 0, "passive"), "TS": (-5.08, 5.08, 0, "passive")}
-    seen, pin_text, spare = set(), "", 0
+    return (line((0.254, 1.905), (0.254, -1.905)) + line((0.254, 0), (-2.54, 0))
+            + line((0.762, 2.286), (0.762, 1.27)) + line((0.762, 0.508), (0.762, -0.508))
+            + line((0.762, -1.27), (0.762, -2.286))
+            + line((0.762, 1.778), (3.302, 1.778), (3.302, -1.778), (0.762, -1.778))
+            + line((2.54, 2.54), (2.54, 1.778)) + line((2.54, foot + 2.54), (2.54, 0), (0.762, 0))
+            + line((a, 0), (b, 0.381), (b, -0.381), (a, 0), fill="outline")
+            + line((2.921, c), (3.683, c)) + line((3.302, c), (2.921, d), (3.683, d), (3.302, c))
+            + f"\t\t\t(circle (center 1.651 {g.f(dy)}) (radius 2.794)\n"
+              "\t\t\t\t(stroke (width 0.254) (type default)) (fill (type none)))\n"
+            + dot(2.54, 1.778 + dy) + dot(2.54, -1.778 + dy))
+
+
+def symbol_pins(pins: dict[str, str], where: dict) -> str:
+    """Pads with the same function share one place, only the first shows. where: {function: (x, y, angle, type, name)}."""
+    seen, out, spare = set(), "", 0
     for num in sorted(pins, key=by_number):
         does = pins[num]
         if does not in where:                               # not connected: hidden, out of the way
-            x, y, turn, kind, hide = 5.08, -2.54 * spare, 180, "no_connect", " hide"
+            x, y, turn, kind, label, hide = 5.08, -2.54 * spare, 180, "no_connect", does, " hide"
             spare += 1
         else:
-            x, y, turn, kind = where[does]
+            x, y, turn, kind, label = where[does]
             hide = " hide" if does in seen else ""
             kind = "passive" if hide else kind
             seen.add(does)
-        pin_text += (f"\t\t\t(pin {kind} line (at {g.f(x)} {g.f(y)} {turn}) (length 2.54){hide}\n"
-                     f"\t\t\t\t(name {g.q(does)} (effects (font (size 1.27 1.27))))\n"
-                     f"\t\t\t\t(number {g.q(num)} (effects (font (size 1.27 1.27))))\n\t\t\t)\n")
+        out += (f"\t\t\t(pin {kind} line (at {g.f(x)} {g.f(y)} {turn}) (length 2.54){hide}\n"
+                f"\t\t\t\t(name {g.q(label)} (effects (font (size 1.27 1.27))))\n"
+                f"\t\t\t\t(number {g.q(num)} (effects (font (size 1.27 1.27))))\n\t\t\t)\n")
+    return out
+
+
+def wrap(name: str, description: str, keywords: str, units: str) -> str:
     return (f"\t(symbol {g.q(name)}\n\t\t(pin_names (offset 0) hide)\n"
             f"\t\t(exclude_from_sim no) (in_bom yes) (on_board yes)\n"
             + shown("Reference", "Q", 2.54) + shown("Value", name, 0)
             + g.symbol_property("Footprint", "", 0, 0) + g.symbol_property("Datasheet", "~", 0, 0)
-            + g.symbol_property("Description", f"{channel}-channel MOSFET", 0, 0)
-            + g.symbol_property("ki_keywords", f"MOSFET transistor {channel}-channel", 0, 0)
-            + f"\t\t(symbol {g.q(name + '_0_1')}\n{art}\t\t)\n\t\t(symbol {g.q(name + '_1_1')}\n{pin_text}\t\t)\n\t)\n")
+            + g.symbol_property("Description", description, 0, 0)
+            + g.symbol_property("ki_keywords", keywords, 0, 0) + units + "\t)\n")
+
+
+def base_symbol(name: str, channel: str, pins: dict[str, str]) -> str:
+    """The symbol a part derives from: one MOSFET, two of them as units, or a half-bridge."""
+    if "S1/D2" in pins.values():
+        return half_bridge(name, pins)
+    if "G1" in pins.values():
+        return dual_symbol(name, channel, pins)
+    kelvin = "KS" in pins.values()
+    foot = -7.62 if kelvin else -5.08                       # room for the driver source's branch
+    art = transistor(channel == "N", foot)
+    if kelvin:
+        art += poly((-2.54, -5.08), (2.54, -5.08)) + dot(2.54, -5.08)
+    if "TS" in pins.values():
+        art += ("\t\t\t(text \"TS\" (at -1.143 5.08 0)\n\t\t\t\t(effects (font (size 1.27 1.27))))\n")
+    where = {"G": (-5.08, 0, 0, "input", "G"), "D": (2.54, 5.08, 270, "passive", "D"),
+             "S": (2.54, foot, 90, "passive", "S"), "KS": (-5.08, -5.08, 0, "passive", "KS"),
+             "TS": (-5.08, 5.08, 0, "passive", "TS")}
+    return wrap(name, f"{channel}-channel MOSFET", f"MOSFET transistor {channel}-channel",
+                f"\t\t(symbol {g.q(name + '_0_1')}\n{art}\t\t)\n"
+                f"\t\t(symbol {g.q(name + '_1_1')}\n{symbol_pins(pins, where)}\t\t)\n")
+
+
+def dual_symbol(name: str, channel: str, pins: dict[str, str]) -> str:
+    units = ""
+    for k, c in zip("12", channel.split("/") * 2 if "/" not in channel else channel.split("/")):
+        where = {"G" + k: (-5.08, 0, 0, "input", "G"), "D" + k: (2.54, 5.08, 270, "passive", "D"),
+                 "S" + k: (2.54, -5.08, 90, "passive", "S")}
+        mine = {n: does for n, does in pins.items() if does.endswith(k)}
+        units += f"\t\t(symbol {g.q(f'{name}_{k}_1')}\n{transistor(c == 'N')}{symbol_pins(mine, where)}\t\t)\n"
+    return wrap(name, KIND[channel], f"MOSFET transistor dual {channel}-channel", units)
+
+
+def half_bridge(name: str, pins: dict[str, str]) -> str:
+    """Two N-channel MOSFETs in series with the middle brought out."""
+    art = (transistor(True, dy=5.08) + transistor(True, dy=-5.08)
+           + poly((2.54, 2.54), (2.54, -2.54)) + poly((2.54, 0), (-2.54, 0)) + dot(2.54, 0))
+    where = {"D1": (2.54, 10.16, 270, "passive", "D1"), "G1": (-5.08, 5.08, 0, "input", "G1"),
+             "S1/D2": (-5.08, 0, 0, "passive", "S1/D2"), "G2": (-5.08, -5.08, 0, "input", "G2"),
+             "S2": (2.54, -10.16, 90, "passive", "S2")}
+    return wrap(name, "Half-bridge of two N-channel MOSFETs", "MOSFET transistor half-bridge N-channel",
+                f"\t\t(symbol {g.q(name + '_0_1')}\n{art}\t\t)\n"
+                f"\t\t(symbol {g.q(name + '_1_1')}\n{symbol_pins(pins, where)}\t\t)\n")
 
 
 def shown(key: str, value: str, y: float) -> str:
@@ -268,17 +325,22 @@ def unit(value: str, suffix: str) -> str:
 
 
 def ohms(milli: str, gap: str = " ") -> str:
-    """'0.9' -> '0.9 mOhm', '8000' -> '8 Ohm'."""
+    """'0.9' -> '0.9 mOhm', '8000' -> '8 Ohm', '670/1400' -> '670/1400 mOhm' (transistor 1 / 2)."""
     if not milli:
         return ""
-    return f"{float(milli) / 1000:g}{gap}Ohm" if float(milli) >= 1000 else f"{milli}{gap}mOhm"
+    both = milli.split("/")
+    if all(float(v) >= 1000 for v in both):
+        return "/".join(f"{float(v) / 1000:g}" for v in both) + f"{gap}Ohm"
+    return f"{milli}{gap}mOhm"
 
 
-def part_symbol(r: dict, base: str, package: str, p: dict) -> str:
+def part_symbol(r: dict, base: str, package: str, p: dict, land: str) -> str:
     minus = "-" if r["channel"] == "P" else ""
     spec = " ".join(t for t in (f"{r['vds_V']}V", f"{r['id_A']}A" if r["id_A"] else "", ohms(r["rds_on_mOhm"], "")) if t)
+    kind = "Half-bridge of two N-channel MOSFETs" if "S1/D2" in r["pinout"] else \
+        KIND[r["channel"]] if "G1" in r["pinout"] else f"{r['channel']}-channel MOSFET"
     descr = ", ".join(t for t in (
-        f"{r['channel']}-channel MOSFET", f"{minus}{r['vds_V']} V", f"{minus}{r['id_A']} A" if r["id_A"] else "",
+        kind, f"{minus}{r['vds_V']} V", f"{minus}{r['id_A']} A" if r["id_A"] else "",
         f"{ohms(r['rds_on_mOhm'])} max at {minus}{r['rds_on_at_V']} V" if r["rds_on_mOhm"] else "",
         f"{p['name']} ({package})") if t)
     vgs = ""
@@ -297,7 +359,7 @@ def part_symbol(r: dict, base: str, package: str, p: dict) -> str:
     prop = g.symbol_property
     return (f"\t(symbol {g.q(r['mpn'])}\n\t\t(extends {g.q(base)})\n"
             + shown("Reference", "Q", 2.54) + shown("Value", r["mpn"], 0)
-            + prop("Footprint", f"{LIB}:{footprint_name(package, p)}", 0, 0)
+            + prop("Footprint", f"{LIB}:{footprint_name(land, p)}", 0, 0)
             + prop("Datasheet", r["datasheet"], 0, 0) + prop("Description", descr, 0, 0) + shown("Spec", spec, -2.54)
             + "".join(prop(k, v, 0, 0) for k, v in fields if v)
             + prop("ki_keywords", f"MOSFET transistor {r['channel']}-channel Nexperia {p['name']}", 0, 0)
@@ -318,7 +380,9 @@ def tidy(rects: list) -> list:
 
 
 def library(r: dict) -> str:
-    """Symbol library of a part: by polarity and voltage."""
+    """Symbol library of a part: the duals together, the single ones by polarity and voltage."""
+    if "G1" in r["pinout"]:
+        return f"{LIB}_Dual"
     volts = float(r["vds_V"])
     if r["channel"] == "P":
         return f"{LIB}_P"
@@ -340,12 +404,13 @@ def symbols(packages: dict) -> None:
         for r in parts:
             if library(r) != lib:
                 continue
-            p = packages[r["package"]]
+            land = ALIAS.get(r["package"], r["package"])
+            p = packages[land]
             pins = pin_map(r["pinout"], p)
             base = symbol_name(r["channel"], pins)
             if base not in bases:
                 bases[base] = base_symbol(base, r["channel"], pins)
-            derived.append(part_symbol(r, base, r["package"], p))
+            derived.append(part_symbol(r, base, r["package"], p, land))
         (folder / f"{lib}.kicad_sym").write_text(
             f"(kicad_symbol_lib\n\t(version {g.SYM_VERSION})\n\t(generator {g.q(g.GENERATOR)})\n"
             f'\t(generator_version "1.0")\n' + "".join(bases.values()) + "".join(derived) + ")\n", encoding="utf-8")
