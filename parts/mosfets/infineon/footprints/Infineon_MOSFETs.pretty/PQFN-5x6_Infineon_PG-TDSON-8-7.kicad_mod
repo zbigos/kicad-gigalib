@@ -3,7 +3,7 @@
 	(generator "gigalib")
 	(generator_version "1.0")
 	(layer "F.Cu")
-	(descr "Infineon PG-TDSON-8-7, PG-TDSON-8-1, PG-TDSON-8-45, PG-TDSON-8-5, PG-TDSON-8-58, PG-TDSON-8-6, PQFN-5x6, Infineon's recommended footprint, solder-mask defined")
+	(descr "Infineon PG-TDSON-8-7, PG-TDSON-8-1, PG-TDSON-8-45, PG-TDSON-8-46, PG-TDSON-8-5, PG-TDSON-8-58, PG-TDSON-8-6, PQFN-5x6, Infineon's recommended footprint, solder-mask defined")
 	(tags "Infineon MOSFET PQFN-5x6")
 	(attr smd)
 	(property "Reference" "REF**" (at 0 -3.805 0) (layer "F.SilkS") (uuid "61f511a4-7d5d-5774-ac86-a8582d7c6497")
