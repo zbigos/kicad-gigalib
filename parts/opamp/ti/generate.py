@@ -41,13 +41,14 @@ AT = (2.54, 4 * G)
 
 
 def amplifier(out: int, minus: int, plus: int, shdn: int | None = None) -> str:
-    h = 7.62 if shdn else 5.08                             # larger, so that the SHDN name fits inside
+    h = 5.08                              # one triangle for all, the size of KiCad's own op amps
     body = ic.poly((-h, h), (h, 0), (-h, -h), (-h, h))
     body += ic.text("+", 1.27 - h, 2.54) + ic.text("-", 1.27 - h, -2.54)
     body += ic.pin(plus, "~", I, -h - G, 2.54, 0) + ic.pin(minus, "~", I, -h - G, -2.54, 0)
     body += ic.pin(out, "~", O, h + G, 0, 180)
     if shdn:                                               # low = off; the pin meets the lower edge
-        body += ic.pin(shdn, "~{SHDN}", I, 0, -7.62, 90, 3.81)
+        body += ic.pin(shdn, "~{SHDN}", I, 0, -7.62, 90, 5.08).replace(   # smaller name: fits inside
+            '"~{SHDN}" (effects (font (size 1.27 1.27))))', '"~{SHDN}" (effects (font (size 1 1))))')
     return body
 
 
@@ -56,9 +57,8 @@ def base_symbol(base: str) -> str:
     units = [amplifier(*a) for a in amps]
     hidden = "".join(ic.pin(n, "NC", "no_connect", -5.08, 0, 0) for n in nc)
     if len(amps) == 1:                                     # power pins on the amplifier itself
-        x, y = (-5.08, 10.16) if len(amps[0]) == 4 else (-2.54, 7.62)     # pins end on the triangle
-        units[0] += (ic.pin(vp, "V+", PW, x, y, 270, 3.81)
-                     + ic.pin(vn, "V-", PW, x, -y, 90, 3.81) + hidden)
+        units[0] += (ic.pin(vp, "V+", PW, -2.54, 7.62, 270, 3.81)     # pins end on the triangle
+                     + ic.pin(vn, "V-", PW, -2.54, -7.62, 90, 3.81) + hidden)
     else:                                                  # KLC S3.8: a unit for the shared supply
         units.append(ic.rect(-2.54, 5.08, 2.54, -5.08) + ic.pin(vp, "V+", PW, 0, 7.62, 270)
                      + ic.pin(vn, "V-", PW, 0, -7.62, 90) + hidden)
