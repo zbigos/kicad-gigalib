@@ -331,6 +331,16 @@ params = [
   { name = "Contact plating", field = "Contact plating", unit = "text", rule = "info" },
 ]
 
+[memory_connector]
+bases = ["J_CAMM"]
+package = "Footprint"
+params = [
+  { name = "Type", field = "Type", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Contacts", field = "Contacts", unit = "", rule = "equal", tol = 0.0, weight = 4 },
+  { name = "Height", field = "Height", unit = "m", rule = "equal", tol = 0.0, weight = 4 },
+  { name = "PCB thickness", field = "PCB thickness", unit = "m", rule = "equal", tol = 0.0, weight = 4 },
+]
+
 [usb_connector]
 # Current and voltage are shown only: the current is given per group of contacts.
 bases = ["J_USB_"]

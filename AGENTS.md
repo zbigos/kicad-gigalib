@@ -39,6 +39,7 @@ python parts/mosfets/infineon/generate.py
 python parts/connectors/amphenol/generate.py
 python parts/connectors/te/generate.py
 python parts/connectors/samesky/generate.py
+python parts/memory_connectors/amphenol/generate.py
 python parts/usb/ti/generate.py
 python parts/usb/ftdi/generate.py
 python parts/eeprom/microchip/generate.py

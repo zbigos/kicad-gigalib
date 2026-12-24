@@ -77,3 +77,7 @@
 ## EEPROM
 
 ![EEPROM](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/eeprom.png)
+
+## Memory connectors
+
+![Memory connectors](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/camm.png)
