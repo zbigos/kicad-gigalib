@@ -103,6 +103,9 @@ TABLES = {
              "Ppp 10/1000us", "ESD IEC61000-4-2", "Ir max", "Tj max", "Package", "Pinout", "Qualification", "Status"]),
     "ESD": ("D_ESD_", ["Direction", "Vrwm", "Cd typ", "Package"],
             ["Direction", "Vrwm", "Cd typ", "Ipp max", "ESD", "Package", "Pinout", "Qualification", "Status"]),
+    "Schottky": ("D_Schottky_", ["Configuration", "Vr max", "If(AV) max", "Package"],
+                 ["Configuration", "Vr max", "If(AV) max", "If max", "Vf max", "Ir max", "Ifsm max", "Cd", "Package",
+                  "Pinout", "Qualification"]),
 }
 COMMON = ["MPN", "Symbol", "Footprint", "Value", "Spec", "Description", "Keywords",
           "Datasheet", "Manufacturer"]

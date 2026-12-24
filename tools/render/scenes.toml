@@ -558,3 +558,14 @@ rows = [
   ["PDIP-8-300mil_Microchip_P", "SOIC-8-150mil_Microchip_SN", "TSSOP-8-4.4x3_Microchip_ST"],
   ["MSOP-8-3x3_Microchip_MS", "SOT-23-6_Microchip_OT", "DFN-8-2x3x0.9_Microchip_MC", "TDFN-8-2x3x0.75_Microchip_MNY"],
 ]
+
+[nexperia-schottky]
+gap = 1.0
+margin = 1.0
+rows = [
+  ["D_CFP15B_Nexperia_SOT1289B", "D_CFP15_Nexperia_SOT1289", "D_SC-73_Nexperia_SOT223", "D_MiniMelf_Nexperia_SOD80C", "D_CFP5_Nexperia_SOD128"],
+  ["D_CFP3_Nexperia_SOD123W", "D_CFP3-HP_Nexperia_SOD123HP", "D_SOD123_Nexperia_SOD123", "D_SOD123F_Nexperia_SOD123F", "D_CFP2-HP_Nexperia_SOD323HP"],
+  ["D_SOD323_Nexperia_SOD323", "D_SC-90_Nexperia_SOD323F", "D_SC-79_Nexperia_SOD523", "D_DFN2020-3_Nexperia_SOT1061", "D_DFN2020D-3_Nexperia_SOT1061D", "D_DFN1608D-2_Nexperia_SOD1608"],
+  ["D_DFN1006-2_Nexperia_SOD882", "D_DFN1006BD-2_Nexperia_SOD882BD", "D_DFN1006D-2_Nexperia_SOD882D", "D_DSN1006-2_Nexperia_SOD993", "D_DSN1006U-2_Nexperia_SOD995", "D_DSN0603-2_Nexperia_SOD962-2", "D_DFN0603-2_Nexperia_SOD972E", "D_DFN1006-3_Nexperia_SOT883"],
+  ["D_SOT23_Nexperia_SOT23", "D_SOT143B_Nexperia_SOT143B", "D_TSOP6_Nexperia_SOT457", "D_TSSOP6_Nexperia_SOT363-3", "D_SC-70_Nexperia_SOT323", "D_SC-70_Nexperia_SOT323-1", "D_SOT666_Nexperia_SOT666"],
+]
