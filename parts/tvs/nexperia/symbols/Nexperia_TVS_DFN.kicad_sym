@@ -1,0 +1,4212 @@
+(kicad_symbol_lib
+	(version 20231120)
+	(generator "gigalib")
+	(generator_version "1.0")
+	(symbol "D_TVS_Uni_K1_A2"
+		(pin_numbers hide)
+		(pin_names (offset 1.016) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "D_TVS_Uni_K1_A2"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Unidirectional TVS diode"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode transient suppressor"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "D_TVS_Uni_K1_A2_0_1"
+			(polyline (pts (xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -1.778 -1.27))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.27 0) (xy -1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+		)
+		(symbol "D_TVS_Uni_K1_A2_1_1"
+			(pin passive line (at -3.81 0 0) (length 2.54)
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 2.54)
+				(name "A" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+		)
+	)
+	(symbol "D_TVS_Bi_A11_A22"
+		(pin_numbers hide)
+		(pin_names (offset 1.016) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "D_TVS_Bi_A11_A22"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Bidirectional TVS diode"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode transient suppressor"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "D_TVS_Bi_A11_A22_0_1"
+			(polyline (pts (xy -2.54 1.27) (xy -2.54 -1.27) (xy 0 0) (xy -2.54 1.27))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 2.54 1.27) (xy 2.54 -1.27) (xy 0 0) (xy 2.54 1.27))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+		)
+		(symbol "D_TVS_Bi_A11_A22_1_1"
+			(pin passive line (at -3.81 0 0) (length 1.27)
+				(name "A1" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 1.27)
+				(name "A2" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+		)
+	)
+	(symbol "D_TVS_Uni_A1-2_K3"
+		(pin_numbers hide)
+		(pin_names (offset 1.016) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "D_TVS_Uni_A1-2_K3"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Unidirectional TVS diode"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode transient suppressor"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "D_TVS_Uni_A1-2_K3_0_1"
+			(polyline (pts (xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -1.778 -1.27))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.27 0) (xy -1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+		)
+		(symbol "D_TVS_Uni_A1-2_K3_1_1"
+			(pin passive line (at 3.81 0 180) (length 2.54)
+				(name "A" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 2.54) hide
+				(name "A" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -3.81 0 0) (length 2.54)
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+		)
+	)
+	(symbol "D_TVS_Uni_K1-2_A3"
+		(pin_numbers hide)
+		(pin_names (offset 1.016) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "D_TVS_Uni_K1-2_A3"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Unidirectional TVS diode"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode transient suppressor"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "D_TVS_Uni_K1-2_A3_0_1"
+			(polyline (pts (xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -1.778 -1.27))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.27 0) (xy -1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+		)
+		(symbol "D_TVS_Uni_K1-2_A3_1_1"
+			(pin passive line (at -3.81 0 0) (length 2.54)
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -3.81 0 0) (length 2.54) hide
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 2.54)
+				(name "A" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+		)
+	)
+	(symbol "D_TVS_Uni_A1-2-3-7_K4-5-6"
+		(pin_numbers hide)
+		(pin_names (offset 1.016) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "D_TVS_Uni_A1-2-3-7_K4-5-6"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Unidirectional TVS diode"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode transient suppressor"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "D_TVS_Uni_A1-2-3-7_K4-5-6_0_1"
+			(polyline (pts (xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -1.778 -1.27))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.27 0) (xy -1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+		)
+		(symbol "D_TVS_Uni_A1-2-3-7_K4-5-6_1_1"
+			(pin passive line (at 3.81 0 180) (length 2.54)
+				(name "A" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 2.54) hide
+				(name "A" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 2.54) hide
+				(name "A" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -3.81 0 0) (length 2.54)
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -3.81 0 0) (length 2.54) hide
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -3.81 0 0) (length 2.54) hide
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 2.54) hide
+				(name "A" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27))))
+			)
+		)
+	)
+	(symbol "PTVS15VZ1UPC"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS15VZ1UPC"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN1610-2_Nexperia_SOD1610-1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS15VZ1UPC.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 15 V standoff, DFN1610-2 (SOD1610-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "15V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS15VZ1UPC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "15 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "16 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "18.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "48 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.5 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1610-2 (SOD1610-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN1610-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS20VZ1UPC"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS20VZ1UPC"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN1610-2_Nexperia_SOD1610-1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS20VZ1UPC.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 20 V standoff, DFN1610-2 (SOD1610-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS20VZ1UPC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "22 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "24.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "38 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.5 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1610-2 (SOD1610-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN1610-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS24VZ1UPC"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS24VZ1UPC"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN1610-2_Nexperia_SOD1610-1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS24VZ1UPC.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 24 V standoff, DFN1610-2 (SOD1610-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "24V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS24VZ1UPC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "24 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "26 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "33 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.5 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1610-2 (SOD1610-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN1610-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS28VZ1UPC"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS28VZ1UPC"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN1610-2_Nexperia_SOD1610-1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS28VZ1UPC.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 28 V standoff, DFN1610-2 (SOD1610-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "28V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS28VZ1UPC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "28 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "34.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "30 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.5 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1610-2 (SOD1610-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN1610-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS36VZ1UPC"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS36VZ1UPC"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN1610-2_Nexperia_SOD1610-1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS36VZ1UPC.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 36 V standoff, DFN1610-2 (SOD1610-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "36V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS36VZ1UPC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "36 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "40 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "45 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "22 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.5 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1610-2 (SOD1610-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN1610-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS48VZ1UPC"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS48VZ1UPC"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN1610-2_Nexperia_SOD1610-1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS48VZ1UPC.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 48 V standoff, DFN1610-2 (SOD1610-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "48V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS48VZ1UPC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "48 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "53 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "59 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "16 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.5 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1610-2 (SOD1610-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN1610-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS4V8Z1UPC"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS4V8Z1UPC"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN1610-2_Nexperia_SOD1610-1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS4V8Z1UPC.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 4.8 V standoff, DFN1610-2 (SOD1610-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "4.8V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS4V8Z1UPC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "4.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "5.1 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "150 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "1 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1610-2 (SOD1610-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN1610-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS5V0Z1UPC"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS5V0Z1UPC"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN1610-2_Nexperia_SOD1610-1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS5V0Z1UPC.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 5 V standoff, DFN1610-2 (SOD1610-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "5V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS5V0Z1UPC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "5.1 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "159 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "1 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1610-2 (SOD1610-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN1610-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS5V5Z1UPC"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS5V5Z1UPC"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN1610-2_Nexperia_SOD1610-1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS5V5Z1UPC.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 5.5 V standoff, DFN1610-2 (SOD1610-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "5.5V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS5V5Z1UPC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "5.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "6.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "140 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "1 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1610-2 (SOD1610-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN1610-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS6V3Z1UPC"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS6V3Z1UPC"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN1610-2_Nexperia_SOD1610-1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS6V3Z1UPC.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 6.3 V standoff, DFN1610-2 (SOD1610-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "6.3V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS6V3Z1UPC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "6.3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "6.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "140 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "1 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1610-2 (SOD1610-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN1610-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS3V3D1BAL"
+		(extends "D_TVS_Bi_A11_A22")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS3V3D1BAL"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN1006-2_Bidirectional_Nexperia_SOD882"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS3V3D1BAL.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, bidirectional, 3.3 V standoff, DFN1006-2 (SOD882)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "3.3V Bi"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS3V3D1BAL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "bidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "3.3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "34 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.05 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:A1 2:A2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006-2 (SOD882)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "AEC-Q101"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode bidirectional Nexperia DFN1006-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS4V5D1BL"
+		(extends "D_TVS_Bi_A11_A22")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS4V5D1BL"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN1006-2_Bidirectional_Nexperia_SOD882"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS4V5D1BL.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, bidirectional, 4.5 V standoff, DFN1006-2 (SOD882)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "4.5V Bi"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS4V5D1BL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "bidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "4.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "34 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.05 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:A1 2:A2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006-2 (SOD882)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode bidirectional Nexperia DFN1006-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS4V5D1BL-Q"
+		(extends "D_TVS_Bi_A11_A22")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS4V5D1BL-Q"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN1006-2_Bidirectional_Nexperia_SOD882"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS4V5D1BL-Q.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, bidirectional, 4.5 V standoff, DFN1006-2 (SOD882)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "4.5V Bi"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS4V5D1BL-Q"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "bidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "4.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "34 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.05 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:A1 2:A2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006-2 (SOD882)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "AEC-Q101"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode bidirectional Nexperia DFN1006-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS5V5D1BL"
+		(extends "D_TVS_Bi_A11_A22")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS5V5D1BL"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN1006-2_Bidirectional_Nexperia_SOD882"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS5V5D1BL.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, bidirectional, 5.5 V standoff, DFN1006-2 (SOD882)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "5.5V Bi"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS5V5D1BL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "bidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "5.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "5.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "6.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "7.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "1 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:A1 2:A2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006-2 (SOD882)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode bidirectional Nexperia DFN1006-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS5V5D1BL-Q"
+		(extends "D_TVS_Bi_A11_A22")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS5V5D1BL-Q"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN1006-2_Bidirectional_Nexperia_SOD882"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS5V5D1BL-Q.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, bidirectional, 5.5 V standoff, DFN1006-2 (SOD882)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "5.5V Bi"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS5V5D1BL-Q"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "bidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "5.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "5.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "6.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "7.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "40 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "1 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:A1 2:A2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006-2 (SOD882)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "AEC-Q101"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode bidirectional Nexperia DFN1006-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS20VD1UL"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS20VD1UL"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN1006-2_Nexperia_SOD882P-1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS20VD1UL.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 20 V standoff, 26 V clamping at  A, DFN1006-2 (SOD882P-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS20VD1UL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "22 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vclamp max" "26 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "30 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.5 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006-2 (SOD882P-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN1006-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS5V0D1UCL"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS5V0D1UCL"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN1006-2_Nexperia_SOD882P-1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS5V0D1UCL.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 5 V standoff, DFN1006-2 (SOD882P-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "5V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS5V0D1UCL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "5.1 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "65 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "1 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006-2 (SOD882P-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN1006-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS5V0Z1UCL"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS5V0Z1UCL"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN1006-2_Nexperia_SOD882P-1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS5V0Z1UCL.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 5 V standoff, DFN1006-2 (SOD882P-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "5V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS5V0Z1UCL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "5.1 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "44 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "1 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006-2 (SOD882P-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN1006-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS6V3D1UCL"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS6V3D1UCL"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN1006-2_Nexperia_SOD882P-1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS6V3D1UCL.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 6.3 V standoff, DFN1006-2 (SOD882P-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "6.3V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS6V3D1UCL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "6.3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "6.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "56 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "1 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006-2 (SOD882P-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN1006-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS6V3Z1UCL"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS6V3Z1UCL"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN1006-2_Nexperia_SOD882P-1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS6V3Z1UCL.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 6.3 V standoff, DFN1006-2 (SOD882P-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "6.3V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS6V3Z1UCL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "6.3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "6.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "40 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "1 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006-2 (SOD882P-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN1006-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS10VZ1USK"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS10VZ1USK"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DSN1608-2_Nexperia_SOD964"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS10VZ1USK.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 10 V standoff, 220 W (10/1000 us), 18.2 V clamping at 12.5 A, DSN1608-2 (SOD964)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "10V 220W Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS10VZ1USK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "10 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "11.1 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "12 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "12.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vclamp max" "18.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 10/1000us" "12.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "75 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ppp 10/1000us" "220 W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.2 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DSN1608-2 (SOD964)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DSN1608-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS12VZ1USK"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS12VZ1USK"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DSN1608-2_Nexperia_SOD964"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS12VZ1USK.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 12 V standoff, 230 W (10/1000 us), 21.8 V clamping at 10.5 A, DSN1608-2 (SOD964)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "12V 230W Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS12VZ1USK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "12 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "13.3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "14.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "15.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vclamp max" "21.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 10/1000us" "10.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "65 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ppp 10/1000us" "230 W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.2 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DSN1608-2 (SOD964)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DSN1608-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS15VZ1USK"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS15VZ1USK"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DSN1608-2_Nexperia_SOD964"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS15VZ1USK.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 15 V standoff, 27.4 V clamping at 7.5 A, DSN1608-2 (SOD964)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "15V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS15VZ1USK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "15 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "16.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "18 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "19.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vclamp max" "27.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 10/1000us" "7.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "52 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.2 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DSN1608-2 (SOD964)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DSN1608-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS18VZ1USK"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS18VZ1USK"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DSN1608-2_Nexperia_SOD964"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS18VZ1USK.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 18 V standoff, 210 W (10/1000 us), 32.8 V clamping at 6.4 A, DSN1608-2 (SOD964)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "18V 210W Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS18VZ1USK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "18 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "21.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "23.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vclamp max" "32.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 10/1000us" "6.4 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "41 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ppp 10/1000us" "210 W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.2 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DSN1608-2 (SOD964)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DSN1608-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS20VZ1USK"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS20VZ1USK"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DSN1608-2_Nexperia_SOD964"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS20VZ1USK.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 20 V standoff, 220 W (10/1000 us), 36.9 V clamping at 6 A, DSN1608-2 (SOD964)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 220W Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS20VZ1USK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "22.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "23.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "25.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vclamp max" "36.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 10/1000us" "6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "41 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ppp 10/1000us" "220 W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.2 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DSN1608-2 (SOD964)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DSN1608-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS22VZ1USK"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS22VZ1USK"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DSN1608-2_Nexperia_SOD964"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS22VZ1USK.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 22 V standoff, 39.5 V clamping at 5.3 A, DSN1608-2 (SOD964)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "22V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS22VZ1USK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "22 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "24.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "25.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "26.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vclamp max" "39.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 10/1000us" "5.3 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "39 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.2 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DSN1608-2 (SOD964)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DSN1608-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS26VZ1USK"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS26VZ1USK"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DSN1608-2_Nexperia_SOD964"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS26VZ1USK.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 26 V standoff, 46 V clamping at 4.5 A, DSN1608-2 (SOD964)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "26V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS26VZ1USK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "26 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "28.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "31.1 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "33.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vclamp max" "46 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 10/1000us" "4.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "32 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.2 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DSN1608-2 (SOD964)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DSN1608-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS5V0Z1USK"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS5V0Z1USK"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DSN1608-2_Nexperia_SOD964"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS5V0Z1USK.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 5 V standoff, 12 V clamping at 20 A, DSN1608-2 (SOD964)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "5V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS5V0Z1USK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "6.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "7.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vclamp max" "12 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 10/1000us" "20 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "80 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "1 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DSN1608-2 (SOD964)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DSN1608-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS5V0Z1USKP"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS5V0Z1USKP"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DSN1608-2_Nexperia_SOD964"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS5V0Z1USKP.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 5 V standoff, 11.4 V clamping at 23 A, DSN1608-2 (SOD964)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "5V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS5V0Z1USKP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "6.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "7.1 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "7.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vclamp max" "11.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 10/1000us" "23 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "100 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "1 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DSN1608-2 (SOD964)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DSN1608-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS7V5Z1USK"
+		(extends "D_TVS_Uni_K1_A2")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS7V5Z1USK"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DSN1608-2_Nexperia_SOD964"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS7V5Z1USK.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 7.5 V standoff, 13.5 V clamping at 17 A, DSN1608-2 (SOD964)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "7.5V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS7V5Z1USK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "7.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "8.33 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "9.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vclamp max" "13.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 10/1000us" "17 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "100 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.2 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DSN1608-2 (SOD964)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DSN1608-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS3V3Z1BSC"
+		(extends "D_TVS_Bi_A11_A22")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS3V3Z1BSC"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DSN1006-2_Bidirectional_Nexperia_SOD993B"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS3V3Z1BSC.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, bidirectional, 3.3 V standoff, DSN1006-2 (SOD993B)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "3.3V Bi"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS3V3Z1BSC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "bidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "3.3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "3.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "4.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "6.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.1 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:A1 2:A2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DSN1006-2 (SOD993B)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode bidirectional Nexperia DSN1006-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS5V0Z1BSC"
+		(extends "D_TVS_Bi_A11_A22")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS5V0Z1BSC"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DSN1006-2_Bidirectional_Nexperia_SOD993B"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS5V0Z1BSC.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, bidirectional, 5 V standoff, DSN1006-2 (SOD993B)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "5V Bi"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS5V0Z1BSC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "bidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "5.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "6.3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "8.3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.1 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:A1 2:A2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DSN1006-2 (SOD993B)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode bidirectional Nexperia DSN1006-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS10VU1UPA"
+		(extends "D_TVS_Uni_A1-2_K3")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS10VU1UPA"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN2020-3_Nexperia_SOT1061"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVSXU1UPA_SER.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 10 V standoff, 300 W (10/1000 us), 17 V clamping at 17.6 A, DFN2020-3 (SOT1061)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "10V 300W Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS10VU1UPA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "10 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "11.1 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "11.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "12.3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vclamp max" "17 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 10/1000us" "17.6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "148 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ppp 10/1000us" "300 W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.05 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:A 2:A 3:K"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN2020-3 (SOT1061)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "AEC-Q101"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN2020-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS12VU1UPA"
+		(extends "D_TVS_Uni_A1-2_K3")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS12VU1UPA"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN2020-3_Nexperia_SOT1061"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVSXU1UPA_SER.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 12 V standoff, 300 W (10/1000 us), 19.9 V clamping at 15.1 A, DFN2020-3 (SOT1061)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "12V 300W Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS12VU1UPA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "12 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "13.3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "14 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "14.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vclamp max" "19.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 10/1000us" "15.1 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "131 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ppp 10/1000us" "300 W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.05 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:A 2:A 3:K"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN2020-3 (SOT1061)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "AEC-Q101"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN2020-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS15VU1UPA"
+		(extends "D_TVS_Uni_A1-2_K3")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS15VU1UPA"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN2020-3_Nexperia_SOT1061"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVSXU1UPA_SER.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 15 V standoff, 300 W (10/1000 us), 24.4 V clamping at 12.3 A, DFN2020-3 (SOT1061)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "15V 300W Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS15VU1UPA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "15 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "16.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "17.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "18.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vclamp max" "24.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 10/1000us" "12.3 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "111 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ppp 10/1000us" "300 W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.05 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:A 2:A 3:K"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN2020-3 (SOT1061)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "AEC-Q101"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN2020-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS18VU1UPA"
+		(extends "D_TVS_Uni_A1-2_K3")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS18VU1UPA"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN2020-3_Nexperia_SOT1061"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS18VU1UPA.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 18 V standoff, 300 W (10/1000 us), 29.2 V clamping at 10.3 A, DFN2020-3 (SOT1061)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "18V 300W Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS18VU1UPA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "18 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "21 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "22.1 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vclamp max" "29.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 10/1000us" "10.3 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "97 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ppp 10/1000us" "300 W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.05 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:A 2:A 3:K"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN2020-3 (SOT1061)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "AEC-Q101"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN2020-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS20VU1UPA"
+		(extends "D_TVS_Uni_A1-2_K3")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS20VU1UPA"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN2020-3_Nexperia_SOT1061"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS20VU1UPA.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 20 V standoff, 300 W (10/1000 us), 32.5 V clamping at 9.2 A, DFN2020-3 (SOT1061)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 300W Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS20VU1UPA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "22.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "23.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "24.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vclamp max" "32.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 10/1000us" "9.2 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "98.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ppp 10/1000us" "300 W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.05 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:A 2:A 3:K"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN2020-3 (SOT1061)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "AEC-Q101"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN2020-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS22VU1UPA"
+		(extends "D_TVS_Uni_A1-2_K3")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS22VU1UPA"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN2020-3_Nexperia_SOT1061"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS22VU1UPA.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 22 V standoff, 300 W (10/1000 us), 35.5 V clamping at 8.4 A, DFN2020-3 (SOT1061)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "22V 300W Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS22VU1UPA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "22 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "24.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "25.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "26.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vclamp max" "35.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 10/1000us" "8.4 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "88.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ppp 10/1000us" "300 W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.05 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:A 2:A 3:K"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN2020-3 (SOT1061)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "AEC-Q101"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN2020-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS24VU1UPA"
+		(extends "D_TVS_Uni_A1-2_K3")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS24VU1UPA"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN2020-3_Nexperia_SOT1061"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS24VU1UPA.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 24 V standoff, 38.8 V clamping at 7.7 A, DFN2020-3 (SOT1061)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "24V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS24VU1UPA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "24 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "26.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "28.1 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "29.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vclamp max" "38.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 10/1000us" "7.7 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "79 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.05 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:A 2:A 3:K"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN2020-3 (SOT1061)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "AEC-Q101"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN2020-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS26VU1UPA"
+		(extends "D_TVS_Uni_A1-2_K3")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS26VU1UPA"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN2020-3_Nexperia_SOT1061"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVSXU1UPA_SER.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 26 V standoff, 300 W (10/1000 us), 42.1 V clamping at 7 A, DFN2020-3 (SOT1061)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "26V 300W Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS26VU1UPA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "26 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "28.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "30.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "31.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vclamp max" "42.1 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 10/1000us" "7 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "69 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ppp 10/1000us" "300 W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "0.05 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:A 2:A 3:K"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN2020-3 (SOT1061)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "AEC-Q101"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN2020-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS7V5U1UPA"
+		(extends "D_TVS_Uni_A1-2_K3")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS7V5U1UPA"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_DFN2020-3_Nexperia_SOT1061"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVSXU1UPA_SER.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 7.5 V standoff, 300 W (10/1000 us), 12.9 V clamping at 23.3 A, DFN2020-3 (SOT1061)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "7.5V 300W Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS7V5U1UPA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "7.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "8.33 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr typ" "8.77 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "9.21 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vclamp max" "12.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 10/1000us" "23.3 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "178 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ppp 10/1000us" "300 W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "1 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:A 2:A 3:K"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN2020-3 (SOT1061)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "AEC-Q101"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia DFN2020-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS24VZ1UPA"
+		(extends "D_TVS_Uni_K1-2_A3")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS24VZ1UPA"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_HUSON3_Nexperia_SOT1061-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS24VZ1UPA.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 24 V standoff, HUSON3 (SOT1061-3)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "24V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS24VZ1UPA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "24 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "25 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "29 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "150 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "1 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:K 3:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "HUSON3 (SOT1061-3)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia HUSON3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS30VZ1UPA"
+		(extends "D_TVS_Uni_K1-2_A3")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS30VZ1UPA"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_HUSON3_Nexperia_SOT1061-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS30VZ1UPA.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional, 30 V standoff, HUSON3 (SOT1061-3)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS30VZ1UPA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr min" "31 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vbr max" "34.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp 8/20us" "150 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD IEC61000-4-2" "30 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "1 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tj max" "125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:K 3:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "HUSON3 (SOT1061-3)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia HUSON3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PTVS24VZ1UPD"
+		(extends "D_TVS_Uni_A1-2-3-7_K4-5-6")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PTVS24VZ1UPD"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_TVS:D_HWSON6_Nexperia_SOT8044-1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS24VZ1UPD.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TVS diode, unidirectional,  V standoff, HWSON6 (SOT8044-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "V Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PTVS24VZ1UPD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:A 2:A 3:A 4:K 5:K 6:K 7:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "HWSON6 (SOT8044-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "not checked"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "TVS diode unidirectional Nexperia HWSON6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+)

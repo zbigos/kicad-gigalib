@@ -87,6 +87,9 @@ TABLES = {
     "LEDs": ("D_Wurth_LED", ["Colour", "Case", "Luminous intensity", "Forward voltage"],
              ["Colour", "Dominant wavelength", "Luminous intensity", "Forward voltage", "Forward current max",
               "Reverse voltage max", "Viewing angle", "Case", "Series", "Operating temperature"]),
+    "TVS": ("D_TVS_", ["Direction", "Vrwm", "Ppp 10/1000us", "Package"],
+            ["Direction", "Vrwm", "Vbr min", "Vbr typ", "Vbr max", "Vclamp max", "Ipp 10/1000us", "Ipp 8/20us",
+             "Ppp 10/1000us", "ESD IEC61000-4-2", "Ir max", "Tj max", "Package", "Pinout", "Qualification", "Status"]),
 }
 COMMON = ["MPN", "Symbol", "Footprint", "Value", "Spec", "Description", "Keywords",
           "Datasheet", "Manufacturer"]

@@ -168,6 +168,17 @@ params = [
   { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
 ]
 
+[tvs]
+bases = ["D_TVS_"]
+package = "Footprint"
+params = [
+  { name = "Direction", field = "Direction", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Vrwm", field = "Vrwm", unit = "V", rule = "equal", tol = 0.1, weight = 4, required = true },
+  { name = "Peak power", field = "Ppp 10/1000us", unit = "W", rule = "min", weight = 2 },
+  { name = "Clamping voltage", field = "Vclamp max", unit = "V", rule = "max", weight = 2 },
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4 },
+]
+
 [mosfet]
 bases = ["Q_"]
 package = "Footprint"
