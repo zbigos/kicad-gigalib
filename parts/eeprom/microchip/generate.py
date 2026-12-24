@@ -51,11 +51,10 @@ def pins(d: dict, pinout: str, version: str, thermal: bool) -> list:
 
 def main() -> None:
     d = load()
-    label = ("EEPROM", d["manufacturer"], "2 kbit")         # in the symbols and on the board
-    ic.write_footprints(HERE, FPLIB, d["packages"], "Microchip", label)
+    ic.write_footprints(HERE, FPLIB, d["packages"], "Microchip")
     bases, bodies, parts = {}, "", ""
     rows = list(part_numbers(d))
-    art = "".join(ic.text(s, 0, 0.5 + i, 1) for i, s in enumerate(label))
+    art = "".join(ic.text(s, 0, 0.5 + i, 1) for i, s in enumerate(("EEPROM", d["manufacturer"], "2 kbit")))
     for mpn, series, version, key, temp, pinout in rows:
         p, v, s = d["packages"][key], d["versions"][version], d["series"][series]
         shown, free = pins(d, pinout, version, "ep" in p)

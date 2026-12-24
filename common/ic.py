@@ -98,11 +98,7 @@ def thermal_text(p: dict, num: str) -> str:
                          f"\t\t(layers \"F.Paste\") (roundrect_rratio 0.04) (uuid {g.q(g.uid())}))\n" for x, y, a, b in p["paste"])
 
 
-LINE = 1.2                              # mm between the lines of a label
-
-
-def footprint(p: dict, vendor: str, models: str, label: tuple = ()) -> str:
-    """label: lines of text on the silkscreen below the part."""
+def footprint(p: dict, vendor: str, models: str) -> str:
     name, dip = p["name"], p["style"] == "dip"
     g.uid_scope(name)
     bx, by = p["body"]
@@ -137,22 +133,20 @@ def footprint(p: dict, vendor: str, models: str, label: tuple = ()) -> str:
     return (f"(footprint {g.q(name)}\n\t(version {g.FP_VERSION})\n\t(generator {g.q(g.GENERATOR)})\n"
             f"\t(generator_version \"1.0\")\n\t(layer \"F.Cu\")\n\t(descr {g.q(descr)})\n\t(tags {g.q(p['title'])})\n"
             f"\t(attr {'through_hole' if dip else 'smd'})\n"
-            + g.fp_text("Reference", "REF**", cy0 - 0.8, "F.SilkS")
-            + g.fp_text("Value", name, cy1 + 0.8 + LINE * len(label), "F.Fab")
-            + "".join(g.fp_text("user", line, cy1 + 0.7 + LINE * i, "F.SilkS") for i, line in enumerate(label))
+            + g.fp_text("Reference", "REF**", cy0 - 0.8, "F.SilkS") + g.fp_text("Value", name, cy1 + 0.8, "F.Fab")
             + ref + fab + silk + crt + pad_text
             + f"\t(model {g.q(models + '/' + name + '.step')}\n"
               f"\t\t(offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))\n)\n")
 
 
-def write_footprints(here: Path, lib: str, packages: dict, vendor: str, label: tuple = ()) -> None:
+def write_footprints(here: Path, lib: str, packages: dict, vendor: str) -> None:
     folder = here / "footprints" / f"{lib}.pretty"
     folder.mkdir(parents=True, exist_ok=True)
     for old in folder.glob("*.kicad_mod"):
         old.unlink()
     models = f"${{GIGALIB_DIR}}/{here.relative_to(Path(__file__).resolve().parents[1]).as_posix()}/3dmodels/{lib}.3dshapes"
     for p in packages.values():
-        (folder / f"{p['name']}.kicad_mod").write_text(footprint(p, vendor, models, label), encoding="utf-8")
+        (folder / f"{p['name']}.kicad_mod").write_text(footprint(p, vendor, models), encoding="utf-8")
 
 
 # ---------------------------------------------------------------- 3D models --
