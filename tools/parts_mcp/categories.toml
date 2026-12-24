@@ -364,3 +364,14 @@ params = [
   { name = "Power", field = "Ptot max", unit = "W", rule = "min", weight = 3 },
   { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4 },
 ]
+
+[switching]
+bases = ["D_Switching_"]
+package = "Footprint"
+params = [
+  { name = "Configuration", field = "Configuration", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Vr", field = "Vr max", unit = "V", rule = "min", weight = 4, required = true },
+  { name = "Current", field = "If max", unit = "A", rule = "min", weight = 3 },
+  { name = "trr", field = "trr max", unit = "s", rule = "max", weight = 2 },
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4 },
+]

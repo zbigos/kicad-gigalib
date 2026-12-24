@@ -1,0 +1,188 @@
+mpn,package,config,vr_V,if_mA,ifsm_A,ifrm_mA,vf_mV,ir_nA,trr_ns,cd_pF,qualification,pinout,datasheet
+1PS300,SOT323,dual common anode,80,,4,500,,,,,,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/1PS300.pdf
+1PS300-Q,SOT323,dual common anode,80,,4,500,,,,,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/1PS300-Q.pdf
+1PS301,SOT323,dual common cathode,80,,4,500,,,,,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/1PS301.pdf
+1PS301-Q,SOT323,dual common cathode,80,,4,500,,,,,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/1PS301-Q.pdf
+1PS302,SOT323,dual series,80,,4,500,,,,,,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/1PS302.pdf
+1PS302-Q,SOT323,dual series,80,200,4,500,1000@IF=50mA,500@VR=80V,4,1.5,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/1PS302-Q.pdf
+BAL74,SOT23,single,50,,4,500,,,,,AEC-Q101,1:NC 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/BAL74.pdf
+BAL74-Q,SOT23,single,50,,4,500,,,,,AEC-Q101,1:NC 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/BAL74-Q.pdf
+BAL99,SOT23,single,70,,4,500,,,,,AEC-Q101,1:NC 2:K 3:A,https://assets.nexperia.com/documents/data-sheet/BAL99.pdf
+BAL99-Q,SOT23,single,70,,4,500,,,,,AEC-Q101,1:NC 2:K 3:A,https://assets.nexperia.com/documents/data-sheet/BAL99-Q.pdf
+BAS101,SOT23,single,300,,9,1000,,,,,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS101.pdf
+BAS101-Q,SOT23,single,300,200,14.1,1000,1100@IF=100mA,150@VR=250V,50,2,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS101-Q.pdf
+BAS101S,SOT23,dual series,300,,9,1000,,,,,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAS101S.pdf
+BAS101S-Q,SOT23,dual series,300,200,14.1,1000,1100@IF=100mA,150@VR=250V,50,2,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAS101S-Q.pdf
+BAS116,SOT23,single,75,215,4,500,1000@IF=10mA,5@VR=75V,3000,2,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS116.pdf
+BAS116-Q,SOT23,single,75,200,4,500,1000@IF=10mA,5@VR=75V,50,5,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS116-Q.pdf
+BAS116DY,SOT363-3,dual isolated,75,,10,1000,1000@IF=10mA,5@VR=75V,,,,1:A1 2:NC 3:K2 4:A2 5:NC 6:K1,https://assets.nexperia.com/documents/data-sheet/BAS116DY.pdf
+BAS116GW,SOD123,single,75,215,4,500,1250@IF=150mA,5@VR=75V,3000,2,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS116GW.pdf
+BAS116GW-Q,SOD123,single,75,215,4,500,1250@IF=150mA,5@VR=75V,3000,2,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS116GW-Q.pdf
+BAS116H,SOD123F,single,75,215,4,500,1000@IF=10mA,5@VR=75V,3000,2,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS116H.pdf
+BAS116H-Q,SOD123F,single,75,,4,500,,,,,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS116H-Q.pdf
+BAS116L,SOD882,single,75,325,4,700,1000@IF=10mA,5@VR=75V,3000,2,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS116L.pdf
+BAS116L-Q,SOD882,single,75,325,4,700,1000@IF=10mA,5@VR=75V,3000,1.5,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS116L-Q.pdf
+BAS116LS,SOD882BD,single,75,,4,700,,,,,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS116LS.pdf
+BAS116LS-Q,SOD882BD,single,75,,4,700,,,,,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS116LS-Q.pdf
+BAS116QA,SOT1215,single,75,300,4,700,1000@IF=10mA,5@VR=75V,3000,2,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS116QA.pdf
+BAS116QA-Q,SOT1215,single,75,,4,700,,,,,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS116QA-Q.pdf
+BAS116VY,SOT363-3,triple isolated,75,,10,1000,1000@IF=10mA,5@VR=75V,,,,1:A1 2:A2 3:A3 4:K3 5:K2 6:K1,https://assets.nexperia.com/documents/data-sheet/BAS116VY.pdf
+BAS16,SOT23,single,100,,4,500,,,,,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS16.pdf
+BAS16-Q,SOT23,single,100,215,4,500,1000@IF=50mA,500@VR=80V,4,1.5,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS16-Q.pdf
+BAS16DY,SOT363-3,dual isolated,100,110,10,700,1000@IF=50mA,500@VR=80V,4,1.5,,1:A1 2:NC 3:K2 4:A2 5:NC 6:K1,https://assets.nexperia.com/documents/data-sheet/BAS16DY.pdf
+BAS16GW,SOD123,single,100,,4,500,,,,,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS16GW.pdf
+BAS16GW-Q,SOD123,single,100,215,4,500,1250@IF=150mA,500@VR=80V,4,1.5,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS16GW-Q.pdf
+BAS16H,SOD123F,single,100,,4,500,,,,,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS16H.pdf
+BAS16H-Q,SOD123F,single,100,215,4,500,1000@IF=50mA,500@VR=80V,4,1.5,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS16H-Q.pdf
+BAS16J,SOD323F,single,100,,4,500,,,,,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS16J.pdf
+BAS16J-Q,SOD323F,single,100,250,4,500,1000@IF=50mA,500@VR=80V,4,1.5,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS16J-Q.pdf
+BAS16L,SOD882,single,100,,4,500,,,,,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS16L.pdf
+BAS16L-Q,SOD882,single,100,215,4,500,1000@IF=50mA,500@VR=80V,4,1.5,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS16L-Q.pdf
+BAS16LD,SOD882D,single,100,,4,500,,,,,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS16LD.pdf
+BAS16LD-Q,SOD882D,single,100,215,4,500,1000@IF=50mA,500@VR=80V,4,1.5,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS16LD-Q.pdf
+BAS16LS,SOD882BD,single,100,,4,500,,,,,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS16LS.pdf
+BAS16LS-Q,SOD882BD,single,100,215,4,500,1250@IF=150mA,500@VR=80V,4,1.5,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS16LS-Q.pdf
+BAS16QA,SOT1215,single,100,,4,700,,,,,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS16QA.pdf
+BAS16TH,SOT23,single,100,,4,500,,,,,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS16TH.pdf
+BAS16TH-Q,SOT23,single,100,,4,500,,,,,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS16TH-Q.pdf
+BAS16VV,SOT666,triple isolated,100,,4,500,,,,,,1:A1 2:A2 3:A3 4:K3 5:K2 6:K1,https://assets.nexperia.com/documents/data-sheet/BAS16VV.pdf
+BAS16VY,SOT363-3,triple isolated,100,,4,500,,,,,,1:A1 2:A2 3:A3 4:K3 5:K2 6:K1,https://assets.nexperia.com/documents/data-sheet/BAS16VY.pdf
+BAS16VY-Q,SOT363-3,triple isolated,100,200,4,500,1000@IF=50mA,500@VR=80V,4,1.5,AEC-Q101,1:A1 2:A2 3:A3 4:K3 5:K2 6:K1,https://assets.nexperia.com/documents/data-sheet/BAS16VY-Q.pdf
+BAS16W,SOT323,single,100,,4,500,,,,,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS16W.pdf
+BAS16W-Q,SOT323,single,100,175,4,500,1000@IF=50mA,500@VR=80V,4,1.5,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS16W-Q.pdf
+BAS19,SOT23,single,100,,9,625,,,,,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS19.pdf
+BAS19-Q,SOT23,single,100,200,14.1,625,1000@IF=100mA,100@VR=100V,50,5,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS19-Q.pdf
+BAS20,SOT23,single,90,,10,600,,,,,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS20.pdf
+BAS20-Q,SOT23,single,150,200,14.1,625,1000@IF=100mA,100@VR=150V,50,5,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS20-Q.pdf
+BAS21,SOT23,single,200,,9,625,,,,,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS21.pdf
+BAS21-Q,SOT23,single,200,200,14.1,625,1000@IF=100mA,100@VR=200V,50,5,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS21-Q.pdf
+BAS21AVD,SOT457,triple isolated,200,,16,1000,,,,,,1:A1 2:A2 3:A3 4:K3 5:K2 6:K1,https://assets.nexperia.com/documents/data-sheet/BAS21AVD.pdf
+BAS21AVD-Q,SOT457,triple isolated,200,200,9.4,1000,1000@IF=100mA,100@VR=200V,50,,AEC-Q101,1:A1 2:A2 3:A3 4:K3 5:K2 6:K1,https://assets.nexperia.com/documents/data-sheet/BAS21AVD-Q.pdf
+BAS21AW,SOT323,dual common anode,250,,9,625,,,,,,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAS21AW.pdf
+BAS21AW-Q,SOT323,dual common anode,250,225,14.1,625,1250@IF=200mA,100@VR=200V,50,2,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAS21AW-Q.pdf
+BAS21GW,SOD123,single,200,,9,625,,,,,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS21GW.pdf
+BAS21GW-Q,SOD123,single,200,225,14.1,625,1250@IF=200mA,100@VR=200V,50,2,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS21GW-Q.pdf
+BAS21H,SOD123F,single,200,,9,625,,,,,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS21H.pdf
+BAS21H-Q,SOD123F,single,200,200,9,625,1000@IF=100mA,100@VR=200V,50,5,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS21H-Q.pdf
+BAS21J,SOD323F,single,300,,3,1000,,,,,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS21J.pdf
+BAS21LD,SOD882D,single,200,,9,900,,,,,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS21LD.pdf
+BAS21LD-Q,SOD882D,single,200,200,9.4,900,1250@IF=200mA,100@VR=200V,50,5,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS21LD-Q.pdf
+BAS21LL,SOD882,single,200,,9,900,,,,,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS21LL.pdf
+BAS21LL-Q,SOD882,single,200,330,9.4,900,1250@IF=200mA,100@VR=200V,50,2,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS21LL-Q.pdf
+BAS21LS-Q,SOD882BD,single,200,250,9.5,1000,1250@IF=200mA,100@VR=200V,50,2,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS21LS-Q.pdf
+BAS21PG,SOT353,dual isolated,250,,9,625,,,,,AEC-Q101,1:A1 2:NC 3:A2 4:K2 5:K1,https://assets.nexperia.com/documents/data-sheet/BAS21PG.pdf
+BAS21PG-Q,SOT353,dual isolated,250,225,9.4,625,1250@IF=200mA,100@VR=200V,50,2,AEC-Q101,1:A1 2:NC 3:A2 4:K2 5:K1,https://assets.nexperia.com/documents/data-sheet/BAS21PG-Q.pdf
+BAS21QA,SOT1215,single,200,,9,900,,,,,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS21QA.pdf
+BAS21QA-Q,SOT1215,single,200,300,9.4,900,1250@IF=200mA,100@VR=200V,50,2,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS21QA-Q.pdf
+BAS21SW,SOT323,dual series,250,,14.1,625,,,,,,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAS21SW.pdf
+BAS21SW-Q,SOT323,dual series,250,225,,,1000@IF=100mA,100@VR=200V,50,2,,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAS21SW-Q.pdf
+BAS21TH,SOT23,single,200,,9,625,,,,,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS21TH.pdf
+BAS21TH-Q,SOT23,single,200,200,9,625,1250@IF=200mA,100@VR=200V,50,5,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS21TH-Q.pdf
+BAS21VD,SOT457,triple isolated,200,,9.4,1000,,,,,AEC-Q101,1:K1 2:K2 3:K3 4:A3 5:A2 6:A1,https://assets.nexperia.com/documents/data-sheet/BAS21VD.pdf
+BAS21VD-Q,SOT457,triple isolated,200,200,9.4,1000,1000@IF=100mA,100@VR=200V,50,5,AEC-Q101,1:K1 2:K2 3:K3 4:A3 5:A2 6:A1,https://assets.nexperia.com/documents/data-sheet/BAS21VD-Q.pdf
+BAS21W,SOT323,single,250,,9,625,,,,,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS21W.pdf
+BAS21W-Q,SOT323,single,250,250,14.1,625,1000@IF=100mA,100@VR=200V,50,2,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS21W-Q.pdf
+BAS28,SOT143B,dual isolated,75,,4,500,,,,,AEC-Q101,1:K1 2:K2 3:A2 4:A1,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+BAS28-Q,SOT143B,dual isolated,75,,4,500,,,,,AEC-Q101,1:K1 2:K2 3:A2 4:A1,https://assets.nexperia.com/documents/data-sheet/BAS28-Q.pdf
+BAS29,SOT23,dual common anode,90,250,10,600,1000@IF=200mA,100@VR=90V,50,35,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAS35.pdf
+BAS29-Q,SOT23,single,90,,10,600,,,,,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS29-Q.pdf
+BAS30LS-Q,SOD882BD,single,300,,9.5,1000,,,,,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS30LS-Q.pdf
+BAS31,SOT23,dual series,90,250,10,600,1000@IF=200mA,100@VR=90V,50,35,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAS31.pdf
+BAS31-Q,SOT23,dual series,90,,10,600,,,,,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAS31-Q.pdf
+BAS316,SOD323,single,100,250,4,500,1000@IF=50mA,500@VR=80V,4,1.5,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS316.pdf
+BAS316-Q,SOD323,single,100,250,4,500,1000@IF=50mA,500@VR=80V,4,1.5,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS316-Q.pdf
+BAS321,SOD323,single,200,250,9,625,1000@IF=100mA,100@VR=200V,50,2,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS321.pdf
+BAS321-Q,SOD323,single,200,250,14.1,625,1000@IF=100mA,100@VR=200V,50,2,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS321-Q.pdf
+BAS321J,SOD323F,single,200,250,13,625,1250@IF=200mA,100@VR=200V,50,2,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS321J.pdf
+BAS321J-Q,SOD323F,single,200,250,14.1,625,1250@IF=200mA,100@VR=200V,50,2,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS321J-Q.pdf
+BAS32L,SOD80C,single,75,,,,,,,,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS32L.pdf
+BAS35,SOT23,dual common anode,90,250,10,600,1000@IF=200mA,100@VR=90V,50,35,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAS35.pdf
+BAS35-Q,SOT23,dual common anode,90,,10,600,,,,,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAS35-Q.pdf
+BAS416,SOD323,single,75,200,4,500,1000@IF=10mA,5@VR=75V,3000,2,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS416.pdf
+BAS516,SOD523,single,100,250,4,500,1000@IF=50mA,500@VR=80V,4,1,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS516.pdf
+BAS516-Q,SOD523,single,100,250,4,500,1000@IF=50mA,500@VR=80V,4,1,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS516-Q.pdf
+BAS521,SOD523,single,300,250,4.5,1000,1100@IF=100mA,150@VR=250V,50,5,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS521.pdf
+BAS521-Q,SOD523,single,300,250,4.5,1000,1100@IF=100mA,150@VR=250V,50,5,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS521-Q.pdf
+BAS521B,SOD523,single,200,250,9.4,625,1250@IF=200mA,100@VR=200V,50,2,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS521B.pdf
+BAS521B-Q,SOD523,single,200,250,9.4,625,1250@IF=200mA,100@VR=200V,50,2,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS521B-Q.pdf
+BAS56,SOT143B,dual isolated,60,200,9,,1000@IF=200mA,100@VR=60V,6,2.5,AEC-Q101,1:K1 2:K2 3:A2 4:A1,https://assets.nexperia.com/documents/data-sheet/BAS56.pdf
+BAS716,SOD523,single,75,200,4,500,1000@IF=10mA,5@VR=75V,3000,2,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS716.pdf
+BAS716-Q,SOD523,single,75,200,4,500,1000@IF=10mA,5@VR=75V,50,5,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS716-Q.pdf
+BAV170,SOT23,dual common cathode,75,215,4,500,1000@IF=10mA,5@VR=75V,3000,2,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV170.pdf
+BAV170-Q,SOT23,dual common cathode,75,215,4,500,1000@IF=10mA,5@VR=75V,3000,2,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV170-Q.pdf
+BAV170M,SOT883,dual common cathode,75,320,4,1000,1000@IF=10mA,5@VR=75V,3000,2,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV170M.pdf
+BAV170M-Q,SOT883,dual common cathode,75,,4,1000,,,,,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV170M-Q.pdf
+BAV170QA,SOT1215,dual common cathode,75,320,4,1000,1000@IF=10mA,5@VR=75V,3000,2,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV170QA.pdf
+BAV170QA-Q,SOT1215,dual common cathode,75,320,4,1000,1000@IF=10mA,5@VR=75V,3000,2,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV170QA-Q.pdf
+BAV199,SOT23,dual series,75,160,4,500,1000@IF=10mA,5@VR=75V,3000,2,,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAV199.pdf
+BAV199-Q,SOT23,dual series,75,160,4,500,1000@IF=10mA,5@VR=75V,3000,2,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAV199-Q.pdf
+BAV199QC,SOT8009,dual series,75,215,9.1,1500,1000@IF=10mA,5@VR=75V,3000,,,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAV199QC.pdf
+BAV199QC-Q,SOT8009,dual series,75,215,9.1,1500,1000@IF=10mA,5@VR=75V,3000,,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAV199QC-Q.pdf
+BAV199W,SOT323,dual series,75,135,4,500,1000@IF=10mA,5@VR=75V,3000,2,,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAV199W.pdf
+BAV199W-Q,SOT323,dual series,75,135,4,500,1000@IF=10mA,5@VR=75V,3000,2,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAV199W-Q.pdf
+BAV23,SOT143B,dual isolated,200,225,9,625,1000@IF=100mA,100@VR=200V,50,2,,1:K1 2:K2 3:A2 4:A1,https://assets.nexperia.com/documents/data-sheet/BAV23.pdf
+BAV23-Q,SOT143B,dual isolated,200,225,9.4,625,1000@IF=100mA,100@VR=200V,50,2,AEC-Q101,1:K1 2:K2 3:A2 4:A1,https://assets.nexperia.com/documents/data-sheet/BAV23-Q.pdf
+BAV23A,SOT23,dual common anode,200,225,9,625,1250@IF=200mA,100@VR=200V,50,2,,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAV23A.pdf
+BAV23A-Q,SOT23,dual common anode,200,225,14.1,625,1250@IF=200mA,100@VR=200V,50,2,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAV23A-Q.pdf
+BAV23C,SOT23,dual common cathode,200,225,9,625,1250@IF=200mA,100@VR=200V,50,2,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV23C.pdf
+BAV23C-Q,SOT23,dual common cathode,200,225,14.1,625,1250@IF=200mA,100@VR=200V,50,2,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV23C-Q.pdf
+BAV23QA,SOT1215,dual common cathode,200,330,9,900,1250@IF=200mA,100@VR=200V,50,2,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV23QA.pdf
+BAV23QA-Q,SOT1215,dual common cathode,200,,9,900,,,,,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV23QA-Q.pdf
+BAV23S,SOT23,dual series,200,225,9,625,1000@IF=100mA,100@VR=200V,50,2,,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAV23S.pdf
+BAV23S-Q,SOT23,dual series,200,225,14.1,625,1000@IF=100mA,100@VR=200V,50,2,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAV23S-Q.pdf
+BAV70,SOT23,dual common cathode,100,215,4,450,1000@IF=50mA,2500@VR=75V,4,1.5,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV70.pdf
+BAV70-Q,SOT23,dual common cathode,100,215,4,450,1000@IF=50mA,2500@VR=75V,4,1.5,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV70-Q.pdf
+BAV70M,SOT883,dual common cathode,100,150,4,500,1250@IF=150mA,500@VR=80V,4,1.5,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV70M.pdf
+BAV70M-Q,SOT883,dual common cathode,100,150,4,500,1250@IF=150mA,500@VR=80V,4,1.5,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV70M-Q.pdf
+BAV70QA,SOT1215,dual common cathode,100,300,4,1000,1250@IF=150mA,500@VR=80V,4,1.5,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV70QA.pdf
+BAV70QA-Q,SOT1215,dual common cathode,100,,4,1000,,,,,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV70QA-Q.pdf
+BAV70QB,SOT8015,dual common cathode,100,350,4.4,840,1250@IF=150mA,500@VR=80V,4,,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV70QB.pdf
+BAV70QB-Q,SOT8015,dual common cathode,100,350,4.4,840,1250@IF=150mA,500@VR=80V,4,,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV70QB-Q.pdf
+BAV70S,SOT363-3,quad,100,250,4,450,1000@IF=50mA,2500@VR=75V,4,1.5,,"1:A1 2:A2 3:K3,K4 4:A3 5:A4 6:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV70S.pdf
+BAV70S-Q,SOT363-3,quad,100,250,4,450,1000@IF=50mA,2500@VR=75V,4,1.5,AEC-Q101,"1:A1 2:A2 3:K3,K4 4:A3 5:A4 6:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV70S-Q.pdf
+BAV70SRA,SOT1268,quad,100,355,4,1000,1250@IF=150mA,500@VR=80V,4,1.5,,"1:A1 2:A2 3:K3,K4 4:A3 5:A4 6:K1,K2 7:K1,K2 8:K3,K4",https://assets.nexperia.com/documents/data-sheet/BAV70SRA.pdf
+BAV70SRA-Q,SOT1268,quad,100,,4,1000,,,,,AEC-Q101,"1:A1 2:A2 3:K3,K4 4:A3 5:A4 6:K1,K2 7:K1,K2 8:K3,K4",https://assets.nexperia.com/documents/data-sheet/BAV70SRA-Q.pdf
+BAV70W,SOT323-1,dual common cathode,100,175,4,500,1000@IF=50mA,2500@VR=75V,4,1.5,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV70W.pdf
+BAV70W-Q,SOT323,dual common cathode,100,175,4,500,1000@IF=50mA,2500@VR=75V,4,1.5,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV70W-Q.pdf
+BAV74,SOT23,dual common cathode,50,215,4,450,1000@IF=100mA,100@VR=50V,4,1.5,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV74.pdf
+BAV74-Q,SOT23,dual common cathode,50,215,4,450,1000@IF=100mA,100@VR=50V,4,1.5,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAV74-Q.pdf
+BAV756S,SOT363-3,quad,90,250,4,500,1000@IF=50mA,2500@VR=75V,4,2,,"1:A1 2:K2 3:A2,A3 4:K3 5:A4 6:K1,K4",https://assets.nexperia.com/documents/data-sheet/BAV756S.pdf
+BAV756S-Q,SOT363-3,quad,90,250,4,500,1000@IF=50mA,2500@VR=75V,4,2,AEC-Q101,"1:A1 2:K2 3:A2,A3 4:K3 5:A4 6:K1,K4",https://assets.nexperia.com/documents/data-sheet/BAV756S-Q.pdf
+BAV99,SOT23,dual series,100,215,4,500,1000@IF=50mA,1000@VR=75V,4,1.5,,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAV99.pdf
+BAV99-Q,SOT23,dual series,100,215,4,500,1000@IF=50mA,1000@VR=75V,4,1.5,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAV99-Q.pdf
+BAV99QA,SOT1215,dual series,90,290,4,700,1000@IF=50mA,500@VR=80V,4,2,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAV99QA.pdf
+BAV99QA-Q,SOT1215,dual series,90,290,4,700,1000@IF=50mA,500@VR=80V,4,2,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAV99QA-Q.pdf
+BAV99QB,SOT8015,dual series,90,300,4.7,1000,1000@IF=50mA,500@VR=80V,4,,,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAV99QB.pdf
+BAV99QB-Q,SOT8015,dual series,90,300,4.7,1000,1000@IF=50mA,500@VR=80V,4,,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAV99QB-Q.pdf
+BAV99S,SOT363-3,quad,100,200,4,500,1000@IF=50mA,1000@VR=75V,4,1.5,,"1:A1 2:K2 3:K3,A4 4:A3 5:K4 6:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAV99S.pdf
+BAV99S-Q,SOT363-3,quad,100,200,4,500,1000@IF=50mA,1000@VR=75V,4,1.5,AEC-Q101,"1:A1 2:K2 3:K3,A4 4:A3 5:K4 6:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAV99S-Q.pdf
+BAV99W,SOT323,dual series,100,150,4,500,1000@IF=50mA,1000@VR=75V,4,1.5,,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAV99W.pdf
+BAV99W-Q,SOT323,dual series,100,150,4,500,1000@IF=50mA,1000@VR=75V,4,1.5,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAV99W-Q.pdf
+BAW101,SOT143B,dual isolated,300,250,4.5,625,1100@IF=100mA,150@VR=250V,50,2,AEC-Q101,1:K1 2:K2 3:A2 4:A1,https://assets.nexperia.com/documents/data-sheet/BAW101.pdf
+BAW101-Q,SOT143B,dual isolated,300,250,9.4,625,1100@IF=100mA,150@VR=250V,50,2,AEC-Q101,1:K1 2:K2 3:A2 4:A1,https://assets.nexperia.com/documents/data-sheet/BAW101-Q.pdf
+BAW101S,SOT363-3,dual isolated,300,250,4.5,625,1100@IF=100mA,150@VR=250V,50,2,,1:A1 2:NC 3:K2 4:A2 5:NC 6:K1,https://assets.nexperia.com/documents/data-sheet/BAW101S.pdf
+BAW101S-Q,SOT363,dual isolated,300,250,14.1,625,1100@IF=100mA,150@VR=250V,50,2,AEC-Q101,1:A1 2:NC 3:K2 4:A2 5:NC 6:K1,https://assets.nexperia.com/documents/data-sheet/BAW101S-Q.pdf
+BAW156,SOT23,dual common anode,75,160,4,500,1000@IF=10mA,5@VR=75V,3000,3,,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAW156.pdf
+BAW156-Q,SOT23,dual common anode,75,160,4,500,1000@IF=10mA,5@VR=75V,3000,3,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAW156-Q.pdf
+BAW56,SOT23,dual common anode,90,215,4,500,1000@IF=50mA,1000@VR=75V,4,2,,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAW56.pdf
+BAW56-Q,SOT23,dual common anode,90,215,4,500,1000@IF=50mA,1000@VR=75V,4,2,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAW56-Q.pdf
+BAW56M-Q,SOT883,dual common anode,90,,4,500,,,,,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAW56M-Q.pdf
+BAW56QA,SOT1215,dual common anode,90,180,4,1000,1250@IF=150mA,500@VR=80V,4,2,,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAW56QA.pdf
+BAW56QA-Q,SOT1215,dual common anode,90,,4,1000,,,,,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAW56QA-Q.pdf
+BAW56QB,SOT8015,dual common anode,90,,5,1500,,,,,,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAW56QB.pdf
+BAW56QB-Q,SOT8015,dual common anode,90,,5,1500,,,,,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAW56QB-Q.pdf
+BAW56S,SOT363-3,quad,90,250,4,500,1000@IF=50mA,1000@VR=75V,4,2,,"1:K1 2:K2 3:A3,A4 4:K3 5:K4 6:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAW56S.pdf
+BAW56S-Q,SOT363-3,quad,90,250,4,500,1000@IF=50mA,1000@VR=75V,4,2,AEC-Q101,"1:K1 2:K2 3:A3,A4 4:K3 5:K4 6:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAW56S-Q.pdf
+BAW56SRA,SOT1268,quad,90,375,4,1000,1250@IF=150mA,500@VR=80V,4,2,,"1:K1 2:K2 3:A3,A4 4:K3 5:K4 6:A1,A2 7:A1,A2 8:A3,A4",https://assets.nexperia.com/documents/data-sheet/BAW56SRA.pdf
+BAW56SRA-Q,SOT1268,quad,90,375,4,1000,1250@IF=150mA,500@VR=80V,4,2,AEC-Q101,"1:K1 2:K2 3:A3,A4 4:K3 5:K4 6:A1,A2 7:A1,A2 8:A3,A4",https://assets.nexperia.com/documents/data-sheet/BAW56SRA-Q.pdf
+BAW56W,SOT323-1,dual common anode,90,150,4,500,1000@IF=50mA,1000@VR=75V,4,2,,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAW56W.pdf
+BAW56W-Q,SOT323,dual common anode,90,150,4,500,1000@IF=50mA,1000@VR=75V,4,2,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAW56W-Q.pdf
+MMBD4148,SOT23,single,75,215,,,1000@IF=50mA,500@VR=75V,4,1.5,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/MMBD4148.pdf
+PMBD6050,SOT23,single,70,215,4,500,1000@IF=50mA,100@VR=50V,4,1.5,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/PMBD6050.pdf
+PMBD6100,SOT23,dual common cathode,70,215,4,450,1000@IF=50mA,100@VR=50V,4,1.5,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMBD6100.pdf
+PMBD7000,SOT23,dual series,100,215,4,450,1000@IF=50mA,500@VR=100V,4,1.5,,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/PMBD7000.pdf
+PMBD7100,SOT23,dual common cathode,100,215,4,450,1000@IF=50mA,2500@VR=100V,4,1.5,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMBD7100.pdf
+PMBD914,SOT23,single,100,215,4,500,1000@IF=50mA,1000@VR=75V,4,1.5,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/PMBD914.pdf
+PMBD914-Q,SOT23,single,100,215,4,500,1000@IF=50mA,1000@VR=75V,4,1.5,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/PMBD914-Q.pdf
+PMLL4148L,SOD80C,single,75,200,,,1000@IF=10mA,25@VR=20V,4,4,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMLL4148L_PMLL4448.pdf
+PMLL4448,SOD80C,single,75,200,,,1000@IF=100mA,25@VR=20V,4,4,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMLL4148L_PMLL4448.pdf
