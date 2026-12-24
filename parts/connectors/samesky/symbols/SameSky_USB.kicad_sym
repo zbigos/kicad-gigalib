@@ -1,0 +1,171 @@
+(kicad_symbol_lib
+	(version 20231120)
+	(generator "gigalib")
+	(generator_version "1.0")
+	(symbol "J_USB_C_Receptacle_USB2_14P"
+		(pin_names (offset 1.016))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "J"
+			(at 0 20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "J_USB_C_Receptacle_USB2_14P"
+			(at 0 17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "USB-C receptacle, USB 2.0, 14 contacts, generic"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 0 15.24 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "USB C type-C receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" "USB_C_Receptacle_*"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "J_USB_C_Receptacle_USB2_14P_0_1"
+			(rectangle (start -7.62 12.7) (end 7.62 -15.24)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "J_USB_C_Receptacle_USB2_14P_1_1"
+			(pin passive line (at 10.16 10.16 180) (length 2.54)
+				(name "VBUS" (effects (font (size 1.27 1.27))))
+				(number "A4" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 10.16 180) (length 2.54) hide
+				(name "VBUS" (effects (font (size 1.27 1.27))))
+				(number "A9" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 10.16 180) (length 2.54) hide
+				(name "VBUS" (effects (font (size 1.27 1.27))))
+				(number "B4" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 10.16 180) (length 2.54) hide
+				(name "VBUS" (effects (font (size 1.27 1.27))))
+				(number "B9" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at 10.16 5.08 180) (length 2.54)
+				(name "CC1" (effects (font (size 1.27 1.27))))
+				(number "A5" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at 10.16 2.54 180) (length 2.54)
+				(name "CC2" (effects (font (size 1.27 1.27))))
+				(number "B5" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at 10.16 -2.54 180) (length 2.54)
+				(name "D+" (effects (font (size 1.27 1.27))))
+				(number "A6" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at 10.16 -5.08 180) (length 2.54)
+				(name "D+" (effects (font (size 1.27 1.27))))
+				(number "B6" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at 10.16 -7.62 180) (length 2.54)
+				(name "D-" (effects (font (size 1.27 1.27))))
+				(number "A7" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at 10.16 -10.16 180) (length 2.54)
+				(name "D-" (effects (font (size 1.27 1.27))))
+				(number "B7" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -2.54 -17.78 90) (length 2.54)
+				(name "SHIELD" (effects (font (size 1.27 1.27))))
+				(number "SH" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 2.54 -17.78 90) (length 2.54)
+				(name "GND" (effects (font (size 1.27 1.27))))
+				(number "A1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 2.54 -17.78 90) (length 2.54) hide
+				(name "GND" (effects (font (size 1.27 1.27))))
+				(number "A12" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 2.54 -17.78 90) (length 2.54) hide
+				(name "GND" (effects (font (size 1.27 1.27))))
+				(number "B1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 2.54 -17.78 90) (length 2.54) hide
+				(name "GND" (effects (font (size 1.27 1.27))))
+				(number "B12" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "UJ20-C-R-G-TH-P14"
+		(extends "J_USB_C_Receptacle_USB2_14P")
+		(property "Reference" "J"
+			(at 0 20.32 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "UJ20-C-R-G-TH-P14"
+			(at 0 17.78 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "SameSky_USB:USB_C_Receptacle_SameSky_UJ20-C-R-G-TH-P14"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.sameskydevices.com/product/resource/uj20-c-r-g-th-p14.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "USB-C receptacle, USB 2.0, 14 contacts with CC1 and CC2, upright, right angle, through hole"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "USB-C 2.0 48V 5A"
+			(at 0 15.24 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Same Sky"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "UJ20-C-R-G-TH-P14"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "UJ20"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "USB-C receptacle, USB 2.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "14"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "48 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current" "5 A (power), 1.25 A (CC), 0.25 A (data)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "10000"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold 3 uin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Termination" "through hole"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "PCB thickness" "1.6 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-25 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "USB C type-C receptacle Same Sky CUI UJ20CRGTHP14"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+)

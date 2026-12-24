@@ -49,3 +49,11 @@
 ## SFP connectors and cages
 
 ![SFP connectors and cages](sfp.png)
+
+## USB
+
+![USB-C receptacle, FT232H and TPS25730S](usb.png)
+
+## EEPROM
+
+![EEPROM](eeprom.png)

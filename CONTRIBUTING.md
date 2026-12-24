@@ -42,7 +42,7 @@ the standard library. The rest needs:
    courtyard geometry; `common/chip.py` draws any two-terminal chip;
    `common/polarized.py` has the polarized-capacitor symbol; `common/inductor.py` the
    inductor symbol and two-pad silkscreen; `common/ceramic.py` draws crystal and
-   oscillator packages with 4, 6 or 8 pads.
+   oscillator packages with 4, 6 or 8 pads; `common/ic.py` does symbols, footprints and models of ICs in standard packages.
 4. Write `make_models.py`. Prefer the vendor's STEP model where you can get one
    (`common/vendor_step.py` turns it to KiCad's axes).
    Otherwise draw the part from its dimensions with `common/step.py`.

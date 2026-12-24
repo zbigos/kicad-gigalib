@@ -1,0 +1,174 @@
+# Microchip 93AA56, 93LC56 and 93C56, datasheet DS21794G (December 2011).
+# Land patterns are Microchip's own where the datasheet has one. All of them give the pad size as a maximum: used as it is.
+
+manufacturer = "Microchip"
+datasheet_url = "https://ww1.microchip.com/downloads/en/DeviceDoc/21794G.pdf"
+
+# Device selection table, p. 1.
+[series]
+93AA56 = { vmin = "1.8 V", temps = ["I"] }
+93LC56 = { vmin = "2.5 V", temps = ["I", "E"] }
+93C56 = { vmin = "4.5 V", temps = ["I", "E"] }
+
+[versions]                              # p. 1
+A = { org = "256 x 8", fixed = true }
+B = { org = "128 x 16", fixed = true }
+C = { org = "256 x 8 or 128 x 16 (ORG pin)", fixed = false }
+
+[temperature]
+I = "-40 to +85 C"
+E = "-40 to +125 C"
+
+[pinouts]                               # p. 2. ORG is NC on the A and B versions
+standard = { CS = "1", CLK = "2", DI = "3", DO = "4", VSS = "5", ORG = "6", NC = "7", VCC = "8" }
+rotated = { NC = "1", VCC = "2", CS = "3", CLK = "4", DI = "5", DO = "6", VSS = "7", ORG = "8" }
+sot23 = { DO = "1", VSS = "2", DI = "3", CLK = "4", CS = "5", VCC = "6" }
+
+# Ordering code, p. 33: device, X for the rotated pinout (SOIC only, p. 2), T for tape and reel, temperature, package.
+# reel: "" and "T" as offered. versions, extended: what the table of marking codes on p. 14 has; the DFN has a code for the
+# extended temperature range on the 93LC56C only.
+[packages.P]
+reel = [""]
+pinout = "standard"
+name = "PDIP-8-300mil_Microchip_P"
+title = "PDIP-8 300 mil"
+drawing = "C04-018B"
+land = "holes for 7.62 mm row spacing, not from the datasheet"
+style = "dip"
+body = [6.35, 9.271]                    # .250 x .365 in
+pins = 8
+pitch = 2.54
+pad = [2.4, 1.6]                        # CHECK: the datasheet has no layout for this package
+drill = 0.8                             # leads up to 0.56 x 0.38 mm
+row = [3.81]
+z = [0.38, 3.68]
+span = 7.62
+foot = 1.0
+t = 0.254
+lead_z = 2.0
+lead_w = 0.457
+lead_wide = 1.52
+seat = 0.4
+tip = 3.0
+
+[packages.SN]
+reel = ["", "T"]
+pinout = "standard"
+name = "SOIC-8-150mil_Microchip_SN"
+title = "SOIC-8 3.90 mm"
+drawing = "C04-057C"
+land = "Microchip land pattern C04-2057A"
+style = "gullwing"
+body = [3.9, 4.9]
+pins = 8
+pitch = 1.27
+pad = [1.55, 0.6]
+row = [2.7]
+z = [0.175, 1.6]
+span = 6.0
+foot = 0.835
+t = 0.21
+lead_z = 0.89
+lead_w = 0.41
+
+[packages.ST]
+reel = ["", "T"]
+pinout = "standard"
+name = "TSSOP-8-4.4x3_Microchip_ST"
+title = "TSSOP-8 4.4 mm"
+drawing = "C04-086B"
+land = "Microchip land pattern C04-2086A"
+style = "gullwing"
+body = [4.4, 3.0]
+pins = 8
+pitch = 0.65
+pad = [1.45, 0.45]
+row = [2.95]
+z = [0.1, 1.1]
+span = 6.4
+foot = 0.6
+t = 0.145
+lead_z = 0.6
+lead_w = 0.245
+
+[packages.MS]
+reel = ["", "T"]
+pinout = "standard"
+name = "MSOP-8-3x3_Microchip_MS"
+title = "MSOP-8 3x3 mm"
+drawing = "C04-111B"
+land = "Microchip land pattern C04-2111A"
+style = "gullwing"
+body = [3.0, 3.0]
+pins = 8
+pitch = 0.65
+pad = [1.45, 0.45]
+row = [2.2]
+z = [0.1, 0.95]
+span = 4.9
+foot = 0.6
+t = 0.155
+lead_z = 0.52
+lead_w = 0.31
+
+[packages.OT]
+reel = ["T"]
+versions = ["A", "B"]
+pinout = "sot23"
+name = "SOT-23-6_Microchip_OT"
+title = "SOT-23-6"
+drawing = "C04-028B"
+land = "Microchip land pattern C04-2028A"
+style = "gullwing"
+body = [1.55, 2.9]
+pins = 6
+pitch = 0.95
+pad = [1.1, 0.6]
+row = [1.4]
+z = [0.075, 1.17]
+span = 2.7
+foot = 0.35
+t = 0.17
+lead_z = 0.62
+lead_w = 0.355
+
+[packages.MC]
+reel = ["", "T"]
+extended = ["93LC56C"]
+pinout = "standard"
+name = "DFN-8-2x3x0.9_Microchip_MC"
+title = "DFN-8 2x3x0.9 mm"
+drawing = "C04-123C"
+land = "Microchip land pattern C04-2123B"
+style = "nolead"
+body = [3.0, 2.0]
+pins = 8
+pitch = 0.5
+pad = [0.75, 0.3]
+row = [1.45]
+ep = [1.75, 1.45]
+ep_model = [1.625, 1.425]
+z = [0.02, 0.9]
+foot = 0.4
+lead_w = 0.25
+side = 0.2
+
+[packages.MNY]
+reel = ["T"]
+pinout = "standard"
+name = "TDFN-8-2x3x0.75_Microchip_MNY"
+title = "TDFN-8 2x3x0.75 mm"
+drawing = "C04-129C"
+land = "Microchip land pattern C04-2129A"
+style = "nolead"
+body = [3.0, 2.0]
+pins = 8
+pitch = 0.5
+pad = [0.75, 0.3]
+row = [1.5]
+ep = [1.36, 1.46]
+ep_model = [1.4, 1.4]
+z = [0.02, 0.75]
+foot = 0.3
+lead_w = 0.25
+side = 0.2
