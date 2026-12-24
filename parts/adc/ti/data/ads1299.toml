@@ -1,0 +1,34 @@
+# ADS1299 family. datasheets/ads1299.pdf = TI SBAS499C (rev. January 2017) with the
+# orderable addendum; datasheets/pm0064a.pdf = TI drawing 4215162/A 03/2017.
+datasheet_url = "https://www.ti.com/lit/ds/symlink/ads1299.pdf"
+temp_range = "-40 to +85 C"
+
+# orderable addendum: Active part numbers (".A" rows are the same orderables)
+[[parts]]
+channels = 8
+mpns = ["ADS1299IPAG", "ADS1299IPAGR", "ADS1299IPAGRG4"]
+
+[[parts]]
+channels = 6
+mpns = ["ADS1299-6PAG", "ADS1299-6PAGR"]
+
+[[parts]]
+channels = 4
+mpns = ["ADS1299-4PAG", "ADS1299-4PAGR"]
+
+# TQFP-64 (PAG). Body, leads: MECHANICAL DATA page (MTQF006A, drawing 4040282/C).
+# The datasheet has no land pattern for PAG.
+# CHECK: the lands are TI's "EXAMPLE BOARD LAYOUT" for PM0064A (LQFP-64): same body,
+# pitch, lead span, lead width and foot (JEDEC MS-026), taller body.
+[package]
+name = "TQFP-64_TI_PAG0064A"
+pitch = 0.5
+body = 10.0              # 9.8 - 10.2
+span = 12.0              # 11.8 - 12.2
+lead_w = 0.22            # 0.17 - 0.27
+foot = 0.6               # 0.45 - 0.75
+lead_t = 0.13            # nom
+z = [0.1, 1.1]           # standoff 0.05 min, body 0.95 - 1.05, 1.2 max
+pad_length = 1.5         # PM0064A: 64X (1.5)
+pad_width = 0.3          # PM0064A: 64X (0.3)
+pad_centres = 11.4       # PM0064A: (11.4)

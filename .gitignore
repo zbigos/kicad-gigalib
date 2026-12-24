@@ -13,5 +13,9 @@ __pycache__/
 *.pyc
 .venv/
 
+# pictures: drawn by GitHub Actions, on the branch "renders"
+docs/renders/*.png
+/pictures/
+
 # marked 3D models (mark_models.py)
 marked/

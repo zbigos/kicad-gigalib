@@ -197,6 +197,16 @@ params = [
   { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
 ]
 
+[adc]
+# TI ADS1299 (U_ADC_ base symbols). Replacements keep the pin-out.
+bases = ["U_ADC_"]
+package = "Footprint"
+params = [
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Channels", field = "Channels", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
+
 [ic]
 bases = ["U_"]
 package = "Footprint"
