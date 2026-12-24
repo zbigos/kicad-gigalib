@@ -5,9 +5,9 @@ The parts come in batches, one symbol library each. So far:
 | Library | Parts | | Footprints |
 |---|---|---|---|
 | `Infineon_MOSFETs_P` | 85 | P-channel, 20 to 250 V, 51 of them automotive | 13 |
-| `Infineon_MOSFETs_N_40V` | 112 | N-channel, 15 to 40 V | 24 |
-| `Infineon_MOSFETs_N_100V` | 80 | N-channel, 60 V | 25 |
-| `Infineon_MOSFETs_N_Auto` | 165 | N-channel, 20 to 75 V, automotive | 18 |
+| `Infineon_MOSFETs_N_40V` | 114 | N-channel, 15 to 40 V | 24 |
+| `Infineon_MOSFETs_N_100V` | 214 | N-channel, 60 to 100 V | 30 |
+| `Infineon_MOSFETs_N_Auto` | 279 | N-channel, 20 to 100 V, automotive | 18 |
 
 All are "active and preferred" at Infineon on 2026-12-23, surface mount, one silicon transistor per package.
 
@@ -72,23 +72,31 @@ The lettering reads with pin 1 at the lower left. It isn't what Infineon prints 
 
 ## Check before use
 
-- **Rds(on) and Qg at 10 V are missing** on 19 and 35 parts, most of them not rated at 10 V, and Id on 3. Infineon's table
+- **Rds(on) and Qg at 10 V are missing** on 20 and 43 parts, most of them not rated at 10 V, and Id on 3. Infineon's table
   doesn't have them.
-- **Vgs(th) without a typical value** (37 parts): the datasheet only gives min and max.
-- **12 parts follow their datasheet instead of the product table.** The table has no package variant for ISC016N04NM7V,
-  ISCH54N04NM7V, ISCH69N04NM7V, ISC008N06LM6, ISC009N06NM6, ISC015N06NM5LF2, ISC025N06LM6 and ISC060N06NM6. It names one
-  with separate source leads for BSC014N04LS, BSC059N04LS6 and BSZ060NE2LS, while their datasheets show fused leads, and
-  PG-HDSOP-16-2 for IAUTN06S5N008T, whose datasheet says -16-1 (same pads). PG-TDSON-8-FL is our name for the "TDSON-8
-  Fused Leads" drawing.
-- **BSS159N is a depletion-mode part:** it conducts at 0 V. Its symbol has a solid channel line and its Vgs(th) keeps the minus sign.
+- **Vgs(th) without a typical value** (39 parts): the datasheet only gives min and max.
+- **26 parts follow their datasheet instead of the product table:**
+  - No variant in the table, fused leads in the datasheet: ISC008N06LM6, ISC009N06NM6, ISC015N06NM5LF2, ISC016N04NM7V,
+    ISC016N08NM8, ISC018N08NM6, ISC019N10NM8, ISC025N06LM6, ISC025N08NM5LF2, ISC027N10NM6, ISC035N10NM5LF2, ISC060N06NM6,
+    ISC080N10NM6, ISCH54N04NM7V and ISCH69N04NM7V.
+  - The table says PG-TDSON-8-37, which has no package page: BSC022N04LS6, ISC028N04NM5, ISC056N08NM6, ISC088N08NM6 and
+    ISC230N10NM6.
+  - The table says separate source leads, the datasheet fused ones: BSC014N04LS, BSC059N04LS6 and BSZ060NE2LS.
+  - The table names an automotive package with longer leads: ISC019N08NM7 and ISC034N08NM7.
+  - The table says PG-HDSOP-16-2, the datasheet -16-1 (same pads): IAUTN06S5N008T.
+
+  PG-TDSON-8-FL is our name for the "TDSON-8 Fused Leads" drawing. The datasheets of ISC015N06NM5LF2, ISC018N08NM6,
+  ISC025N08NM5LF2, ISC028N04NM5, ISC056N08NM6 and ISC088N08NM6 print only the fused-lead outline, no footprint; they use it too.
+- **BSS159N, BSS169 and BSS169I are depletion-mode parts:** they conduct at 0 V. Their symbol has a solid channel line and
+  their Vgs(th) keeps the minus sign.
 - **Some 5x6 datasheets show another edition of the fused-lead footprint** than Infineon's page for that package variant.
   The drain pad edge differs by up to 0.28 mm, the others by about 0.1 mm. The footprint follows the package page.
 
 Left out of the P-channel parts: BSR315P, BSR316P, BSR92P (SC-59) and BSV236SP (SOT-363) without a package drawing,
 BSZ086P03NS3E G with an unclear package variant, and the dual BSL308PE.
 
-Left out of the N-channel parts up to 75 V: BSR802N (SC-59), BSC022N04LS6 and ISC028N04NM5 (PG-TDSON-8-37) without a
-package drawing; BSZ065N03LS, IQDH29NE2LM5CG, IQDH35N03LM5CG, IQD005N04NM6CG, IQDH45N04LM6CG, IQD009N06NM5CG and
-IQDH88N06LM5CG with an unclear package variant; and the duals: ISG0613N04NM6H, ISG0613N04NM6HSC, ISG0614N06NM5H,
-ISG0614N06NM5HSC, ITD50N04S4L-07 and the seven automotive half bridges (IAUCN04S7L023H, L025AH, L037H, L050H and
-IAUCN04S7N024H, N040H, N054H).
+Left out of the N-channel parts up to 100 V: BSR802N (SC-59) without a package drawing; BSZ065N03LS, IQDH29NE2LM5CG,
+IQDH35N03LM5CG, IQD005N04NM6CG, IQDH45N04LM6CG, IQD009N06NM5CG, IQDH88N06LM5CG, IQD016N08NM5CG and IQD020N10NM5CG with an
+unclear package variant; IAUTN08S5N012L with two gates; and the duals: ISG0613N04NM6H, ISG0613N04NM6HSC, ISG0614N06NM5H,
+ISG0614N06NM5HSC, ISG0616N10NM5HSC, ITD50N04S4L-07 and the seven automotive half bridges (IAUCN04S7L023H, L025AH, L037H,
+L050H and IAUCN04S7N024H, N040H, N054H).
