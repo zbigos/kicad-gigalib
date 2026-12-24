@@ -14,7 +14,8 @@ For FTDI's chips take a B version, such as `93LC56BT-I/OT`.
 ## What a part looks like
 
 `93LC56BT-I/OT` from `Microchip_EEPROM`. Pins without a function (NC, and ORG on the A and B versions) are hidden and not
-connected.
+connected. Symbol and 3D model say `EEPROM`, `Microchip` and `2 kbit`. On the real part is a code instead, see p. 14 of the
+datasheet.
 
 ## Where the data comes from
 

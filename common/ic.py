@@ -195,12 +195,30 @@ def build_model(p: dict) -> list:
     return shapes
 
 
-def write_models(here: Path, lib: str, packages: dict, force: bool) -> None:
+INK = (0.86, 0.86, 0.84)                # as on the flash
+
+
+def lettering(p: dict, lines: tuple) -> list:
+    """Text on top, all lines in one size. It runs along the longer side, with pin 1 at the upper or lower left."""
+    from common.marking import pixels, text_solid
+    bx, by = p["body"]
+    turned = by > 1.1 * bx
+    long, short = (by, bx) if turned else (bx, by)
+    size = min(0.15 * short, 0.72 * long * 7 / max(pixels(t)[1] for t in lines))
+    out = []
+    for i, line in enumerate(lines):
+        up = ((len(lines) - 1) / 2 - i) * 1.55 * size
+        out.append((text_solid(line, up if turned else 0, 0 if turned else up, p["z"][1], size, long, rot90=-1 if turned else 0), INK))
+    return out
+
+
+def write_models(here: Path, lib: str, packages: dict, force: bool, lines: tuple = ()) -> None:
+    """lines: printed on every package."""
     from common.step import write
     n = 0
     for p in packages.values():
         dst = here / "3dmodels" / f"{lib}.3dshapes" / f"{p['name']}.step"
         if force or not dst.exists():
-            write(build_model(p), dst)
+            write(build_model(p) + (lettering(p, lines) if lines else []), dst, compact=bool(lines))
             n += 1
     print(f"{n} models written")
