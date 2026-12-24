@@ -511,6 +511,8 @@ rows = [
   ["D_SOD-323_Nexperia_SOD323", "D_SOD-323_Bidirectional_Nexperia_SOD323", "D_SC-90_Nexperia_SOD323F", "D_SC-79_Nexperia_SOD523", "D_SC-79_Bidirectional_Nexperia_SOD523"],
   ["D_DSN0603-2_Nexperia_SOD962-2", "D_DSN0603-2_Bidirectional_Nexperia_SOD962-2", "D_DSN0603-2_Nexperia_SOD962", "D_DSN0603-2_Bidirectional_Nexperia_SOD962", "D_DFN1006-2_Nexperia_SOD882", "D_DFN1006-2_Bidirectional_Nexperia_SOD882"],
   ["D_DFN1006BD-2_Nexperia_SOD882BD", "D_DFN1006BD-2_Bidirectional_Nexperia_SOD882BD", "D_DFN1006D-2_Nexperia_SOD882D", "D_DFN1006D-2_Bidirectional_Nexperia_SOD882D", "D_DFN1006-2_Nexperia_SOD882-S1", "D_DFN1006-2_Bidirectional_Nexperia_SOD882-S1"],
+  ["D_SOT23_Nexperia_SOT23", "D_SC-70_Nexperia_SOT323", "D_SOT143B_Nexperia_SOT143B", "D_TSOP6_Nexperia_SOT457", "D_TSSOP5_Nexperia_SOT353"],
+  ["D_TSSOP6_Nexperia_SOT363", "D_SOT663_Nexperia_SOT663", "D_SOT665_Nexperia_SOT665", "D_SOT666_Nexperia_SOT666"],
 ]
 
 [references]

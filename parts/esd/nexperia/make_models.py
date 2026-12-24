@@ -15,9 +15,13 @@ import json
 import sys
 from pathlib import Path
 
+from OCP.BRep import BRep_Tool
 from OCP.BRepBuilderAPI import BRepBuilderAPI_Transform
 from OCP.gp import gp_Trsf, gp_Vec
 from OCP.Message import Message, Message_Gravity
+from OCP.TopAbs import TopAbs_VERTEX
+from OCP.TopExp import TopExp_Explorer
+from OCP.TopoDS import TopoDS
 
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE.parents[2]), str(HERE)]
@@ -85,8 +89,69 @@ def vendor(package: str, up: str, spin: int = 0) -> list:
     return out
 
 
+def turns():
+    """The 24 right-angle rotations."""
+    from itertools import permutations, product
+    for perm in permutations(range(3)):
+        for signs in product((1, -1), repeat=3):
+            m = [[signs[r] if c == perm[r] else 0 for c in range(3)] for r in range(3)]
+            det = sum(m[0][i] * (m[1][(i + 1) % 3] * m[2][(i + 2) % 3] - m[1][(i + 2) % 3] * m[2][(i + 1) % 3])
+                      for i in range(3))
+            if det == 1:
+                yield m
+
+
+def points(shape) -> list:
+    it, out = TopExp_Explorer(shape, TopAbs_VERTEX), []
+    while it.More():
+        v = BRep_Tool.Pnt_s(TopoDS.Vertex(it.Current()))
+        out.append((v.X(), v.Y(), v.Z()))
+        it.Next()
+    return out
+
+
+def leaded(package: str, p: dict) -> list:
+    """Nexperia's file turned so that its leads stand on the footprint's pads; the body first."""
+    solids = read_coloured(HERE / "vendor" / f"{package}.step")
+    size = [max(b[3] - b[0], b[4] - b[1], b[5] - b[2]) for b in (bbox([s]) for s, _ in solids)]
+    lead = [n < 0.6 * max(size) for n in size]               # leads: the small solids
+    pts = [points(s) for s, _ in solids]
+    pads = [gen.bounds(gen.corners(q)) for q in p["pads"]]
+    best = None
+    for m in turns():
+        t = [[tuple(sum(m[r][c] * v[c] for c in range(3)) for r in range(3)) for v in part] for part in pts]
+        every = [v for part in t for v in part]
+        lo, hi = [min(a) for a in zip(*every)], [max(a) for a in zip(*every)]
+        cx, cy, z0 = (lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2, lo[2]
+        legs = [v for part, is_lead in zip(t, lead) if is_lead for v in part]
+        body = [v for part, is_lead in zip(t, lead) if not is_lead for v in part]
+        upright = sum(v[2] for v in body) / len(body) > sum(v[2] for v in legs) / len(legs)
+        foot = [(x - cx, -(y - cy)) for x, y, z in legs if z - z0 < 0.02]     # footprint y is down
+        hit, inside = set(), 0
+        for x, y in foot:
+            for i, (ax, ay, bx, by) in enumerate(pads):
+                if ax - 0.02 <= x <= bx + 0.02 and ay - 0.02 <= y <= by + 0.02:
+                    hit.add(i)
+                    inside += 1
+        score = (upright, len(hit), inside / max(1, len(foot)), -(hi[2] - lo[2]))
+        if best is None or score > best[0]:
+            best = score, m, (cx, cy, z0)
+    (_, hit, share, _), m, (cx, cy, z0) = best
+    # the leads run on under the body, so only their tips are expected on the pads
+    assert hit == len(pads), f"{package}: leads on {hit} of {len(pads)} pads"
+    turn = gp_Trsf()
+    turn.SetValues(m[0][0], m[0][1], m[0][2], -cx, m[1][0], m[1][1], m[1][2], -cy, m[2][0], m[2][1], m[2][2], -z0)
+    moved = [BRepBuilderAPI_Transform(s, turn, True).Shape() for s, _ in solids]
+    out = [(shape, TIN if is_lead else BODY) for shape, is_lead in zip(moved, lead)]
+    out.sort(key=lambda s: s[1] == TIN)
+    return out
+
+
 def build(package: str, p: dict, bi: bool, mpn: str = "") -> list:
-    out = vendor(package, p["model"]["up"], p["model"].get("spin", 0)) if p["model"].get("vendor") else drawn(p)
+    if p.get("leaded"):
+        out, bi = leaded(package, p), True                   # no cathode band
+    else:
+        out = vendor(package, p["model"]["up"], p["model"].get("spin", 0)) if p["model"].get("vendor") else drawn(p)
     bodies = [s for s, c in out if c == BODY]
     high = bbox(bodies)[5]
     w, h = p["body"]
