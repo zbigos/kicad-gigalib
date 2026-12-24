@@ -1,6 +1,6 @@
 # Amphenol CAMM2 and SOCAMM2 connectors
 
-**CAMM2 is finished. SOCAMM2 is a draft: [do not make a board from it](#socamm2-draft).**
+This page starts with CAMM2; [SOCAMM2](#socamm2) is at the end.
 
 CMM5C1001001A: 644-contact compression connector for LPDDR5 CAMM2 modules, 1.0 mm
 high, with its backplate. Nothing is soldered: three M2 screws clamp module,
@@ -72,17 +72,26 @@ python parts/memory_connectors/amphenol/make_models.py    # needs cadquery-ocp
 - **Status** is from web search excerpts (2026-12-24), not from the product page itself.
 - **Other platings** (15 and 10 uin, flash) are in the ordering code but were not found on sale, so they are left out.
 
-## SOCAMM2 (draft)
+## SOCAMM2
 
-CMM5S1001001A with 694 contacts, and backplate CMM5BP021. No drawing has been read:
-the contact matrix, pads, pin numbers, holes and backplate shape are placeholders. Every name ends
-in `_DRAFT` and the silkscreen says so. Good for reserving board space, not for routing.
+CMM5S1001001A: 694 contacts, 1.60 x 0.93 mm, 1.0 mm high, with backplate CMM5BP021. The footprints have the same names and
+variants as for CAMM2, with backplate builds for 2.4 and 1.6 mm boards. One symbol unit per contact row.
 
-Only these come from Amphenol's pages (search excerpts): 694 contacts, 1.60 x 0.93 mm pitch,
-86.7 x 14.0 x 1.0 mm body, 2.4 mm board. `# CHECK:` in `data/socamm2.toml` marks the rest.
+- **No soldermask** in the whole 86.7 x 14.0 mm of the connector, as sheet 2 asks. The footprint opens it, so tracks and
+  vias in there are bare: keep other nets out of the top layer between the pads.
+- **Column 27** has long pads, 1.36 x 0.56 mm, in rows G to P. Contacts are missing around the three holes.
+- **1.6 mm boards need a 0.8 mm shim** between board and backplate. From above, the connector's pegs reach 1.0 mm into
+  the holes, and from below the nuts 1.0 mm. Together that is more than 1.6 mm, so without a shim they meet. With one,
+  everything is where it is on Amphenol's 2.4 mm board. The shim must support the whole contact area.
+  **Amphenol does not list this**: try it on a sample.
 
-Here the backplate is too **tall** for a 1.6 mm board, the opposite of CAMM2. A flat 0.8 mm FR-4
-shim between board and plate puts its nuts back at the height they have on a 2.4 mm board.
-The shim must support the whole contact area; try it on a sample.
+| File | Source |
+|---|---|
+| `data/socamm2.toml` | Drawing C CMM5SXXXXXXXXX rev X9, 2025-09-24: connector on sheet 1, land on 2, module on 3, part numbers on 5, backplate on 6 |
+| `datasheets/ccmm5sxxxxxxxxx.pdf` | That drawing as 300 dpi black and white. The original is heavy vector art and can crash a browser; its SHA-256 is `4bd6f5a2ca2c9878c89138aa621a35d3591f6423028242fe7da595e1b7ebb447` |
 
-It is left out of the database library and the parts search until it is finished.
+The pads were compared with the vector data of sheet 2: all 694, and the three holes, are where it draws them. The 3D
+models are plain blocks with the pegs, nuts and holes, not Amphenol's.
+
+**Check before use:** the drawing's release level is "PROPOSAL", revision X9. There are no signal names: the pinout is
+JEDEC's and has not been read. The status is from a web search excerpt.

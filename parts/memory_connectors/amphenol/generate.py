@@ -44,7 +44,11 @@ def fp_name(d: dict, var: dict) -> str:
 
 
 def axis(n: int, pitch: float, gap: float) -> list[float]:
-    """n positions around 0, with `gap` instead of `pitch` in the middle."""
+    """n positions around 0, with `gap` instead of `pitch` in the middle: between the two middle ones, or on both sides
+    of the one at 0 if n is odd."""
+    if n % 2:
+        half = [gap + i * pitch for i in range(n // 2)]
+        return [-v for v in reversed(half)] + [0.0] + half
     half = [gap / 2 + i * pitch for i in range(n // 2)]
     return [-v for v in reversed(half)] + half
 
@@ -102,7 +106,7 @@ def footprint(d: dict, var: dict) -> str:
     what = [f"{con['mpn']} fitted" if var["conn"] else "no connector"] + ([board_text(d, b)] if b else [])
     warn = "DRAFT, pads and holes are placeholders. " if d.get("draft") else ""
     # nothing is soldered: the connector is clamped between board and module
-    attr = "smd exclude_from_pos_files" + ("" if var["conn"] or b else " exclude_from_bom")
+    attr = "smd exclude_from_pos_files" + (" allow_soldermask_bridges" if land.get("open_mask") else "") + ("" if var["conn"] or b else " exclude_from_bom")
     out = (f"(footprint {g.q(name)}\n\t(version {g.FP_VERSION})\n\t(generator {g.q(g.GENERATOR)})\n"
            f'\t(layer "F.Cu")\n'
            f"\t(descr {g.q(f'{warn}{d['memory']} compression connector, {con['positions']} contacts, {d['standard']}, ' + '; '.join(what))})\n"
@@ -123,7 +127,17 @@ def footprint(d: dict, var: dict) -> str:
         plate = rect(*d["backplate"]["size"])
         out += loop(plate, "B.Fab", g.FAB_W) + loop(grown(plate, g.CRT_MARGIN), "B.CrtYd", g.CRT_W)
     pad = g.f(land["pad"])
+    if land.get("open_mask"):
+        w, h = land["open_mask"]
+        out += (f"\t(fp_rect (start {g.f(-w / 2)} {g.f(-h / 2)}) (end {g.f(w / 2)} {g.f(h / 2)}) "
+                f'(stroke (width 0) (type solid)) (fill solid) (layer "F.Mask") (uuid {g.q(g.uid())}))\n')
+    long = land.get("long", {})
     for site, x, y in pads:
+        if int(site[1:]) == long.get("column"):
+            w, h = map(g.f, long["size"])
+            out += (f"\t(pad {g.q(site)} smd oval (at {g.f(x)} {g.f(y)}) (size {w} {h}) "
+                    f'(layers "F.Cu" "F.Mask") (uuid {g.q(g.uid())}))\n')
+            continue
         out += (f"\t(pad {g.q(site)} smd circle (at {g.f(x)} {g.f(y)}) (size {pad} {pad}) "
                 f'(layers "F.Cu" "F.Mask") (uuid {g.q(g.uid())}))\n')
     for x, y, dia in land["holes"]:
@@ -146,7 +160,7 @@ def symbols(d: dict) -> str:
     # parts whose base doesn't start with J_ stay out of the database library and the parts search
     base, plate_base = (("DRAFT_" if d.get("draft") else "") + n for n in (name, f"{name}_Backplate"))
     cols = d["land"]["columns"]
-    half, top = cols // 2, PIN * -(-cols // 4)
+    half, top = -(-cols // 2), PIN * -(-cols // 4)
     keys = f"{d['name']} CAMM LPDDR5 compression memory connector Amphenol"
 
     def head(ref_y: float, value: str, fp: str, desc: str, flt: str) -> str:

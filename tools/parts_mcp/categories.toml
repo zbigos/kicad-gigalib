@@ -332,7 +332,7 @@ params = [
 ]
 
 [memory_connector]
-bases = ["J_CAMM"]
+bases = ["J_CAMM", "J_SOCAMM"]
 package = "Footprint"
 params = [
   { name = "Type", field = "Type", unit = "text", rule = "same", weight = 4, required = true },

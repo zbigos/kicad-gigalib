@@ -80,4 +80,6 @@
 
 ## Memory connectors
 
-![Memory connectors](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/camm.png)
+![CAMM2](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/camm.png)
+
+![SOCAMM2](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/socamm.png)

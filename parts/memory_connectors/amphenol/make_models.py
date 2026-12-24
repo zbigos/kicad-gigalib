@@ -3,7 +3,7 @@
 
     python parts/memory_connectors/amphenol/make_models.py [--force]
 
-Amphenol's STEP files, turned to KiCad's axes; plain blocks for the SOCAMM2 draft. The backplates differ only in nut height,
+Amphenol's STEP files, turned to KiCad's axes; plain blocks with holes for SOCAMM2. The backplates differ only in nut height,
 so CMM5BP001's file serves for all: its nuts are cut and lengthened.
 Connector: z = 0 is the top of the board. Backplate: z = 0 is the face against the board.
 """
@@ -56,7 +56,10 @@ def drawn(m: dict):
             od, d = m["nut"]
             z1 = m["H"]
             shape = BRepAlgoAPI_Fuse(shape, cylinder(x, od, z0, z1, -y)).Shape()
-        shape = BRepAlgoAPI_Cut(shape, cylinder(x, d, z0 - 1, z1 + 1, -y)).Shape()
+        elif "peg" in m:                                    # round the screw, above and below
+            od, d, long = m["peg"]
+            shape = BRepAlgoAPI_Fuse(shape, cylinder(x, od, -long, sz + long, -y)).Shape()
+        shape = BRepAlgoAPI_Cut(shape, cylinder(x, d, z0 - 3, z1 + 3, -y)).Shape()
     return shape
 
 

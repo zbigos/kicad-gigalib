@@ -87,7 +87,7 @@ TABLES = {
     "MOSFETs": ("Q_", ["Channel", "Vds", "Id", "Rds(on)", "Package"],
                 ["Channel", "Vds", "Id", "Rds(on)", "Vgs max", "Vgs(th)", "Qg", "Package", "Pinout",
                  "Technology", "Features", "Qualification", "Operating temperature"]),
-    "MemoryConnectors": ("J_CAMM", ["Type", "Contacts", "Height", "PCB thickness"],
+    "MemoryConnectors": (("J_CAMM", "J_SOCAMM"), ["Type", "Contacts", "Height", "PCB thickness"],
                          ["Type", "Contacts", "Pitch", "Height", "Contact plating", "PCB thickness", "Status"]),
     "SfpCages": ("J_SFP_Cage", ["Ports", "Type", "Termination", "Manufacturer"],
                  ["Ports", "Type", "Termination", "PCB thickness", "Operating temperature", "Series"]),
