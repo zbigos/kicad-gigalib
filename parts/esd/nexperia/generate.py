@@ -195,12 +195,13 @@ def dot(x: float, y: float) -> str:
             "\t\t\t\t(stroke (width 0) (type default)) (fill (type outline)))\n")
 
 
-def diode(x: float, y: float, h: float = 1.27) -> str:
-    """Zener-style diode on a vertical wire, cathode at y + h/2 (h < 0: cathode down)."""
+def diode(x: float, y: float, h: float = 1.27, zener: bool = True) -> str:
+    """Diode on a vertical wire, cathode at y + h/2 (h < 0: cathode down), zener-style unless told otherwise."""
     top, low = y + h / 2, y - h / 2
     w = 1.016
-    return (poly((x - w, low), (x + w, low), (x, top), (x - w, low))
-            + poly((x - w - 0.381, top - h * 0.25), (x - w, top), (x + w, top), (x + w + 0.381, top + h * 0.25)))
+    bar = (poly((x - w - 0.381, top - h * 0.25), (x - w, top), (x + w, top), (x + w + 0.381, top + h * 0.25)) if zener
+           else poly((x - w, top), (x + w, top)))
+    return poly((x - w, low), (x + w, low), (x, top), (x - w, low)) + bar
 
 
 def two_sided(x: float) -> str:
@@ -226,39 +227,97 @@ def array_art(pins: dict) -> tuple:
     cx = 0.0
     art += "".join(dot(x, -2.54) for x in xs[1:-1]) + (dot(cx, -2.54) if xs[0] < cx < xs[-1] else "")
     for i, n in enumerate(commons):
-        pin_text += pin(n, pins[n], cx, -5.08, 90, 2.54, hide=i > 0)
+        pin_text += pin(n, pins[n], cx, -7.62, 90, 5.08, hide=i > 0)
     return art, pin_text, xs[-1] + 1.524
 
 
 def series_art(pins: dict) -> tuple:
     """One line between two diodes, to GND below and VCC above."""
     at = {"VCC": (0, 7.62, 270, 2.54), "GND": (0, -7.62, 90, 2.54), "IO": (-5.08, 0, 0, 5.08)}
-    art = poly((0, 5.08), (0, -5.08), width=0) + diode(0, 2.54, 2.032) + diode(0, -2.54, 2.032) + dot(0, 0)
+    art = poly((0, 5.08), (0, -5.08), width=0) + diode(0, 2.54, 2.032, zener=False) + diode(0, -2.54, 2.032, zener=False) + dot(0, 0)
     return art, "".join(pin(n, f, *at[f]) for n, f in pins.items()), 1.524
 
 
-def box_art(pins: dict) -> tuple:
-    """Several lines with a supply: a box, a line's two pads (if it has two) opposite each other."""
-    ios = [(n, f) for n, f in pins.items() if f.startswith("IO")]
-    first, second = [], []
-    for n, f in ios:
-        (second if f in [g_ for _, g_ in first] else first).append((n, f))
-    if second:
-        second.sort(key=lambda t: [f for _, f in first].index(t[1]))
-    else:
-        half = (len(first) + 1) // 2
-        first, second = first[:half], first[half:]
-    rows = max(len(first), len(second))
-    art = ("\t\t\t(rectangle (start -5.08 5.08) (end 5.08 -5.08)\n"
-           "\t\t\t\t(stroke (width 0.254) (type default)) (fill (type background)))\n")
-    pin_text = ""
-    for side, x, turn in ((first, -7.62, 0), (second, 7.62, 180)):
-        for i, (n, f) in enumerate(side):
-            pin_text += pin(n, f, x, (rows - 1) * 1.27 - i * 2.54, turn, 2.54)
+def box_art(pins: dict, direction: str) -> tuple:
+    """A supply-rail part: a box holding the circuit of the datasheet's graphic symbol.
+
+    Each line has a diode to GND and one to VCC, with a zener across the supply. Four circuits: two lines on one
+    pin each (SOT143B), two lines passing through from pin to pin, four lines, and two lines with a series
+    resistor between their pins (the filter).
+    """
+    at_pin = {f: n for n, f in pins.items() if f in ("VCC", "GND")}
+    lines = {}
     for n, f in pins.items():
-        if f in ("VCC", "GND"):
-            pin_text += pin(n, f, 0, 7.62 if f == "VCC" else -7.62, 270 if f == "VCC" else 90, 2.54)
-    return art, pin_text, 5.08
+        if f.startswith("IO"):
+            lines.setdefault(f, []).append(n)
+    rail = 7.62
+    art, pin_text, columns, nodes, labels = "", "", [], [], []
+
+    def wire(*pts):
+        return poly(*pts, width=0)
+
+    def label(value: str, x: float, y: float) -> str:          # names as text, so that no wire runs through them
+        return f"\t\t\t(text {g.q(value)} (at {g.f(x)} {g.f(y)} 0)\n\t\t\t\t(effects (font (size 1.27 1.27))))\n"
+
+    def io(number: str, side: int, y: float) -> str:
+        labels.append(label(pins[number], side * (half_w - 2.032), y + 1.016))
+        return pin(number, pins[number], side * (half_w + 2.54), y, 0 if side < 0 else 180, 2.54)
+
+    if direction == "filter":                                 # a line on each side, pin - R - pin
+        half_w = 15.24
+        for side, (name, (one, two)) in zip((-1, 1), lines.items()):
+            outer, inner = side * 8.89, side * 3.81
+            columns += [outer, inner]
+            pin_text += io(one, side, 2.54) + io(two, side, -2.54)
+            art += wire((side * half_w, 2.54), (outer, 2.54)) + wire((side * half_w, -2.54), (inner, -2.54))
+            a, b = sorted((outer, inner))
+            r0, r1 = (-7.62, -5.08) if side < 0 else (5.08, 7.62)
+            art += wire((a, 0), (r0, 0)) + wire((r1, 0), (b, 0))
+            art += (f"\t\t\t(rectangle (start {g.f(r0)} 0.635) (end {g.f(r1)} -0.635)\n"
+                    "\t\t\t\t(stroke (width 0.254) (type default)) (fill (type none)))\n"
+                    f'\t\t\t(text "R" (at {g.f((r0 + r1) / 2)} 1.524 0)\n'
+                    "\t\t\t\t(effects (font (size 1.27 1.27))))\n")
+            nodes += [(outer, 2.54), (outer, 0), (inner, 0), (inner, -2.54)]
+    elif len(lines) == 4:
+        half_w = 13.97
+        columns = [-7.62, -3.81, 3.81, 7.62]
+        order = list(lines.values())
+        for (number,), x, side, y in zip(order, columns, (-1, -1, 1, 1), (2.54, -2.54, -2.54, 2.54)):
+            pin_text += io(number, side, y)
+            art += wire((side * half_w, y), (x, y))
+            nodes.append((x, y))
+    else:
+        half_w = 10.16
+        columns = [-3.81, 3.81]
+        through = all(len(v) == 2 for v in lines.values())
+        for i, (x, numbers) in enumerate(zip(columns, lines.values())):
+            side = -1 if i == 0 else 1
+            y = (2.54 if i == 0 else -2.54) if through else 0
+            if through:                                       # both pins of a line are one net
+                pin_text += io(numbers[0], -1, y) + io(numbers[1], 1, y)
+                art += wire((-half_w, y), (half_w, y))
+            else:
+                pin_text += io(numbers[0], side, y)
+                art += wire((side * half_w, y), (x, y))
+            nodes.append((x, y))
+
+    half_h = 12.7
+    for x in columns:
+        art += wire((x, -rail), (x, rail)) + diode(x, 5.08, 2.032, zener=False) + diode(x, -5.08, 2.032, zener=False)
+    art += wire((0, -rail), (0, rail)) + diode(0, 0, 2.032)
+    for y in (rail, -rail):
+        art += wire((columns[0] if columns[0] < 0 else 0, y), (max(columns), y))
+        span = sorted(columns + [0])
+        nodes += [(x, y) for x in span[1:-1]]
+    for y, name in ((half_h, "VCC"), (-half_h, "GND")):
+        art += wire((0, y), (0, rail if y > 0 else -rail))
+        labels.append(label(name, 2.54, y * 0.8))
+    art += "".join(dot(x, y) for x, y in nodes) + "".join(labels)
+    art = (f"\t\t\t(rectangle (start {g.f(-half_w)} {g.f(half_h)}) (end {g.f(half_w)} {g.f(-half_h)})\n"
+           "\t\t\t\t(stroke (width 0.254) (type default)) (fill (type background)))\n") + art
+    pin_text += pin(at_pin["VCC"], "VCC", 0, half_h + 2.54, 270, 2.54)
+    pin_text += pin(at_pin["GND"], "GND", 0, -half_h - 2.54, 90, 2.54)
+    return art, pin_text, half_h
 
 
 def multi_symbol(name: str, direction: str, pins: dict) -> str:
@@ -266,17 +325,17 @@ def multi_symbol(name: str, direction: str, pins: dict) -> str:
     funcs = sorted(pins.values())
     box = any(f.startswith("IO") and f != "IO" for f in funcs)
     if box:
-        art, pin_text, right = box_art(pins)
+        art, pin_text, right = box_art(pins, direction)
     elif funcs == ["GND", "IO", "VCC"]:
         art, pin_text, right = series_art(pins)
     else:
         art, pin_text, right = array_art(pins)
     what = f"{WORDS[direction][1].capitalize()} ESD protection array"
     if box:                                                  # texts beside the supply pins
-        texts = (beside("Reference", "D", 1.27, 6.35) + beside("Value", name, 1.27, -6.35))
+        texts = (beside("Reference", "D", 1.27, right + 1.27) + beside("Value", name, 1.27, -right - 1.27))
     else:
         texts = (beside("Reference", "D", right + 1.27, 1.27) + beside("Value", name, right + 1.27, -1.27))
-    return (f"\t(symbol {g.q(name)}\n" + ("" if box else "\t\t(pin_names (offset 1.016) hide)\n")
+    return (f"\t(symbol {g.q(name)}\n" + "\t\t(pin_names (offset 1.016) hide)\n"
             + "\t\t(exclude_from_sim no) (in_bom yes) (on_board yes)\n" + texts
             + g.symbol_property("Footprint", "", 0, 0) + g.symbol_property("Datasheet", "~", 0, 0)
             + g.symbol_property("Description", what, 0, 0)
