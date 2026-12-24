@@ -1,4 +1,4 @@
-"""TI leaded IC packages shared by parts/reference/ti and parts/opamp/ti: land patterns, 3D
+"""TI leaded IC packages shared by parts/reference/ti, parts/opamp/ti and parts/clock/ti: land patterns, 3D
 outlines, and the library writers. The footprint and model geometry is that of parts/ldo/ti."""
 from __future__ import annotations
 
@@ -23,6 +23,7 @@ LANDS = {
     "DGS10": ("VSSOP-10", "DGS", "DGS0010A 4221984/A", 10, 0.5, 4.4, 1.45, 0.3, 3.0, 3.0, 1.1),
     "PW8": ("TSSOP-8", "PW", "PW0008A 4221848/A", 8, 0.65, 5.8, 1.5, 0.45, 4.4, 3.0, 1.2),
     "PW14": ("TSSOP-14", "PW", "PW0014A 4220202/B", 14, 0.65, 5.8, 1.5, 0.45, 4.4, 5.0, 1.2),
+    "PW16": ("TSSOP-16", "PW", "PW0016A 4220204/B", 16, 0.65, 5.8, 1.5, 0.45, 4.4, 5.0, 1.2),
     "DCK5": ("SC70-5", "DCK", "DCK0005A 4214834/G", 5, 0.65, 2.2, 0.95, 0.4, 1.25, 2.0, 1.1),
     "DCK6": ("SC70-6", "DCK", "DCK0006A 4214835/D", 6, 0.65, 2.2, 0.9, 0.4, 1.25, 2.0, 1.1),
     "DDF8": ("SOT-23-8", "DDF", "DDF0008A 4222047/E", 8, 0.65, 2.6, 1.05, 0.45, 1.6, 2.9, 1.1),
@@ -38,6 +39,7 @@ OUTLINES = {
     "DGS0010A": (0.10, 1.00, 2.45, 0.55, 0.18, 0.22, 0.50, 10),
     "PW0008A": (0.10, 1.10, 3.2, 0.62, 0.20, 0.245, 0.55, 10),
     "PW0014A": (0.10, 1.10, 3.2, 0.62, 0.20, 0.235, 0.55, 10),
+    "PW0016A": (0.10, 1.10, 3.2, 0.62, 0.20, 0.235, 0.55, 10),
     "DCK0005A": (0.05, 1.00, 1.05, 0.36, 0.15, 0.24, 0.45, 8),
     "DCK0006A": (0.05, 1.00, 1.05, 0.36, 0.15, 0.22, 0.45, 8),
     "DDF0008A": (0.05, 1.05, 1.4, 0.45, 0.14, 0.30, 0.50, 8),
@@ -133,8 +135,8 @@ def text(s: str, x: float, y: float) -> str:
     return f"\t\t\t(text {g.q(s)} (at {g.f(x)} {g.f(y)} 0)\n\t\t\t\t(effects (font (size 1.27 1.27))))\n"
 
 
-def pin(num, name: str, typ: str, x: float, y: float, rot: int, length: float = G) -> str:
-    hide = " hide" if typ == "no_connect" else ""           # KLC S4.6
+def pin(num, name: str, typ: str, x: float, y: float, rot: int, length: float = G, hidden: bool = False) -> str:
+    hide = " hide" if hidden or typ == "no_connect" else ""             # KLC S4.6; hidden: stacked
     return (f"\t\t\t(pin {typ} line (at {g.f(x)} {g.f(y)} {rot}) (length {g.f(length)}){hide}\n"
             f"\t\t\t\t(name {g.q(name)} (effects (font (size 1.27 1.27))))\n"
             f"\t\t\t\t(number {g.q(str(num))} (effects (font (size 1.27 1.27))))\n\t\t\t)\n")

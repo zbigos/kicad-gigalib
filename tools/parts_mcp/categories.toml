@@ -266,6 +266,15 @@ params = [
   { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
 ]
 
+[clock_buffer]
+bases = ["U_CLK_"]
+package = "Footprint"
+params = [
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Outputs", field = "Outputs", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
+
 [ic]
 bases = ["U_"]
 package = "Footprint"
