@@ -86,7 +86,7 @@ def footprint(name: str, c: dict) -> str:
     a1 = next(y for n, _, y in pins if n == "A1")
     out += g.pin1_triangle(-side - g.CRT_W, a1, 0.8)
     out += g.draw(g.grown_outline(g.union_outline(rects), g.CRT_MARGIN, g.CRT_FILLET), "F.CrtYd", g.CRT_W)
-    out += g.line(-6, edge, 6, edge, "Dwgs.User", g.FAB_W) + _text("PCB edge", 5, edge - 0.9, "Dwgs.User")
+    out += g.line(-10.5, edge, 6, edge, "Dwgs.User", g.FAB_W) + _text("PCB edge", -6.8, edge - 0.9, "Dwgs.User")
     for n, x, y in pins:
         out += (f'\t(pad "{n}" thru_hole circle (at {g.f(x)} {g.f(y)}) (size {c["pad"]} {c["pad"]}) (drill {c["drill"]}) '
                 f'(layers "*.Cu" "*.Mask") (uuid {g.q(g.uid())}))\n')
