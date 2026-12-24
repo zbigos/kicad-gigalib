@@ -2,6 +2,78 @@
 	(version 20231120)
 	(generator "gigalib")
 	(generator_version "1.0")
+	(symbol "Q_NMOS_D3_G1_S2"
+		(pin_names (offset 0) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "Q_NMOS_D3_G1_S2"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "Q_NMOS_D3_G1_S2_0_1"
+			(polyline (pts (xy 0.254 1.905) (xy 0.254 -1.905))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.254 0) (xy -2.54 0))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 2.286) (xy 0.762 1.27))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 0.508) (xy 0.762 -0.508))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 -1.27) (xy 0.762 -2.286))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 2.54 2.54) (xy 2.54 1.778))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0))
+				(stroke (width 0.254) (type default)) (fill (type outline)))
+			(polyline (pts (xy 2.921 0.381) (xy 3.683 0.381))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 3.302 0.381) (xy 2.921 -0.508) (xy 3.683 -0.508) (xy 3.302 0.381))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(circle (center 1.651 0) (radius 2.794)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(circle (center 2.54 1.778) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+			(circle (center 2.54 -1.778) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+		)
+		(symbol "Q_NMOS_D3_G1_S2_1_1"
+			(pin input line (at -5.08 0 0) (length 2.54)
+				(name "G" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 -5.08 90) (length 2.54)
+				(name "S" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 5.08 270) (length 2.54)
+				(name "D" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+		)
+	)
 	(symbol "Q_NMOS_D5_G4_S1-2-3"
 		(pin_names (offset 0) hide)
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
@@ -79,6 +151,90 @@
 			(pin passive line (at 2.54 5.08 270) (length 2.54)
 				(name "D" (effects (font (size 1.27 1.27))))
 				(number "5" (effects (font (size 1.27 1.27))))
+			)
+		)
+	)
+	(symbol "Q_NMOS_D1-2-5-6_G3_S4"
+		(pin_names (offset 0) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "Q_NMOS_D1-2-5-6_G3_S4"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "Q_NMOS_D1-2-5-6_G3_S4_0_1"
+			(polyline (pts (xy 0.254 1.905) (xy 0.254 -1.905))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.254 0) (xy -2.54 0))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 2.286) (xy 0.762 1.27))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 0.508) (xy 0.762 -0.508))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 -1.27) (xy 0.762 -2.286))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 2.54 2.54) (xy 2.54 1.778))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0))
+				(stroke (width 0.254) (type default)) (fill (type outline)))
+			(polyline (pts (xy 2.921 0.381) (xy 3.683 0.381))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 3.302 0.381) (xy 2.921 -0.508) (xy 3.683 -0.508) (xy 3.302 0.381))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(circle (center 1.651 0) (radius 2.794)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(circle (center 2.54 1.778) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+			(circle (center 2.54 -1.778) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+		)
+		(symbol "Q_NMOS_D1-2-5-6_G3_S4_1_1"
+			(pin passive line (at 2.54 5.08 270) (length 2.54)
+				(name "D" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 5.08 270) (length 2.54) hide
+				(name "D" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+			(pin input line (at -5.08 0 0) (length 2.54)
+				(name "G" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 -5.08 90) (length 2.54)
+				(name "S" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 5.08 270) (length 2.54) hide
+				(name "D" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 5.08 270) (length 2.54) hide
+				(name "D" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27))))
 			)
 		)
 	)
@@ -160,6 +316,421 @@
 				(name "D" (effects (font (size 1.27 1.27))))
 				(number "5" (effects (font (size 1.27 1.27))))
 			)
+		)
+	)
+	(symbol "BSH103BK"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "BSH103BK"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:SOT23_Nexperia_SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BSH103BK.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 1 A, 270 mOhm max at 4.5 V, SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 1A 270mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BSH103BK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "1 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "270 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-12 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.75/1/1.25 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "0.8 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "NX3020NAK"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "NX3020NAK"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:SOT23_Nexperia_SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/NX3020NAK.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 0.2 A, 4.5 Ohm max at 10 V, SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 0.2A 4.5Ohm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "NX3020NAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "0.2 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "4.5 Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.8/1.2/1.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "0.34 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "NX3020NAKW"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "NX3020NAKW"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:SC-70_Nexperia_SOT323"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/NX3020NAKW.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 0.18 A, 4.5 Ohm max at 10 V, SC-70 (SOT323)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 0.18A 4.5Ohm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "NX3020NAKW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "0.18 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "4.5 Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.8/1.2/1.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "0.34 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SC-70 (SOT323)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia SC-70"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "NXV40UN"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "NXV40UN"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:SOT23_Nexperia_SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/NXV40UN.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 20 V, 2.5 A, 50 mOhm max at 4.5 V, SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 2.5A 50mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "NXV40UN"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "2.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "50 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.45/0.7/0.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "6 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "NXV55UN"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "NXV55UN"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:SOT23_Nexperia_SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/NXV55UN.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 2.3 A, 66 mOhm max at 4.5 V, SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 2.3A 66mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "NXV55UN"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "2.3 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "66 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.4/0.6/0.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "5.8 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
 		)
 	)
 	(symbol "PH2520U"
@@ -324,6 +895,3986 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "ki_keywords" "MOSFET transistor N-channel Nexperia LFPAK56"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMF250XNE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMF250XNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:SC-70_Nexperia_SOT323"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMF250XNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 1 A, 254 mOhm max at 4.5 V, SC-70 (SOT323)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 1A 254mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMF250XNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "1 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "254 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-12 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.75/1/1.25 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "1.05 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SC-70 (SOT323)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia SC-70"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMF63UNE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMF63UNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:SC-70_Nexperia_SOT323"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMF63UNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 20 V, 2.2 A, 65 mOhm max at 4.5 V, SC-70 (SOT323)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 2.2A 65mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMF63UNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "2.2 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "65 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.45/0.7/1 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "3.9 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SC-70 (SOT323)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia SC-70"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMH550UNE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMH550UNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN0606-3_Nexperia_SOT8001"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMH550UNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 0.77 A, 670 mOhm max at 4.5 V, DFN0606-3 (SOT8001)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 0.77A 670mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMH550UNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "0.77 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "670 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.45/0.7/0.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN0606-3 (SOT8001)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN0606-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMH600UNE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMH600UNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN0606-3_Nexperia_SOT8001"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMH600UNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 20 V, 0.8 A, 620 mOhm max at 4.5 V, DFN0606-3 (SOT8001)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 0.8A 620mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMH600UNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "0.8 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "620 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.45/0.7/0.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "0.29 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN0606-3 (SOT8001)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN0606-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMN15ENE"
+		(extends "Q_NMOS_D1-2-5-6_G3_S4")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMN15ENE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:TSOP6_Nexperia_SOT457"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMN15ENE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 6.4 A, 24 mOhm max at 10 V, TSOP6 (SOT457)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 6.4A 24mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMN15ENE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "6.4 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "24 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1/1.5/2.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "9.5 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:D 2:D 3:G 4:S 5:D 6:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "TSOP6 (SOT457)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia TSOP6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMN16XNE"
+		(extends "Q_NMOS_D1-2-5-6_G3_S4")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMN16XNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:TSOP6_Nexperia_SOT457"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMN16XNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 20 V, 9.1 A, 19 mOhm max at 4.5 V, TSOP6 (SOT457)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 9.1A 19mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMN16XNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "9.1 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "19 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-12 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.4/0.65/0.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "12 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:D 2:D 3:G 4:S 5:D 6:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "TSOP6 (SOT457)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia TSOP6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMN28UNE"
+		(extends "Q_NMOS_D1-2-5-6_G3_S4")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMN28UNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:TSOP6_Nexperia_SOT457"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMN28UNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 20 V, 7.1 A, 32 mOhm max at 4.5 V, TSOP6 (SOT457)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 7.1A 32mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMN28UNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "7.1 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "32 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.45/0.7/1 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "6.2 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:D 2:D 3:G 4:S 5:D 6:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "TSOP6 (SOT457)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia TSOP6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMN30UN"
+		(extends "Q_NMOS_D1-2-5-6_G3_S4")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMN30UN"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:TSOP6_Nexperia_SOT457"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMN30UN.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 5.7 A, 40 mOhm max at 4.5 V, TSOP6 (SOT457)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 5.7A 40mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMN30UN"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "5.7 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "40 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-12 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.4/0.65/0.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "7 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:D 2:D 3:G 4:S 5:D 6:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "TSOP6 (SOT457)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia TSOP6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMN30UNE"
+		(extends "Q_NMOS_D1-2-5-6_G3_S4")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMN30UNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:TSOP6_Nexperia_SOT457"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMN30UNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 20 V, 6 A, 36 mOhm max at 4.5 V, TSOP6 (SOT457)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 6A 36mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMN30UNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "36 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.4/0.65/0.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "5.1 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:D 2:D 3:G 4:S 5:D 6:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "TSOP6 (SOT457)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia TSOP6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMN40ENE"
+		(extends "Q_NMOS_D1-2-5-6_G3_S4")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMN40ENE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:TSOP6_Nexperia_SOT457"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMN40ENE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 5.7 A, 38 mOhm max at 10 V, TSOP6 (SOT457)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 5.7A 38mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMN40ENE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "5.7 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "38 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1/1.4/2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "5.6 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:D 2:D 3:G 4:S 5:D 6:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "TSOP6 (SOT457)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia TSOP6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMV13XN"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMV13XN"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:SOT23_Nexperia_SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMV13XN.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 8.2 A, 16 mOhm max at 4.5 V, SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 8.2A 16mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMV13XN"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "8.2 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "16 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-12 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.4/0.65/0.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "6.6 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMV15ENE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMV15ENE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:SOT23_Nexperia_SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMV15ENE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 6.2 A, 20 mOhm max at 10 V, SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 6.2A 20mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMV15ENE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "6.2 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "20 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1/1.5/2.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "9.5 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMV16XN"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMV16XN"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:SOT23_Nexperia_SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMV16XN.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 20 V, 8.6 A, 20 mOhm max at 4.5 V, SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 8.6A 20mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMV16XN"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "8.6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "20 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-12 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.4/0.65/0.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "13.4 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMV20EN"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMV20EN"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:SOT23_Nexperia_SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMV20EN.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 7.6 A, 21 mOhm max at 10 V, SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 7.6A 21mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMV20EN"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "7.6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "21 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1/1.5/2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "7.2 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMV20XNE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMV20XNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:SOT23_Nexperia_SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMV20XNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 7.2 A, 23 mOhm max at 4.5 V, SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 7.2A 23mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMV20XNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "7.2 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "23 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-12 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.4/0.65/0.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "12.4 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMV28ENE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMV28ENE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:SOT23_Nexperia_SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMV28ENE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 4.4 A, 37 mOhm max at 10 V, SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 4.4A 37mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMV28ENE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "4.4 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "37 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1/1.5/2.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "5.3 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMV30UN-T"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMV30UN-T"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:TO-236_Nexperia_SOT23-1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMV30UN-T.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 20 V, 5.4 A, 32 mOhm max at 4.5 V, TO-236 (SOT23-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 5.4A 32mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMV30UN-T"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "5.4 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "32 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-12 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.4/0.65/0.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "6.2 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "TO-236 (SOT23-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia TO-236"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMV30UN2"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMV30UN2"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:SOT23_Nexperia_SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMV30UN2.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 20 V, 5.4 A, 32 mOhm max at 4.5 V, SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 5.4A 32mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMV30UN2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "5.4 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "32 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-12 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.4/0.65/0.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "6.2 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMV37EN2"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMV37EN2"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:SOT23_Nexperia_SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMV37EN2.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 5.6 A, 36 mOhm max at 10 V, SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 5.6A 36mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMV37EN2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "5.6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "36 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1/1.5/2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "3.6 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMV40UN-T"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMV40UN-T"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:TO-236_Nexperia_SOT23-1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMV40UN-T.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 4.4 A, 44 mOhm max at 4.5 V, TO-236 (SOT23-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 4.4A 44mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMV40UN-T"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "4.4 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "44 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-12 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.4/0.65/0.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "7 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "TO-236 (SOT23-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia TO-236"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMV40UN2"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMV40UN2"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:SOT23_Nexperia_SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMV40UN2.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 4.4 A, 44 mOhm max at 4.5 V, SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 4.4A 44mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMV40UN2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "4.4 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "44 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-12 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.4/0.65/0.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "7 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMV42ENE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMV42ENE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:SOT23_Nexperia_SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMV42ENE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 5.1 A, 36 mOhm max at 10 V, SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 5.1A 36mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMV42ENE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "5.1 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "36 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1/1.4/2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "5.5 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMV45EN2"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMV45EN2"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:SOT23_Nexperia_SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMV45EN2.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 5.1 A, 42 mOhm max at 10 V, SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 5.1A 42mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMV45EN2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "5.1 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "42 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1/1.5/2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "3.6 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMV52ENE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMV52ENE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:SOT23_Nexperia_SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMV52ENE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 3.2 A, 70 mOhm max at 10 V, SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 3.2A 70mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMV52ENE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "3.2 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "70 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1/1.5/2.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "2.2 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMV65UNE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMV65UNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:SOT23_Nexperia_SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMV65UNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 20 V, 3.4 A, 73 mOhm max at 4.5 V, SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 3.4A 73mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMV65UNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "3.4 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "73 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.45/0.7/1 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "3.8 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT23 (SOT23)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia SOT23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMX100UN"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMX100UN"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN0603-3_Nexperia_SOT8013"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMX100UN.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 20 V, 1.3 A, 210 mOhm max at 4.5 V, DFN0603-3 (SOT8013)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 1.3A 210mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMX100UN"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "1.3 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "210 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-12 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.5/0.7/0.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "1.5 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN0603-3 (SOT8013)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN0603-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMX100UNE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMX100UNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN0603-3_Nexperia_SOT8013"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMX100UNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 20 V, 1.4 A, 160 mOhm max at 4.5 V, DFN0603-3 (SOT8013)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 1.4A 160mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMX100UNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "1.4 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "160 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.5/0.7/0.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "1.4 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN0603-3 (SOT8013)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN0603-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMX300UNE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMX300UNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN0603-3_Nexperia_SOT8013"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMX300UNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 0.82 A, 250 mOhm max at 4.5 V, DFN0603-3 (SOT8013)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 0.82A 250mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMX300UNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "0.82 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "250 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.5/0.7/0.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "1.4 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN0603-3 (SOT8013)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN0603-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMXB40UNE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMXB40UNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN1010D-3_Nexperia_SOT1215"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMXB40UNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 12 V, 3.2 A, 45 mOhm max at 4.5 V, DFN1010D-3 (SOT1215)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "12V 3.2A 45mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMXB40UNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "12 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "3.2 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "45 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.4/0.65/0.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "6.6 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D 4:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1010D-3 (SOT1215)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN1010D-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMXB43UNE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMXB43UNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN1010D-3_Nexperia_SOT1215"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMXB43UNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 20 V, 3.2 A, 54 mOhm max at 4.5 V, DFN1010D-3 (SOT1215)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 3.2A 54mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMXB43UNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "3.2 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "54 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.65 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.4/0.65/0.9 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "5.7 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D 4:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1010D-3 (SOT1215)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN1010D-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMXB56EN"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMXB56EN"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN1010D-3_Nexperia_SOT1215"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMXB56EN.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 3.2 A, 55 mOhm max at 10 V, DFN1010D-3 (SOT1215)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 3.2A 55mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMXB56EN"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "3.2 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "55 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1/1.5/2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "3.6 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D 4:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1010D-3 (SOT1215)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN1010D-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMXB65ENE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMXB65ENE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN1010D-3_Nexperia_SOT1215"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMXB65ENE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 3.2 A, 67 mOhm max at 10 V, DFN1010D-3 (SOT1215)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 3.2A 67mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMXB65ENE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "3.2 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "67 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1/1.4/2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "6 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D 4:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1010D-3 (SOT1215)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN1010D-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMZ130UNE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMZ130UNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN1006-3_Nexperia_SOT883"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMZ130UNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 20 V, 1.8 A, 150 mOhm max at 4.5 V, DFN1006-3 (SOT883)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 1.8A 150mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMZ130UNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "1.8 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "150 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.45/0.7/0.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "1.6 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006-3 (SOT883)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN1006-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMZ170VNE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMZ170VNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN1006-3_Nexperia_SOT883"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMZ170VNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 12 V, 1.5 A, 200 mOhm max at 4.5 V, DFN1006-3 (SOT883)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "12V 1.5A 200mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMZ170VNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "12 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "1.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "200 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.57 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.37/0.57/0.82 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "1.1 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006-3 (SOT883)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN1006-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMZ200UNE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMZ200UNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN1006-3_Nexperia_SOT883"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMZ200UNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 1.4 A, 250 mOhm max at 4.5 V, DFN1006-3 (SOT883)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 1.4A 250mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMZ200UNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "1.4 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "250 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.45/0.7/0.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "1.6 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006-3 (SOT883)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN1006-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMZ290UNE2"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMZ290UNE2"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN1006-3_Nexperia_SOT883"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMZ290UNE2.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 20 V, 1.2 A, 320 mOhm max at 4.5 V, DFN1006-3 (SOT883)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 1.2A 320mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMZ290UNE2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "1.2 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "320 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.45/0.7/0.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "0.8 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006-3 (SOT883)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN1006-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMZ390UNE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMZ390UNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN1006-3_Nexperia_SOT883"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMZ390UNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 0.9 A, 470 mOhm max at 4.5 V, DFN1006-3 (SOT883)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 0.9A 470mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMZ390UNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "0.9 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "470 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.45/0.7/0.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "0.8 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006-3 (SOT883)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN1006-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMZ550UNE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMZ550UNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN1006-3_Nexperia_SOT883"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMZ550UNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 0.59 A, 670 mOhm max at 4.5 V, DFN1006-3 (SOT883)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 0.59A 670mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMZ550UNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "0.59 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "670 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.45/0.7/0.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "0.6 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006-3 (SOT883)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN1006-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMZ600UNE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMZ600UNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN1006-3_Nexperia_SOT883"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMZ600UNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 20 V, 0.6 A, 620 mOhm max at 4.5 V, DFN1006-3 (SOT883)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 0.6A 620mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMZ600UNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "0.6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "620 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.45/0.7/0.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "0.4 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006-3 (SOT883)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN1006-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMZ600UNEL"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMZ600UNEL"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN1006-3_Nexperia_SOT883"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMZ600UNEL.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 20 V, 0.6 A, 620 mOhm max at 4.5 V, DFN1006-3 (SOT883)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 0.6A 620mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMZ600UNEL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "0.6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "620 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.45/0.7/0.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "0.4 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006-3 (SOT883)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN1006-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMZB150UNE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMZB150UNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN1006B-3_Nexperia_SOT883B"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMZB150UNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 20 V, 1.5 A, 200 mOhm max at 4.5 V, DFN1006B-3 (SOT883B)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 1.5A 200mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMZB150UNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "1.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "200 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.45/0.7/0.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "1.6 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006B-3 (SOT883B)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN1006B-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMZB170VNE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMZB170VNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN1006B-3_Nexperia_SOT883B"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMZB170VNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 12 V, 1.5 A, 200 mOhm max at 4.5 V, DFN1006B-3 (SOT883B)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "12V 1.5A 200mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMZB170VNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "12 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "1.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "200 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.57 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.37/0.57/0.82 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "1.1 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006B-3 (SOT883B)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN1006B-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMZB200UNE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMZB200UNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN1006B-3_Nexperia_SOT883B"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMZB200UNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 1.4 A, 250 mOhm max at 4.5 V, DFN1006B-3 (SOT883B)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 1.4A 250mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMZB200UNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "1.4 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "250 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.45/0.7/0.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "1.6 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006B-3 (SOT883B)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN1006B-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMZB290UNE2"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMZB290UNE2"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN1006B-3_Nexperia_SOT883B"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMZB290UNE2.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 20 V, 1.2 A, 320 mOhm max at 4.5 V, DFN1006B-3 (SOT883B)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 1.2A 320mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMZB290UNE2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "1.2 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "320 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.45/0.7/0.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "0.8 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006B-3 (SOT883B)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN1006B-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMZB390UNE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMZB390UNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN1006B-3_Nexperia_SOT883B"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMZB390UNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 0.9 A, 470 mOhm max at 4.5 V, DFN1006B-3 (SOT883B)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 0.9A 470mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMZB390UNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "0.9 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "470 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.45/0.7/0.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "0.8 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006B-3 (SOT883B)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN1006B-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMZB550UNE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMZB550UNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN1006B-3_Nexperia_SOT883B"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMZB550UNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 30 V, 0.59 A, 670 mOhm max at 4.5 V, DFN1006B-3 (SOT883B)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "30V 0.59A 670mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMZB550UNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "30 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "0.59 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "670 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.45/0.7/0.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "0.6 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006B-3 (SOT883B)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN1006B-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMZB600UNE"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMZB600UNE"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN1006B-3_Nexperia_SOT883B"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMZB600UNE.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 20 V, 0.6 A, 620 mOhm max at 4.5 V, DFN1006B-3 (SOT883B)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 0.6A 620mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMZB600UNE"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "0.6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "620 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.45/0.7/0.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "0.4 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006B-3 (SOT883B)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN1006B-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "PMZB600UNEL"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PMZB600UNEL"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_MOSFETs:DFN1006B-3_Nexperia_SOT883B"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMZB600UNEL.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 20 V, 0.6 A, 620 mOhm max at 4.5 V, DFN1006B-3 (SOT883B)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "20V 0.6A 620mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMZB600UNEL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "0.6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "620 mOhm at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "0.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.45/0.7/0.95 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "0.4 nC at 4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DFN1006B-3 (SOT883B)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Nexperia DFN1006B-3"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)

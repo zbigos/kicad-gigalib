@@ -150,7 +150,8 @@ def main() -> None:
         cols = COMMON + [c for c in extra if c not in COMMON]
         num = [NUMERIC[c] for c in extra if c in NUMERIC]
         coldefs = ", ".join(f'"{c}" TEXT' for c in cols) + "".join(f', "{n}" REAL' for n in num)
-        con.execute(f'CREATE TABLE "{table}" ({coldefs}, PRIMARY KEY ("MPN"))')
+        con.execute(f'CREATE TABLE "{table}" ({coldefs}, "Key" TEXT, PRIMARY KEY ("Key"))')
+        keys_used = set()
         for p in rows[table]:
             rec = {c: p.get(c, "") for c in cols}
             rec["Symbol"] = f"{DB_LIB}:{p['_base']}"
@@ -161,6 +162,9 @@ def main() -> None:
                                                           "Frequency": "Hz"}[c])
                     if n == "R_ohm" and rec[n] is None and "jumper" in p.get(c, ""):
                         rec[n] = 0.0
+            # two makers can sell the same part number (2N7002): the later one gets the maker in its key
+            rec["Key"] = rec["MPN"] if rec["MPN"] not in keys_used else f'{rec["MPN"]} ({p.get("Manufacturer", "")})'
+            keys_used.add(rec["Key"])
             keys = list(rec)
             con.execute(f'INSERT INTO "{table}" ({", ".join(chr(34) + k + chr(34) for k in keys)}) '
                         f'VALUES ({", ".join("?" * len(keys))})', [rec[k] for k in keys])
@@ -180,7 +184,7 @@ def main() -> None:
         dbl_libs.append({
             "name": table,
             "table": table,
-            "key": "MPN",
+            "key": "Key",
             "symbols": "Symbol",
             "footprints": "Footprint",
             "fields": fields,
