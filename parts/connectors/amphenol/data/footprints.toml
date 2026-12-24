@@ -1,0 +1,15 @@
+# See common/sfp_layout.toml for the pads and holes and where they come from.
+
+[SFP_Connector_Amphenol_UE75-A20]
+descr = "Amphenol UE75-A20 SFP host connector, 20 contacts, 0.8 mm pitch. Origin fits the SFP_Cage footprints"
+
+[SFP_Cage_1x1_Amphenol_U77-A1118]
+descr = "Amphenol U77-A1118 SFP cage, 1x1, press-fit. Origin: middle of the connector"
+ports = 1
+walls = "LR"
+port = "single"
+front = -42.4           # face of the cage: CERN TYCO_2007198-1, KiCad -42.5
+length = 48.7           # KiCad's outline, and TE's data for 2007198-1
+height = 9.7            # CHECK: TE 2007198-1; 9.65 is listed for Amphenol's U77-A4114-2001
+board_edge = -35.4      # KiCad and CERN
+spring = 0.9            # EMI springs past the side walls: CERN TYCO_2007198-1

@@ -1,0 +1,45 @@
+# Host board layout of SFP / SFP+ connectors and cages, shared by the vendors in parts/connectors/.
+# mm. Origin: middle of the connector of port 1; x points into the board, y down. See common/sfp.py.
+#
+# The vendors' drawings could not be downloaded where this was made. The numbers come from
+#   [CERN]    CERN's KiCad libraries, https://gitlab.com/ohwr/cern-kicad-libs (copy read:
+#             github.com/igouss/cern-kicad-libs, 2026-12-24), one footprint per part number
+#   [KiCad]   Connector.pretty/Connector_SFP_and_Cage (TE drawing 2227302), KiCad 10
+#   [azon]    github.com/azonenberg/kicad-libraries, CONN_SFP_CAGE_FCI_10126909-101LF
+# and were compared with each other. CERN's are rounded in the 5th digit (7.12501), taken off here.
+
+[connector]
+# The same land in [CERN] AMPHENOL_UE76A203000, MOLEX_74441-0001, TYCO_1367073-1, and in [KiCad].
+pad_x = 4.1             # middle of the pads
+pad_l = 2.0
+pad_w = 0.5
+pin1_y = -3.4           # pins 1 to 10, 0.8 apart
+pin20_y = -3.8          # pins 20 to 11
+post = 1.55             # locating posts, not plated
+post_y = 4.8
+body_l = 7.4            # [KiCad] outline
+body_w = 11.2
+height = 5.4            # CHECK: only for the 3D model, not from a document
+
+# Pins of a cage: [x, drill, pad] on a wall, [x, y, drill, pad] inside a port.
+# Hole sizes 0.85, 0.95, 1.05 and 1.55 are also those in Amphenol's drawing P-U77-A111X-XX0X (as text).
+[wall]
+# Single cage. [CERN] TYCO_2007198-1, TYCO_1367629-2, MOLEX_74737-0009, AMPHENOL_U77A16131001 and [KiCad]
+# all have these 20 holes.
+L = [[-30.9, 1.05, 2.0], [-20.9, 1.05, 2.0], [-10.9, 1.05, 2.0], [-8.1, 0.95, 1.65], [-3.4, 0.95, 1.65],
+     [-0.9, 0.85, 2.0], [1.6, 0.95, 1.65]]
+R = [[-25.9, 1.05, 2.0], [-15.9, 1.05, 2.0], [-8.1, 0.95, 1.65], [-5.9, 1.05, 2.0], [-3.4, 0.95, 1.65],
+     [1.6, 0.95, 1.65], [4.1, 1.05, 2.0]]
+# Ganged cages. [CERN] TYCO_2007263-1 (1x2) and TYCO_2007132-1 (1x4). The 1x4 was compared with [azon]:
+# all 46 holes agree within 0.02 mm. That one, an Amphenol FCI part, has 1.05 holes in wall C and at x = -3.4 and 1.6
+# in wall A.
+A = [[-30.9, 1.05, 2.0], [-20.9, 1.05, 2.0], [-10.9, 1.05, 2.0], [-8.1, 0.95, 1.65], [-3.4, 0.95, 1.65],
+     [1.6, 0.95, 1.65]]
+B = [[-25.9, 1.05, 2.0], [-15.9, 1.05, 2.0], [-8.1, 0.95, 1.65], [-5.9, 1.05, 2.0], [4.1, 1.05, 2.0]]
+C = [[-25.9, 0.95, 1.65], [-15.9, 0.95, 1.65], [-5.9, 0.95, 1.65], [4.1, 0.95, 1.65]]
+
+[port]
+single = [[-30.9, 1.45, 1.05, 2.0], [-10.9, -1.45, 1.05, 2.0], [-10.9, 3.95, 1.05, 2.0],
+          [6.2, -4.8, 0.95, 1.65], [6.2, 0.0, 0.95, 1.65], [6.2, 4.8, 0.95, 1.65]]
+ganged = [[-30.9, 1.45, 1.05, 2.0], [-15.9, -1.45, 1.05, 2.0], [-15.9, 3.95, 1.05, 2.0],
+          [6.2, -4.8, 0.95, 1.65], [6.2, 0.0, 0.95, 1.65]]

@@ -5,7 +5,7 @@
     python tools/check_footprints.py parts/mlcc/murata/footprints/Murata_MLCC.pretty
 
 Per footprint:
-  * courtyard is one closed outline and holds every copper pad and the Fab body
+  * courtyard is one closed outline, which may have holes, and holds every copper pad and the Fab body
   * silkscreen keeps >= 0.195 mm from copper (generators aim for 0.2)
 Exit code 1 if anything fails.
 """
@@ -99,16 +99,22 @@ def copper(text: str):
 def check(path: Path) -> list[str]:
     text = path.read_text()
     items = graphics(text)
-    ring = []
+    rings: list[list] = [[]]
     for kind, layer, w, pts in items:
         if layer == "F.CrtYd":
             for p in pts:
-                if not ring or abs(p[0] - ring[-1][0]) + abs(p[1] - ring[-1][1]) > 1e-6:
-                    ring.append(p)
+                if not rings[-1] or math.dist(p, rings[-1][-1]) > 1e-6:
+                    rings[-1].append(p)
+            if len(rings[-1]) > 3 and math.dist(rings[-1][0], rings[-1][-1]) < 1e-6:
+                rings.append([])                            # closed: what follows is a hole
+    if not rings[-1]:
+        rings.pop()
     probs = []
-    if len(ring) < 3:
+    if not rings or len(rings[0]) < 3:
         return ["no courtyard"]
-    crt = Polygon(ring).buffer(0)
+    crt = Polygon(rings[0]).buffer(0)
+    for hole in rings[1:]:
+        crt = crt.difference(Polygon(hole).buffer(0) if len(hole) > 2 else Polygon())
     pads = copper(text)
     fab = unary_union([LineString(pp) for k, l, w, pp in items if l == "F.Fab" and len(pp) > 1])
     silk = unary_union([Polygon(pp).buffer(w / 2) if k == "poly" else LineString(pp).buffer(w / 2)

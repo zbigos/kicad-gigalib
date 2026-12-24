@@ -1,0 +1,35 @@
+# See common/sfp_layout.toml for the holes and where they come from. Outline, board edge and springs are
+# those of CERN's footprint for the same part number; the length and height are from TE's data for 2007198-1.
+
+[SFP_Cage_1x1_TE_2007198-1]
+descr = "TE 2007198-1 SFP+ cage, 1x1, press-fit. Origin: middle of the connector"
+ports = 1
+walls = "LR"
+port = "single"
+front = -42.4
+length = 48.7
+height = 9.7
+board_edge = -35.4
+spring = 0.9
+
+[SFP_Cage_1x2_TE_2007263-1]
+descr = "TE 2007263-1 SFP+ cage, 1x2, press-fit. Origin: middle of the connector of port 1, port 2 is 14.25 mm further"
+ports = 2
+walls = "ACB"
+port = "ganged"
+front = -42.4
+length = 48.7
+height = 9.7
+board_edge = -35.4
+spring = 0.9
+
+[SFP_Cage_1x4_TE_2007132-1]
+descr = "TE 2007132-1 SFP+ cage, 1x4, press-fit. Origin: middle of the connector of port 1, the others are 14.25 mm apart"
+ports = 4
+walls = "BACBA"
+port = "ganged"
+front = -42.4
+length = 48.7
+height = 9.7
+board_edge = -35.4
+spring = 0.9

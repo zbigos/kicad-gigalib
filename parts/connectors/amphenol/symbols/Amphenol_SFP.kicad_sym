@@ -1,0 +1,333 @@
+(kicad_symbol_lib
+	(version 20231120)
+	(generator "gigalib")
+	(generator_version "1.0")
+	(symbol "J_SFP_Connector"
+		(pin_names (offset 1.016))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "J"
+			(at 0 24.13 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "J_SFP_Connector"
+			(at 0 21.59 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "SFP host connector, 20 contacts, generic"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 0 19.05 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "SFP SFP+ connector transceiver"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" "SFP_*"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "J_SFP_Connector_0_1"
+			(rectangle (start -10.16 17.78) (end 10.16 -20.32)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "J_SFP_Connector_1_1"
+			(pin power_in line (at -12.7 15.24 0) (length 2.54)
+				(name "VccT" (effects (font (size 1.27 1.27))))
+				(number "16" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at -12.7 0 0) (length 2.54)
+				(name "VccR" (effects (font (size 1.27 1.27))))
+				(number "15" (effects (font (size 1.27 1.27)))))
+			(pin open_collector line (at 12.7 15.24 180) (length 2.54)
+				(name "TX_FAULT" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(pin open_collector line (at 12.7 12.7 180) (length 2.54)
+				(name "RX_LOS" (effects (font (size 1.27 1.27))))
+				(number "8" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 12.7 10.16 180) (length 2.54)
+				(name "MOD_ABS" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27)))))
+			(pin input line (at 12.7 7.62 180) (length 2.54)
+				(name "SCL" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at 12.7 5.08 180) (length 2.54)
+				(name "SDA" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(pin input line (at 12.7 2.54 180) (length 2.54)
+				(name "TX_DISABLE" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+			(pin input line (at 12.7 0 180) (length 2.54)
+				(name "RS0" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27)))))
+			(pin input line (at 12.7 -2.54 180) (length 2.54)
+				(name "RS1" (effects (font (size 1.27 1.27))))
+				(number "9" (effects (font (size 1.27 1.27)))))
+			(pin input line (at 12.7 -7.62 180) (length 2.54)
+				(name "TD+" (effects (font (size 1.27 1.27))))
+				(number "18" (effects (font (size 1.27 1.27)))))
+			(pin input line (at 12.7 -10.16 180) (length 2.54)
+				(name "TD-" (effects (font (size 1.27 1.27))))
+				(number "19" (effects (font (size 1.27 1.27)))))
+			(pin output line (at 12.7 -12.7 180) (length 2.54)
+				(name "RD+" (effects (font (size 1.27 1.27))))
+				(number "13" (effects (font (size 1.27 1.27)))))
+			(pin output line (at 12.7 -15.24 180) (length 2.54)
+				(name "RD-" (effects (font (size 1.27 1.27))))
+				(number "12" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at -2.54 -22.86 90) (length 2.54)
+				(name "VeeT" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -2.54 -22.86 90) (length 2.54) hide
+				(name "VeeT" (effects (font (size 1.27 1.27))))
+				(number "17" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -2.54 -22.86 90) (length 2.54) hide
+				(name "VeeT" (effects (font (size 1.27 1.27))))
+				(number "20" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 2.54 -22.86 90) (length 2.54)
+				(name "VeeR" (effects (font (size 1.27 1.27))))
+				(number "10" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 2.54 -22.86 90) (length 2.54) hide
+				(name "VeeR" (effects (font (size 1.27 1.27))))
+				(number "11" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 2.54 -22.86 90) (length 2.54) hide
+				(name "VeeR" (effects (font (size 1.27 1.27))))
+				(number "14" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "J_SFP_Cage"
+		(pin_names (offset 1.016))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "J"
+			(at 0 10.16 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "J_SFP_Cage"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "SFP cage, generic"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "SFP SFP+ cage shield"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" "SFP_Cage_*"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "J_SFP_Cage_0_1"
+			(rectangle (start -7.62 3.81) (end 7.62 -3.81)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "J_SFP_Cage_1_1"
+			(pin passive line (at 10.16 0 180) (length 2.54)
+				(name "SHIELD" (effects (font (size 1.27 1.27))))
+				(number "SH" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "UE75-A20-3000T"
+		(extends "J_SFP_Connector")
+		(property "Reference" "J"
+			(at 0 24.13 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "UE75-A20-3000T"
+			(at 0 21.59 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Amphenol_SFP:SFP_Connector_Amphenol_UE75-A20"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/inputoutput/hsio_cn_sfp.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "SFP host connector, 20 contacts, 0.8 mm pitch, right angle, SMT, gold 0.76 um, tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "SFP 20p 0.76 um"
+			(at 0 19.05 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Amphenol"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "UE75-A20-3000T"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "UE75"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "SFP host connector"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ports" "1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold 0.76 um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "0.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Termination" "SMT"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "SFP connector Amphenol UE75A203000T"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "UE75-A20-6000T"
+		(extends "J_SFP_Connector")
+		(property "Reference" "J"
+			(at 0 24.13 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "UE75-A20-6000T"
+			(at 0 21.59 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Amphenol_SFP:SFP_Connector_Amphenol_UE75-A20"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/inputoutput/hsio_cn_sfp.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "SFP host connector, 20 contacts, 0.8 mm pitch, right angle, SMT, gold 0.38 um, tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "SFP 20p 0.38 um"
+			(at 0 19.05 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Amphenol"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "UE75-A20-6000T"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "UE75"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "SFP host connector"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ports" "1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold 0.38 um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "0.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Termination" "SMT"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "SFP connector Amphenol UE75A206000T"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "U77-A1118-200T"
+		(extends "J_SFP_Cage")
+		(property "Reference" "J"
+			(at 0 10.16 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "U77-A1118-200T"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Amphenol_SFP:SFP_Cage_1x1_Amphenol_U77-A1118"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/inputoutput/hsio_cn_sfp.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "SFP cage, 1x1, press-fit, EMI springs"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "SFP cage 1x1"
+			(at 0 5.08 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Amphenol"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "U77-A1118-200T"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "U77"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "SFP cage"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ports" "1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Termination" "press-fit"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "SFP cage Amphenol U77A1118200T"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+)
