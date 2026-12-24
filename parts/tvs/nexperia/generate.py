@@ -69,7 +69,7 @@ def paste(r: list) -> str:
 # corner line width by body area, shared by the Nexperia TVS and ESD footprints:
 # SOD962 (0.6 x 0.3 mm) gets the thinnest, SOD1003-1 (SMC) the widest
 SILK_AREA = (0.18, 40.405)
-SILK_WIDTH = (0.15, 0.75)
+SILK_WIDTH = (0.15, 0.3)
 
 
 def silk_width(body: list) -> float:
@@ -95,7 +95,7 @@ def footprint(package: str, p: dict, bi: bool) -> str:
         return min(max(r[0] - q[0], q[0] - r[2], r[1] - q[1], q[1] - r[3]) - g.SILK_CLEAR - sw / 2 for r in metal)
 
     # silk: four corners at the body, or around the pads where those are in the way
-    d = sw / 2 + 0.08
+    d = sw / 2 + 0.05
     x1, y1 = bx1 + d, by1 + d
     polar = not bi and not package.startswith("SOT")
     mx = max(max(-r[0], r[2]) for r in metal)            # outermost copper, either side of the centre
@@ -105,12 +105,20 @@ def footprint(package: str, p: dict, bi: bool) -> str:
         clear = g.SILK_CLEAR + sw / 2 + 0.01                 # a hair more, or rounding clips the arms away
         x1, y1 = max(x1, mx + clear), max(y1, my + clear)
         if polar:
-            x1 = max(x1, bar_x + bar_w / 2 + 0.1 + sw / 2)      # corners go round the bar
+            x1 = max(x1, bar_x)                           # the bar stands between the two corners on that side
+    half = max(0.075, (metal[0][3] - metal[0][1]) / 2 - bar_w / 2)
+    gap = bar_w / 2 + sw / 2 + 0.05                       # centre to centre, bar to corner arm
+    shared = polar and abs(x1 - bar_x) < gap              # corner arms in line with the bar
+    if shared:
+        y1 = max(y1, half + gap + 0.05)
     x0, y0 = -x1, -y1
-    ax, ay = max(0.3, 0.3 * (x1 - x0)), max(0.2, 0.3 * (y1 - y0))
+    ax, ay = (min(1.6, max(0.15, 0.22 * v)) for v in (x1 - x0, y1 - y0))
     arms = [("L", (x, y), (x + s * ax, y)) for x, s in ((x0, 1), (x1, -1)) for y in (y0, y1)]
-    arms += [("L", (x, y), (x, y + s * ay)) for y, s in ((y0, 1), (y1, -1)) for x in (x0, x1)]
-    silk = "".join(g.draw(g.clip_path([a], keep, min_len=0.12), "F.SilkS", sw) for a in arms)
+    for y, s in ((y0, 1), (y1, -1)):
+        for x in (x0, x1):
+            n = min(ay, y1 - half - gap) if shared and x == x0 else ay
+            arms.append(("L", (x, y), (x, y + s * n)))
+    silk = "".join(g.draw(g.clip_path([a], keep, min_len=0.04), "F.SilkS", sw) for a in arms)
     ring = [(bx0, by0), (bx1, by0), (bx1, by1), (bx0, by1)]
     fab = "".join(g.line(*a, *b, "F.Fab", g.FAB_W) for a, b in zip(ring, ring[1:] + ring[:1]))
 
@@ -121,7 +129,6 @@ def footprint(package: str, p: dict, bi: bool) -> str:
         one = metal[0]
         silk += g.pin1_triangle(x0 - sw / 2 - 0.06, (one[1] + one[3]) / 2, 0.4)
     elif polar:                                            # cathode: bar beside pad 1, and on the body
-        half = max(0.25, (metal[0][3] - metal[0][1]) / 2 - bar_w / 2)
         silk += g.line(-bar_x, -half, -bar_x, half, "F.SilkS", bar_w)
         bar = bx0 + 0.2 * bw
         fab += g.line(bar, by0, bar, by1, "F.Fab", g.FAB_W)
