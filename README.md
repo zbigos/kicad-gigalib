@@ -10,6 +10,8 @@ and 3D model filled in.
 | Part type | Vendor | Contents | Parts | Footprints |
 |---|---|---|---|---|
 | [ADCs](parts/adc/ti/) | Texas Instruments | ADS1299, ADS1299-4, ADS1299-6 EEG front ends; TQFP-64 | 7 | 1 |
+| [Common mode chokes](parts/common_mode_chokes/tdk/) | TDK | Power lines: ACM4520 to ACM1513, automotive ACM55V to ACM12V; 230 to 1700 Ohm, 1.7 to 16 A | 18 | 6 |
+| [Common mode chokes](parts/common_mode_chokes/wurth/) | Würth Elektronik | Power lines: WE-CNSW, WE-SL, WE-SL2, WE-SL5, WE-SL5 HC, WE-SLSP; 1 to 6 A | 28 | 6 |
 | [SFP connectors](parts/connectors/amphenol/) | Amphenol | SFP and SFP+: UE75 and UE76 host connectors, U77 cages 1x1, 1x2, 1x4 | 9 | 8 |
 | [SFP+ cages](parts/connectors/te/) | TE Connectivity | Press-fit with EMI springs; 1x1, 1x2, 1x4 | 3 | 3 |
 | [Crystals](parts/crystals/abracon/) | Abracon | ABM8, ABM81, ABM82 (3.2 x 2.5 mm) and ABM10 (2.5 x 2.0 mm); 12 to 114.285 MHz | 258 | 5 |
@@ -20,6 +22,7 @@ and 3D model filled in.
 | [SPI NOR flash](parts/flash/macronix/) | Macronix | MX25L (3 V) and MX25U (1.8 V); 16 to 128 Mbit, 8-pin | 40 | 10 |
 | [SPI NOR flash](parts/flash/winbond/) | Winbond | W25Q..JV (3.3 V) and W25Q..JW (1.8 V); 16 to 128 Mbit, 8-pin | 61 | 9 |
 | [Power inductors](parts/inductors/abracon/) | Abracon | AOTA-B201610S3R3-101-T, polarized, 3.3 uH; 0806 | 1 | 1 |
+| [Signal and power inductors](parts/inductors/murata/) | Murata | LQH wire wound, shielded and unshielded; 0.12 uH to 10 mH, up to 6 A; 0806 to 2525 | 1,038 | 23 |
 | [Power inductors](parts/inductors/vishay/) | Vishay | IHLP, IHLE (shielded) and IHTH (through hole); 0.047 to 100 uH | 1,480 | 81 |
 | [LDOs](parts/ldo/ti/) | Texas Instruments | TPS7A20, TLV767, TLV1117, LM1117, LM3480; negative: TPS7A30, TPS7A33, TPS723, LM2991 | 225 | 17 |
 | [LEDs](parts/leds/wurth/) | Würth Elektronik | WL-SMCC and WL-SMCW chip LEDs, 7 colours; 0402 to 1206 | 28 | 28 |
