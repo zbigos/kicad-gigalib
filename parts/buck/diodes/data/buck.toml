@@ -22,13 +22,13 @@ packing = "Tape and reel, 3000"
 pins = [
   [["1"], "VIN", "power_in", "L", 0],
   [["2"], "EN", "input", "L", 3],
-  [["4"], "COMP", "passive", "L", 9],
+  [["4"], "COMP", "passive", "L", 6],
   [["6"], "BST", "passive", "R", 0],
   [["9"], "SW", "power_out", "R", 3],
   [["3"], "FB", "input", "R", 6],
-  [["5"], "PG", "open_collector", "R", 9],
+  [["5"], "PG", "open_collector", "R", 8],
   [["8"], "GND", "power_in", "B", 0],
-  [["7"], "NC", "no_connect", "L", 6],
+  [["7"], "NC", "no_connect", "L", 8],
 ]
 
 # Package outline and suggested pad layout, p. 28. Seen from the top with pin 1 at the upper left:
