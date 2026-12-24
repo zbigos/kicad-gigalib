@@ -26,8 +26,10 @@ and 3D model filled in.
 | [MLCC](parts/mlcc/murata/) | Murata | GRM, GRT, GCM, GJM, GQM, GCJ, GRJ; 008004 to 2220 | 22,259 | 290 |
 | [MOSFETs](parts/mosfets/infineon/) | Infineon | OptiMOS, SIPMOS and small signal; P-channel 20 to 250 V, N-channel 15 to 75 V, industrial and automotive; SOT-323 to D2PAK | 442 | 42 |
 | [MOSFETs](parts/mosfets/nexperia/) | Nexperia | Single transistors, DFN0603 to CCPAK1212; N-channel 12 to 200 V, P-channel 12 to 150 V | 435 | 23 |
+| [Op amps](parts/opamp/ti/) | Texas Instruments | OPAx350, OPAx376, TLV900x | 53 | 12 |
 | [Oscillators](parts/oscillators/abracon/) | Abracon | CMOS: ASE, ASD, MEMS ASDMB, ASEMB, ASFLMB; ClearClock LVPECL / LVDS / HCSL: AK1B to AX7; 1.544 to 712.52 MHz | 662 | 12 |
 | [Polymer capacitors](parts/polymer/panasonic/) | Panasonic | POSCAP (tantalum) and SP-Cap (aluminium), 2- and 3-terminal | 426 | 20 |
+| [Voltage references](parts/reference/ti/) | Texas Instruments | REF30, REF34, REF50 | 100 | 4 |
 | [Resistors](parts/resistors/panasonic/) | Panasonic | ERJ thick film: general, precision, anti-sulfur, current sense, wide terminal; 01005 to 2512 | 18,213 | 26 |
 | [Spacers](parts/spacers/wurth/) | Wurth Elektronik | WA-SMST and WA-SMSA SMT spacers, through hole and M3 / M4 | 158 | 85 |
 <!-- end of table -->
