@@ -99,7 +99,9 @@ def footprint(package: str, p: dict, bi: bool) -> str:
     d = sw / 2 + 0.05
     x1, y1 = bx1 + d, by1 + d
     polar = not bi and not package.startswith("SOT")
-    mx = max(max(-r[0], r[2]) for r in metal)            # outermost copper, either side of the centre
+    # outermost copper either side of the centre; on leaded parts the corner leads set it, so a longer
+    # middle land (SOT665, SOT666) sticks out past the corners instead of pushing them off the part
+    mx = max(max(-r[0], r[2]) for r in metal if not p.get("leaded") or abs(r[1] + r[3]) > 0.01)
     my = max(max(-r[1], r[3]) for r in metal)
     bar_x = mx + g.SILK_CLEAR + bar_w / 2                 # cathode bar, right against pad 1
     if p.get("leaded") or min(keep((i * x1, j * y1)) for i in (-1, 1) for j in (-1, 1)) < 0:
