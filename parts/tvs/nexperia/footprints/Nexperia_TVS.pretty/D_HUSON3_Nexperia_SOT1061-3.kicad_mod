@@ -28,7 +28,7 @@
 		(stroke (width 0.12) (type solid)) (layer "F.SilkS") (uuid "b687a696-b082-5a05-bd98-12be538567ef"))
 	(fp_line (start 1.14 1.14) (end 1.14 0.456)
 		(stroke (width 0.12) (type solid)) (layer "F.SilkS") (uuid "bc2661ba-24f7-5baa-a2be-010c8db5360b"))
-	(fp_poly (pts (xy -1.352 0.8) (xy -1.588 0.652) (xy -1.588 0.948))
+	(fp_poly (pts (xy -1.312 0.8) (xy -1.548 0.652) (xy -1.548 0.948))
 		(stroke (width 0.104) (type solid)) (fill solid) (layer "F.SilkS") (uuid "5ef9ff51-c327-5747-a3d1-46110e771009"))
 	(fp_arc (start -1.25 -1) (mid -1.185 -1.168) (end -1.023 -1.249)
 		(stroke (width 0.05) (type solid)) (layer "F.CrtYd") (uuid "3b0688ef-74b0-592f-b64f-d88517c173bd"))
