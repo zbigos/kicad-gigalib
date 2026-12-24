@@ -109,6 +109,9 @@ TABLES = {
     "Schottky": ("D_Schottky_", ["Configuration", "Vr max", "If(AV) max", "Package"],
                  ["Configuration", "Vr max", "If(AV) max", "If max", "Vf max", "Ir max", "Ifsm max", "Cd", "Package",
                   "Pinout", "Qualification"]),
+    "Zener": ("D_Zener_", ["Vz", "Tolerance", "Ptot max", "Configuration", "Package"],
+              ["Configuration", "Vz", "Tolerance", "Vz min", "Vz max", "Iz test", "If max", "Ptot max", "Pzsm max",
+               "Package", "Pinout", "Qualification"]),
 }
 COMMON = ["MPN", "Symbol", "Footprint", "Value", "Spec", "Description", "Keywords",
           "Datasheet", "Manufacturer"]

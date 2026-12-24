@@ -354,3 +354,13 @@ params = [
   { name = "Vf", field = "Vf max", unit = "V", rule = "max", weight = 2 },
   { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4 },
 ]
+
+[zener]
+bases = ["D_Zener_"]
+package = "Footprint"
+params = [
+  { name = "Configuration", field = "Configuration", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Vz", field = "Vz", unit = "V", rule = "near", weight = 4, required = true },
+  { name = "Power", field = "Ptot max", unit = "W", rule = "min", weight = 3 },
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4 },
+]
