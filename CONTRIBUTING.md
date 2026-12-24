@@ -51,7 +51,9 @@ the standard library. The rest needs:
    in `TABLES` in `tools/make_db.py`. Both already have entries for inductors,
    polarized capacitors, LDOs and MOSFETs, and `categories.toml` has one for ICs.
 6. Write the folder's `README.md` with the same sections as the existing ones,
-   and add a row to the table in the main README.
+   and a `row.toml` (`type`, `vendor`, `contents`)
+   for the table in the main README. Don't edit that table: GitHub Actions rebuilds it after the
+   merge, counts included. Change `row.toml` when the contents change.
 
 ## What the pull request (MR) must contain
 
