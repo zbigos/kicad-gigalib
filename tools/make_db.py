@@ -90,6 +90,8 @@ TABLES = {
     "TVS": ("D_TVS_", ["Direction", "Vrwm", "Ppp 10/1000us", "Package"],
             ["Direction", "Vrwm", "Vbr min", "Vbr typ", "Vbr max", "Vclamp max", "Ipp 10/1000us", "Ipp 8/20us",
              "Ppp 10/1000us", "ESD IEC61000-4-2", "Ir max", "Tj max", "Package", "Pinout", "Qualification", "Status"]),
+    "ESD": ("D_ESD_", ["Direction", "Vrwm", "Cd typ", "Package"],
+            ["Direction", "Vrwm", "Cd typ", "Ipp max", "ESD", "Package", "Pinout", "Qualification", "Status"]),
 }
 COMMON = ["MPN", "Symbol", "Footprint", "Value", "Spec", "Description", "Keywords",
           "Datasheet", "Manufacturer"]
