@@ -513,6 +513,13 @@ rows = [
   ["D_DFN1006BD-2_Nexperia_SOD882BD", "D_DFN1006BD-2_Bidirectional_Nexperia_SOD882BD", "D_DFN1006D-2_Nexperia_SOD882D", "D_DFN1006D-2_Bidirectional_Nexperia_SOD882D", "D_DFN1006-2_Nexperia_SOD882-S1", "D_DFN1006-2_Bidirectional_Nexperia_SOD882-S1"],
 ]
 
+[clock_buffers]
+gap = 1.5
+margin = 1.2
+rows = [
+  ["TSSOP-16_TI_PW0016A", "TSSOP-14_TI_PW0014A"],
+]
+
 [references]
 gap = 1.5
 margin = 1.2
