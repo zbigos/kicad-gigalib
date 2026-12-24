@@ -24,6 +24,8 @@ and 3D model filled in.
 | [SPI NOR flash](parts/flash/gigadevice/) | GigaDevice | GD25Q..E (3.3 V) and GD25LQ..E (1.8 V); 16 to 128 Mbit, 8-pin | 106 | 9 |
 | [SPI NOR flash](parts/flash/issi/) | ISSI | IS25LP (3 V) and IS25WP (1.8 V); 16 to 128 Mbit, 8-pin | 80 | 9 |
 | [SPI NOR flash](parts/flash/macronix/) | Macronix | MX25L (3 V) and MX25U (1.8 V); 16 to 128 Mbit, 8-pin | 40 | 10 |
+| [SFP connectors](parts/connectors/amphenol/) | Amphenol | SFP and SFP+: UE75 and UE76 host connectors, U77 cages 1x1, 1x2, 1x4 | 9 | 8 |
+| [SFP+ cages](parts/connectors/te/) | TE Connectivity | Press-fit with EMI springs; 1x1, 1x2, 1x4 | 3 | 3 |
 | [Spacers](parts/spacers/wurth/) | Wurth Elektronik | WA-SMST and WA-SMSA SMT spacers, through hole and M3 / M4 | 158 | 85 |
 
 Each vendor folder has a README on what is in it, where the data came from, how
@@ -65,7 +67,7 @@ KiCad 8 or newer.
 
 ### Database library
 
-Instead of 79 symbol libraries, you can have one searchable table per part type:
+Instead of 85 symbol libraries, you can have one searchable table per part type:
 
 ```sh
 python tools/make_db.py          # writes database/ (not in git)

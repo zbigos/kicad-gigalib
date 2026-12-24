@@ -207,3 +207,24 @@ params = [
   { name = "Iout", field = "Iout", unit = "A", rule = "min", weight = 2 },
   { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
 ]
+
+[sfp_cage]
+# A cage and its connectors only fit together at one distance, so replacements need the same holes (the footprint).
+bases = ["J_SFP_Cage"]
+package = "Footprint"
+params = [
+  { name = "Ports", field = "Ports", unit = "", rule = "equal", tol = 0.0, weight = 4, required = true },
+  { name = "Type", field = "Type", unit = "text", rule = "same", weight = 2 },
+  { name = "Termination", field = "Termination", unit = "text", rule = "same", weight = 4 },
+  { name = "PCB thickness", field = "PCB thickness", unit = "text", rule = "info" },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
+
+[sfp_connector]
+bases = ["J_SFP_Connector"]
+package = "Footprint"
+params = [
+  { name = "Type", field = "Type", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Contact current", field = "Contact current", unit = "A", rule = "min", weight = 2 },
+  { name = "Contact plating", field = "Contact plating", unit = "text", rule = "info" },
+]

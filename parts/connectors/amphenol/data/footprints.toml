@@ -1,0 +1,82 @@
+# Pads and holes: common/sfp_layout.toml, with the drawings they are from. Outline (front, length, height, springs) measured
+# on the 3D models in vendor_step/, and the same as in the drawings. step: the model.
+
+[SFP_Connector_Amphenol_UE75-A20]
+descr = "Amphenol UE75-A20 SFP host connector, 20 contacts, 0.8 mm pitch. Origin fits the SFP_Cage footprints"
+step = "M-UE75-A20-X000T-REVT2.STEP"
+
+[SFP_Connector_Amphenol_UE76-A20]
+descr = "Amphenol UE76-A20 SFP+ host connector, 20 contacts, 0.8 mm pitch. Origin fits the SFP_Cage footprints"
+step = "M-UE76-A20-X000T-REVT3.STEP"
+
+[SFP_Cage_1x1_Amphenol_U77-A1118]
+descr = "Amphenol U77-A1118 SFP cage, 1x1, press-fit. Origin: middle of the connector"
+ports = 1
+walls = "LR"
+port = "single"
+front = -42.4
+length = 48.98
+height = 9.65
+board_edge = -35.4
+spring = 0.42
+step = "M-U77-A1118-X001-REVT2.STEP"
+
+[SFP_Cage_1x2_Amphenol_U77-A2114]
+descr = "Amphenol U77-A2114 SFP cage, 1x2, press-fit. Origin: middle of the connector of port 1, the next ones 14.25 mm apart"
+ports = 2
+walls = "PMQ"
+port = "sfp"
+front = -42.4
+length = 50.75
+height = 9.65
+board_edge = -35.4
+spring = 0.43
+step = "M-U77-A2114-XX01-REVT1.STEP"
+
+[SFP_Cage_1x4_Amphenol_U77-A4114]
+descr = "Amphenol U77-A4114 SFP cage, 1x4, press-fit. Origin: middle of the connector of port 1, the next ones 14.25 mm apart"
+ports = 4
+walls = "PMMNQ"
+port = "sfp"
+front = -42.4
+length = 50.75
+height = 9.65
+board_edge = -35.4
+spring = 0.43
+step = "M-U77-A4114-2001-REVT1.STEP"
+
+[SFP_Cage_1x1_Amphenol_U77-A1618]
+descr = "Amphenol U77-A1618 SFP+ cage, 1x1, press-fit. Origin: middle of the connector"
+ports = 1
+walls = "LR"
+port = "single"
+front = -42.4
+length = 48.98
+height = 9.7
+board_edge = -35.4
+spring = 0.65
+step = "M-U77-A1618-X00X-REVT2.STEP"
+
+[SFP_Cage_1x2_Amphenol_U77-A261M-X081]
+descr = "Amphenol U77-A261M-X081 SFP+ cage, 1x2, press-fit. Origin: middle of the connector of port 1, the next ones 14.25 mm apart"
+ports = 2
+walls = "ACB"
+port = "sfpplus"
+front = -42.4
+length = 49.03
+height = 9.7
+board_edge = -35.4
+spring = 0.66
+step = "smu77-a261m-x081.STEP"
+
+[SFP_Cage_1x4_Amphenol_U77-A461M-X081]
+descr = "Amphenol U77-A461M-X081 SFP+ cage, 1x4, press-fit. Origin: middle of the connector of port 1, the next ones 14.25 mm apart"
+ports = 4
+walls = "BACBA"
+port = "sfpplus"
+front = -42.4
+length = 49.03
+height = 9.7
+board_edge = -35.4
+spring = 0.66
+step = "smu77-a461m-x081.STEP"

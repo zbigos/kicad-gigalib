@@ -18,6 +18,11 @@ from OCP.gp import gp_Pnt, gp_Vec
 from OCP.Message import Message, Message_Gravity
 from OCP.ShapeUpgrade import ShapeUpgrade_UnifySameDomain
 
+try:
+    from OCP.collections import List_TopoDS_Shape                              # OCP 8
+except ImportError:
+    from OCP.TopTools import TopTools_ListOfShape as List_TopoDS_Shape         # OCP 7
+
 THICK = 0.006                # lettering height, mm
 
 # Minecraft's default font, so no font file is needed: capitals, "z", digits, ".", "-" and space, from
@@ -86,7 +91,7 @@ def text_solid(txt: str, x: float, y: float, z: float, max_h: float, max_w: floa
     rot90: 1 reads along +Y instead of +X, -1 along -Y. Starts just below z so it isn't floating."""
     rects, width, height = pixels(txt)
     k = min(max_h / height, max_w / width)
-    solid = None
+    prisms = []
     for rect in rects:
         outline = BRepBuilderAPI_MakePolygon()
         for px, py in rect:
@@ -94,9 +99,16 @@ def text_solid(txt: str, x: float, y: float, z: float, max_h: float, max_w: floa
             outline.Add(gp_Pnt(x - rot90 * v if rot90 else x + u, y + rot90 * u if rot90 else y + v, z - 0.002))
         outline.Close()
         face = BRepBuilderAPI_MakeFace(outline.Wire()).Face()
-        prism = BRepPrimAPI_MakePrism(face, gp_Vec(0, 0, 0.002 + THICK)).Shape()
-        solid = prism if solid is None else BRepAlgoAPI_Fuse(solid, prism).Shape()
-    merged = ShapeUpgrade_UnifySameDomain(solid)                  # drop the seams between pixels
+        prisms.append(BRepPrimAPI_MakePrism(face, gp_Vec(0, 0, 0.002 + THICK)).Shape())
+    first, rest = List_TopoDS_Shape(), List_TopoDS_Shape()
+    first.Append(prisms[0])
+    for prism in prisms[1:]:
+        rest.Append(prism)
+    fuse = BRepAlgoAPI_Fuse()                                     # all at once: one by one is far slower
+    fuse.SetArguments(first)
+    fuse.SetTools(rest)
+    fuse.Build()
+    merged = ShapeUpgrade_UnifySameDomain(fuse.Shape())                  # drop the seams between pixels
     merged.Build()
     return merged.Shape()
 

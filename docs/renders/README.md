@@ -45,3 +45,7 @@
 ## MOSFETs
 
 ![MOSFETs](mosfets.png)
+
+## SFP connectors and cages
+
+![SFP connectors and cages](sfp.png)

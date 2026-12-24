@@ -17,6 +17,7 @@ import math
 import re
 import uuid
 from dataclasses import dataclass
+from functools import cached_property
 from pathlib import Path
 
 GENERATOR = "gigalib"
@@ -200,7 +201,9 @@ class RRect:
         """Signed distance: negative inside."""
         qx = abs(p[0] - self.cx) - (self.hx - self.r)
         qy = abs(p[1] - self.cy) - (self.hy - self.r)
-        return math.hypot(max(qx, 0), max(qy, 0)) + min(max(qx, qy), 0) - self.r
+        if qx > 0:                                     # no min() / max(): this is called millions of times
+            return (math.hypot(qx, qy) if qy > 0 else qx) - self.r
+        return (qy if qy > 0 or qy > qx else qx) - self.r
 
     def prims(self) -> list:
         cx, cy, hx, hy, r = self.cx, self.cy, self.hx, self.hy, self.r
@@ -460,25 +463,35 @@ class RPoly:
             out.append((p[0] + u[0] * t, p[1] + u[1] * t))
         return RPoly(tuple(out), 0.0)
 
+    @cached_property
+    def _edges(self) -> list:
+        """Per edge: start, outward normal, direction, length squared."""
+        out = []
+        for i, a in enumerate(self.verts):
+            b = self.verts[(i + 1) % len(self.verts)]
+            ux, uy = b[0] - a[0], b[1] - a[1]
+            out.append((*a, *self._normal(i), ux, uy, ux * ux + uy * uy))
+        return out
+
     def _normal(self, i: int) -> Pt:
         (x0, y0), (x1, y1) = self.verts[i], self.verts[(i + 1) % len(self.verts)]
         L = math.hypot(x1 - x0, y1 - y0)
         return ((y1 - y0) / L, -(x1 - x0) / L)
 
     def sdf(self, p: Pt) -> float:
-        n = len(self.verts)
-        inside, best = True, -1e9
-        dmin = 1e9
-        for i in range(n):
-            a, b = self.verts[i], self.verts[(i + 1) % n]
-            nx, ny = self._normal(i)
-            s = nx * (p[0] - a[0]) + ny * (p[1] - a[1])
-            best = max(best, s)
+        px, py = p
+        inside, best, dmin = True, -1e9, 1e9
+        for ax, ay, nx, ny, ux, uy, l2 in self._edges:
+            s = nx * (px - ax) + ny * (py - ay)
+            if s > best:
+                best = s
             if s > 0:
                 inside = False
-            ux, uy = b[0] - a[0], b[1] - a[1]
-            t = max(0.0, min(1.0, ((p[0] - a[0]) * ux + (p[1] - a[1]) * uy) / (ux * ux + uy * uy)))
-            dmin = min(dmin, math.hypot(p[0] - a[0] - ux * t, p[1] - a[1] - uy * t))
+            t = ((px - ax) * ux + (py - ay) * uy) / l2
+            t = 0.0 if t < 0 else 1.0 if t > 1 else t
+            d = math.hypot(px - ax - ux * t, py - ay - uy * t)
+            if d < dmin:
+                dmin = d
         return (best if inside else dmin) - self.r
 
     def prims(self) -> list:
@@ -529,25 +542,26 @@ def plus_mark(body, pads: list, sw: float, side: int = -1) -> tuple[str, "RRect 
 
     corner = (side * body.hx, -body.hy)
     step = 0.05
+    cands = [(side * (body.hx - i * step), -(body.hy - j * step))
+             for i in range(-int(2 * arm / step), int(body.hx / step))
+             for j in range(-int(2 * arm / step), int(body.hy / step))]
+    cands.sort(key=lambda c: math.dist(c, corner))   # nearest first, so the first fit is the best
     best = None
     for outside in (False, True):
-        for i in range(-int(2 * arm / step), int(body.hx / step)):
-            for j in range(-int(2 * arm / step), int(body.hy / step)):
-                cx, cy = side * (body.hx - i * step), -(body.hy - j * step)
-                ps = pts(cx, cy)
-                if outside:
-                    ok = all(body.sdf(p) >= edge + sw / 2 for p in ps)
-                else:
-                    ok = all(body.sdf(p) <= -(edge + sw / 2) for p in ps)
-                if ok and clear(ps):
-                    d = math.dist((cx, cy), corner)
-                    if best is None or d < best[0]:
-                        best = (d, cx, cy)
+        for cx, cy in cands:
+            ps = pts(cx, cy)
+            if outside:
+                ok = all(body.sdf(p) >= edge + sw / 2 for p in ps)
+            else:
+                ok = all(body.sdf(p) <= -(edge + sw / 2) for p in ps)
+            if ok and clear(ps):
+                best = (cx, cy)
+                break
         if best:
             break
     if best is None:
         return "", None
-    _, cx, cy = best
+    cx, cy = best
     silk = (line(cx - arm, cy, cx + arm, cy, "F.SilkS", sw)
             + line(cx, cy - arm, cx, cy + arm, "F.SilkS", sw))
     box_ = RRect(cx, cy, arm + sw / 2, arm + sw / 2, sw / 2) if outside else None
