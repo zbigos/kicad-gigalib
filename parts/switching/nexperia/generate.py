@@ -180,18 +180,6 @@ def diodes(pins: dict) -> list:
     return [found[k] for k in sorted(found)]
 
 
-def groups(pins: dict) -> list:
-    """Diodes drawn together: alone, or two that share a pad."""
-    todo, out = diodes(pins), []
-    while todo:
-        first = todo.pop(0)
-        mate = next((d for d in todo if set(d[0] + d[1]) & set(first[0] + first[1])), None)
-        if mate:
-            todo.remove(mate)
-        out.append((first, mate) if mate else (first,))
-    return out
-
-
 def poly(*pts, width=0.254) -> str:
     return ("\t\t\t(polyline (pts " + " ".join(f"(xy {g.f(x)} {g.f(y)})" for x, y in pts)
             + f")\n\t\t\t\t(stroke (width {width}) (type default)) (fill (type none)))\n")
@@ -214,37 +202,15 @@ def pins_at(numbers: list, does: str, x: float, y: float, turn: int, length: flo
         for i, n in enumerate(numbers))
 
 
-def dot(x: float, y: float) -> str:
-    return (f"\t\t\t(circle (center {g.f(x)} {g.f(y)}) (radius 0.254)\n"
-            "\t\t\t\t(stroke (width 0) (type default)) (fill (type outline)))\n")
-
-
-def alone(d: tuple, y: float, way: int) -> tuple[str, str]:
+def alone(d: tuple, y: float, way: int, named: dict | None = None) -> tuple[str, str]:
     """One diode across the symbol; way 1: anode left."""
     anode, cathode = d
     left, right = (anode, cathode) if way == 1 else (cathode, anode)
     art = poly((-1.27, y), (1.27, y), width=0) + glyph(0, y, way)
     names = ("A", "K") if way == 1 else ("K", "A")
+    if named:
+        names = named[left[0]], named[right[0]]
     return art, pins_at(left, names[0], -3.81, y, 0, 2.54) + pins_at(right, names[1], 3.81, y, 180, 2.54)
-
-
-def pair(two: tuple, y: float) -> tuple[str, str]:
-    """Two diodes with a shared pad, which comes out underneath."""
-    a, b = two
-    shared = sorted(set(a[0] + a[1]) & set(b[0] + b[1]))
-    mine = [sorted(set(d[0] + d[1]) - set(shared)) for d in (a, b)]
-    if mine[0] > mine[1]:                                    # lower pin number on the left
-        a, b, mine = b, a, mine[::-1]
-    ways = [1 if set(a[0]) == set(mine[0]) else -1, 1 if set(b[1]) == set(mine[1]) else -1]
-    if ways == [-1, -1]:                                     # in series: current from left to right
-        a, b, mine, ways = b, a, mine[::-1], [1, 1]
-    art, text = "", ""
-    for side, d, outer, way in zip((-1, 1), (a, b), mine, ways):
-        art += poly((side * 5.08, y), (0, y), width=0) + glyph(side * 2.54, y, way)
-        name = "A" if set(d[0]) == set(outer) else "K"
-        text += pins_at(outer, name, side * 7.62, y, 0 if side < 0 else 180, 2.54)
-    name = {(1, -1): "K", (-1, 1): "A", (1, 1): "M"}[tuple(ways)]
-    return art + dot(0, y), text + pins_at(shared, name, 0, y - 5.08, 90, 5.08)
 
 
 def symbol_name(pins: dict) -> str:
@@ -255,37 +221,29 @@ def symbol_name(pins: dict) -> str:
 
 
 def base_symbol(name: str, pins: dict) -> str:
-    what = groups(pins)
-    art, text = "", ""
-    if len(what) == 1 and len(what[0]) == 1:                  # one diode: cathode left, like pad 1
-        art, text = alone(what[0][0], 0, -1)
-        top, bottom = 1.016, -1.016
+    each = diodes(pins)
+    units = []                                                # (drawing, pins) of each
+    if len(each) == 1:                                          # one diode: cathode left, like pad 1
+        units = [alone(each[0], 0, -1)]
     else:
-        heights = [8.89 if len(w) == 2 else 5.08 for w in what]
-        y = sum(heights) / 2
-        ys = []
-        for w, h in zip(what, heights):
-            ys.append(round((y - (2.54 if len(w) == 1 else 2.54)) / 1.27) * 1.27)
-            y -= h
-        for w, at in zip(what, ys):
-            a, t = alone(w[0], at, 1) if len(w) == 1 else pair(w, at)
-            art, text = art + a, text + t
-        top = ys[0] + 1.016
-        bottom = ys[-1] - (5.08 if len(what[-1]) == 2 else 1.016)
+        # a unit per diode. A pad that two diodes share is a pin of both, with one name in both
+        named = {n: {("A", "K")[end] for d in each for end in (0, 1) if n in d[end]} for n in pins}
+        units = [alone(d, 0, 1, {n: "".join(v) if len(v) == 1 else "M" for n, v in named.items()}) for d in each]
     spare = [n for n, f in pins.items() if f == "NC"]
     for n in spare:
-        text += (f"\t\t\t(pin no_connect line (at 0 {g.f(bottom)} 90) (length 0) hide\n"
+        units[0] = units[0][0], units[0][1] + (f"\t\t\t(pin no_connect line (at 0 -1.016 90) (length 0) hide\n"
                  f'\t\t\t\t(name "NC" (effects (font (size 1.27 1.27))))\n'
                  f"\t\t\t\t(number {g.q(n)} (effects (font (size 1.27 1.27))))\n\t\t\t)\n")
     numbers = "" if len(pins) > 2 else "\t\t(pin_numbers hide)\n"
-    above, below = top + 1.524, bottom - 1.524
+    above, below = 2.54, -2.54
     return (f"\t(symbol {g.q(name)}\n{numbers}\t\t(pin_names (offset 1.016) hide)\n"
             f"\t\t(exclude_from_sim no) (in_bom yes) (on_board yes)\n"
             + shown("Reference", "D", above) + shown("Value", name, below)
             + g.symbol_property("Footprint", "", 0, 0) + g.symbol_property("Datasheet", "~", 0, 0)
             + g.symbol_property("Description", "switching diode", 0, 0)
             + g.symbol_property("ki_keywords", "switching diode", 0, 0)
-            + f"\t\t(symbol {g.q(name + '_0_1')}\n{art}\t\t)\n\t\t(symbol {g.q(name + '_1_1')}\n{text}\t\t)\n\t)\n")
+            + "".join(f"\t\t(symbol {g.q(f'{name}_{i}_1')}\n{art}{text}\t\t)\n" for i, (art, text) in enumerate(units, 1))
+            + "\t)\n")
 
 
 def shown(key: str, value: str, y: float) -> str:

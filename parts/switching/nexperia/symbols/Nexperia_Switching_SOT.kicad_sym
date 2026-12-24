@@ -6,11 +6,11 @@
 		(pin_names (offset 1.016) hide)
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "D_Switching_K11_K22_A1A23"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
@@ -29,34 +29,36 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(symbol "D_Switching_K11_K22_A1A23_0_1"
-			(polyline (pts (xy -5.08 2.54) (xy 0 2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.524 3.556) (xy -1.524 1.524) (xy -3.556 2.54) (xy -1.524 3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy -3.556 3.556) (xy -3.556 1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 5.08 2.54) (xy 0 2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.524 3.556) (xy 1.524 1.524) (xy 3.556 2.54) (xy 1.524 3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 3.556 3.556) (xy 3.556 1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(circle (center 0 2.54) (radius 0.254)
-				(stroke (width 0) (type default)) (fill (type outline)))
-		)
 		(symbol "D_Switching_K11_K22_A1A23_1_1"
-			(pin passive line (at -7.62 2.54 0) (length 2.54)
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
+				(name "A" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "1" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 7.62 2.54 180) (length 2.54)
-				(name "K" (effects (font (size 1.27 1.27))))
-				(number "2" (effects (font (size 1.27 1.27))))
-			)
-			(pin passive line (at 0 -2.54 90) (length 5.08)
+		)
+		(symbol "D_Switching_K11_K22_A1A23_2_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "3" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 2.54)
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
 			)
 		)
 	)
@@ -64,11 +66,11 @@
 		(pin_names (offset 1.016) hide)
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "D_Switching_A11_A22_K1K23"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
@@ -87,32 +89,34 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(symbol "D_Switching_A11_A22_K1K23_0_1"
-			(polyline (pts (xy -5.08 2.54) (xy 0 2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -3.556 3.556) (xy -3.556 1.524) (xy -1.524 2.54) (xy -3.556 3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.524 3.556) (xy -1.524 1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 5.08 2.54) (xy 0 2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy 3.556 3.556) (xy 3.556 1.524) (xy 1.524 2.54) (xy 3.556 3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.524 3.556) (xy 1.524 1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(circle (center 0 2.54) (radius 0.254)
-				(stroke (width 0) (type default)) (fill (type outline)))
-		)
 		(symbol "D_Switching_A11_A22_K1K23_1_1"
-			(pin passive line (at -7.62 2.54 0) (length 2.54)
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "1" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 7.62 2.54 180) (length 2.54)
+			(pin passive line (at 3.81 0 180) (length 2.54)
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+		)
+		(symbol "D_Switching_A11_A22_K1K23_2_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "2" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 0 -2.54 90) (length 5.08)
+			(pin passive line (at 3.81 0 180) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "3" (effects (font (size 1.27 1.27))))
 			)
@@ -122,11 +126,11 @@
 		(pin_names (offset 1.016) hide)
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "D_Switching_A11_K22_K1A23"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
@@ -145,34 +149,36 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(symbol "D_Switching_A11_K22_K1A23_0_1"
-			(polyline (pts (xy -5.08 2.54) (xy 0 2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -3.556 3.556) (xy -3.556 1.524) (xy -1.524 2.54) (xy -3.556 3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.524 3.556) (xy -1.524 1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 5.08 2.54) (xy 0 2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.524 3.556) (xy 1.524 1.524) (xy 3.556 2.54) (xy 1.524 3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 3.556 3.556) (xy 3.556 1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(circle (center 0 2.54) (radius 0.254)
-				(stroke (width 0) (type default)) (fill (type outline)))
-		)
 		(symbol "D_Switching_A11_K22_K1A23_1_1"
-			(pin passive line (at -7.62 2.54 0) (length 2.54)
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "1" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 7.62 2.54 180) (length 2.54)
-				(name "K" (effects (font (size 1.27 1.27))))
-				(number "2" (effects (font (size 1.27 1.27))))
-			)
-			(pin passive line (at 0 -2.54 90) (length 5.08)
+			(pin passive line (at 3.81 0 180) (length 2.54)
 				(name "M" (effects (font (size 1.27 1.27))))
 				(number "3" (effects (font (size 1.27 1.27))))
+			)
+		)
+		(symbol "D_Switching_A11_K22_K1A23_2_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
+				(name "M" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 2.54)
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
 			)
 		)
 	)
@@ -203,15 +209,13 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(symbol "D_Switching_NC1_A2_K3_0_1"
+		(symbol "D_Switching_NC1_A2_K3_1_1"
 			(polyline (pts (xy -1.27 0) (xy 1.27 0))
 				(stroke (width 0) (type default)) (fill (type none)))
 			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016) (xy -1.016 0) (xy 1.016 1.016))
 				(stroke (width 0.254) (type default)) (fill (type none)))
 			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016))
 				(stroke (width 0.254) (type default)) (fill (type none)))
-		)
-		(symbol "D_Switching_NC1_A2_K3_1_1"
 			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "3" (effects (font (size 1.27 1.27))))
@@ -253,15 +257,13 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(symbol "D_Switching_NC1_K2_A3_0_1"
+		(symbol "D_Switching_NC1_K2_A3_1_1"
 			(polyline (pts (xy -1.27 0) (xy 1.27 0))
 				(stroke (width 0) (type default)) (fill (type none)))
 			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016) (xy -1.016 0) (xy 1.016 1.016))
 				(stroke (width 0.254) (type default)) (fill (type none)))
 			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016))
 				(stroke (width 0.254) (type default)) (fill (type none)))
-		)
-		(symbol "D_Switching_NC1_K2_A3_1_1"
 			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "2" (effects (font (size 1.27 1.27))))
@@ -303,15 +305,13 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(symbol "D_Switching_A1_NC2_K3_0_1"
+		(symbol "D_Switching_A1_NC2_K3_1_1"
 			(polyline (pts (xy -1.27 0) (xy 1.27 0))
 				(stroke (width 0) (type default)) (fill (type none)))
 			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016) (xy -1.016 0) (xy 1.016 1.016))
 				(stroke (width 0.254) (type default)) (fill (type none)))
 			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016))
 				(stroke (width 0.254) (type default)) (fill (type none)))
-		)
-		(symbol "D_Switching_A1_NC2_K3_1_1"
 			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "3" (effects (font (size 1.27 1.27))))
@@ -330,11 +330,11 @@
 		(pin_names (offset 1.016) hide)
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "D_Switching_A11_NC2-5_K23_A24_K16"
-			(at 0 -5.08 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
@@ -353,44 +353,44 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(symbol "D_Switching_A11_NC2-5_K23_A24_K16_0_1"
-			(polyline (pts (xy -1.27 2.54) (xy 1.27 2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.016 3.556) (xy -1.016 1.524) (xy 1.016 2.54) (xy -1.016 3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.016 3.556) (xy 1.016 1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.27 -2.54) (xy 1.27 -2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.016 -1.524) (xy -1.016 -3.556) (xy 1.016 -2.54) (xy -1.016 -1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.016 -1.524) (xy 1.016 -3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-		)
 		(symbol "D_Switching_A11_NC2-5_K23_A24_K16_1_1"
-			(pin passive line (at -3.81 2.54 0) (length 2.54)
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "1" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 3.81 2.54 180) (length 2.54)
+			(pin passive line (at 3.81 0 180) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "6" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at -3.81 -2.54 0) (length 2.54)
-				(name "A" (effects (font (size 1.27 1.27))))
-				(number "4" (effects (font (size 1.27 1.27))))
-			)
-			(pin passive line (at 3.81 -2.54 180) (length 2.54)
-				(name "K" (effects (font (size 1.27 1.27))))
-				(number "3" (effects (font (size 1.27 1.27))))
-			)
-			(pin no_connect line (at 0 -3.556 90) (length 0) hide
+			(pin no_connect line (at 0 -1.016 90) (length 0) hide
 				(name "NC" (effects (font (size 1.27 1.27))))
 				(number "2" (effects (font (size 1.27 1.27))))
 			)
-			(pin no_connect line (at 0 -3.556 90) (length 0) hide
+			(pin no_connect line (at 0 -1.016 90) (length 0) hide
 				(name "NC" (effects (font (size 1.27 1.27))))
 				(number "5" (effects (font (size 1.27 1.27))))
+			)
+		)
+		(symbol "D_Switching_A11_NC2-5_K23_A24_K16_2_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
+				(name "A" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 2.54)
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
 			)
 		)
 	)
@@ -398,11 +398,11 @@
 		(pin_names (offset 1.016) hide)
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "D"
-			(at 0 7.62 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "D_Switching_A11_A22_A33_K34_K25_K16"
-			(at 0 -7.62 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
@@ -421,35 +421,29 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(symbol "D_Switching_A11_A22_A33_K34_K25_K16_0_1"
-			(polyline (pts (xy -1.27 5.08) (xy 1.27 5.08))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.016 6.096) (xy -1.016 4.064) (xy 1.016 5.08) (xy -1.016 6.096))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.016 6.096) (xy 1.016 4.064))
-				(stroke (width 0.254) (type default)) (fill (type none)))
+		(symbol "D_Switching_A11_A22_A33_K34_K25_K16_1_1"
 			(polyline (pts (xy -1.27 0) (xy 1.27 0))
 				(stroke (width 0) (type default)) (fill (type none)))
 			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
 				(stroke (width 0.254) (type default)) (fill (type none)))
 			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
 				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.27 -5.08) (xy 1.27 -5.08))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.016 -4.064) (xy -1.016 -6.096) (xy 1.016 -5.08) (xy -1.016 -4.064))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.016 -4.064) (xy 1.016 -6.096))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-		)
-		(symbol "D_Switching_A11_A22_A33_K34_K25_K16_1_1"
-			(pin passive line (at -3.81 5.08 0) (length 2.54)
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "1" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 3.81 5.08 180) (length 2.54)
+			(pin passive line (at 3.81 0 180) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "6" (effects (font (size 1.27 1.27))))
 			)
+		)
+		(symbol "D_Switching_A11_A22_A33_K34_K25_K16_2_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
 			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "2" (effects (font (size 1.27 1.27))))
@@ -458,11 +452,19 @@
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "5" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at -3.81 -5.08 0) (length 2.54)
+		)
+		(symbol "D_Switching_A11_A22_A33_K34_K25_K16_3_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "3" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 3.81 -5.08 180) (length 2.54)
+			(pin passive line (at 3.81 0 180) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "4" (effects (font (size 1.27 1.27))))
 			)
@@ -472,11 +474,11 @@
 		(pin_names (offset 1.016) hide)
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "D_Switching_A11_NC2_A23_K24_K15"
-			(at 0 -5.08 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
@@ -495,40 +497,40 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(symbol "D_Switching_A11_NC2_A23_K24_K15_0_1"
-			(polyline (pts (xy -1.27 2.54) (xy 1.27 2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.016 3.556) (xy -1.016 1.524) (xy 1.016 2.54) (xy -1.016 3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.016 3.556) (xy 1.016 1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.27 -2.54) (xy 1.27 -2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.016 -1.524) (xy -1.016 -3.556) (xy 1.016 -2.54) (xy -1.016 -1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.016 -1.524) (xy 1.016 -3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-		)
 		(symbol "D_Switching_A11_NC2_A23_K24_K15_1_1"
-			(pin passive line (at -3.81 2.54 0) (length 2.54)
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "1" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 3.81 2.54 180) (length 2.54)
+			(pin passive line (at 3.81 0 180) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "5" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at -3.81 -2.54 0) (length 2.54)
+			(pin no_connect line (at 0 -1.016 90) (length 0) hide
+				(name "NC" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+		)
+		(symbol "D_Switching_A11_NC2_A23_K24_K15_2_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "3" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 3.81 -2.54 180) (length 2.54)
+			(pin passive line (at 3.81 0 180) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "4" (effects (font (size 1.27 1.27))))
-			)
-			(pin no_connect line (at 0 -3.556 90) (length 0) hide
-				(name "NC" (effects (font (size 1.27 1.27))))
-				(number "2" (effects (font (size 1.27 1.27))))
 			)
 		)
 	)
@@ -536,11 +538,11 @@
 		(pin_names (offset 1.016) hide)
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "D"
-			(at 0 7.62 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "D_Switching_K11_K22_K33_A34_A25_A16"
-			(at 0 -7.62 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
@@ -559,35 +561,29 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(symbol "D_Switching_K11_K22_K33_A34_A25_A16_0_1"
-			(polyline (pts (xy -1.27 5.08) (xy 1.27 5.08))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.016 6.096) (xy -1.016 4.064) (xy 1.016 5.08) (xy -1.016 6.096))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.016 6.096) (xy 1.016 4.064))
-				(stroke (width 0.254) (type default)) (fill (type none)))
+		(symbol "D_Switching_K11_K22_K33_A34_A25_A16_1_1"
 			(polyline (pts (xy -1.27 0) (xy 1.27 0))
 				(stroke (width 0) (type default)) (fill (type none)))
 			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
 				(stroke (width 0.254) (type default)) (fill (type none)))
 			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
 				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.27 -5.08) (xy 1.27 -5.08))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.016 -4.064) (xy -1.016 -6.096) (xy 1.016 -5.08) (xy -1.016 -4.064))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.016 -4.064) (xy 1.016 -6.096))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-		)
-		(symbol "D_Switching_K11_K22_K33_A34_A25_A16_1_1"
-			(pin passive line (at -3.81 5.08 0) (length 2.54)
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "6" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 3.81 5.08 180) (length 2.54)
+			(pin passive line (at 3.81 0 180) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "1" (effects (font (size 1.27 1.27))))
 			)
+		)
+		(symbol "D_Switching_K11_K22_K33_A34_A25_A16_2_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
 			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "5" (effects (font (size 1.27 1.27))))
@@ -596,11 +592,19 @@
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "2" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at -3.81 -5.08 0) (length 2.54)
+		)
+		(symbol "D_Switching_K11_K22_K33_A34_A25_A16_3_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "4" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 3.81 -5.08 180) (length 2.54)
+			(pin passive line (at 3.81 0 180) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "3" (effects (font (size 1.27 1.27))))
 			)
@@ -610,11 +614,11 @@
 		(pin_names (offset 1.016) hide)
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "D_Switching_K11_K22_A23_A14"
-			(at 0 -5.08 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
@@ -633,34 +637,34 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(symbol "D_Switching_K11_K22_A23_A14_0_1"
-			(polyline (pts (xy -1.27 2.54) (xy 1.27 2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.016 3.556) (xy -1.016 1.524) (xy 1.016 2.54) (xy -1.016 3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.016 3.556) (xy 1.016 1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.27 -2.54) (xy 1.27 -2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.016 -1.524) (xy -1.016 -3.556) (xy 1.016 -2.54) (xy -1.016 -1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.016 -1.524) (xy 1.016 -3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-		)
 		(symbol "D_Switching_K11_K22_A23_A14_1_1"
-			(pin passive line (at -3.81 2.54 0) (length 2.54)
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "4" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 3.81 2.54 180) (length 2.54)
+			(pin passive line (at 3.81 0 180) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "1" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at -3.81 -2.54 0) (length 2.54)
+		)
+		(symbol "D_Switching_K11_K22_A23_A14_2_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "3" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 3.81 -2.54 180) (length 2.54)
+			(pin passive line (at 3.81 0 180) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "2" (effects (font (size 1.27 1.27))))
 			)
@@ -670,11 +674,11 @@
 		(pin_names (offset 1.016) hide)
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "D"
-			(at 0 8.89 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "D_Switching_A11_A22_K3K43_A34_A45_K1K26"
-			(at 0 -9.144 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
@@ -693,58 +697,66 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(symbol "D_Switching_A11_A22_K3K43_A34_A45_K1K26_0_1"
-			(polyline (pts (xy -5.08 6.35) (xy 0 6.35))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -3.556 7.366) (xy -3.556 5.334) (xy -1.524 6.35) (xy -3.556 7.366))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.524 7.366) (xy -1.524 5.334))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 5.08 6.35) (xy 0 6.35))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy 3.556 7.366) (xy 3.556 5.334) (xy 1.524 6.35) (xy 3.556 7.366))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.524 7.366) (xy 1.524 5.334))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(circle (center 0 6.35) (radius 0.254)
-				(stroke (width 0) (type default)) (fill (type outline)))
-			(polyline (pts (xy -5.08 -2.54) (xy 0 -2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -3.556 -1.524) (xy -3.556 -3.556) (xy -1.524 -2.54) (xy -3.556 -1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.524 -1.524) (xy -1.524 -3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 5.08 -2.54) (xy 0 -2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy 3.556 -1.524) (xy 3.556 -3.556) (xy 1.524 -2.54) (xy 3.556 -1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.524 -1.524) (xy 1.524 -3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(circle (center 0 -2.54) (radius 0.254)
-				(stroke (width 0) (type default)) (fill (type outline)))
-		)
 		(symbol "D_Switching_A11_A22_K3K43_A34_A45_K1K26_1_1"
-			(pin passive line (at -7.62 6.35 0) (length 2.54)
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "1" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 7.62 6.35 180) (length 2.54)
-				(name "A" (effects (font (size 1.27 1.27))))
-				(number "2" (effects (font (size 1.27 1.27))))
-			)
-			(pin passive line (at 0 1.27 90) (length 5.08)
+			(pin passive line (at 3.81 0 180) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "6" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at -7.62 -2.54 0) (length 2.54)
+		)
+		(symbol "D_Switching_A11_A22_K3K43_A34_A45_K1K26_2_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
+				(name "A" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 2.54)
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27))))
+			)
+		)
+		(symbol "D_Switching_A11_A22_K3K43_A34_A45_K1K26_3_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "4" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 7.62 -2.54 180) (length 2.54)
+			(pin passive line (at 3.81 0 180) (length 2.54)
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+		)
+		(symbol "D_Switching_A11_A22_K3K43_A34_A45_K1K26_4_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "5" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 0 -7.62 90) (length 5.08)
+			(pin passive line (at 3.81 0 180) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "3" (effects (font (size 1.27 1.27))))
 			)
@@ -754,11 +766,11 @@
 		(pin_names (offset 1.016) hide)
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "D"
-			(at 0 8.89 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "D_Switching_A11_K22_A2A33_K34_A45_K1K46"
-			(at 0 -9.144 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
@@ -777,60 +789,68 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(symbol "D_Switching_A11_K22_A2A33_K34_A45_K1K46_0_1"
-			(polyline (pts (xy -5.08 6.35) (xy 0 6.35))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -3.556 7.366) (xy -3.556 5.334) (xy -1.524 6.35) (xy -3.556 7.366))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.524 7.366) (xy -1.524 5.334))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 5.08 6.35) (xy 0 6.35))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy 3.556 7.366) (xy 3.556 5.334) (xy 1.524 6.35) (xy 3.556 7.366))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.524 7.366) (xy 1.524 5.334))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(circle (center 0 6.35) (radius 0.254)
-				(stroke (width 0) (type default)) (fill (type outline)))
-			(polyline (pts (xy -5.08 -2.54) (xy 0 -2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.524 -1.524) (xy -1.524 -3.556) (xy -3.556 -2.54) (xy -1.524 -1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy -3.556 -1.524) (xy -3.556 -3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 5.08 -2.54) (xy 0 -2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.524 -1.524) (xy 1.524 -3.556) (xy 3.556 -2.54) (xy 1.524 -1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 3.556 -1.524) (xy 3.556 -3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(circle (center 0 -2.54) (radius 0.254)
-				(stroke (width 0) (type default)) (fill (type outline)))
-		)
 		(symbol "D_Switching_A11_K22_A2A33_K34_A45_K1K46_1_1"
-			(pin passive line (at -7.62 6.35 0) (length 2.54)
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "1" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 7.62 6.35 180) (length 2.54)
-				(name "A" (effects (font (size 1.27 1.27))))
-				(number "5" (effects (font (size 1.27 1.27))))
-			)
-			(pin passive line (at 0 1.27 90) (length 5.08)
+			(pin passive line (at 3.81 0 180) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "6" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at -7.62 -2.54 0) (length 2.54)
+		)
+		(symbol "D_Switching_A11_K22_A2A33_K34_A45_K1K46_2_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
+				(name "A" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "2" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 7.62 -2.54 180) (length 2.54)
+		)
+		(symbol "D_Switching_A11_K22_A2A33_K34_A45_K1K46_3_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
+				(name "A" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "4" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 0 -7.62 90) (length 5.08)
+		)
+		(symbol "D_Switching_A11_K22_A2A33_K34_A45_K1K46_4_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
-				(number "3" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 2.54)
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27))))
 			)
 		)
 	)
@@ -838,11 +858,11 @@
 		(pin_names (offset 1.016) hide)
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "D"
-			(at 0 8.89 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "D_Switching_A11_K22_K3A43_A34_K45_K1A26"
-			(at 0 -9.144 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
@@ -861,60 +881,68 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(symbol "D_Switching_A11_K22_K3A43_A34_K45_K1A26_0_1"
-			(polyline (pts (xy -5.08 6.35) (xy 0 6.35))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -3.556 7.366) (xy -3.556 5.334) (xy -1.524 6.35) (xy -3.556 7.366))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.524 7.366) (xy -1.524 5.334))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 5.08 6.35) (xy 0 6.35))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.524 7.366) (xy 1.524 5.334) (xy 3.556 6.35) (xy 1.524 7.366))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 3.556 7.366) (xy 3.556 5.334))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(circle (center 0 6.35) (radius 0.254)
-				(stroke (width 0) (type default)) (fill (type outline)))
-			(polyline (pts (xy -5.08 -2.54) (xy 0 -2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -3.556 -1.524) (xy -3.556 -3.556) (xy -1.524 -2.54) (xy -3.556 -1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.524 -1.524) (xy -1.524 -3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 5.08 -2.54) (xy 0 -2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.524 -1.524) (xy 1.524 -3.556) (xy 3.556 -2.54) (xy 1.524 -1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 3.556 -1.524) (xy 3.556 -3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(circle (center 0 -2.54) (radius 0.254)
-				(stroke (width 0) (type default)) (fill (type outline)))
-		)
 		(symbol "D_Switching_A11_K22_K3A43_A34_K45_K1A26_1_1"
-			(pin passive line (at -7.62 6.35 0) (length 2.54)
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "1" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 7.62 6.35 180) (length 2.54)
-				(name "K" (effects (font (size 1.27 1.27))))
-				(number "2" (effects (font (size 1.27 1.27))))
-			)
-			(pin passive line (at 0 1.27 90) (length 5.08)
+			(pin passive line (at 3.81 0 180) (length 2.54)
 				(name "M" (effects (font (size 1.27 1.27))))
 				(number "6" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at -7.62 -2.54 0) (length 2.54)
+		)
+		(symbol "D_Switching_A11_K22_K3A43_A34_K45_K1A26_2_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
+				(name "M" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 2.54)
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+		)
+		(symbol "D_Switching_A11_K22_K3A43_A34_K45_K1A26_3_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "4" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 7.62 -2.54 180) (length 2.54)
-				(name "K" (effects (font (size 1.27 1.27))))
-				(number "5" (effects (font (size 1.27 1.27))))
-			)
-			(pin passive line (at 0 -7.62 90) (length 5.08)
+			(pin passive line (at 3.81 0 180) (length 2.54)
 				(name "M" (effects (font (size 1.27 1.27))))
 				(number "3" (effects (font (size 1.27 1.27))))
+			)
+		)
+		(symbol "D_Switching_A11_K22_K3A43_A34_K45_K1A26_4_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
+				(name "M" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 2.54)
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27))))
 			)
 		)
 	)
@@ -922,11 +950,11 @@
 		(pin_names (offset 1.016) hide)
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "D"
-			(at 0 8.89 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "D_Switching_K11_K22_A3A43_K34_K45_A1A26"
-			(at 0 -9.144 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
@@ -945,71 +973,79 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(symbol "D_Switching_K11_K22_A3A43_K34_K45_A1A26_0_1"
-			(polyline (pts (xy -5.08 6.35) (xy 0 6.35))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.524 7.366) (xy -1.524 5.334) (xy -3.556 6.35) (xy -1.524 7.366))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy -3.556 7.366) (xy -3.556 5.334))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 5.08 6.35) (xy 0 6.35))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.524 7.366) (xy 1.524 5.334) (xy 3.556 6.35) (xy 1.524 7.366))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 3.556 7.366) (xy 3.556 5.334))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(circle (center 0 6.35) (radius 0.254)
-				(stroke (width 0) (type default)) (fill (type outline)))
-			(polyline (pts (xy -5.08 -2.54) (xy 0 -2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.524 -1.524) (xy -1.524 -3.556) (xy -3.556 -2.54) (xy -1.524 -1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy -3.556 -1.524) (xy -3.556 -3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 5.08 -2.54) (xy 0 -2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.524 -1.524) (xy 1.524 -3.556) (xy 3.556 -2.54) (xy 1.524 -1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 3.556 -1.524) (xy 3.556 -3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(circle (center 0 -2.54) (radius 0.254)
-				(stroke (width 0) (type default)) (fill (type outline)))
-		)
 		(symbol "D_Switching_K11_K22_A3A43_K34_K45_A1A26_1_1"
-			(pin passive line (at -7.62 6.35 0) (length 2.54)
-				(name "K" (effects (font (size 1.27 1.27))))
-				(number "1" (effects (font (size 1.27 1.27))))
-			)
-			(pin passive line (at 7.62 6.35 180) (length 2.54)
-				(name "K" (effects (font (size 1.27 1.27))))
-				(number "2" (effects (font (size 1.27 1.27))))
-			)
-			(pin passive line (at 0 1.27 90) (length 5.08)
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "6" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at -7.62 -2.54 0) (length 2.54)
+			(pin passive line (at 3.81 0 180) (length 2.54)
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27))))
+			)
+		)
+		(symbol "D_Switching_K11_K22_A3A43_K34_K45_A1A26_2_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
+				(name "A" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 2.54)
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+		)
+		(symbol "D_Switching_K11_K22_A3A43_K34_K45_A1A26_3_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
+				(name "A" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "4" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 7.62 -2.54 180) (length 2.54)
-				(name "K" (effects (font (size 1.27 1.27))))
-				(number "5" (effects (font (size 1.27 1.27))))
-			)
-			(pin passive line (at 0 -7.62 90) (length 5.08)
+		)
+		(symbol "D_Switching_K11_K22_A3A43_K34_K45_A1A26_4_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "3" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 2.54)
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27))))
 			)
 		)
 	)
 	(symbol "1PS300"
 		(extends "D_Switching_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "1PS300"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SC-70_Nexperia_SOT323"
@@ -1068,11 +1104,11 @@
 	(symbol "1PS300-Q"
 		(extends "D_Switching_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "1PS300-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SC-70_Nexperia_SOT323"
@@ -1135,11 +1171,11 @@
 	(symbol "1PS301"
 		(extends "D_Switching_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "1PS301"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SC-70_Nexperia_SOT323"
@@ -1198,11 +1234,11 @@
 	(symbol "1PS301-Q"
 		(extends "D_Switching_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "1PS301-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SC-70_Nexperia_SOT323"
@@ -1265,11 +1301,11 @@
 	(symbol "1PS302"
 		(extends "D_Switching_A11_K22_K1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "1PS302"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SC-70_Nexperia_SOT323"
@@ -1328,11 +1364,11 @@
 	(symbol "1PS302-Q"
 		(extends "D_Switching_A11_K22_K1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "1PS302-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SC-70_Nexperia_SOT323"
@@ -1837,11 +1873,11 @@
 	(symbol "BAS101S"
 		(extends "D_Switching_A11_K22_K1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS101S"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -1904,11 +1940,11 @@
 	(symbol "BAS101S-Q"
 		(extends "D_Switching_A11_K22_K1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS101S-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -2161,11 +2197,11 @@
 	(symbol "BAS116DY"
 		(extends "D_Switching_A11_NC2-5_K23_A24_K16")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS116DY"
-			(at 0 -5.08 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_TSSOP6_Nexperia_SOT363-3"
@@ -2232,11 +2268,11 @@
 	(symbol "BAS116VY"
 		(extends "D_Switching_A11_A22_A33_K34_K25_K16")
 		(property "Reference" "D"
-			(at 0 7.62 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS116VY"
-			(at 0 -7.62 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_TSSOP6_Nexperia_SOT363-3"
@@ -2453,11 +2489,11 @@
 	(symbol "BAS16DY"
 		(extends "D_Switching_A11_NC2-5_K23_A24_K16")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS16DY"
-			(at 0 -5.08 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_TSSOP6_Nexperia_SOT363-3"
@@ -2666,11 +2702,11 @@
 	(symbol "BAS16VV"
 		(extends "D_Switching_A11_A22_A33_K34_K25_K16")
 		(property "Reference" "D"
-			(at 0 7.62 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS16VV"
-			(at 0 -7.62 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT666_Nexperia_SOT666"
@@ -2729,11 +2765,11 @@
 	(symbol "BAS16VY"
 		(extends "D_Switching_A11_A22_A33_K34_K25_K16")
 		(property "Reference" "D"
-			(at 0 7.62 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS16VY"
-			(at 0 -7.62 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_TSSOP6_Nexperia_SOT363-3"
@@ -2792,11 +2828,11 @@
 	(symbol "BAS16VY-Q"
 		(extends "D_Switching_A11_A22_A33_K34_K25_K16")
 		(property "Reference" "D"
-			(at 0 7.62 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS16VY-Q"
-			(at 0 -7.62 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_TSSOP6_Nexperia_SOT363-3"
@@ -3483,11 +3519,11 @@
 	(symbol "BAS21AVD"
 		(extends "D_Switching_A11_A22_A33_K34_K25_K16")
 		(property "Reference" "D"
-			(at 0 7.62 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS21AVD"
-			(at 0 -7.62 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_TSOP6_Nexperia_SOT457"
@@ -3546,11 +3582,11 @@
 	(symbol "BAS21AVD-Q"
 		(extends "D_Switching_A11_A22_A33_K34_K25_K16")
 		(property "Reference" "D"
-			(at 0 7.62 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS21AVD-Q"
-			(at 0 -7.62 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_TSOP6_Nexperia_SOT457"
@@ -3629,11 +3665,11 @@
 	(symbol "BAS21AW"
 		(extends "D_Switching_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS21AW"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SC-70_Nexperia_SOT323"
@@ -3692,11 +3728,11 @@
 	(symbol "BAS21AW-Q"
 		(extends "D_Switching_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS21AW-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SC-70_Nexperia_SOT323"
@@ -3779,11 +3815,11 @@
 	(symbol "BAS21PG"
 		(extends "D_Switching_A11_NC2_A23_K24_K15")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS21PG"
-			(at 0 -5.08 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_TSSOP5_Nexperia_SOT353"
@@ -3846,11 +3882,11 @@
 	(symbol "BAS21PG-Q"
 		(extends "D_Switching_A11_NC2_A23_K24_K15")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS21PG-Q"
-			(at 0 -5.08 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_TSSOP5_Nexperia_SOT353"
@@ -3933,11 +3969,11 @@
 	(symbol "BAS21SW"
 		(extends "D_Switching_A11_K22_K1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS21SW"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SC-70_Nexperia_SOT323"
@@ -3996,11 +4032,11 @@
 	(symbol "BAS21SW-Q"
 		(extends "D_Switching_A11_K22_K1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS21SW-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SC-70_Nexperia_SOT323"
@@ -4221,11 +4257,11 @@
 	(symbol "BAS21VD"
 		(extends "D_Switching_K11_K22_K33_A34_A25_A16")
 		(property "Reference" "D"
-			(at 0 7.62 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS21VD"
-			(at 0 -7.62 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_TSOP6_Nexperia_SOT457"
@@ -4288,11 +4324,11 @@
 	(symbol "BAS21VD-Q"
 		(extends "D_Switching_K11_K22_K33_A34_A25_A16")
 		(property "Reference" "D"
-			(at 0 7.62 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS21VD-Q"
-			(at 0 -7.62 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_TSOP6_Nexperia_SOT457"
@@ -4529,11 +4565,11 @@
 	(symbol "BAS28"
 		(extends "D_Switching_K11_K22_A23_A14")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS28"
-			(at 0 -5.08 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT143B_Nexperia_SOT143B"
@@ -4596,11 +4632,11 @@
 	(symbol "BAS28-Q"
 		(extends "D_Switching_K11_K22_A23_A14")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS28-Q"
-			(at 0 -5.08 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT143B_Nexperia_SOT143B"
@@ -4663,11 +4699,11 @@
 	(symbol "BAS29"
 		(extends "D_Switching_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS29"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -4817,11 +4853,11 @@
 	(symbol "BAS31"
 		(extends "D_Switching_A11_K22_K1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS31"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -4904,11 +4940,11 @@
 	(symbol "BAS31-Q"
 		(extends "D_Switching_A11_K22_K1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS31-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -4971,11 +5007,11 @@
 	(symbol "BAS35"
 		(extends "D_Switching_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS35"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -5058,11 +5094,11 @@
 	(symbol "BAS35-Q"
 		(extends "D_Switching_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS35-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -5125,11 +5161,11 @@
 	(symbol "BAS56"
 		(extends "D_Switching_K11_K22_A23_A14")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAS56"
-			(at 0 -5.08 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT143B_Nexperia_SOT143B"
@@ -5208,11 +5244,11 @@
 	(symbol "BAV170"
 		(extends "D_Switching_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV170"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -5291,11 +5327,11 @@
 	(symbol "BAV170-Q"
 		(extends "D_Switching_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV170-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -5378,11 +5414,11 @@
 	(symbol "BAV199"
 		(extends "D_Switching_A11_K22_K1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV199"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -5461,11 +5497,11 @@
 	(symbol "BAV199-Q"
 		(extends "D_Switching_A11_K22_K1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV199-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -5548,11 +5584,11 @@
 	(symbol "BAV199W"
 		(extends "D_Switching_A11_K22_K1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV199W"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SC-70_Nexperia_SOT323"
@@ -5631,11 +5667,11 @@
 	(symbol "BAV199W-Q"
 		(extends "D_Switching_A11_K22_K1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV199W-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SC-70_Nexperia_SOT323"
@@ -5718,11 +5754,11 @@
 	(symbol "BAV23"
 		(extends "D_Switching_K11_K22_A23_A14")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV23"
-			(at 0 -5.08 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT143B_Nexperia_SOT143B"
@@ -5801,11 +5837,11 @@
 	(symbol "BAV23-Q"
 		(extends "D_Switching_K11_K22_A23_A14")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV23-Q"
-			(at 0 -5.08 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT143B_Nexperia_SOT143B"
@@ -5888,11 +5924,11 @@
 	(symbol "BAV23A"
 		(extends "D_Switching_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV23A"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -5971,11 +6007,11 @@
 	(symbol "BAV23A-Q"
 		(extends "D_Switching_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV23A-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -6058,11 +6094,11 @@
 	(symbol "BAV23C"
 		(extends "D_Switching_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV23C"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -6141,11 +6177,11 @@
 	(symbol "BAV23C-Q"
 		(extends "D_Switching_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV23C-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -6228,11 +6264,11 @@
 	(symbol "BAV23S"
 		(extends "D_Switching_A11_K22_K1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV23S"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -6311,11 +6347,11 @@
 	(symbol "BAV23S-Q"
 		(extends "D_Switching_A11_K22_K1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV23S-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -6398,11 +6434,11 @@
 	(symbol "BAV70"
 		(extends "D_Switching_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV70"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -6481,11 +6517,11 @@
 	(symbol "BAV70-Q"
 		(extends "D_Switching_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV70-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -6568,11 +6604,11 @@
 	(symbol "BAV70S"
 		(extends "D_Switching_A11_A22_K3K43_A34_A45_K1K26")
 		(property "Reference" "D"
-			(at 0 8.89 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV70S"
-			(at 0 -9.144 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_TSSOP6_Nexperia_SOT363-3"
@@ -6651,11 +6687,11 @@
 	(symbol "BAV70S-Q"
 		(extends "D_Switching_A11_A22_K3K43_A34_A45_K1K26")
 		(property "Reference" "D"
-			(at 0 8.89 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV70S-Q"
-			(at 0 -9.144 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_TSSOP6_Nexperia_SOT363-3"
@@ -6738,11 +6774,11 @@
 	(symbol "BAV70W"
 		(extends "D_Switching_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV70W"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SC-70_Nexperia_SOT323-1"
@@ -6821,11 +6857,11 @@
 	(symbol "BAV70W-Q"
 		(extends "D_Switching_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV70W-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SC-70_Nexperia_SOT323"
@@ -6908,11 +6944,11 @@
 	(symbol "BAV74"
 		(extends "D_Switching_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV74"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -6995,11 +7031,11 @@
 	(symbol "BAV74-Q"
 		(extends "D_Switching_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV74-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -7082,11 +7118,11 @@
 	(symbol "BAV756S"
 		(extends "D_Switching_A11_K22_A2A33_K34_A45_K1K46")
 		(property "Reference" "D"
-			(at 0 8.89 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV756S"
-			(at 0 -9.144 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_TSSOP6_Nexperia_SOT363-3"
@@ -7165,11 +7201,11 @@
 	(symbol "BAV756S-Q"
 		(extends "D_Switching_A11_K22_A2A33_K34_A45_K1K46")
 		(property "Reference" "D"
-			(at 0 8.89 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV756S-Q"
-			(at 0 -9.144 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_TSSOP6_Nexperia_SOT363-3"
@@ -7252,11 +7288,11 @@
 	(symbol "BAV99"
 		(extends "D_Switching_A11_K22_K1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV99"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -7335,11 +7371,11 @@
 	(symbol "BAV99-Q"
 		(extends "D_Switching_A11_K22_K1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV99-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -7422,11 +7458,11 @@
 	(symbol "BAV99S"
 		(extends "D_Switching_A11_K22_K3A43_A34_K45_K1A26")
 		(property "Reference" "D"
-			(at 0 8.89 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV99S"
-			(at 0 -9.144 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_TSSOP6_Nexperia_SOT363-3"
@@ -7505,11 +7541,11 @@
 	(symbol "BAV99S-Q"
 		(extends "D_Switching_A11_K22_K3A43_A34_K45_K1A26")
 		(property "Reference" "D"
-			(at 0 8.89 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV99S-Q"
-			(at 0 -9.144 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_TSSOP6_Nexperia_SOT363-3"
@@ -7592,11 +7628,11 @@
 	(symbol "BAV99W"
 		(extends "D_Switching_A11_K22_K1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV99W"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SC-70_Nexperia_SOT323"
@@ -7675,11 +7711,11 @@
 	(symbol "BAV99W-Q"
 		(extends "D_Switching_A11_K22_K1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAV99W-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SC-70_Nexperia_SOT323"
@@ -7762,11 +7798,11 @@
 	(symbol "BAW101"
 		(extends "D_Switching_K11_K22_A23_A14")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAW101"
-			(at 0 -5.08 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT143B_Nexperia_SOT143B"
@@ -7849,11 +7885,11 @@
 	(symbol "BAW101-Q"
 		(extends "D_Switching_K11_K22_A23_A14")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAW101-Q"
-			(at 0 -5.08 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT143B_Nexperia_SOT143B"
@@ -7936,11 +7972,11 @@
 	(symbol "BAW101S"
 		(extends "D_Switching_A11_NC2-5_K23_A24_K16")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAW101S"
-			(at 0 -5.08 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_TSSOP6_Nexperia_SOT363-3"
@@ -8019,11 +8055,11 @@
 	(symbol "BAW101S-Q"
 		(extends "D_Switching_A11_NC2-5_K23_A24_K16")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAW101S-Q"
-			(at 0 -5.08 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_TSSOP6_Nexperia_SOT363"
@@ -8106,11 +8142,11 @@
 	(symbol "BAW156"
 		(extends "D_Switching_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAW156"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -8189,11 +8225,11 @@
 	(symbol "BAW156-Q"
 		(extends "D_Switching_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAW156-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -8276,11 +8312,11 @@
 	(symbol "BAW56"
 		(extends "D_Switching_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAW56"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -8359,11 +8395,11 @@
 	(symbol "BAW56-Q"
 		(extends "D_Switching_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAW56-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -8446,11 +8482,11 @@
 	(symbol "BAW56S"
 		(extends "D_Switching_K11_K22_A3A43_K34_K45_A1A26")
 		(property "Reference" "D"
-			(at 0 8.89 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAW56S"
-			(at 0 -9.144 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_TSSOP6_Nexperia_SOT363-3"
@@ -8529,11 +8565,11 @@
 	(symbol "BAW56S-Q"
 		(extends "D_Switching_K11_K22_A3A43_K34_K45_A1A26")
 		(property "Reference" "D"
-			(at 0 8.89 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAW56S-Q"
-			(at 0 -9.144 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_TSSOP6_Nexperia_SOT363-3"
@@ -8616,11 +8652,11 @@
 	(symbol "BAW56W"
 		(extends "D_Switching_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAW56W"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SC-70_Nexperia_SOT323-1"
@@ -8699,11 +8735,11 @@
 	(symbol "BAW56W-Q"
 		(extends "D_Switching_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BAW56W-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SC-70_Nexperia_SOT323"
@@ -8944,11 +8980,11 @@
 	(symbol "PMBD6100"
 		(extends "D_Switching_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "PMBD6100"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -9027,11 +9063,11 @@
 	(symbol "PMBD7000"
 		(extends "D_Switching_A11_K22_K1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "PMBD7000"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"
@@ -9110,11 +9146,11 @@
 	(symbol "PMBD7100"
 		(extends "D_Switching_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "PMBD7100"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Switching:D_SOT23_Nexperia_SOT23"

@@ -12,6 +12,9 @@ product table is broken.
 Ratings are from Nexperia's switching diode product table, which has no status column, so nothing was filtered by
 status. `Vf max` and `Ir max` are the table's figures, without the conditions they were measured at.
 
+Dual, triple and quad parts have one symbol unit per diode (A to D). A pad that two diodes share is a pin of both units,
+so both need it on the same net, or KiCad's ERC reports it.
+
 Pinouts and configurations are from each datasheet's pinning table, not from the product table's `Configuration`
 column. On the DFN1010D-3 (SOT1215) parts the datasheet lists a pin 4, the bar under the body; Nexperia's footprint has
 no land for it and it is the same net as pin 3 (or unconnected on single diodes), so the symbols leave it out.
