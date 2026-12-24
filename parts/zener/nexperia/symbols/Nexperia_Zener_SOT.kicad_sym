@@ -6,11 +6,11 @@
 		(pin_names (offset 1.016) hide)
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "D_Zener_K11_K22_A1A23"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
@@ -29,34 +29,36 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(symbol "D_Zener_K11_K22_A1A23_0_1"
-			(polyline (pts (xy -5.08 2.54) (xy 0 2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.524 3.556) (xy -1.524 1.524) (xy -3.556 2.54) (xy -1.524 3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy -4.064 3.556) (xy -3.556 3.556) (xy -3.556 1.524) (xy -3.048 1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 5.08 2.54) (xy 0 2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.524 3.556) (xy 1.524 1.524) (xy 3.556 2.54) (xy 1.524 3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 4.064 3.556) (xy 3.556 3.556) (xy 3.556 1.524) (xy 3.048 1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(circle (center 0 2.54) (radius 0.254)
-				(stroke (width 0) (type default)) (fill (type outline)))
-		)
 		(symbol "D_Zener_K11_K22_A1A23_1_1"
-			(pin passive line (at -7.62 2.54 0) (length 2.54)
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.524 1.016) (xy 1.016 1.016) (xy 1.016 -1.016) (xy 0.508 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
+				(name "A" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "1" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 7.62 2.54 180) (length 2.54)
-				(name "K" (effects (font (size 1.27 1.27))))
-				(number "2" (effects (font (size 1.27 1.27))))
-			)
-			(pin passive line (at 0 -2.54 90) (length 5.08)
+		)
+		(symbol "D_Zener_K11_K22_A1A23_2_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.524 1.016) (xy 1.016 1.016) (xy 1.016 -1.016) (xy 0.508 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "3" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 2.54)
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
 			)
 		)
 	)
@@ -87,15 +89,13 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(symbol "D_Zener_A1-3_K2_0_1"
+		(symbol "D_Zener_A1-3_K2_1_1"
 			(polyline (pts (xy -1.27 0) (xy 1.27 0))
 				(stroke (width 0) (type default)) (fill (type none)))
 			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016) (xy -1.016 0) (xy 1.016 1.016))
 				(stroke (width 0.254) (type default)) (fill (type none)))
 			(polyline (pts (xy -1.524 1.016) (xy -1.016 1.016) (xy -1.016 -1.016) (xy -0.508 -1.016))
 				(stroke (width 0.254) (type default)) (fill (type none)))
-		)
-		(symbol "D_Zener_A1-3_K2_1_1"
 			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "2" (effects (font (size 1.27 1.27))))
@@ -137,15 +137,13 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(symbol "D_Zener_A1-3_K2-4_0_1"
+		(symbol "D_Zener_A1-3_K2-4_1_1"
 			(polyline (pts (xy -1.27 0) (xy 1.27 0))
 				(stroke (width 0) (type default)) (fill (type none)))
 			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016) (xy -1.016 0) (xy 1.016 1.016))
 				(stroke (width 0.254) (type default)) (fill (type none)))
 			(polyline (pts (xy -1.524 1.016) (xy -1.016 1.016) (xy -1.016 -1.016) (xy -0.508 -1.016))
 				(stroke (width 0.254) (type default)) (fill (type none)))
-		)
-		(symbol "D_Zener_A1-3_K2-4_1_1"
 			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "2" (effects (font (size 1.27 1.27))))
@@ -191,15 +189,13 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(symbol "D_Zener_A1_NC2_K3_0_1"
+		(symbol "D_Zener_A1_NC2_K3_1_1"
 			(polyline (pts (xy -1.27 0) (xy 1.27 0))
 				(stroke (width 0) (type default)) (fill (type none)))
 			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016) (xy -1.016 0) (xy 1.016 1.016))
 				(stroke (width 0.254) (type default)) (fill (type none)))
 			(polyline (pts (xy -1.524 1.016) (xy -1.016 1.016) (xy -1.016 -1.016) (xy -0.508 -1.016))
 				(stroke (width 0.254) (type default)) (fill (type none)))
-		)
-		(symbol "D_Zener_A1_NC2_K3_1_1"
 			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "3" (effects (font (size 1.27 1.27))))
@@ -218,11 +214,11 @@
 		(pin_names (offset 1.016) hide)
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "D_Zener_A11_A22_K1K23"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
@@ -241,32 +237,34 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(symbol "D_Zener_A11_A22_K1K23_0_1"
-			(polyline (pts (xy -5.08 2.54) (xy 0 2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy -3.556 3.556) (xy -3.556 1.524) (xy -1.524 2.54) (xy -3.556 3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy -1.016 3.556) (xy -1.524 3.556) (xy -1.524 1.524) (xy -2.032 1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 5.08 2.54) (xy 0 2.54))
-				(stroke (width 0) (type default)) (fill (type none)))
-			(polyline (pts (xy 3.556 3.556) (xy 3.556 1.524) (xy 1.524 2.54) (xy 3.556 3.556))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.016 3.556) (xy 1.524 3.556) (xy 1.524 1.524) (xy 2.032 1.524))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(circle (center 0 2.54) (radius 0.254)
-				(stroke (width 0) (type default)) (fill (type outline)))
-		)
 		(symbol "D_Zener_A11_A22_K1K23_1_1"
-			(pin passive line (at -7.62 2.54 0) (length 2.54)
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.524 1.016) (xy 1.016 1.016) (xy 1.016 -1.016) (xy 0.508 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "1" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 7.62 2.54 180) (length 2.54)
+			(pin passive line (at 3.81 0 180) (length 2.54)
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+		)
+		(symbol "D_Zener_A11_A22_K1K23_2_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.016) (xy -1.016 -1.016) (xy 1.016 0) (xy -1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.524 1.016) (xy 1.016 1.016) (xy 1.016 -1.016) (xy 0.508 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "A" (effects (font (size 1.27 1.27))))
 				(number "2" (effects (font (size 1.27 1.27))))
 			)
-			(pin passive line (at 0 -2.54 90) (length 5.08)
+			(pin passive line (at 3.81 0 180) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "3" (effects (font (size 1.27 1.27))))
 			)
@@ -275,11 +273,11 @@
 	(symbol "BZB784-C10"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C10"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -358,11 +356,11 @@
 	(symbol "BZB784-C10-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C10-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -445,11 +443,11 @@
 	(symbol "BZB784-C11"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C11"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -528,11 +526,11 @@
 	(symbol "BZB784-C11-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C11-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -615,11 +613,11 @@
 	(symbol "BZB784-C12"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C12"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -698,11 +696,11 @@
 	(symbol "BZB784-C12-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C12-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -785,11 +783,11 @@
 	(symbol "BZB784-C13"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C13"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -868,11 +866,11 @@
 	(symbol "BZB784-C13-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C13-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -955,11 +953,11 @@
 	(symbol "BZB784-C15"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C15"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -1038,11 +1036,11 @@
 	(symbol "BZB784-C15-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C15-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -1125,11 +1123,11 @@
 	(symbol "BZB784-C2V4"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C2V4"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -1208,11 +1206,11 @@
 	(symbol "BZB784-C2V4-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C2V4-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -1295,11 +1293,11 @@
 	(symbol "BZB784-C2V7"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C2V7"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -1378,11 +1376,11 @@
 	(symbol "BZB784-C2V7-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C2V7-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -1465,11 +1463,11 @@
 	(symbol "BZB784-C3V0"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C3V0"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -1548,11 +1546,11 @@
 	(symbol "BZB784-C3V0-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C3V0-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -1635,11 +1633,11 @@
 	(symbol "BZB784-C3V3"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C3V3"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -1718,11 +1716,11 @@
 	(symbol "BZB784-C3V3-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C3V3-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -1805,11 +1803,11 @@
 	(symbol "BZB784-C3V6"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C3V6"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -1888,11 +1886,11 @@
 	(symbol "BZB784-C3V6-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C3V6-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -1975,11 +1973,11 @@
 	(symbol "BZB784-C3V9"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C3V9"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -2058,11 +2056,11 @@
 	(symbol "BZB784-C3V9-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C3V9-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -2145,11 +2143,11 @@
 	(symbol "BZB784-C4V3"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C4V3"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -2228,11 +2226,11 @@
 	(symbol "BZB784-C4V3-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C4V3-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -2315,11 +2313,11 @@
 	(symbol "BZB784-C4V7"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C4V7"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -2398,11 +2396,11 @@
 	(symbol "BZB784-C4V7-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C4V7-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -2485,11 +2483,11 @@
 	(symbol "BZB784-C5V1"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C5V1"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -2568,11 +2566,11 @@
 	(symbol "BZB784-C5V1-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C5V1-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -2655,11 +2653,11 @@
 	(symbol "BZB784-C5V6"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C5V6"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -2738,11 +2736,11 @@
 	(symbol "BZB784-C5V6-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C5V6-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -2825,11 +2823,11 @@
 	(symbol "BZB784-C6V2"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C6V2"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -2908,11 +2906,11 @@
 	(symbol "BZB784-C6V2-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C6V2-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -2995,11 +2993,11 @@
 	(symbol "BZB784-C6V8"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C6V8"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -3078,11 +3076,11 @@
 	(symbol "BZB784-C6V8-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C6V8-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -3165,11 +3163,11 @@
 	(symbol "BZB784-C7V5"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C7V5"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -3248,11 +3246,11 @@
 	(symbol "BZB784-C7V5-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C7V5-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -3335,11 +3333,11 @@
 	(symbol "BZB784-C8V2"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C8V2"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -3418,11 +3416,11 @@
 	(symbol "BZB784-C8V2-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C8V2-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -3505,11 +3503,11 @@
 	(symbol "BZB784-C9V1"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C9V1"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -3588,11 +3586,11 @@
 	(symbol "BZB784-C9V1-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB784-C9V1-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SC-70_Nexperia_SOT323"
@@ -3675,11 +3673,11 @@
 	(symbol "BZB84-B10"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B10"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -3758,11 +3756,11 @@
 	(symbol "BZB84-B10-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B10-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -3845,11 +3843,11 @@
 	(symbol "BZB84-B11"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B11"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -3928,11 +3926,11 @@
 	(symbol "BZB84-B11-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B11-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -4015,11 +4013,11 @@
 	(symbol "BZB84-B12"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B12"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -4098,11 +4096,11 @@
 	(symbol "BZB84-B12-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B12-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -4185,11 +4183,11 @@
 	(symbol "BZB84-B13"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B13"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -4268,11 +4266,11 @@
 	(symbol "BZB84-B13-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B13-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -4355,11 +4353,11 @@
 	(symbol "BZB84-B15"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B15"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -4438,11 +4436,11 @@
 	(symbol "BZB84-B15-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B15-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -4525,11 +4523,11 @@
 	(symbol "BZB84-B16"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B16"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -4608,11 +4606,11 @@
 	(symbol "BZB84-B16-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B16-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -4695,11 +4693,11 @@
 	(symbol "BZB84-B18"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B18"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -4778,11 +4776,11 @@
 	(symbol "BZB84-B18-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B18-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -4865,11 +4863,11 @@
 	(symbol "BZB84-B20"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B20"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -4948,11 +4946,11 @@
 	(symbol "BZB84-B20-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B20-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -5035,11 +5033,11 @@
 	(symbol "BZB84-B22"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B22"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -5118,11 +5116,11 @@
 	(symbol "BZB84-B22-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B22-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -5205,11 +5203,11 @@
 	(symbol "BZB84-B24"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B24"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -5288,11 +5286,11 @@
 	(symbol "BZB84-B24-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B24-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -5375,11 +5373,11 @@
 	(symbol "BZB84-B27"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B27"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -5458,11 +5456,11 @@
 	(symbol "BZB84-B27-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B27-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -5545,11 +5543,11 @@
 	(symbol "BZB84-B2V4"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B2V4"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -5628,11 +5626,11 @@
 	(symbol "BZB84-B2V4-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B2V4-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -5715,11 +5713,11 @@
 	(symbol "BZB84-B2V7"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B2V7"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -5798,11 +5796,11 @@
 	(symbol "BZB84-B2V7-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B2V7-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -5885,11 +5883,11 @@
 	(symbol "BZB84-B30"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B30"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -5968,11 +5966,11 @@
 	(symbol "BZB84-B30-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B30-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -6055,11 +6053,11 @@
 	(symbol "BZB84-B33"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B33"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -6138,11 +6136,11 @@
 	(symbol "BZB84-B33-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B33-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -6225,11 +6223,11 @@
 	(symbol "BZB84-B36"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B36"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -6308,11 +6306,11 @@
 	(symbol "BZB84-B36-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B36-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -6395,11 +6393,11 @@
 	(symbol "BZB84-B39"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B39"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -6478,11 +6476,11 @@
 	(symbol "BZB84-B39-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B39-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -6565,11 +6563,11 @@
 	(symbol "BZB84-B3V0"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B3V0"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -6648,11 +6646,11 @@
 	(symbol "BZB84-B3V0-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B3V0-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -6735,11 +6733,11 @@
 	(symbol "BZB84-B3V3"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B3V3"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -6818,11 +6816,11 @@
 	(symbol "BZB84-B3V3-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B3V3-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -6905,11 +6903,11 @@
 	(symbol "BZB84-B3V6"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B3V6"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -6988,11 +6986,11 @@
 	(symbol "BZB84-B3V6-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B3V6-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -7075,11 +7073,11 @@
 	(symbol "BZB84-B3V9"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B3V9"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -7158,11 +7156,11 @@
 	(symbol "BZB84-B3V9-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B3V9-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -7245,11 +7243,11 @@
 	(symbol "BZB84-B43"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B43"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -7328,11 +7326,11 @@
 	(symbol "BZB84-B43-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B43-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -7415,11 +7413,11 @@
 	(symbol "BZB84-B47"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B47"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -7498,11 +7496,11 @@
 	(symbol "BZB84-B47-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B47-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -7585,11 +7583,11 @@
 	(symbol "BZB84-B4V3"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B4V3"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -7668,11 +7666,11 @@
 	(symbol "BZB84-B4V3-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B4V3-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -7755,11 +7753,11 @@
 	(symbol "BZB84-B4V7"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B4V7"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -7838,11 +7836,11 @@
 	(symbol "BZB84-B4V7-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B4V7-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -7925,11 +7923,11 @@
 	(symbol "BZB84-B51"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B51"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -8008,11 +8006,11 @@
 	(symbol "BZB84-B51-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B51-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -8095,11 +8093,11 @@
 	(symbol "BZB84-B56"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B56"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -8178,11 +8176,11 @@
 	(symbol "BZB84-B56-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B56-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -8265,11 +8263,11 @@
 	(symbol "BZB84-B5V1"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B5V1"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -8348,11 +8346,11 @@
 	(symbol "BZB84-B5V1-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B5V1-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -8435,11 +8433,11 @@
 	(symbol "BZB84-B5V6"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B5V6"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -8518,11 +8516,11 @@
 	(symbol "BZB84-B5V6-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B5V6-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -8605,11 +8603,11 @@
 	(symbol "BZB84-B62"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B62"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -8688,11 +8686,11 @@
 	(symbol "BZB84-B62-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B62-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -8775,11 +8773,11 @@
 	(symbol "BZB84-B68"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B68"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -8858,11 +8856,11 @@
 	(symbol "BZB84-B68-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B68-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -8945,11 +8943,11 @@
 	(symbol "BZB84-B6V2"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B6V2"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -9028,11 +9026,11 @@
 	(symbol "BZB84-B6V2-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B6V2-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -9115,11 +9113,11 @@
 	(symbol "BZB84-B6V8"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B6V8"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -9198,11 +9196,11 @@
 	(symbol "BZB84-B6V8-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B6V8-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -9285,11 +9283,11 @@
 	(symbol "BZB84-B75"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B75"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -9368,11 +9366,11 @@
 	(symbol "BZB84-B75-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B75-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -9455,11 +9453,11 @@
 	(symbol "BZB84-B7V5"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B7V5"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -9538,11 +9536,11 @@
 	(symbol "BZB84-B7V5-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B7V5-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -9625,11 +9623,11 @@
 	(symbol "BZB84-B8V2"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B8V2"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -9708,11 +9706,11 @@
 	(symbol "BZB84-B8V2-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B8V2-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -9795,11 +9793,11 @@
 	(symbol "BZB84-B9V1"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B9V1"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -9878,11 +9876,11 @@
 	(symbol "BZB84-B9V1-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-B9V1-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -9965,11 +9963,11 @@
 	(symbol "BZB84-C10"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C10"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -10048,11 +10046,11 @@
 	(symbol "BZB84-C10-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C10-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -10135,11 +10133,11 @@
 	(symbol "BZB84-C11"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C11"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -10218,11 +10216,11 @@
 	(symbol "BZB84-C11-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C11-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -10305,11 +10303,11 @@
 	(symbol "BZB84-C12"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C12"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -10388,11 +10386,11 @@
 	(symbol "BZB84-C12-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C12-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -10475,11 +10473,11 @@
 	(symbol "BZB84-C13"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C13"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -10558,11 +10556,11 @@
 	(symbol "BZB84-C13-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C13-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -10645,11 +10643,11 @@
 	(symbol "BZB84-C15"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C15"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -10728,11 +10726,11 @@
 	(symbol "BZB84-C15-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C15-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -10815,11 +10813,11 @@
 	(symbol "BZB84-C16"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C16"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -10898,11 +10896,11 @@
 	(symbol "BZB84-C16-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C16-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -10985,11 +10983,11 @@
 	(symbol "BZB84-C18"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C18"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -11068,11 +11066,11 @@
 	(symbol "BZB84-C18-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C18-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -11155,11 +11153,11 @@
 	(symbol "BZB84-C20"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C20"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -11238,11 +11236,11 @@
 	(symbol "BZB84-C20-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C20-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -11325,11 +11323,11 @@
 	(symbol "BZB84-C22"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C22"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -11408,11 +11406,11 @@
 	(symbol "BZB84-C22-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C22-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -11495,11 +11493,11 @@
 	(symbol "BZB84-C24"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C24"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -11578,11 +11576,11 @@
 	(symbol "BZB84-C24-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C24-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -11665,11 +11663,11 @@
 	(symbol "BZB84-C27"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C27"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -11748,11 +11746,11 @@
 	(symbol "BZB84-C27-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C27-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -11835,11 +11833,11 @@
 	(symbol "BZB84-C2V4"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C2V4"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -11918,11 +11916,11 @@
 	(symbol "BZB84-C2V4-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C2V4-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -12005,11 +12003,11 @@
 	(symbol "BZB84-C2V7"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C2V7"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -12088,11 +12086,11 @@
 	(symbol "BZB84-C2V7-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C2V7-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -12175,11 +12173,11 @@
 	(symbol "BZB84-C30"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C30"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -12258,11 +12256,11 @@
 	(symbol "BZB84-C30-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C30-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -12345,11 +12343,11 @@
 	(symbol "BZB84-C33"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C33"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -12428,11 +12426,11 @@
 	(symbol "BZB84-C33-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C33-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -12515,11 +12513,11 @@
 	(symbol "BZB84-C36"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C36"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -12598,11 +12596,11 @@
 	(symbol "BZB84-C36-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C36-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -12685,11 +12683,11 @@
 	(symbol "BZB84-C39"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C39"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -12768,11 +12766,11 @@
 	(symbol "BZB84-C39-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C39-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -12855,11 +12853,11 @@
 	(symbol "BZB84-C3V0"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C3V0"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -12938,11 +12936,11 @@
 	(symbol "BZB84-C3V0-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C3V0-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -13025,11 +13023,11 @@
 	(symbol "BZB84-C3V3"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C3V3"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -13108,11 +13106,11 @@
 	(symbol "BZB84-C3V3-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C3V3-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -13195,11 +13193,11 @@
 	(symbol "BZB84-C3V6"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C3V6"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -13278,11 +13276,11 @@
 	(symbol "BZB84-C3V6-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C3V6-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -13365,11 +13363,11 @@
 	(symbol "BZB84-C3V9"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C3V9"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -13448,11 +13446,11 @@
 	(symbol "BZB84-C3V9-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C3V9-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -13535,11 +13533,11 @@
 	(symbol "BZB84-C43"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C43"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -13618,11 +13616,11 @@
 	(symbol "BZB84-C43-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C43-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -13705,11 +13703,11 @@
 	(symbol "BZB84-C47"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C47"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -13788,11 +13786,11 @@
 	(symbol "BZB84-C47-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C47-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -13875,11 +13873,11 @@
 	(symbol "BZB84-C4V3"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C4V3"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -13958,11 +13956,11 @@
 	(symbol "BZB84-C4V3-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C4V3-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -14045,11 +14043,11 @@
 	(symbol "BZB84-C4V7"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C4V7"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -14128,11 +14126,11 @@
 	(symbol "BZB84-C4V7-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C4V7-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -14215,11 +14213,11 @@
 	(symbol "BZB84-C51"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C51"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -14298,11 +14296,11 @@
 	(symbol "BZB84-C51-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C51-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -14385,11 +14383,11 @@
 	(symbol "BZB84-C56"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C56"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -14468,11 +14466,11 @@
 	(symbol "BZB84-C56-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C56-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -14555,11 +14553,11 @@
 	(symbol "BZB84-C5V1"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C5V1"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -14638,11 +14636,11 @@
 	(symbol "BZB84-C5V1-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C5V1-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -14725,11 +14723,11 @@
 	(symbol "BZB84-C5V6"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C5V6"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -14808,11 +14806,11 @@
 	(symbol "BZB84-C5V6-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C5V6-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -14895,11 +14893,11 @@
 	(symbol "BZB84-C62"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C62"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -14978,11 +14976,11 @@
 	(symbol "BZB84-C62-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C62-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -15065,11 +15063,11 @@
 	(symbol "BZB84-C68"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C68"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -15148,11 +15146,11 @@
 	(symbol "BZB84-C68-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C68-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -15235,11 +15233,11 @@
 	(symbol "BZB84-C6V2"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C6V2"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -15318,11 +15316,11 @@
 	(symbol "BZB84-C6V2-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C6V2-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -15405,11 +15403,11 @@
 	(symbol "BZB84-C6V8"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C6V8"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -15488,11 +15486,11 @@
 	(symbol "BZB84-C6V8-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C6V8-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -15575,11 +15573,11 @@
 	(symbol "BZB84-C75"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C75"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -15658,11 +15656,11 @@
 	(symbol "BZB84-C75-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C75-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -15745,11 +15743,11 @@
 	(symbol "BZB84-C7V5"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C7V5"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -15828,11 +15826,11 @@
 	(symbol "BZB84-C7V5-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C7V5-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -15915,11 +15913,11 @@
 	(symbol "BZB84-C8V2"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C8V2"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -15998,11 +15996,11 @@
 	(symbol "BZB84-C8V2-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C8V2-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -16085,11 +16083,11 @@
 	(symbol "BZB84-C9V1"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C9V1"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -16168,11 +16166,11 @@
 	(symbol "BZB84-C9V1-Q"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB84-C9V1-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -16255,11 +16253,11 @@
 	(symbol "BZB984-C10"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB984-C10"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT663_Nexperia_SOT663"
@@ -16338,11 +16336,11 @@
 	(symbol "BZB984-C11"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB984-C11"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT663_Nexperia_SOT663"
@@ -16421,11 +16419,11 @@
 	(symbol "BZB984-C12"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB984-C12"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT663_Nexperia_SOT663"
@@ -16504,11 +16502,11 @@
 	(symbol "BZB984-C13"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB984-C13"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT663_Nexperia_SOT663"
@@ -16587,11 +16585,11 @@
 	(symbol "BZB984-C15"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB984-C15"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT663_Nexperia_SOT663"
@@ -16670,11 +16668,11 @@
 	(symbol "BZB984-C2V4"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB984-C2V4"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT663_Nexperia_SOT663"
@@ -16753,11 +16751,11 @@
 	(symbol "BZB984-C2V7"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB984-C2V7"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT663_Nexperia_SOT663"
@@ -16836,11 +16834,11 @@
 	(symbol "BZB984-C3V0"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB984-C3V0"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT663_Nexperia_SOT663"
@@ -16919,11 +16917,11 @@
 	(symbol "BZB984-C3V3"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB984-C3V3"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT663_Nexperia_SOT663"
@@ -17002,11 +17000,11 @@
 	(symbol "BZB984-C3V6"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB984-C3V6"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT663_Nexperia_SOT663"
@@ -17085,11 +17083,11 @@
 	(symbol "BZB984-C3V9"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB984-C3V9"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT663_Nexperia_SOT663"
@@ -17168,11 +17166,11 @@
 	(symbol "BZB984-C4V3"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB984-C4V3"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT663_Nexperia_SOT663"
@@ -17251,11 +17249,11 @@
 	(symbol "BZB984-C4V7"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB984-C4V7"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT663_Nexperia_SOT663"
@@ -17334,11 +17332,11 @@
 	(symbol "BZB984-C5V1"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB984-C5V1"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT663_Nexperia_SOT663"
@@ -17417,11 +17415,11 @@
 	(symbol "BZB984-C5V6"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB984-C5V6"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT663_Nexperia_SOT663"
@@ -17500,11 +17498,11 @@
 	(symbol "BZB984-C6V2"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB984-C6V2"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT663_Nexperia_SOT663"
@@ -17583,11 +17581,11 @@
 	(symbol "BZB984-C6V8"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB984-C6V8"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT663_Nexperia_SOT663"
@@ -17666,11 +17664,11 @@
 	(symbol "BZB984-C7V5"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB984-C7V5"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT663_Nexperia_SOT663"
@@ -17749,11 +17747,11 @@
 	(symbol "BZB984-C8V2"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB984-C8V2"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT663_Nexperia_SOT663"
@@ -17832,11 +17830,11 @@
 	(symbol "BZB984-C9V1"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "BZB984-C9V1"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT663_Nexperia_SOT663"
@@ -64177,11 +64175,11 @@
 	(symbol "DZ23-C10"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C10"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -64260,11 +64258,11 @@
 	(symbol "DZ23-C10-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C10-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -64347,11 +64345,11 @@
 	(symbol "DZ23-C11"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C11"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -64430,11 +64428,11 @@
 	(symbol "DZ23-C11-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C11-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -64517,11 +64515,11 @@
 	(symbol "DZ23-C12"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C12"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -64600,11 +64598,11 @@
 	(symbol "DZ23-C12-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C12-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -64687,11 +64685,11 @@
 	(symbol "DZ23-C13"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C13"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -64770,11 +64768,11 @@
 	(symbol "DZ23-C13-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C13-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -64857,11 +64855,11 @@
 	(symbol "DZ23-C15"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C15"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -64940,11 +64938,11 @@
 	(symbol "DZ23-C15-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C15-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -65027,11 +65025,11 @@
 	(symbol "DZ23-C16"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C16"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -65110,11 +65108,11 @@
 	(symbol "DZ23-C16-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C16-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -65197,11 +65195,11 @@
 	(symbol "DZ23-C18"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C18"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -65280,11 +65278,11 @@
 	(symbol "DZ23-C18-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C18-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -65367,11 +65365,11 @@
 	(symbol "DZ23-C20"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C20"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -65450,11 +65448,11 @@
 	(symbol "DZ23-C20-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C20-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -65537,11 +65535,11 @@
 	(symbol "DZ23-C22"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C22"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -65620,11 +65618,11 @@
 	(symbol "DZ23-C22-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C22-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -65707,11 +65705,11 @@
 	(symbol "DZ23-C24"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C24"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -65790,11 +65788,11 @@
 	(symbol "DZ23-C24-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C24-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -65877,11 +65875,11 @@
 	(symbol "DZ23-C27"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C27"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -65960,11 +65958,11 @@
 	(symbol "DZ23-C27-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C27-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -66047,11 +66045,11 @@
 	(symbol "DZ23-C2V4"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C2V4"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -66130,11 +66128,11 @@
 	(symbol "DZ23-C2V4-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C2V4-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -66217,11 +66215,11 @@
 	(symbol "DZ23-C2V7"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C2V7"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -66300,11 +66298,11 @@
 	(symbol "DZ23-C2V7-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C2V7-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -66387,11 +66385,11 @@
 	(symbol "DZ23-C30"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C30"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -66470,11 +66468,11 @@
 	(symbol "DZ23-C30-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C30-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -66557,11 +66555,11 @@
 	(symbol "DZ23-C33"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C33"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -66640,11 +66638,11 @@
 	(symbol "DZ23-C33-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C33-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -66727,11 +66725,11 @@
 	(symbol "DZ23-C36"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C36"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -66810,11 +66808,11 @@
 	(symbol "DZ23-C36-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C36-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -66897,11 +66895,11 @@
 	(symbol "DZ23-C39"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C39"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -66980,11 +66978,11 @@
 	(symbol "DZ23-C39-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C39-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -67067,11 +67065,11 @@
 	(symbol "DZ23-C3V0"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C3V0"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -67150,11 +67148,11 @@
 	(symbol "DZ23-C3V0-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C3V0-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -67237,11 +67235,11 @@
 	(symbol "DZ23-C3V6"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C3V6"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -67320,11 +67318,11 @@
 	(symbol "DZ23-C3V6-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C3V6-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -67407,11 +67405,11 @@
 	(symbol "DZ23-C3V9"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C3V9"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -67490,11 +67488,11 @@
 	(symbol "DZ23-C3V9-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C3V9-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -67577,11 +67575,11 @@
 	(symbol "DZ23-C43"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C43"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -67660,11 +67658,11 @@
 	(symbol "DZ23-C43-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C43-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -67747,11 +67745,11 @@
 	(symbol "DZ23-C47"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C47"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -67830,11 +67828,11 @@
 	(symbol "DZ23-C47-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C47-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -67917,11 +67915,11 @@
 	(symbol "DZ23-C4V3"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C4V3"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -68000,11 +67998,11 @@
 	(symbol "DZ23-C4V3-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C4V3-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -68087,11 +68085,11 @@
 	(symbol "DZ23-C4V7"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C4V7"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -68170,11 +68168,11 @@
 	(symbol "DZ23-C4V7-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C4V7-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -68257,11 +68255,11 @@
 	(symbol "DZ23-C51"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C51"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -68340,11 +68338,11 @@
 	(symbol "DZ23-C51-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C51-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -68427,11 +68425,11 @@
 	(symbol "DZ23-C56"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C56"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -68510,11 +68508,11 @@
 	(symbol "DZ23-C56-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C56-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -68597,11 +68595,11 @@
 	(symbol "DZ23-C5V1"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C5V1"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -68680,11 +68678,11 @@
 	(symbol "DZ23-C5V1-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C5V1-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -68767,11 +68765,11 @@
 	(symbol "DZ23-C5V6"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C5V6"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -68850,11 +68848,11 @@
 	(symbol "DZ23-C5V6-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C5V6-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -68937,11 +68935,11 @@
 	(symbol "DZ23-C62"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C62"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -69020,11 +69018,11 @@
 	(symbol "DZ23-C62-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C62-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -69107,11 +69105,11 @@
 	(symbol "DZ23-C68"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C68"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -69190,11 +69188,11 @@
 	(symbol "DZ23-C68-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C68-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -69277,11 +69275,11 @@
 	(symbol "DZ23-C6V2"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C6V2"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -69360,11 +69358,11 @@
 	(symbol "DZ23-C6V2-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C6V2-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -69447,11 +69445,11 @@
 	(symbol "DZ23-C6V8"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C6V8"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -69530,11 +69528,11 @@
 	(symbol "DZ23-C6V8-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C6V8-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -69617,11 +69615,11 @@
 	(symbol "DZ23-C75"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C75"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -69700,11 +69698,11 @@
 	(symbol "DZ23-C75-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C75-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -69787,11 +69785,11 @@
 	(symbol "DZ23-C7V5"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C7V5"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -69870,11 +69868,11 @@
 	(symbol "DZ23-C7V5-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C7V5-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -69957,11 +69955,11 @@
 	(symbol "DZ23-C8V2"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C8V2"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -70040,11 +70038,11 @@
 	(symbol "DZ23-C8V2-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C8V2-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -70127,11 +70125,11 @@
 	(symbol "DZ23-C9V1"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C9V1"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -70210,11 +70208,11 @@
 	(symbol "DZ23-C9V1-Q"
 		(extends "D_Zener_A11_A22_K1K23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "DZ23-C9V1-Q"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"
@@ -70297,11 +70295,11 @@
 	(symbol "PLVA2668A"
 		(extends "D_Zener_K11_K22_A1A23")
 		(property "Reference" "D"
-			(at 0 5.08 0)
+			(at 0 2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "PLVA2668A"
-			(at 0 -4.064 0)
+			(at 0 -2.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "Nexperia_Zener:D_SOT23_Nexperia_SOT23"

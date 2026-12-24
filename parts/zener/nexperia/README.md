@@ -34,6 +34,9 @@ them row by row. Where they differ, the datasheet's figure is used:
 
 TDZ7V5J keeps the table's 7.35 V minimum: its datasheet prints 7.5 V, which is the nominal value.
 
+The dual parts have one symbol unit per diode (A and B). The shared pad is a pin of both units, so both need it on the same
+net, or KiCad's ERC reports it.
+
 BZB100A and BZB100A-Q are two diodes back to back with only the cathodes brought out; they have their own SOD323
 footprint without a cathode mark.
 
