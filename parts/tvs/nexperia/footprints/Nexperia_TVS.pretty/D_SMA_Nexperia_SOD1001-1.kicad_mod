@@ -6,7 +6,7 @@
 	(descr "Nexperia SOD1001-1, SMA, TVS diode, Nexperia's recommended reflow footprint")
 	(tags "Nexperia TVS diode SMA")
 	(attr smd)
-	(property "Reference" "REF**" (at 0 -2.425 0) (layer "F.SilkS") (uuid "8d89f3e9-33ff-5c98-886d-f9ffc2702cdd")
+	(property "Reference" "REF**" (at 0 -2.475 0) (layer "F.SilkS") (uuid "8d89f3e9-33ff-5c98-886d-f9ffc2702cdd")
 		(effects (font (size 1 1) (thickness 0.15))))
 	(property "Value" "D_SMA_Nexperia_SOD1001-1" (at 0 2.425 0) (layer "F.Fab") (uuid "c6f26c6e-1edc-52dc-a9cf-05e305798fc9")
 		(effects (font (size 1 1) (thickness 0.15))))

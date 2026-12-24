@@ -134,7 +134,7 @@ def footprint(package: str, p: dict, bi: bool) -> str:
     return (f"(footprint {g.q(name)}\n\t(version {g.FP_VERSION})\n\t(generator {g.q(g.GENERATOR)})\n"
             f"\t(generator_version \"1.0\")\n\t(layer \"F.Cu\")\n\t(descr {g.q(descr)})\n"
             f"\t(tags {g.q('Nexperia TVS diode ' + p['name'])})\n\t(attr smd)\n"
-            + g.fp_text("Reference", "REF**", top - 1.1, "F.SilkS") + g.fp_text("Value", name, bottom + 1.1, "F.Fab")
+            + g.fp_text("Reference", "REF**", min(top - 1.1, y0 - sw / 2 - 0.75), "F.SilkS") + g.fp_text("Value", name, bottom + 1.1, "F.Fab")
             + ref + fab + silk + crt
             + "".join(pad(q, p["mask"]) for q in p["pads"]) + "".join(paste(r) for r in p["paste"])
             + f"\t(model {g.q(f'{MODELS}/{name}.step')}\n"

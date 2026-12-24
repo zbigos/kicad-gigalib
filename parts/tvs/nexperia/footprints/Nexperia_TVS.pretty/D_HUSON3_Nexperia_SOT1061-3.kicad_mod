@@ -6,7 +6,7 @@
 	(descr "Nexperia SOT1061-3, HUSON3, TVS diode, Nexperia's recommended reflow footprint")
 	(tags "Nexperia TVS diode HUSON3")
 	(attr smd)
-	(property "Reference" "REF**" (at 0 -2.15 0) (layer "F.SilkS") (uuid "ed605e51-a176-5c23-8254-5b1d48201e8c")
+	(property "Reference" "REF**" (at 0 -2.22 0) (layer "F.SilkS") (uuid "ed605e51-a176-5c23-8254-5b1d48201e8c")
 		(effects (font (size 1 1) (thickness 0.15))))
 	(property "Value" "D_HUSON3_Nexperia_SOT1061-3" (at 0 2.15 0) (layer "F.Fab") (uuid "0ff21034-1c8b-58db-9b12-c30314740e9e")
 		(effects (font (size 1 1) (thickness 0.15))))

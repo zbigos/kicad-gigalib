@@ -6,7 +6,7 @@
 	(descr "Nexperia SOT1061, DFN2020-3, TVS diode, Nexperia's recommended reflow footprint")
 	(tags "Nexperia TVS diode DFN2020-3")
 	(attr smd)
-	(property "Reference" "REF**" (at 0 -2.15 0) (layer "F.SilkS") (uuid "33a44661-8813-5648-b46c-ae7fde029e64")
+	(property "Reference" "REF**" (at 0 -2.22 0) (layer "F.SilkS") (uuid "33a44661-8813-5648-b46c-ae7fde029e64")
 		(effects (font (size 1 1) (thickness 0.15))))
 	(property "Value" "D_DFN2020-3_Nexperia_SOT1061" (at 0 2.15 0) (layer "F.Fab") (uuid "2b1a504c-2629-5535-b1f4-560b6e6003d5")
 		(effects (font (size 1 1) (thickness 0.15))))

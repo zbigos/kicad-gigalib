@@ -6,7 +6,7 @@
 	(descr "Nexperia SOT8044-1, HWSON6, TVS diode, Nexperia's recommended reflow footprint")
 	(tags "Nexperia TVS diode HWSON6")
 	(attr smd)
-	(property "Reference" "REF**" (at 0 -2.295 0) (layer "F.SilkS") (uuid "9fa0c273-6277-57a4-9f6f-f6d3634a272a")
+	(property "Reference" "REF**" (at 0 -2.365 0) (layer "F.SilkS") (uuid "9fa0c273-6277-57a4-9f6f-f6d3634a272a")
 		(effects (font (size 1 1) (thickness 0.15))))
 	(property "Value" "D_HWSON6_Nexperia_SOT8044-1" (at 0 2.295 0) (layer "F.Fab") (uuid "12fb077e-4fc9-5238-b80e-c407316899e6")
 		(effects (font (size 1 1) (thickness 0.15))))

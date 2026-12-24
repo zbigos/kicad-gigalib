@@ -6,7 +6,7 @@
 	(descr "Nexperia SOD128FL-1, SOD-128FL, bidirectional TVS diode, Nexperia's recommended reflow footprint")
 	(tags "Nexperia TVS diode SOD-128FL")
 	(attr smd)
-	(property "Reference" "REF**" (at 0 -2.4 0) (layer "F.SilkS") (uuid "e59e70b4-a321-56a0-99ae-cf0842456433")
+	(property "Reference" "REF**" (at 0 -2.44 0) (layer "F.SilkS") (uuid "e59e70b4-a321-56a0-99ae-cf0842456433")
 		(effects (font (size 1 1) (thickness 0.15))))
 	(property "Value" "D_SOD-128FL_Bidirectional_Nexperia_SOD128FL-1" (at 0 2.4 0) (layer "F.Fab") (uuid "0e61c358-086e-5c9b-88f8-2fb5d0724d6b")
 		(effects (font (size 1 1) (thickness 0.15))))

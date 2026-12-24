@@ -6,7 +6,7 @@
 	(descr "Nexperia SOD882, DFN1006-2, bidirectional TVS diode, Nexperia's recommended reflow footprint")
 	(tags "Nexperia TVS diode DFN1006-2")
 	(attr smd)
-	(property "Reference" "REF**" (at 0 -1.45 0) (layer "F.SilkS") (uuid "b39d29a2-abf8-54bd-9cb7-3a544fa14132")
+	(property "Reference" "REF**" (at 0 -1.47 0) (layer "F.SilkS") (uuid "b39d29a2-abf8-54bd-9cb7-3a544fa14132")
 		(effects (font (size 1 1) (thickness 0.15))))
 	(property "Value" "D_DFN1006-2_Bidirectional_Nexperia_SOD882" (at 0 1.45 0) (layer "F.Fab") (uuid "9620e2a4-1289-5eb7-896c-547da44a84e5")
 		(effects (font (size 1 1) (thickness 0.15))))
