@@ -164,14 +164,19 @@ def by_number(n: str) -> tuple:
     return (not n.isdigit(), int(n) if n.isdigit() else 0, n)
 
 
-def symbol_name(channel: str, pins: dict[str, str]) -> str:
+def depletion(r: dict) -> bool:
+    """Conducts at 0 V, the threshold is on the other side of zero."""
+    return "depletion" in r["features"].lower()
+
+
+def symbol_name(channel: str, pins: dict[str, str], normally_on: bool = False) -> str:
     groups = {}
     for n in sorted(pins, key=by_number):
         groups.setdefault(pins[n], []).append(n)
-    return f"Q_{channel}MOS_" + "_".join(k + "-".join(v) for k, v in sorted(groups.items()))
+    return f"Q_{channel}MOS_" + "Depletion_" * normally_on + "_".join(k + "-".join(v) for k, v in sorted(groups.items()))
 
 
-def base_symbol(name: str, channel: str, pins: dict[str, str]) -> str:
+def base_symbol(name: str, channel: str, pins: dict[str, str], normally_on: bool = False) -> str:
     """MOSFET with body diode. Pads with the same function share one place, only the first shows."""
     kelvin = "KS" in pins.values()
     foot = -7.62 if kelvin else -5.08                       # room for the driver source's branch
@@ -183,9 +188,9 @@ def base_symbol(name: str, channel: str, pins: dict[str, str]) -> str:
     n = channel == "N"
     a, b = (1.016, 2.032) if n else (2.286, 1.27)           # arrow: into the channel for N
     c, d = (0.381, -0.508) if n else (-0.508, 0.381)        # diode: bar towards the drain for N
+    bars = ((2.286, -2.286),) if normally_on else ((2.286, 1.27), (0.508, -0.508), (-1.27, -2.286))   # the channel
     art = (line((0.254, 1.905), (0.254, -1.905)) + line((0.254, 0), (-2.54, 0))
-           + line((0.762, 2.286), (0.762, 1.27)) + line((0.762, 0.508), (0.762, -0.508))
-           + line((0.762, -1.27), (0.762, -2.286))
+           + "".join(line((0.762, top), (0.762, bottom)) for top, bottom in bars)
            + line((0.762, 1.778), (3.302, 1.778), (3.302, -1.778), (0.762, -1.778))
            + line((2.54, 2.54), (2.54, 1.778)) + line((2.54, foot + 2.54), (2.54, 0), (0.762, 0))
            + line((a, 0), (b, 0.381), (b, -0.381), (a, 0), fill="outline")
@@ -217,7 +222,7 @@ def base_symbol(name: str, channel: str, pins: dict[str, str]) -> str:
             f"\t\t(exclude_from_sim no) (in_bom yes) (on_board yes)\n"
             + shown("Reference", "Q", 2.54) + shown("Value", name, 0)
             + g.symbol_property("Footprint", "", 0, 0) + g.symbol_property("Datasheet", "~", 0, 0)
-            + g.symbol_property("Description", f"{channel}-channel MOSFET", 0, 0)
+            + g.symbol_property("Description", f"{channel}-channel{' depletion-mode' * normally_on} MOSFET", 0, 0)
             + g.symbol_property("ki_keywords", f"MOSFET transistor {channel}-channel", 0, 0)
             + f"\t\t(symbol {g.q(name + '_0_1')}\n{art}\t\t)\n\t\t(symbol {g.q(name + '_1_1')}\n{pin_text}\t\t)\n\t)\n")
 
@@ -241,7 +246,10 @@ def ohms(milli: str, gap: str = " ") -> str:
 
 def part_symbol(r: dict, base: str, p: dict) -> str:
     minus = "-" if r["channel"] == "P" else ""
-    spec = " ".join(t for t in (f"{r['vds_V']}V", f"{r['id_A']}A" if r["id_A"] else "", ohms(r["rds_on_mOhm"], "")) if t)
+    on = depletion(r)
+    volts = lambda v: v if on else v.lstrip("-")            # noqa: E731  (a depletion-mode threshold keeps its sign)
+    spec = " ".join(t for t in (f"{r['vds_V']}V", f"{r['id_A']}A" if r["id_A"] else "", ohms(r["rds_on_mOhm"], ""),
+                                  "depletion" if on else "") if t)
     descr = ", ".join(t for t in (
         f"{r['channel']}-channel MOSFET", f"{minus}{r['vds_V']} V", f"{minus}{r['id_A']} A" if r["id_A"] else "",
         f"{ohms(r['rds_on_mOhm'])} max at {minus}10 V" if r["rds_on_mOhm"] else "", r["technology"], r["features"],
@@ -250,10 +258,10 @@ def part_symbol(r: dict, base: str, p: dict) -> str:
     if r["vgs_max_V"]:
         lo, hi = r["vgs_min_V"].lstrip("-"), r["vgs_max_V"].lstrip("+")
         vgs = f"+-{hi} V" if lo == hi else f"-{lo}/+{hi} V"
-    th = "/".join(v.lstrip("-") or "-" for v in (r["vgsth_min_V"], r["vgsth_typ_V"], r["vgsth_max_V"]))
-    fields = [("Manufacturer", "Infineon"), ("MPN", r["mpn"]), ("Channel", r["channel"]), ("Vds", unit(r["vds_V"], "V")),
+    th = "/".join(volts(v) or "-" for v in (r["vgsth_min_V"], r["vgsth_typ_V"], r["vgsth_max_V"]))
+    fields = [("Manufacturer", "Infineon"), ("MPN", r["mpn"]), ("Channel", r["channel"] + " depletion" * on), ("Vds", unit(r["vds_V"], "V")),
               ("Id", unit(r["id_A"], "A")), ("Rds(on)", ohms(r["rds_on_mOhm"])), ("Vgs max", vgs),
-              ("Vgs(th)", unit(r["vgsth_typ_V"].lstrip("-"), "V")),
+              ("Vgs(th)", unit(volts(r["vgsth_typ_V"]), "V")),
               ("Vgs(th) min/typ/max", f"{th} V" if r["vgsth_min_V"] or r["vgsth_max_V"] else ""),
               ("Qg", unit(r["qg_nC"], "nC")), ("Pinout", r["pinout"]), ("Package", f"{p['name']} ({r['package']})"),
               ("Operating temperature", r["temp_C"] and r["temp_C"] + " C"), ("Technology", r["technology"]),
@@ -319,9 +327,9 @@ def main() -> None:
             if library(r) != lib:
                 continue
             pins = pin_map(r["pinout"], P[r["package"]])
-            base = symbol_name(r["channel"], pins)
+            base = symbol_name(r["channel"], pins, depletion(r))
             if base not in bases:
-                bases[base] = base_symbol(base, r["channel"], pins)
+                bases[base] = base_symbol(base, r["channel"], pins, depletion(r))
             derived.append(part_symbol(r, base, P[r["package"]]))
         (folder / f"{lib}.kicad_sym").write_text(
             f"(kicad_symbol_lib\n\t(version {g.SYM_VERSION})\n\t(generator {g.q(g.GENERATOR)})\n"

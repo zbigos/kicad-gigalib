@@ -1,0 +1,54 @@
+# Host board layout of SFP / SFP+ connectors and cages, shared by the vendors in parts/connectors/.
+# mm. Origin: middle of the connector of port 1; x points into the board, y down. See common/sfp.py.
+# x = 0 is 30.90 mm behind the first row of cage pins in all of these drawings.
+#
+#   [UE75]   Amphenol P-UE75-A20-X00XX rev. U, sheet 2       [UE76]  P-UE76-A20-X00XX rev. D, sheet 2
+#   [A111]   Amphenol P-U77-A111X-XX0X rev. H, sheet 4       [A1618] P-U77-A1618-2X0X rev. E, sheet 4
+#   [AX11]   Amphenol P-U77-AX11X-XX0X rev. C, sheets 4 (1x4) and 5 (1x2)
+#   [X081]   Amphenol P-U77-AX61M-X081 rev. C, sheets 5 (1x2) and 7 (1x4)
+#   [CERN]   CERN's KiCad libraries, https://gitlab.com/ohwr/cern-kicad-libs, 2026-12-24
+# The pins of Amphenol's 3D models (vendor_step/) are at the places of all six cage layouts.
+
+[connector]
+# [UE75], [UE76]. The same in CERN's MOLEX_74441-0001 and TYCO_1367073-1, and in KiCad's SFP footprint.
+pad_x = 4.1             # middle of the pads
+pad_l = 2.0
+pad_w = 0.5
+pin1_y = -3.4           # pins 1 to 10, 0.8 apart
+pin20_y = -3.8          # pins 20 to 11
+post = 1.55             # locating posts, not plated
+post_y = 4.8
+body_x = -3.71          # front of the housing: [UE76] sheet 1
+body_l = 7.72
+body_w = 11.0
+height = 5.25
+
+# Pins of a cage: [x, drill, pad] on a wall, [x, y, drill, pad] inside a port. Pads of 2.00 are the drawings'
+# (square there), those of 1.65 around the 0.95 holes are CERN's: Amphenol leaves the plating open.
+[wall]
+# Single cage: [A111] and [A1618]; also CERN's TYCO_2007198-1 and MOLEX_74737-0009, and KiCad's footprint.
+L = [[-30.9, 1.05, 2.0], [-20.9, 1.05, 2.0], [-10.9, 1.05, 2.0], [-8.1, 0.95, 1.65], [-3.4, 0.95, 1.65],
+     [-0.9, 0.85, 2.0], [1.6, 0.95, 1.65]]
+R = [[-25.9, 1.05, 2.0], [-15.9, 1.05, 2.0], [-8.1, 0.95, 1.65], [-5.9, 1.05, 2.0], [-3.4, 0.95, 1.65],
+     [1.6, 0.95, 1.65], [4.1, 1.05, 2.0]]
+# Ganged SFP+ cages: [X081]; TE's 2007263-1 and 2007132-1 (CERN) are the same.
+A = [[-30.9, 1.05, 2.0], [-20.9, 1.05, 2.0], [-10.9, 1.05, 2.0], [-8.1, 0.95, 1.65], [-3.4, 0.95, 1.65],
+     [1.6, 0.95, 1.65]]
+B = [[-25.9, 1.05, 2.0], [-15.9, 1.05, 2.0], [-8.1, 0.95, 1.65], [-5.9, 1.05, 2.0], [4.1, 1.05, 2.0]]
+C = [[-25.9, 0.95, 1.65], [-15.9, 0.95, 1.65], [-5.9, 0.95, 1.65], [4.1, 0.95, 1.65]]
+# Ganged SFP cages: [AX11]. 0.95 is for "12 places" (1x2): 6 at the back and 3 on each outer wall. So the pins of the
+# inner walls are among the 1.05 ones, which the count of 17 plus the datum hole confirms.
+P = [[-30.9, 1.05, 2.0], [-20.9, 1.05, 2.0], [-10.9, 1.05, 2.0], [-8.1, 0.95, 1.65], [-3.4, 0.95, 1.65],
+     [-0.9, 1.05, 2.0], [1.6, 0.95, 1.65]]
+M = [[-30.9, 1.05, 2.0], [-23.8, 1.05, 2.0], [-9.6, 1.05, 2.0], [-2.5, 1.05, 2.0]]
+N = [[-27.35, 1.05, 2.0], [-20.25, 1.05, 2.0], [-6.05, 1.05, 2.0], [1.05, 1.05, 2.0]]
+Q = [[-25.9, 1.05, 2.0], [-15.9, 1.05, 2.0], [-8.1, 0.95, 1.65], [-5.9, 1.05, 2.0], [-3.4, 0.95, 1.65],
+     [1.6, 0.95, 1.65], [4.1, 1.05, 2.0]]
+
+[port]
+single = [[-30.9, 1.45, 1.05, 2.0], [-10.9, -1.45, 1.05, 2.0], [-10.9, 3.95, 1.05, 2.0],
+          [6.2, -4.8, 0.95, 1.65], [6.2, 0.0, 0.95, 1.65], [6.2, 4.8, 0.95, 1.65]]
+sfpplus = [[-30.9, 1.45, 1.05, 2.0], [-15.9, -1.45, 1.05, 2.0], [-15.9, 3.95, 1.05, 2.0],
+           [6.2, -4.8, 0.95, 1.65], [6.2, 0.0, 0.95, 1.65]]
+sfp = [[-30.9, 1.45, 1.05, 2.0], [-10.9, -1.45, 1.05, 2.0], [-10.9, 3.95, 1.05, 2.0],
+       [7.48, -4.8, 0.95, 1.65], [7.48, 0.0, 0.95, 1.65], [7.48, 4.8, 0.95, 1.65]]

@@ -28,6 +28,8 @@ python parts/ldo/ti/generate.py
 python parts/crystals/abracon/generate.py
 python parts/oscillators/abracon/generate.py
 python parts/mosfets/infineon/generate.py
+python parts/connectors/amphenol/generate.py
+python parts/connectors/te/generate.py
 python parts/<type>/<vendor>/make_models.py [--force]
 python tools/check_footprints.py [path/to/lib.pretty]
 python tools/make_db.py
