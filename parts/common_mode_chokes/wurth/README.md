@@ -42,13 +42,14 @@ with the dotted ends at the left; the pin numbers are the ones of the datasheet.
 
 ```sh
 python parts/common_mode_chokes/wurth/generate.py       # symbols, footprints
-python parts/common_mode_chokes/wurth/make_models.py    # 3D models: needed once after cloning (needs git and cadquery-ocp)
+python parts/common_mode_chokes/wurth/make_models.py    # missing 3D models (needs git and cadquery-ocp)
 ```
 
 **3D models** are Würth's own, from [their KiCad library](https://github.com/WurthElektronik/KiCad-Library),
 **modified**: `fetch_models.py` downloads them, `make_models.py` removes the sample lettering ("Marking", "Z-Code")
 and adds a pin 1 dot to WE-SL5 HC. Würth's licence allows modified models if they are marked as such and
-credit Würth Elektronik eiSos; hence `_modified` in the file names. Neither version is committed.
+credit Würth Elektronik eiSos; hence `_modified` in the file names and the
+[notice](3dmodels/Wurth_Chokes.3dshapes/NOTICE.md) next to them. The untouched originals are not committed.
 
 ### Marked 3D models
 
@@ -69,7 +70,9 @@ the sectional `S` types have none. WE-CNSW has no marking.
 - **WE-SLSP:** Würth's own footprint numbers the pads differently, has them turned by 90° against its 3D model
   and sinks the model 0.85 mm into the board. The one here follows the datasheet drawing.
 - **WE-SL:** pads 2, 3, 6 and 7 are only soldered; Würth's schematic shows nothing connected to them.
-- **WE-SLSP marking:** the datasheet only says "Z-Code"; that it is the last three digits of the part number is a guess.
+- **WE-SLSP marking:** its datasheet says "Z-Code" without the value. That this is the impedance code (`501`), the last
+  three digits of the part number, is taken from the [WE-CMDC datasheet](https://www.we-online.com/components/products/datasheet/744240501.pdf),
+  which spells it out.
 - **Test conditions differ.** WE-SL2 inductance is measured at 1 kHz or 100 kHz depending on the part.
 - **Production status** was not looked up part by part. The datasheets carry the document status "Valid"
   (none is printed on WE-SL5HC), and all parts are in Würth's current KiCad library.

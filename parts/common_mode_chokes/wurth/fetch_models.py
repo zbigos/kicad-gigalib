@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Fetch Wuerth's own STEP models named in data/packages.toml from their
-KiCad library (needs git). They are not committed here: they stay Wuerth's,
+KiCad library (needs git). These originals are not committed here: they stay Wuerth's,
 under the licence terms in that repository, which using them accepts.
 
 make_models.py runs this by itself when they are missing.

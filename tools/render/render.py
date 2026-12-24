@@ -295,11 +295,7 @@ def into_rows(parts: list, count: int, gap: float) -> list[list]:
 
 
 def stand_in(name: str) -> Path:
-    """Wuerth's own models aren't in the repository. Chokes: fetch and blank them; spacers: draw one from its dimensions."""
-    if name.startswith("CMC_Wurth_"):
-        script = REPO / "parts" / "common_mode_chokes" / "wurth" / "make_models.py"
-        subprocess.run([sys.executable, str(script)], check=True)
-        return REPO / MODEL.search(find(name))[1]
+    """The Wuerth spacers' own models aren't in the repository: draw one from its dimensions."""
     m = re.match(r"Spacer_Wurth_(D[\d.]+|M\d)_L([\d.]+)$", name)
     if not m:
         raise SystemExit(f"{name}: its 3D model is missing, run the folder's make_models.py")

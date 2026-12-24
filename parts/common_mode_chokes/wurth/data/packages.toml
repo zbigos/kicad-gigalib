@@ -10,7 +10,9 @@
 # top, lettering   height of the model's top and the area (x0, y0, x1, y1) with sample lettering to remove
 # dot        x, y, diameter of the pin 1 dot printed on every part
 # code       x, y, height, width of the marking, see mark_models.py
-# CHECK: WE-SLSP marking (chokes.csv) is a guess, the datasheet only says "Z-Code".
+# WE-SLSP marking (chokes.csv): the datasheet only says "Z-Code". That is the impedance code, the last
+# three digits of the part number: datasheet of the sister series WE-CMDC, 744240501, rev 001.002,
+# "Z-Code (Impedance): 501 (Impedance Code)", https://www.we-online.com/components/products/datasheet/744240501.pdf
 # CHECK: WE-SLSP: Wuerth's KiCad footprint numbers the pads differently, has them turned 90 degrees
 #        against its own model, and sinks the model 0.85 mm. This one follows the datasheet.
 

@@ -4,8 +4,8 @@
 series that really have one. mark_models.py prints a part's real marking on them.
 
 The results are modified models, provided originally by Wuerth Elektronik eiSos; their
-licence allows that if it is said, so the file names end in _modified and the STEP
-products are named accordingly. Like the originals, they aren't committed.
+licence allows sharing those if it is said, so the file names end in _modified, the STEP
+products are named accordingly and NOTICE.md lies next to them. The originals aren't committed.
 
     pip install cadquery-ocp
     python parts/common_mode_chokes/wurth/make_models.py            # missing models only
