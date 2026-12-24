@@ -1,0 +1,9 @@
+# Littelfuse 1812L datasheet, datasheets/1812L.pdf, revised 06/10/24.
+datasheet = "https://www.littelfuse.com/assetdocs/resettable-ptcs-1812l-datasheet?assetguid=ca5c80cb-504e-4a8a-8e74-0107520a1717"
+temperature = "-40 to 85 C"                       # p. 4, environmental specifications
+aec_q200 = ["1812L075/24", "1812L150/24"]         # p. 2, footnote 2
+
+[leave_out]
+# The part's own page says "Inactive Part", though the datasheet still lists it (checked 2026-12-25).
+# CHECK: https://littelfuse.com/products/polyswitch-resettable-pptcs/surface-mount/1812l/1812l200_16.aspx
+"1812L200/16" = "inactive"

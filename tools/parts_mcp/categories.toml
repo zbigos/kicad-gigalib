@@ -375,3 +375,15 @@ params = [
   { name = "trr", field = "trr max", unit = "s", rule = "max", weight = 2 },
   { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4 },
 ]
+
+[fuse]                                           # resettable PTC
+bases = ["F_"]
+package = "Size"
+params = [
+  { name = "Hold current", field = "Hold current", unit = "A", rule = "equal", tol = 0.1, weight = 4, required = true },
+  { name = "Trip current", field = "Trip current", unit = "A", rule = "max", weight = 2 },
+  { name = "Voltage", field = "Voltage", unit = "V", rule = "min", weight = 3, required = true },
+  { name = "Fault current", field = "Fault current max", unit = "A", rule = "min", weight = 1 },
+  { name = "Resistance max", field = "Resistance max", unit = "Ohm", rule = "max", weight = 1 },
+  { name = "AEC-Q200", field = "AEC-Q200", unit = "text", rule = "info" },
+]
