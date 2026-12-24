@@ -582,6 +582,102 @@
 			)
 		)
 	)
+	(symbol "D_ESD_Bi_IO-1-3-4-6_COM2-5"
+		(pin_names (offset 1.016) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "D"
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "D_ESD_Bi_IO-1-3-4-6_COM2-5"
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Bidirectional ESD protection array"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "ESD protection diode array"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "D_ESD_Bi_IO-1-3-4-6_COM2-5_0_1"
+			(polyline (pts (xy -7.62 2.54) (xy -7.62 -2.54))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -8.636 1.524) (xy -6.604 1.524) (xy -7.62 0) (xy -8.636 1.524))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -8.636 -1.524) (xy -6.604 -1.524) (xy -7.62 0) (xy -8.636 -1.524))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -9.017 -0.381) (xy -8.636 0) (xy -6.604 0) (xy -6.223 0.381))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -2.54 2.54) (xy -2.54 -2.54))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -3.556 1.524) (xy -1.524 1.524) (xy -2.54 0) (xy -3.556 1.524))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -3.556 -1.524) (xy -1.524 -1.524) (xy -2.54 0) (xy -3.556 -1.524))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -3.937 -0.381) (xy -3.556 0) (xy -1.524 0) (xy -1.143 0.381))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 2.54 2.54) (xy 2.54 -2.54))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.524 1.524) (xy 3.556 1.524) (xy 2.54 0) (xy 1.524 1.524))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.524 -1.524) (xy 3.556 -1.524) (xy 2.54 0) (xy 1.524 -1.524))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.143 -0.381) (xy 1.524 0) (xy 3.556 0) (xy 3.937 0.381))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 7.62 2.54) (xy 7.62 -2.54))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy 6.604 1.524) (xy 8.636 1.524) (xy 7.62 0) (xy 6.604 1.524))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 6.604 -1.524) (xy 8.636 -1.524) (xy 7.62 0) (xy 6.604 -1.524))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 6.223 -0.381) (xy 6.604 0) (xy 8.636 0) (xy 9.017 0.381))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -7.62 -2.54) (xy 7.62 -2.54))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(circle (center -2.54 -2.54) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+			(circle (center 2.54 -2.54) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+			(circle (center 0 -2.54) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+		)
+		(symbol "D_ESD_Bi_IO-1-3-4-6_COM2-5_1_1"
+			(pin passive line (at -7.62 5.08 270) (length 2.54)
+				(name "IO" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -2.54 5.08 270) (length 2.54)
+				(name "IO" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 5.08 270) (length 2.54)
+				(name "IO" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 7.62 5.08 270) (length 2.54)
+				(name "IO" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 0 -5.08 90) (length 2.54)
+				(name "COM" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 0 -5.08 90) (length 2.54) hide
+				(name "COM" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27))))
+			)
+		)
+	)
 	(symbol "D_ESD_Uni_K1-3-4-6_A2-5"
 		(pin_names (offset 1.016) hide)
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
@@ -1042,12 +1138,12 @@
 	(symbol "PESD2ETH-AX"
 		(extends "D_ESD_Rail_GND1_IO1-2_IO2-3_VCC4")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD2ETH-AX"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 -6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT143B_Nexperia_SOT143B"
 			(at 0 0 0)
@@ -1113,12 +1209,12 @@
 	(symbol "PESD2ETH-X"
 		(extends "D_ESD_Rail_GND1_IO1-2_IO2-3_VCC4")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD2ETH-X"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 -6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT143B_Nexperia_SOT143B"
 			(at 0 0 0)
@@ -1180,12 +1276,12 @@
 	(symbol "PESD2ETHAX-Q"
 		(extends "D_ESD_Rail_GND1_IO1-2_IO2-3_VCC4")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD2ETHAX-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 -6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT143B_Nexperia_SOT143B"
 			(at 0 0 0)
@@ -1251,12 +1347,12 @@
 	(symbol "PESD2ETHX-Q"
 		(extends "D_ESD_Rail_GND1_IO1-2_IO2-3_VCC4")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD2ETHX-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 -6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT143B_Nexperia_SOT143B"
 			(at 0 0 0)
@@ -1322,12 +1418,12 @@
 	(symbol "PRTR5V0U2AX"
 		(extends "D_ESD_Rail_GND1_IO1-2_IO2-3_VCC4")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PRTR5V0U2AX"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 -6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT143B_Nexperia_SOT143B"
 			(at 0 0 0)
@@ -1389,12 +1485,12 @@
 	(symbol "PRTR5V0U2AX-Q"
 		(extends "D_ESD_Rail_GND1_IO1-2_IO2-3_VCC4")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PRTR5V0U2AX-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 -6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT143B_Nexperia_SOT143B"
 			(at 0 0 0)
@@ -1460,12 +1556,12 @@
 	(symbol "PRTR5V0U2X"
 		(extends "D_ESD_Rail_GND1_IO1-2_IO2-3_VCC4")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PRTR5V0U2X"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 -6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT143B_Nexperia_SOT143B"
 			(at 0 0 0)
@@ -1527,12 +1623,12 @@
 	(symbol "PRTR5V0U2X-Q"
 		(extends "D_ESD_Rail_GND1_IO1-2_IO2-3_VCC4")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PRTR5V0U2X-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 -6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT143B_Nexperia_SOT143B"
 			(at 0 0 0)
@@ -1598,12 +1694,12 @@
 	(symbol "MMBZ10VA-T"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ10VA-T"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -1669,12 +1765,12 @@
 	(symbol "MMBZ10VAL"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ10VAL"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -1732,12 +1828,12 @@
 	(symbol "MMBZ10VAL-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ10VAL-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -1799,12 +1895,12 @@
 	(symbol "MMBZ10VAT-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ10VAT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -1874,12 +1970,12 @@
 	(symbol "MMBZ12VA-T"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ12VA-T"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -1945,12 +2041,12 @@
 	(symbol "MMBZ12VAL"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ12VAL"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -2008,12 +2104,12 @@
 	(symbol "MMBZ12VAL-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ12VAL-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -2075,12 +2171,12 @@
 	(symbol "MMBZ12VAT-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ12VAT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -2150,12 +2246,12 @@
 	(symbol "MMBZ12VDL"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ12VDL"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -2217,12 +2313,12 @@
 	(symbol "MMBZ15VA-T"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ15VA-T"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -2272,12 +2368,12 @@
 	(symbol "MMBZ15VAL"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ15VAL"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -2335,12 +2431,12 @@
 	(symbol "MMBZ15VAL-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ15VAL-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -2402,12 +2498,12 @@
 	(symbol "MMBZ15VAT-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ15VAT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -2477,12 +2573,12 @@
 	(symbol "MMBZ15VC-T"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ15VC-T"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -2548,12 +2644,12 @@
 	(symbol "MMBZ15VCT-Q"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ15VCT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -2623,12 +2719,12 @@
 	(symbol "MMBZ15VDL"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ15VDL"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -2686,12 +2782,12 @@
 	(symbol "MMBZ15VDL-Q"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ15VDL-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -2753,12 +2849,12 @@
 	(symbol "MMBZ16VA-T"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ16VA-T"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -2824,12 +2920,12 @@
 	(symbol "MMBZ16VAL"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ16VAL"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -2899,12 +2995,12 @@
 	(symbol "MMBZ16VAL-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ16VAL-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -2974,12 +3070,12 @@
 	(symbol "MMBZ16VAT-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ16VAT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -3049,12 +3145,12 @@
 	(symbol "MMBZ16VTAL"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ16VTAL"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -3124,12 +3220,12 @@
 	(symbol "MMBZ16VTAL-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ16VTAL-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -3199,12 +3295,12 @@
 	(symbol "MMBZ18VA-T"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ18VA-T"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -3270,12 +3366,12 @@
 	(symbol "MMBZ18VAL"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ18VAL"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -3333,12 +3429,12 @@
 	(symbol "MMBZ18VAL-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ18VAL-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -3400,12 +3496,12 @@
 	(symbol "MMBZ18VAT-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ18VAT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -3475,12 +3571,12 @@
 	(symbol "MMBZ18VCL"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ18VCL"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -3542,12 +3638,12 @@
 	(symbol "MMBZ18VCL-Q"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ18VCL-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -3613,12 +3709,12 @@
 	(symbol "MMBZ20VA-T"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ20VA-T"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -3684,12 +3780,12 @@
 	(symbol "MMBZ20VAL"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ20VAL"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -3747,12 +3843,12 @@
 	(symbol "MMBZ20VAL-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ20VAL-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -3814,12 +3910,12 @@
 	(symbol "MMBZ20VAT-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ20VAT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -3889,12 +3985,12 @@
 	(symbol "MMBZ20VCL"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ20VCL"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -3956,12 +4052,12 @@
 	(symbol "MMBZ20VCL-Q"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ20VCL-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -4027,12 +4123,12 @@
 	(symbol "MMBZ27VA-T"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ27VA-T"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -4098,12 +4194,12 @@
 	(symbol "MMBZ27VAL"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ27VAL"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -4161,12 +4257,12 @@
 	(symbol "MMBZ27VAL-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ27VAL-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -4228,12 +4324,12 @@
 	(symbol "MMBZ27VAT-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ27VAT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -4303,12 +4399,12 @@
 	(symbol "MMBZ27VCL"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ27VCL"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -4366,12 +4462,12 @@
 	(symbol "MMBZ27VCL-Q"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ27VCL-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -4433,12 +4529,12 @@
 	(symbol "MMBZ27VCT-Q"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ27VCT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -4583,12 +4679,12 @@
 	(symbol "MMBZ33VA-T"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ33VA-T"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -4654,12 +4750,12 @@
 	(symbol "MMBZ33VAL"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ33VAL"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -4717,12 +4813,12 @@
 	(symbol "MMBZ33VAL-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ33VAL-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -4784,12 +4880,12 @@
 	(symbol "MMBZ33VAT-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ33VAT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -4859,12 +4955,12 @@
 	(symbol "MMBZ33VC-T"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ33VC-T"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -4930,12 +5026,12 @@
 	(symbol "MMBZ33VCL"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ33VCL"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -4997,12 +5093,12 @@
 	(symbol "MMBZ33VCT-Q"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ33VCT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -5218,12 +5314,12 @@
 	(symbol "MMBZ5V6A-T"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ5V6A-T"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -5289,12 +5385,12 @@
 	(symbol "MMBZ5V6AL"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ5V6AL"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -5356,12 +5452,12 @@
 	(symbol "MMBZ5V6AT-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ5V6AT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -5431,12 +5527,12 @@
 	(symbol "MMBZ6V2A-T"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ6V2A-T"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -5502,12 +5598,12 @@
 	(symbol "MMBZ6V2AL"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ6V2AL"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -5565,12 +5661,12 @@
 	(symbol "MMBZ6V2AL-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ6V2AL-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -5636,12 +5732,12 @@
 	(symbol "MMBZ6V2AT-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ6V2AT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -5711,12 +5807,12 @@
 	(symbol "MMBZ6V8A-T"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ6V8A-T"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -5782,12 +5878,12 @@
 	(symbol "MMBZ6V8AL"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ6V8AL"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -5849,12 +5945,12 @@
 	(symbol "MMBZ6V8AT-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ6V8AT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -5924,12 +6020,12 @@
 	(symbol "MMBZ9V1A-T"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ9V1A-T"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -5995,12 +6091,12 @@
 	(symbol "MMBZ9V1AL"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ9V1AL"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -6062,12 +6158,12 @@
 	(symbol "MMBZ9V1AT-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ9V1AT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -6137,12 +6233,12 @@
 	(symbol "NUP1301"
 		(extends "D_ESD_Rail_GND1_VCC2_IO-3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 2.794 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "NUP1301"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 2.794 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -6208,12 +6304,12 @@
 	(symbol "NUP1301-Q"
 		(extends "D_ESD_Rail_GND1_VCC2_IO-3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 2.794 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "NUP1301-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 2.794 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -6283,12 +6379,12 @@
 	(symbol "PESD12VL2BT"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD12VL2BT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -6358,12 +6454,12 @@
 	(symbol "PESD12VL2BT-Q"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD12VL2BT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -6433,12 +6529,12 @@
 	(symbol "PESD12VS2UT"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD12VS2UT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -6508,12 +6604,12 @@
 	(symbol "PESD12VU1UT"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD12VU1UT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -6579,12 +6675,12 @@
 	(symbol "PESD15VL2BT"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD15VL2BT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -6650,12 +6746,12 @@
 	(symbol "PESD15VL2BT-Q"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD15VL2BT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -6725,12 +6821,12 @@
 	(symbol "PESD15VS2UAT"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD15VS2UAT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -6796,12 +6892,12 @@
 	(symbol "PESD15VS2UAT-Q"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD15VS2UAT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -6871,12 +6967,12 @@
 	(symbol "PESD15VS2UT"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD15VS2UT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -6942,12 +7038,12 @@
 	(symbol "PESD15VS2UT-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD15VS2UT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -7017,12 +7113,12 @@
 	(symbol "PESD15VU1UT"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD15VU1UT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -7088,12 +7184,12 @@
 	(symbol "PESD15VU1UT-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD15VU1UT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -7163,12 +7259,12 @@
 	(symbol "PESD24VL2BT-Q"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD24VL2BT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -7238,12 +7334,12 @@
 	(symbol "PESD24VS2UAT"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD24VS2UAT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -7309,12 +7405,12 @@
 	(symbol "PESD24VS2UAT-Q"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD24VS2UAT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -7384,12 +7480,12 @@
 	(symbol "PESD24VS2UT"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD24VS2UT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -7455,12 +7551,12 @@
 	(symbol "PESD24VS2UT-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD24VS2UT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -7530,12 +7626,12 @@
 	(symbol "PESD24VU1UT"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD24VU1UT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -7601,12 +7697,12 @@
 	(symbol "PESD24VV2BT"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD24VV2BT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -7676,12 +7772,12 @@
 	(symbol "PESD24VV2BT-Q"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD24VV2BT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -7751,12 +7847,12 @@
 	(symbol "PESD27VV2BT"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD27VV2BT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -7826,12 +7922,12 @@
 	(symbol "PESD27VV2BT-Q"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD27VV2BT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -7901,12 +7997,12 @@
 	(symbol "PESD2CANFD27LT-Q"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD2CANFD27LT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -7976,12 +8072,12 @@
 	(symbol "PESD2ETH1GT-Q"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD2ETH1GT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -8051,12 +8147,12 @@
 	(symbol "PESD2IVN24-T"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD2IVN24-T"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -8122,12 +8218,12 @@
 	(symbol "PESD2IVN24T-Q"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD2IVN24T-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -8197,12 +8293,12 @@
 	(symbol "PESD2IVN27-T"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD2IVN27-T"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -8268,12 +8364,12 @@
 	(symbol "PESD2IVN48T-Q"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD2IVN48T-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -8343,12 +8439,12 @@
 	(symbol "PESD36VS2UT"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD36VS2UT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -8414,12 +8510,12 @@
 	(symbol "PESD36VS2UT-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD36VS2UT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -8489,12 +8585,12 @@
 	(symbol "PESD3V3F2UT"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD3V3F2UT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -8560,12 +8656,12 @@
 	(symbol "PESD3V3L2BT"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD3V3L2BT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -8635,12 +8731,12 @@
 	(symbol "PESD3V3L2BT-Q"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD3V3L2BT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -8710,12 +8806,12 @@
 	(symbol "PESD3V3S2BT"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD3V3S2BT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -8765,12 +8861,12 @@
 	(symbol "PESD3V3S2UAT"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD3V3S2UAT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -8836,12 +8932,12 @@
 	(symbol "PESD3V3S2UAT-Q"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD3V3S2UAT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -8911,12 +9007,12 @@
 	(symbol "PESD3V3S2UT"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD3V3S2UT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -8982,12 +9078,12 @@
 	(symbol "PESD3V3S2UT-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD3V3S2UT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -9057,12 +9153,12 @@
 	(symbol "PESD3V3U1UT"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD3V3U1UT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -9128,12 +9224,12 @@
 	(symbol "PESD3V3X2UT"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD3V3X2UT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -9199,12 +9295,12 @@
 	(symbol "PESD42VS2UT"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD42VS2UT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -9270,12 +9366,12 @@
 	(symbol "PESD42VS2UT-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD42VS2UT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -9345,12 +9441,12 @@
 	(symbol "PESD48VV2BT"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD48VV2BT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -9416,12 +9512,12 @@
 	(symbol "PESD5V0F2UT"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0F2UT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -9487,12 +9583,12 @@
 	(symbol "PESD5V0L2BT-Q"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0L2BT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -9562,12 +9658,12 @@
 	(symbol "PESD5V0S2BT"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0S2BT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -9637,12 +9733,12 @@
 	(symbol "PESD5V0S2BT-Q"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0S2BT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -9712,12 +9808,12 @@
 	(symbol "PESD5V0S2UAT"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0S2UAT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -9783,12 +9879,12 @@
 	(symbol "PESD5V0S2UAT-Q"
 		(extends "D_ESD_Uni_A1-2_K3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0S2UAT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -9858,12 +9954,12 @@
 	(symbol "PESD5V0U1UT"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0U1UT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -9929,12 +10025,12 @@
 	(symbol "PESD5V0U1UT-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0U1UT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -10004,12 +10100,12 @@
 	(symbol "PESD5V0U2BT"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0U2BT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -10071,12 +10167,12 @@
 	(symbol "PESD5V0U2BT-Q"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0U2BT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -10142,12 +10238,12 @@
 	(symbol "PESD5V0X1BT"
 		(extends "D_ESD_Bi_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0X1BT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -10209,12 +10305,12 @@
 	(symbol "PESD5V0X1BT-Q"
 		(extends "D_ESD_Bi_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0X1BT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -10280,12 +10376,12 @@
 	(symbol "PESD5V0X2UT"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0X2UT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -10351,12 +10447,12 @@
 	(symbol "PESD5V2S2UT"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V2S2UT"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -10422,12 +10518,12 @@
 	(symbol "PESD5V2S2UT-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V2S2UT-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT23_Nexperia_SOT23"
 			(at 0 0 0)
@@ -10497,12 +10593,12 @@
 	(symbol "MMBZ27VBU-Q"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ27VBU-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SC-70_Nexperia_SOT323"
 			(at 0 0 0)
@@ -10572,12 +10668,12 @@
 	(symbol "MMBZ33VB-U"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ33VB-U"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SC-70_Nexperia_SOT323"
 			(at 0 0 0)
@@ -10643,12 +10739,12 @@
 	(symbol "MMBZ33VBU-Q"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "MMBZ33VBU-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SC-70_Nexperia_SOT323"
 			(at 0 0 0)
@@ -10718,12 +10814,12 @@
 	(symbol "NUP1301U"
 		(extends "D_ESD_Rail_GND1_VCC2_IO-3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 2.794 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "NUP1301U"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 2.794 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SC-70_Nexperia_SOT323"
 			(at 0 0 0)
@@ -10789,12 +10885,12 @@
 	(symbol "NUP1301U-Q"
 		(extends "D_ESD_Rail_GND1_VCC2_IO-3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 2.794 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "NUP1301U-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 2.794 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SC-70_Nexperia_SOT323"
 			(at 0 0 0)
@@ -11010,12 +11106,12 @@
 	(symbol "PESD2CANFD24L-U"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD2CANFD24L-U"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SC-70_Nexperia_SOT323"
 			(at 0 0 0)
@@ -11085,12 +11181,12 @@
 	(symbol "PESD2CANFD24LU-Q"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD2CANFD24LU-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SC-70_Nexperia_SOT323"
 			(at 0 0 0)
@@ -11160,12 +11256,12 @@
 	(symbol "PESD2IVN27-U"
 		(extends "D_ESD_Bi_IO-1-2_COM3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD2IVN27-U"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SC-70_Nexperia_SOT323"
 			(at 0 0 0)
@@ -11231,12 +11327,12 @@
 	(symbol "PESD5V0L2UU"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0L2UU"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SC-70_Nexperia_SOT323"
 			(at 0 0 0)
@@ -11298,12 +11394,12 @@
 	(symbol "PESD5V0L2UU-Q"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0L2UU-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SC-70_Nexperia_SOT323"
 			(at 0 0 0)
@@ -11373,12 +11469,12 @@
 	(symbol "PESD6V0L2UU"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD6V0L2UU"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SC-70_Nexperia_SOT323"
 			(at 0 0 0)
@@ -11444,12 +11540,12 @@
 	(symbol "BZA856A"
 		(extends "D_ESD_Uni_K1-3-4-5_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "BZA856A"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSSOP5_Nexperia_SOT353"
 			(at 0 0 0)
@@ -11507,12 +11603,12 @@
 	(symbol "BZA856AVL"
 		(extends "D_ESD_Uni_K1-3-4-5_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "BZA856AVL"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSSOP5_Nexperia_SOT353"
 			(at 0 0 0)
@@ -11574,12 +11670,12 @@
 	(symbol "BZA862A"
 		(extends "D_ESD_Uni_K1-3-4-5_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "BZA862A"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSSOP5_Nexperia_SOT353"
 			(at 0 0 0)
@@ -11637,12 +11733,12 @@
 	(symbol "PESD3V3L4UG"
 		(extends "D_ESD_Uni_K1-3-4-5_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD3V3L4UG"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSSOP5_Nexperia_SOT353"
 			(at 0 0 0)
@@ -11708,12 +11804,12 @@
 	(symbol "PESD5V0L4UG"
 		(extends "D_ESD_Uni_K1-3-4-5_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0L4UG"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSSOP5_Nexperia_SOT353"
 			(at 0 0 0)
@@ -11779,12 +11875,12 @@
 	(symbol "PESD5V0L5UY"
 		(extends "D_ESD_Uni_K1-3-4-5-6_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0L5UY"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSSOP6_Nexperia_SOT363"
 			(at 0 0 0)
@@ -11847,15 +11943,78 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 	)
+	(symbol "BZA408B"
+		(extends "D_ESD_Bi_IO-1-3-4-6_COM2-5")
+		(property "Reference" "D"
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "BZA408B"
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BZA408B.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "ESD protection diode, bidirectional, 5 V standoff, 15 kV ESD, TSOP6 (SOT457)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "5V Bi"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BZA408B"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "bidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD" "15 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:IO 2:COM 3:IO 4:IO 5:COM 6:IO"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "TSOP6 (SOT457)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "Production"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "ESD protection diode bidirectional Nexperia TSOP6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
 	(symbol "BZA420A"
 		(extends "D_ESD_Uni_K1-3-4-6_A2-5")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "BZA420A"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -11913,12 +12072,12 @@
 	(symbol "BZA456A"
 		(extends "D_ESD_Uni_K1-3-4-6_A2-5")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "BZA456A"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -11976,12 +12135,12 @@
 	(symbol "BZA462A"
 		(extends "D_ESD_Uni_K1-3-4-6_A2-5")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "BZA462A"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -12039,12 +12198,12 @@
 	(symbol "IP4220CZ6"
 		(extends "D_ESD_Rail_IO1-1_GND2_IO2-3_IO3-4_VCC5_IO4-6")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "IP4220CZ6"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 -6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -12106,12 +12265,12 @@
 	(symbol "IP4234CZ6"
 		(extends "D_ESD_Filter_IO1-1-3_GND2_IO2-4-6_VCC5")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "IP4234CZ6"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 -6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -12173,12 +12332,12 @@
 	(symbol "PESD12VS5UD"
 		(extends "D_ESD_Uni_K1-3-4-5-6_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD12VS5UD"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -12244,12 +12403,12 @@
 	(symbol "PESD12VS5UD-Q"
 		(extends "D_ESD_Uni_K1-3-4-5-6_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD12VS5UD-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -12319,12 +12478,12 @@
 	(symbol "PESD15VS5UD"
 		(extends "D_ESD_Uni_K1-3-4-5-6_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD15VS5UD"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -12390,12 +12549,12 @@
 	(symbol "PESD15VS5UD-Q"
 		(extends "D_ESD_Uni_K1-3-4-5-6_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD15VS5UD-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -12465,12 +12624,12 @@
 	(symbol "PESD24VS4UD"
 		(extends "D_ESD_Uni_K1-3-4-6_A2-5")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD24VS4UD"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -12536,12 +12695,12 @@
 	(symbol "PESD24VS4UD-Q"
 		(extends "D_ESD_Uni_K1-3-4-6_A2-5")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD24VS4UD-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -12607,12 +12766,12 @@
 	(symbol "PESD24VS5UD"
 		(extends "D_ESD_Uni_K1-3-4-5-6_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD24VS5UD"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -12682,12 +12841,12 @@
 	(symbol "PESD24VS5UD-Q"
 		(extends "D_ESD_Uni_K1-3-4-5-6_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD24VS5UD-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -12757,12 +12916,12 @@
 	(symbol "PESD2ETH-AD"
 		(extends "D_ESD_Rail_IO1-1-6_GND2_IO2-3-4_VCC5")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD2ETH-AD"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 -6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -12832,12 +12991,12 @@
 	(symbol "PESD2ETH-D"
 		(extends "D_ESD_Rail_IO1-1-6_GND2_IO2-3-4_VCC5")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD2ETH-D"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 -6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -12907,12 +13066,12 @@
 	(symbol "PESD2ETHAD-Q"
 		(extends "D_ESD_Rail_IO1-1-6_GND2_IO2-3-4_VCC5")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD2ETHAD-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 -6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -12982,12 +13141,12 @@
 	(symbol "PESD2ETHD-Q"
 		(extends "D_ESD_Rail_IO1-1-6_GND2_IO2-3-4_VCC5")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD2ETHD-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 -6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -13057,12 +13216,12 @@
 	(symbol "PESD3V3S4UD"
 		(extends "D_ESD_Uni_K1-3-4-6_A2-5")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD3V3S4UD"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -13128,12 +13287,12 @@
 	(symbol "PESD3V3S4UD-Q"
 		(extends "D_ESD_Uni_K1-3-4-6_A2-5")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD3V3S4UD-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -13203,12 +13362,12 @@
 	(symbol "PESD3V3S5UD"
 		(extends "D_ESD_Uni_K1-3-4-5-6_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD3V3S5UD"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -13278,12 +13437,12 @@
 	(symbol "PESD3V3S5UD-Q"
 		(extends "D_ESD_Uni_K1-3-4-5-6_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD3V3S5UD-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -13353,12 +13512,12 @@
 	(symbol "PESD5V0S4UD"
 		(extends "D_ESD_Uni_K1-3-4-6_A2-5")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0S4UD"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -13424,12 +13583,12 @@
 	(symbol "PESD5V0S4UD-Q"
 		(extends "D_ESD_Uni_K1-3-4-6_A2-5")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0S4UD-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -13499,12 +13658,12 @@
 	(symbol "PESD5V0S5UD"
 		(extends "D_ESD_Uni_K1-3-4-5-6_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0S5UD"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -13574,12 +13733,12 @@
 	(symbol "PESD5V0S5UD-Q"
 		(extends "D_ESD_Uni_K1-3-4-5-6_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0S5UD-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -13649,12 +13808,12 @@
 	(symbol "PRTR5V0U4D"
 		(extends "D_ESD_Rail_IO1-1_GND2_IO2-3_IO3-4_VCC5_IO4-6")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PRTR5V0U4D"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 -6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -13716,12 +13875,12 @@
 	(symbol "PRTR5V0U4D-Q"
 		(extends "D_ESD_Rail_IO1-1_GND2_IO2-3_IO3-4_VCC5_IO4-6")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PRTR5V0U4D-Q"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 1.27 -6.35 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSOP6_Nexperia_SOT457"
 			(at 0 0 0)
@@ -13787,12 +13946,12 @@
 	(symbol "PESD12VS2UQ"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD12VS2UQ"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT663_Nexperia_SOT663"
 			(at 0 0 0)
@@ -13858,12 +14017,12 @@
 	(symbol "PESD15VS2UQ"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD15VS2UQ"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT663_Nexperia_SOT663"
 			(at 0 0 0)
@@ -13929,12 +14088,12 @@
 	(symbol "PESD24VS2UQ"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD24VS2UQ"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT663_Nexperia_SOT663"
 			(at 0 0 0)
@@ -14000,12 +14159,12 @@
 	(symbol "PESD3V3S2UQ"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD3V3S2UQ"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT663_Nexperia_SOT663"
 			(at 0 0 0)
@@ -14071,12 +14230,12 @@
 	(symbol "PESD5V0S2UQ"
 		(extends "D_ESD_Uni_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0S2UQ"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT663_Nexperia_SOT663"
 			(at 0 0 0)
@@ -14142,12 +14301,12 @@
 	(symbol "PESD5V0X1BQ"
 		(extends "D_ESD_Bi_K1-2_A3")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0X1BQ"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 5.334 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT663_Nexperia_SOT663"
 			(at 0 0 0)
@@ -14209,12 +14368,12 @@
 	(symbol "BZA956A"
 		(extends "D_ESD_Uni_K1-3-4-5_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "BZA956A"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT665_Nexperia_SOT665"
 			(at 0 0 0)
@@ -14272,12 +14431,12 @@
 	(symbol "BZA962A"
 		(extends "D_ESD_Uni_K1-3-4-5_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "BZA962A"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT665_Nexperia_SOT665"
 			(at 0 0 0)
@@ -14335,12 +14494,12 @@
 	(symbol "BZA962AVL"
 		(extends "D_ESD_Uni_K1-3-4-5_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "BZA962AVL"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT665_Nexperia_SOT665"
 			(at 0 0 0)
@@ -14402,12 +14561,12 @@
 	(symbol "BZA968A"
 		(extends "D_ESD_Uni_K1-3-4-5_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "BZA968A"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT665_Nexperia_SOT665"
 			(at 0 0 0)
@@ -14465,12 +14624,12 @@
 	(symbol "PESD3V3L4UW"
 		(extends "D_ESD_Uni_K1-3-4-5_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD3V3L4UW"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT665_Nexperia_SOT665"
 			(at 0 0 0)
@@ -14536,12 +14695,12 @@
 	(symbol "PESD3V3V4UW"
 		(extends "D_ESD_Uni_K1-3-4-5_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD3V3V4UW"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT665_Nexperia_SOT665"
 			(at 0 0 0)
@@ -14607,12 +14766,12 @@
 	(symbol "PESD5V0L4UW"
 		(extends "D_ESD_Uni_K1-3-4-5_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0L4UW"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT665_Nexperia_SOT665"
 			(at 0 0 0)
@@ -14678,12 +14837,12 @@
 	(symbol "PESD5V0U4BW"
 		(extends "D_ESD_Bi_IO-1-3-4-5_COM2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0U4BW"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT665_Nexperia_SOT665"
 			(at 0 0 0)
@@ -14745,12 +14904,12 @@
 	(symbol "PESD5V0V4UW"
 		(extends "D_ESD_Uni_K1-3-4-5_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0V4UW"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 10.414 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT665_Nexperia_SOT665"
 			(at 0 0 0)
@@ -14816,12 +14975,12 @@
 	(symbol "PESD5V0L5UV"
 		(extends "D_ESD_Uni_K1-3-4-5-6_A2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0L5UV"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT666_Nexperia_SOT666"
 			(at 0 0 0)
@@ -14887,12 +15046,12 @@
 	(symbol "PESD5V0U5BV"
 		(extends "D_ESD_Bi_IO-1-3-4-5-6_COM2")
 		(property "Reference" "D"
-			(at 0 2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "PESD5V0U5BV"
-			(at 0 -2.54 0)
-			(effects (font (size 1.27 1.27)))
+			(at 12.954 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Nexperia_ESD:D_SOT666_Nexperia_SOT666"
 			(at 0 0 0)

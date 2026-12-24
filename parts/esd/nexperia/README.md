@@ -1,6 +1,6 @@
 # Nexperia ESD protection diodes
 
-490 parts: 294 single-line two-pin ones and 196 in leaded SOT packages. Not in yet: the multi-line leadless
+491 parts: 294 single-line two-pin ones and 197 in leaded SOT packages. Not in yet: the multi-line leadless
 packages, the wafer-level parts and the remaining two-pin packages (SOD882-2, SOD882L-1, SOD882LD-1, SOD962C,
 SOD962D, SOD972-S1, SOD992B). TVS diodes are in `parts/tvs/nexperia`.
 
@@ -8,10 +8,11 @@ SOD962D, SOD972-S1, SOD992B). TVS diodes are in `parts/tvs/nexperia`.
 |---|---|
 | `Nexperia_ESD_DFN` | 224, DSN0603 and DFN1006 |
 | `Nexperia_ESD_SOD` | 70, SOD323, SC-90 and SC-79 |
-| `Nexperia_ESD_SOT` | 196, SOT23 to SOT666, one symbol per pinout |
+| `Nexperia_ESD_SOT` | 197, SOT23 to SOT666, one symbol per pinout |
 
 All are "Production" in Nexperia's ESD product table. Left out: PESD15VW1ACSF, PESD33VV1ASF and PESD36VV1ASF, whose
-two directions differ and need their own symbol, and BZA408B, whose datasheet here turned out to be another part's.
+two directions differ and need their own symbol.
+BZA408B's row in the product table links another part's datasheet; its pinout and direction are from its own.
 
 MMBZ15VA-T is listed as bidirectional in the product table; its datasheet says unidirectional, which is used.
 
@@ -35,7 +36,7 @@ MMBZ15VA-T is listed as bidirectional in the product table; its datasheet says u
 | `D_SC-79_Nexperia_SOD523` | 26 |
 | `D_SC-79_Bidirectional_Nexperia_SOD523` | 6 |
 | `D_SOT23_Nexperia_SOT23` | 125 |
-| `D_TSOP6_Nexperia_SOT457` | 27 |
+| `D_TSOP6_Nexperia_SOT457` | 28 |
 | `D_SC-70_Nexperia_SOT323` | 13 |
 | `D_SOT665_Nexperia_SOT665` | 9 |
 | `D_SOT143B_Nexperia_SOT143B` | 8 |

@@ -333,7 +333,7 @@ def unit(value: str, suffix: str) -> str:
     return f"{value} {suffix}" if value else ""
 
 
-def part_symbol(r: dict, base: str, p: dict) -> str:
+def part_symbol(r: dict, base: str, drawn: str, p: dict) -> str:
     bi = r["direction"] == "bi"
     short, kind = WORDS[r["direction"]]
     spec = " ".join(t for t in (f"{r['vrwm_V']}V" if r["vrwm_V"] else "", f"{r['cd_pF']}pF" if r["cd_pF"] else "",
@@ -349,7 +349,9 @@ def part_symbol(r: dict, base: str, p: dict) -> str:
               ("Status", r["status"])]
     prop = g.symbol_property
     return (f"\t(symbol {g.q(r['mpn'])}\n\t\t(extends {g.q(base)})\n"
-            + shown("Reference", "D", 2.54) + shown("Value", r["mpn"], -2.54)
+            # reference and value where the base symbol has them, clear of its drawing
+            + drawn[drawn.index('\t\t(property "Reference"'):drawn.index('\t\t(property "Footprint"')].replace(
+                f'"Value" {g.q(base)}', f'"Value" {g.q(r["mpn"])}')
             + prop("Footprint", f"{LIB}:{footprint_name(r['package'], p, bi and not p.get('leaded'))}", 0, 0)
             + prop("Datasheet", r["datasheet"], 0, 0) + prop("Description", descr, 0, 0) + prop("Spec", spec, 0, 0)
             + "".join(prop(k, v, 0, 0) for k, v in fields if v)
@@ -384,7 +386,7 @@ def symbols(packages: dict, parts: list) -> None:
                 single = len(pins) == 2 or "NC" in pins.values()
                 bases[base] = (base_symbol(base, r["direction"] == "bi", pins) if single
                                else multi_symbol(base, r["direction"], pins))
-            derived.append(part_symbol(r, base, packages[r["package"]]))
+            derived.append(part_symbol(r, base, bases[base], packages[r["package"]]))
         (folder / f"{lib}.kicad_sym").write_text(
             f"(kicad_symbol_lib\n\t(version {g.SYM_VERSION})\n\t(generator {g.q(g.GENERATOR)})\n"
             f'\t(generator_version "1.0")\n' + "".join(bases.values()) + "".join(derived) + ")\n", encoding="utf-8")
