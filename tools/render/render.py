@@ -57,7 +57,7 @@ from make_db import read_symbols  # noqa: E402
 
 WORK = HERE / "marked"                                      # not in git: marked copies, drawn stand-ins
 MESHES = WORK / "mesh"                                      # triangles of STEP files, by content
-CORES = 2
+CORES = os.cpu_count() or 2
 MASK, EDGE = (0.045, 0.23, 0.13), (0.42, 0.40, 0.26)
 COPPER, SILK, HOLE = (0.85, 0.68, 0.32), (0.93, 0.93, 0.90), (0.03, 0.03, 0.03)
 BOARD_T = 1.6
@@ -173,6 +173,7 @@ def step_triangles(path: Path):
     if not dst.exists():
         MESHES.mkdir(parents=True, exist_ok=True)
         build_mesh(path, dst)
+    os.utime(dst)                                           # in use: the workflow deletes meshes that aren't
     with np.load(dst) as d:
         return tuple((d[f"P{k}"][d[f"T{k}"]], d[f"N{k}"][d[f"T{k}"]], np.repeat(d[f"C{k}"], d[f"n{k}"], axis=0))
                      if f"T{k}" in d else None for k in (0, 1))
@@ -574,6 +575,7 @@ def main() -> None:
         if name not in scenes:
             ap.error(f"no [{name}] in scenes.toml; there are: {', '.join(scenes)}")
     WORK.mkdir(exist_ok=True)
+    args.out.mkdir(parents=True, exist_ok=True)
     quiet()
     for name in args.names or scenes:
         render(scenes[name], args.out / f"{name}.png")
