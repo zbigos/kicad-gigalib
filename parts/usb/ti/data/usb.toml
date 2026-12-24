@@ -22,7 +22,7 @@ pins = [
   [["26", "27"], "VBUS", "power_in", "L", 0],
   [["24"], "CC1", "bidirectional", "L", 2],
   [["25"], "CC2", "bidirectional", "L", 3],
-  [["32"], "VIN_3V3", "power_in", "L", 9],
+  [["32"], "VIN_3V3", "power_in", "L", 10],
   [["17"], "~{FAULT_IN}", "input", "L", 13],
   [["9"], "I2Ct_SCL", "input", "L", 14],
   [["8"], "I2Ct_SDA", "bidirectional", "L", 15],

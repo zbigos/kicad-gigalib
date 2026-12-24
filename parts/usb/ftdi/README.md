@@ -12,7 +12,7 @@ FTDI draws.
 
 ## What a part looks like
 
-`FT232HL-REEL` from `FTDI_USB`: supplies, USB and EEPROM on the left, ADBUS and ACBUS on the right. All VCCIO and all GND
+`FT232HL-REEL` from `FTDI_USB`: supplies, USB and EEPROM on the left, VPHY and VPLL on top for their filters, ADBUS and ACBUS on the right. All VCCIO and all GND
 pins are stacked. The names are those of the datasheet's tables; its figures call pins 1, 2 and 38 XCSI, XCSO and VCCCORE.
 
 ## Where the data comes from

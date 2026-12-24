@@ -28,7 +28,7 @@ def main() -> None:
         p, base = d["packages"][r["package"]], f"U_USB_Bridge_FT232H_{r['package']}"
         pins = [[[*n, d["ep_pin"]] if name == "GND" and "ep" in p else n, name, *rest] for n, name, *rest in d["pins"]]
         if base not in bases:
-            symbol, bases[base] = ic.base_symbol(base, pins, 15.24, "USB FIFO UART JTAG MPSSE bridge")
+            symbol, bases[base] = ic.base_symbol(base, pins, 17.78, "USB FIFO UART JTAG MPSSE bridge", text_x=20.32)
             out += symbol
         fields = [("Manufacturer", d["manufacturer"]), ("MPN", r["mpn"]), ("Function", d["function"]), ("Pinout", ic.pinout(pins)),
                   ("Vin min", d["vin_min"]), ("Vin max", d["vin_max"]), ("Vio", d["vio"]), ("Package", p["title"]),
