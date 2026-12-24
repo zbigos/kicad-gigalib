@@ -1,0 +1,27 @@
+# Same Sky UJ20-C-R-G-TH-P14, datasheet of 09/12/2024: mechanical drawing p. 2, recommended PCB layout p. 3.
+# Seen from above, the plug comes in from below. Distances are measured from contact B12 towards the back,
+# as the drawing gives them; generate.py moves the origin to the middle of the four shell pins.
+
+[USB_C_Receptacle_SameSky_UJ20-C-R-G-TH-P14]
+descr = "Same Sky UJ20-C-R-G-TH-P14 USB-C receptacle, USB 2.0, 14 contacts, upright, right angle, through hole"
+model = "uj20-c-r-g-th-p14"
+columns = 0.78              # between the A and the B contacts
+pitch = 0.9
+a_offset = 0.45             # A1 behind B12
+a = ["A1", "A4", "A5", "A6", "A7", "A9", "A12"]        # from the front to the back
+b = ["B12", "B9", "B7", "B6", "B5", "B4", "B1"]
+drill = 0.4
+pad = 0.6
+shell_x = 2.86              # between the shell pins, left to right
+shell_y = [0.5, 5.3]        # 8.10 - 7.60, and 4.80 further
+slot = [0.6, 1.6]
+# The datasheet gives the length of the shell pads, 1.90. Their width of 0.90 follows from the same ring of 0.15,
+# and Kycon's drawing of KUSBX-SL-CS1N14-B, which has the same holes, says 0.90.
+slot_pad = [0.9, 1.9]
+front = 7.6                 # the connector's front edge, in front of B12
+length = 14.55
+width = 3.16
+cover_width = 3.76
+cover_from = 4.1            # CHECK: where the wider cover starts, read off the layout drawing
+pcb_edge = 4.6              # in front of B12: 5.05 in front of A1
+height = 9.04

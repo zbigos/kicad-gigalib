@@ -542,3 +542,19 @@ rows = [
   ["TSSOP-8_TI_PW0008A", "VSSOP-10_TI_DGS0010A", "VSSOP-8_TI_DGK0008A", "SOT-23-8_TI_DDF0008A"],
   ["SOT-23-6_TI_DBV0006A", "SOT-23-5_TI_DBV0005A", "SC70-6_TI_DCK0006A", "SC70-5_TI_DCK0005A"],
 ]
+
+[usb]
+gap = 2
+margin = 1.5
+rows = [
+  ["USB_C_Receptacle_SameSky_UJ20-C-R-G-TH-P14"],
+  ["LQFP-48-7x7_FTDI_FT232HL", "VQFN-48-8x8_FTDI_FT232HQ", "VQFN-32-4x4_TI_RSM0032B"],
+]
+
+[eeprom]
+gap = 1.5
+margin = 1.2
+rows = [
+  ["PDIP-8-300mil_Microchip_P", "SOIC-8-150mil_Microchip_SN", "TSSOP-8-4.4x3_Microchip_ST"],
+  ["MSOP-8-3x3_Microchip_MS", "SOT-23-6_Microchip_OT", "DFN-8-2x3x0.9_Microchip_MC", "TDFN-8-2x3x0.75_Microchip_MNY"],
+]

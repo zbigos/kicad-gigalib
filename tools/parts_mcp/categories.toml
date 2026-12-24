@@ -21,7 +21,7 @@
 #
 # Adding MOSFETs or ICs = adding a block here; nothing in the server changes.
 
-# Categories without parts in the repository yet (ic) are ready for them.
+# [ic] is for every U_ part without a category of its own: flash, USB bridges, USB PD controllers.
 
 [spacer]
 bases = ["H_"]
@@ -234,6 +234,20 @@ params = [
   { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
 ]
 
+[eeprom]
+# Serial EEPROMs (U_EEPROM_ base symbols). Before [ic].
+bases = ["U_EEPROM_"]
+package = "Footprint"
+params = [
+  { name = "Function", field = "Function", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Capacity", field = "Capacity", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Organization", field = "Organization", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Vin min", field = "Vin min", unit = "V", rule = "max", weight = 3, required = true },
+  { name = "Vin max", field = "Vin max", unit = "V", rule = "min", weight = 2 },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
+
 [adc]
 # TI ADS1299 (U_ADC_ base symbols). Replacements keep the pin-out.
 bases = ["U_ADC_"]
@@ -305,4 +319,17 @@ params = [
   { name = "Type", field = "Type", unit = "text", rule = "same", weight = 4, required = true },
   { name = "Contact current", field = "Contact current", unit = "A", rule = "min", weight = 2 },
   { name = "Contact plating", field = "Contact plating", unit = "text", rule = "info" },
+]
+
+[usb_connector]
+# Current and voltage are shown only: the current is given per group of contacts.
+bases = ["J_USB_"]
+package = "Footprint"
+params = [
+  { name = "Type", field = "Type", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Contacts", field = "Contacts", unit = "", rule = "equal", tol = 0.0, weight = 4, required = true },
+  { name = "Voltage", field = "Voltage", unit = "V", rule = "min", weight = 2 },
+  { name = "Current", field = "Current", unit = "text", rule = "info" },
+  { name = "Termination", field = "Termination", unit = "text", rule = "same", weight = 4 },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
 ]

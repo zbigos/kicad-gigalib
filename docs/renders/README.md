@@ -69,3 +69,11 @@
 ## SFP connectors and cages
 
 ![SFP connectors and cages](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/sfp.png)
+
+## USB
+
+![USB-C receptacle, FT232H and TPS25730S](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/usb.png)
+
+## EEPROM
+
+![EEPROM](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/eeprom.png)
