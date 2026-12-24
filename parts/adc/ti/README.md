@@ -18,7 +18,7 @@ python parts/adc/ti/make_models.py
 | Unit | Contents |
 |---|---|
 | A | analog: inputs, SRB, bias, reference, VCAP, AVDD/AVSS; drawing of the MUX, PGAs, ADCs and bias amplifier |
-| B | digital: SPI, control, clock, GPIO, DVDD/DGND; NC pins (hidden) |
+| B | digital: SPI, control, clock, GPIO, DVDD/DGND; NC pins (hidden); drawing of SPI, control and clock selection |
 
 Power pins are not stacked: the datasheet asks for decoupling at them. The drawing is simplified from
 the block diagram (datasheet 9.2) and the input multiplexer (figure 18).

@@ -31,7 +31,7 @@ _s.loader.exec_module(ti)
 LIB = "TI_ADC"
 FPLIB = "TI_ADC_Packages"
 G = 2.54
-AW, DW = 31.75, 15.24            # half widths of the analog and the digital unit
+AW, DW = 31.75, 31.75            # half widths of the analog and the digital unit
 TOP = 66.04                      # units share the top edge, so the shared fields fit both
 CH1, CH_PITCH = TOP - 15.24, 10.16                 # IN1P; INxN is two grid steps below INxP
 THIN = 0.1524
@@ -81,6 +81,11 @@ def channel_y(ch: int) -> float:
     return CH1 - (ch - 1) * CH_PITCH
 
 
+def row_y(r: float) -> float:
+    """Pin rows of the digital unit."""
+    return TOP - (4 + r) * G
+
+
 def units(channels: int) -> list:
     """The two units as (half width, bottom, pins); a pin is (number, name, type, x, y, rotation)."""
     a, d = [], []
@@ -115,17 +120,15 @@ def units(channels: int) -> list:
     row(a, bottom - G, 90, -3 * G, [(20, "AVSS", PW), (23, "AVSS", PW), (32, "AVSS", PW), (57, "AVSS", PW),
                                     (58, "AVSS", PW), (53, "AVSS1", PW)])
 
-    sides = {left: [(39, "~{CS}", I), (40, "SCLK", I), (34, "DIN", I), (41, "DAISY_IN", I), None,
-                    (38, "START", I), (36, "~{RESET}", I), (35, "~{PWDN}", I), None,
-                    (37, "CLK", I), (52, "CLKSEL", I), None, (31, "RESV1", PV)],
-             right: [(43, "DOUT", O), (47, "~{DRDY}", O), None,
-                     (42, "GPIO1", B), (44, "GPIO2", B), (45, "GPIO3", B), (46, "GPIO4", B), None,
-                     (64, "RESERVED", NC), (27, "NC", NC), (29, "NC", NC)]}
-    for put, pins in sides.items():
-        for i, p in enumerate(pins):
-            if p:
-                put(d, DW, TOP - (4 + i) * G, *p)
-    dbot = TOP - 19 * G
+    for r, num, name, typ in ((0, 39, "~{CS}", I), (1, 40, "SCLK", I), (2, 34, "DIN", I), (3, 41, "DAISY_IN", I),
+                              (6, 38, "START", I), (7, 36, "~{RESET}", I), (8, 35, "~{PWDN}", I),
+                              (12, 37, "CLK", I), (16, 52, "CLKSEL", I), (18, 31, "RESV1", PV)):
+        left(d, DW, row_y(r), num, name, typ)
+    for r, num, name, typ in ((0, 43, "DOUT", O), (5, 47, "~{DRDY}", O), (8, 42, "GPIO1", B), (9, 44, "GPIO2", B),
+                              (10, 45, "GPIO3", B), (11, 46, "GPIO4", B), (14, 64, "RESERVED", NC),
+                              (15, 27, "NC", NC), (16, 29, "NC", NC)):
+        right(d, DW, row_y(r), num, name, typ)
+    dbot = row_y(18) - 3 * G
     row(d, TOP + G, 270, -G, [(48, "DVDD", PW), (50, "DVDD", PW)])
     row(d, dbot - G, 90, -G, [(33, "DGND", PW), (49, "DGND", PW), (51, "DGND", PW)])
     return [(AW, bottom, a), (DW, dbot, d)]
@@ -181,9 +184,13 @@ def analog_drawing(channels: int) -> str:
         yn, ym = yp - 2 * G, yp - G
         for y, rail in ((yp, srb2), (yn, srb1)):
             # pin, series switch, on to the PGA; a second switch to the SRB rail
-            out += [poly((x0 + 6.35, y), (x0 + 15.24, y)), switch((x0 + 15.24, y), (x0 + 19.05, y)),
+            out += [poly((x0 + 7.62, y), (x0 + 15.24, y)), switch((x0 + 15.24, y), (x0 + 19.05, y)),
                     poly((x0 + 19.05, y), (pga, y)), dot(tap, y),
                     switch((tap, y), (tap, y - G)), poly((tap, y - G), (rail, y - G))]
+        # one box per differential pair
+        bx0, bx1, by0, by1 = x0 + 0.508, x0 + 7.62, yp + 1.524, yn - 1.524
+        out += [poly((bx0, by0), (bx1, by0), (bx1, by1), (bx0, by1), (bx0, by0), w=0.254),
+                text(f"CH{ch}", x0 + 3.556, ym)]
         out += [dot(srb2, yp - G), dot(srb1, yn - G),
                 poly((pga, ym + 3.81), (pga + 7.62, ym), (pga, ym - 3.81), (pga, ym + 3.81), w=0.254),
                 text(f"PGA{ch}", pga + 2.54, ym, 1.016)]
@@ -225,6 +232,48 @@ def field(key: str, value: str, y: float) -> str:
             "\t\t\t(effects (font (size 1.27 1.27)) (justify left))\n\t\t)\n")
 
 
+def arrow(tip: tuple, d: str) -> str:
+    """Filled arrow head pointing l, r, u or d."""
+    ux, uy = {"l": (-1, 0), "r": (1, 0), "u": (0, 1), "d": (0, -1)}[d]
+    bx, by = tip[0] - 1.016 * ux, tip[1] - 1.016 * uy
+    a, b = (bx - 0.45 * uy, by + 0.45 * ux), (bx + 0.45 * uy, by - 0.45 * ux)
+    return poly(tip, a, b, tip, fill="outline")
+
+
+def block(x0: float, y0: float, x1: float, y1: float, name: str) -> str:
+    return (poly((x0, y0), (x1, y0), (x1, y1), (x0, y1), (x0, y0), w=0.254)
+            + text(name, (x0 + x1) / 2, (y0 + y1) / 2))
+
+
+def digital_drawing(channels: int) -> str:
+    y = row_y
+    spi0, spi1 = -16.51, -3.81                        # block edges
+    c0, c1 = 3.81, 16.51
+    out = [text("Digital", 17.78, TOP - 5.08),
+           block(spi0, y(-1), spi1, y(4), "SPI"), block(c0, y(4), c1, y(12), "Control")]
+    # serial port
+    for r, x in ((0, -24.13), (1, -22.86), (2, -24.13), (3, -19.05)):
+        out += [poly((x, y(r)), (spi0, y(r))), arrow((spi0, y(r)), "r")]
+    out += [poly((spi1, y(0)), (22.86, y(0))), arrow((22.86, y(0)), "r")]
+    out += [poly((-10.16, y(4)), (-10.16, y(5)), (c0, y(5))), arrow((-10.16, y(4)), "u"), arrow((c0, y(5)), "r")]
+    # control inputs, data ready, GPIO
+    for r, x in ((6, -21.59), (7, -21.59), (8, -22.86)):
+        out += [poly((x, y(r)), (c0, y(r))), arrow((c0, y(r)), "r")]
+    out += [poly((c1, y(5)), (22.86, y(5))), arrow((22.86, y(5)), "r")]
+    for r in (8, 9, 10, 11):
+        out += [poly((c1, y(r)), (22.86, y(r))), arrow((c1, y(r)), "l"), arrow((22.86, y(r)), "r")]
+    out += [text(f"ADC1..{channels}", 10.16, y(1.4)), poly((10.16, y(2.2)), (10.16, y(4))), arrow((10.16, y(4)), "d")]
+    # clock: CLKSEL picks the CLK pin or the internal oscillator
+    m0, m1 = -5.08, -2.54
+    out += [block(-20.32, y(13), -8.89, y(15), "Oscillator"),
+            poly((m0, y(10.8)), (m1, y(11.6)), (m1, y(14.4)), (m0, y(15.2)), (m0, y(10.8)), w=0.254),
+            poly((-24.13, y(12)), (m0, y(12))), arrow((m0, y(12)), "r"),
+            poly((-8.89, y(14)), (m0, y(14))), arrow((m0, y(14)), "r"),
+            poly((-22.86, y(16)), (-3.81, y(16)), (-3.81, y(14.8))), arrow((-3.81, y(14.8)), "u"),
+            poly((m1, y(13)), (10.16, y(13)), (10.16, y(12))), arrow((10.16, y(12)), "u")]
+    return "".join(out)
+
+
 def base_symbol(name: str, channels: int) -> str:
     g.uid_scope(name)
     out = [f"\t(symbol {g.q(name)}\n\t\t(exclude_from_sim no) (in_bom yes) (on_board yes)\n",
@@ -241,7 +290,7 @@ def base_symbol(name: str, channels: int) -> str:
         if u == 1:
             out += [text("Analog", 0, TOP - 11.43), analog_drawing(channels)]
         else:
-            out.append(text("Digital", 0, (TOP + bot) / 2))
+            out.append(digital_drawing(channels))
         out += [pin(*p) for p in pins]
         out.append("\t\t)\n")
     return "".join(out) + "\t)\n"
