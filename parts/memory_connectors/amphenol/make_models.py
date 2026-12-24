@@ -3,7 +3,7 @@
 
     python parts/memory_connectors/amphenol/make_models.py [--force]
 
-Amphenol's STEP files, turned to KiCad's axes. The backplates differ only in nut height,
+Amphenol's STEP files, turned to KiCad's axes; plain blocks for the SOCAMM2 draft. The backplates differ only in nut height,
 so CMM5BP001's file serves for all: its nuts are cut and lengthened.
 Connector: z = 0 is the top of the board. Backplate: z = 0 is the face against the board.
 """
@@ -25,7 +25,7 @@ from OCP.gp import gp_Ax2, gp_Dir, gp_Pnt, gp_Trsf, gp_Vec  # noqa: E402
 from common.step import box, write  # noqa: E402
 from common.vendor_step import oriented_solids  # noqa: E402
 
-COLOUR = {"connector": (0.10, 0.10, 0.11), "backplate": (0.72, 0.73, 0.75)}
+COLOUR = {"connector": (0.10, 0.10, 0.11), "backplate": (0.72, 0.73, 0.75), "shim": (0.80, 0.74, 0.50)}
 NUTS = (-36.36, 0.0, 36.36)
 
 
@@ -42,11 +42,27 @@ def lowest(shape) -> float:
     return b.CornerMin().Z()
 
 
-def cylinder(x, d, z0, z1):
-    return BRepPrimAPI_MakeCylinder(gp_Ax2(gp_Pnt(x, 0, z0), gp_Dir(0, 0, 1)), d / 2, z1 - z0).Shape()
+def cylinder(x, d, z0, z1, y=0.0):
+    return BRepPrimAPI_MakeCylinder(gp_Ax2(gp_Pnt(x, y, z0), gp_Dir(0, 0, 1)), d / 2, z1 - z0).Shape()
+
+
+def drawn(m: dict):
+    """Plain block with its holes or nuts, for parts without a STEP file."""
+    sx, sy, sz = m["size"]
+    z0, z1 = (0, sz) if m["kind"] == "connector" else (-sz, 0)
+    shape = box(-sx / 2, -sy / 2, z0, sx / 2, sy / 2, z1)
+    for x, y, d in m["holes"]:                              # KiCad's y points down
+        if m["kind"] == "backplate":
+            od, d = m["nut"]
+            z1 = m["H"]
+            shape = BRepAlgoAPI_Fuse(shape, cylinder(x, od, z0, z1, -y)).Shape()
+        shape = BRepAlgoAPI_Cut(shape, cylinder(x, d, z0 - 1, z1 + 1, -y)).Shape()
+    return shape
 
 
 def build(m: dict) -> list:
+    if "size" in m:
+        return [drawn(m)]
     shapes = [s for s, _ in oriented_solids(HERE / "vendor_step" / m["step"], up="+X", pin1="+Z", center_xy=True)]
     z0 = min(map(lowest, shapes))
     shapes = [up(s, -z0 - m["below"]) for s in shapes]

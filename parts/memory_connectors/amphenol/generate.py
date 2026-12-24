@@ -204,9 +204,10 @@ def symbols(d: dict) -> str:
 def models(d: dict) -> dict:
     con, bp = d["connector"], d["backplate"]
     where, out = f"{lib_name(d)}.3dshapes/", {}
-    out[f"{where}{con['mpn']}{suffix(d)}"] = {"kind": "connector", **con["model"]}
+    drawn = {} if "step" in con["model"] else {"holes": d["land"]["holes"]}
+    out[f"{where}{con['mpn']}{suffix(d)}"] = {"kind": "connector", **con["model"], **drawn}
     for mpn, h in bp["nut_height"].items():
-        out[f"{where}{mpn}{suffix(d)}"] = {"kind": "backplate", **bp["model"], "H": h}
+        out[f"{where}{mpn}{suffix(d)}"] = {"kind": "backplate", **bp["model"], "H": h, **drawn}
     for b in d["boards"]:
         if b.get("shim"):
             out[f"{where}Shim_{g.num(b['shim'])}mm{suffix(d)}"] = {

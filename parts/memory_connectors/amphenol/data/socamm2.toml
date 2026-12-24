@@ -1,0 +1,44 @@
+# Amphenol SOCAMM2 compression connector and backplate: DRAFT, no drawing has been read.
+#
+# Values without a mark were read on 2026-12-24 from web search excerpts of the pages
+# named next to them. Everything marked CHECK is a placeholder. To finish: replace
+# those from the CMM5S1001001A and CMM5BP021 drawings, delete draft, regenerate.
+draft = true          # adds _DRAFT to every name and a warning to the silkscreen
+name = "SOCAMM2"
+memory = "LPDDR5 SOCAMM2"
+standard = "JEDEC SO-033"
+
+[connector]
+mpn = "CMM5S1001001A" # www.amphenol-cs.com/product/cmm5s1001001a.html
+status = "Active"
+positions = 694       # same page
+body = [86.7, 14.0]   # Amphenol CAMM product presentation, "Connector Area"; Argosy's SOCAMM2 page agrees
+height = 1.0          # ssio-lp-ddr5-socamm2.pdf
+plating = "30 uin gold"
+datasheet = "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/ssio/ssio-lp-ddr5-socamm2.pdf"
+model = { size = [86.7, 14.0, 1.0] }                 # drawn as a plain block
+
+[land]
+pitch = [1.60, 0.93]  # ssio-lp-ddr5-socamm2.pdf (the older SOCAMM datasheet says 1.65).
+                      # CHECK: 1.60 along the length, as on CAMM2 where the bigger pitch runs that way
+gap = [1.60, 0.93]                                   # CHECK: no wider gap in the middle
+rows = "ABCDEFGHJKLMNP"                              # CHECK: 14 x 50 less 6
+columns = 50                                         # CHECK
+empty = ["G1", "H1", "J1", "F50", "G50", "H50"]      # CHECK
+pad = 0.56                                           # CHECK: CAMM2's
+holes = [[-41.4, 0.0, 3.60], [41.4, 0.0, 3.60]]      # CHECK: CAMM2's nut hole; number and positions, no peg holes
+
+[backplate]
+size = [86.7, 14.0]                                  # CHECK: taken as the connector's outline
+made_for = { CMM5BP021 = 2.4 }                       # the connector page's PCB thickness. CHECK for the plate
+nut_height = { CMM5BP021 = 3.2 }                     # CHECK: board + 0.8, the rule on the CAMM2 drawing
+model = { size = [86.7, 14.0, 1.1], nut = [3.3, 2.0] }                # CHECK: CAMM2's
+
+[[boards]]
+thickness = 2.4
+plate = "CMM5BP021"
+
+[[boards]]
+thickness = 1.6
+plate = "CMM5BP021"
+shim = 0.8

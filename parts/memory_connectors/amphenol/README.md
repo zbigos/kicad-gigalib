@@ -1,4 +1,6 @@
-# Amphenol CAMM2 connector
+# Amphenol CAMM2 and SOCAMM2 connectors
+
+**CAMM2 is finished. SOCAMM2 is a draft: [do not make a board from it](#socamm2-draft).**
 
 CMM5C1001001A: 644-contact compression connector for LPDDR5 CAMM2 modules, 1.0 mm
 high, with its backplate. Nothing is soldered: three M2 screws clamp module,
@@ -69,3 +71,18 @@ python parts/memory_connectors/amphenol/make_models.py    # needs cadquery-ocp
 - **Drawing note 3** says contact and ground shield designs "have not been finalized".
 - **Status** is from web search excerpts (2026-12-24), not from the product page itself.
 - **Other platings** (15 and 10 uin, flash) are in the ordering code but were not found on sale, so they are left out.
+
+## SOCAMM2 (draft)
+
+CMM5S1001001A with 694 contacts, and backplate CMM5BP021. No drawing has been read:
+the contact matrix, pads, pin numbers, holes and backplate shape are placeholders. Every name ends
+in `_DRAFT` and the silkscreen says so. Good for reserving board space, not for routing.
+
+Only these come from Amphenol's pages (search excerpts): 694 contacts, 1.60 x 0.93 mm pitch,
+86.7 x 14.0 x 1.0 mm body, 2.4 mm board. `# CHECK:` in `data/socamm2.toml` marks the rest.
+
+Here the backplate is too **tall** for a 1.6 mm board, the opposite of CAMM2. A flat 0.8 mm FR-4
+shim between board and plate puts its nuts back at the height they have on a 2.4 mm board.
+The shim must support the whole contact area; try it on a sample.
+
+It is left out of the database library and the parts search until it is finished.
