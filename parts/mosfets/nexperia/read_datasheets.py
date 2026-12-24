@@ -33,10 +33,10 @@ def pinout(t: str) -> str:
     """'1:S 2:S 3:S 4:G tab:D' from the pinning table."""
     out = {}
     for line in section(t, *PINNING).splitlines():
-        m = re.match(r"\s{0,12}(mb|\d)\s+(G|S|D)([12])?(?=\s|$)", line)
+        m = re.match(r"\s{0,12}(mb|\d{1,2})\s+(G|S|D)([12])?(?=\s|$)", line)
         if m:
             out["tab" if m[1] == "mb" else m[1]] = m[2] + (m[3] or "")
-    return " ".join(f"{k}:{v}" for k, v in sorted(out.items()))
+    return " ".join(f"{k}:{out[k]}" for k in sorted(out, key=lambda k: (k == "tab", k.zfill(2))))
 
 
 def numbers(s: str) -> list[float]:

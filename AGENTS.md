@@ -25,6 +25,9 @@ python parts/polymer/panasonic/generate.py
 python parts/inductors/vishay/generate.py
 python parts/ferrites/murata/generate.py
 python parts/ldo/ti/generate.py
+python parts/adc/ti/generate.py
+python parts/opamp/ti/generate.py
+python parts/reference/ti/generate.py
 python parts/crystals/abracon/generate.py
 python parts/oscillators/abracon/generate.py
 python parts/mosfets/infineon/generate.py
@@ -37,7 +40,7 @@ python parts/eeprom/microchip/generate.py
 python parts/<type>/<vendor>/make_models.py [--force]
 python tools/check_footprints.py [path/to/lib.pretty]
 python tools/make_db.py
-python tools/render/render.py <family> all
+python tools/render/render.py <family>
 ```
 
 ## Before you commit
@@ -49,8 +52,9 @@ python tools/render/render.py <family> all
 4. Compare the generated fields with the source data, not only the count of
    parts. A bug once turned "1,000Vdc" into 1 V on 417 capacitors, and every
    count and geometry check still passed.
-5. Parts added or changed: redraw the family's picture and the `all` picture, and look at them
-   ([docs/rendering.md](docs/rendering.md)).
+5. Parts added or changed: draw the family's picture and look at it ([docs/rendering.md](docs/rendering.md)).
+   Don't commit pictures: GitHub Actions redraws them all after the merge.
+6. Don't edit the table in the main README. Edit the folder's `row.toml`; GitHub Actions rebuilds the table.
 
 ## Things to know
 

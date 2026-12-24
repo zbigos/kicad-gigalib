@@ -30,7 +30,7 @@ the standard library. The rest needs:
 | `make_models.py` | `pip install cadquery-ocp` |
 | `tools/check_footprints.py` | `pip install shapely` |
 | `tools/parts_mcp/server.py` | `pip install mcp` (2.x) |
-| `tools/render/` | `pip install cadquery-ocp shapely numpy pillow numba matplotlib` |
+| `tools/render/` | `pip install -r tools/render/requirements.txt` |
 
 ## Adding a vendor or part type
 
@@ -51,7 +51,9 @@ the standard library. The rest needs:
    in `TABLES` in `tools/make_db.py`. Both already have entries for inductors,
    polarized capacitors, LDOs and MOSFETs, and `categories.toml` has one for ICs.
 6. Write the folder's `README.md` with the same sections as the existing ones,
-   and add a row to the table in the main README.
+   and a `row.toml` (`type`, `vendor`, `contents`)
+   for the table in the main README. Don't edit that table: GitHub Actions rebuilds it after the
+   merge, counts included. Change `row.toml` when the contents change.
 
 ## What the pull request (MR) must contain
 
@@ -62,10 +64,10 @@ Every PR that adds or changes parts needs these. Counts and status go in its des
   which document or page you checked. Name any series the vendor marks as NRND/NRFND,
   discontinued or obsolete, and confirm that it was left out.
 - **Renders**, made as described in [docs/rendering.md](docs/rendering.md):
-  - the 3D parts sitting on their footprints: **committed** as `docs/renders/<family>.png`
-  - the board with every family at the top of the main README, **with the new parts added**:
-    committed as `docs/renders/all.png`
-  - the footprints on their own (copper, silkscreen, courtyard): attached to the PR, not committed
+  - the 3D parts sitting on their footprints
+  - the footprints on their own (copper, silkscreen, courtyard)
+
+  Attach them to the PR, **don't commit them**. GitHub Actions redraws the pictures in the READMEs after the merge.
 
   Pick the smallest, the largest and anything unusual.
 

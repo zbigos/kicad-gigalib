@@ -52,6 +52,15 @@ TABLES = {
     "Regulators": ("U_LDO_", ["Vout", "Iout", "Vin max", "Package"],
                    ["Function", "Vout", "Vin min", "Vin max", "Iout", "Accuracy", "Dropout", "Iq", "Noise", "PSRR",
                     "Package", "Pinout", "Operating temperature", "Series"]),
+    "ADCs": ("U_ADC_", ["Channels", "Resolution", "Data rate", "Package"],
+             ["Function", "Channels", "Resolution", "Data rate", "Input noise", "AVDD", "DVDD", "Package", "Pinout",
+              "Operating temperature", "Series"]),
+    "OpAmps": ("U_OPA_", ["Channels", "GBW", "Noise", "Package"],
+               ["Function", "Channels", "GBW", "Noise", "Vin min", "Vin max", "Rail to rail", "Package", "Pinout",
+                "Operating temperature", "Series"]),
+    "References": ("U_REF_", ["Vout", "Accuracy", "Temperature coefficient", "Package"],
+                   ["Function", "Vout", "Accuracy", "Temperature coefficient", "Vin max", "Iout", "Package", "Pinout",
+                    "Operating temperature", "Series"]),
     "Flash": ("U_Flash_", ["Capacity", "Package", "Quad enable", "Manufacturer"],
               ["Function", "Capacity", "Vin min", "Vin max", "Package", "Quad enable", "Pinout",
                "Operating temperature", "Series"]),
@@ -158,7 +167,8 @@ def main() -> None:
         cols = COMMON + [c for c in extra if c not in COMMON]
         num = [NUMERIC[c] for c in extra if c in NUMERIC]
         coldefs = ", ".join(f'"{c}" TEXT' for c in cols) + "".join(f', "{n}" REAL' for n in num)
-        con.execute(f'CREATE TABLE "{table}" ({coldefs}, PRIMARY KEY ("MPN"))')
+        con.execute(f'CREATE TABLE "{table}" ({coldefs}, "Key" TEXT, PRIMARY KEY ("Key"))')
+        keys_used = set()
         for p in rows[table]:
             rec = {c: p.get(c, "") for c in cols}
             rec["Symbol"] = f"{DB_LIB}:{p['_base']}"
@@ -169,12 +179,15 @@ def main() -> None:
                                                           "Frequency": "Hz"}[c])
                     if n == "R_ohm" and rec[n] is None and "jumper" in p.get(c, ""):
                         rec[n] = 0.0
+            # two makers can sell the same part number (2N7002): the later one gets the maker in its key
+            rec["Key"] = rec["MPN"] if rec["MPN"] not in keys_used else f'{rec["MPN"]} ({p.get("Manufacturer", "")})'
+            keys_used.add(rec["Key"])
             keys = list(rec)
             con.execute(f'INSERT INTO "{table}" ({", ".join(chr(34) + k + chr(34) for k in keys)}) '
                         f'VALUES ({", ".join("?" * len(keys))})', [rec[k] for k in keys])
-        order = {"Inductors": "L_uH", "Resistors": "R_ohm", "Regulators": "MPN", "Spacers": "MPN",
+        order = {"Inductors": "L_uH", "Resistors": "R_ohm", "Regulators": "MPN", "ADCs": "MPN", "Spacers": "MPN",
                  "SfpCages": "MPN", "SfpConnectors": "MPN",
-                 "LEDs": "MPN", "FerriteBeads": "MPN", "Crystals": "F_Hz", "Oscillators": "F_Hz"}.get(table, "C_F")
+                 "LEDs": "MPN", "OpAmps": "MPN", "References": "MPN", "FerriteBeads": "MPN", "Crystals": "F_Hz", "Oscillators": "F_Hz"}.get(table, "C_F")
         con.execute(f'CREATE INDEX "{table}_order" ON "{table}" ("{order}")')
 
         def field(col, visible=False, chooser_col=False, name=None):
@@ -188,7 +201,7 @@ def main() -> None:
         dbl_libs.append({
             "name": table,
             "table": table,
-            "key": "MPN",
+            "key": "Key",
             "symbols": "Symbol",
             "footprints": "Footprint",
             "fields": fields,
