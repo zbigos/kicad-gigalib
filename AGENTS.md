@@ -30,6 +30,7 @@ python parts/common_mode_chokes/tdk/generate.py
 python parts/ldo/ti/generate.py
 python parts/adc/ti/generate.py
 python parts/clock/ti/generate.py
+python parts/mux/ti/generate.py
 python parts/opamp/ti/generate.py
 python parts/reference/ti/generate.py
 python parts/crystals/abracon/generate.py

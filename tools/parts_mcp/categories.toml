@@ -289,6 +289,16 @@ params = [
   { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
 ]
 
+[analog_mux]
+bases = ["U_MUX_"]
+package = "Footprint"
+params = [
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Configuration", field = "Configuration", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "On-resistance", field = "On-resistance", unit = "Ohm", rule = "max", weight = 2 },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
+
 [ic]
 bases = ["U_"]
 package = "Footprint"

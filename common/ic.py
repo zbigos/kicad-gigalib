@@ -2,7 +2,7 @@
 
 A package is a table of data/*.toml: name, drawing, land (where its land pattern is from), body [x, y], pins, pitch, style
 ("gullwing", "nolead" or "dip"), pad [length, width], row [x, y] (pad centres of the left/right and the top/bottom row, from the
-middle), and for the model z, foot, lead_w and span, t, lead_z or side. ep [w, h] is the thermal pad, with vias and paste.
+middle), pad1 the length of pin 1's pad if it differs, and for the model z, foot, lead_w and span, t, lead_z or side. ep [w, h] is the thermal pad, with vias and paste.
 A symbol is a list of pins: [numbers, name, type, side "L" "R" "T" "B", place]. The first number is shown, the others are stacked
 behind it. The place is a row on the left and right, and a distance from the middle in 2.54 mm on top and at the bottom.
 The writers need the standard library only, build_model needs cadquery-ocp.
@@ -83,7 +83,10 @@ def pads_of(p: dict) -> list[dict]:
     rows += [(x, -a, length, width) for a in at]
     if y is not None:
         rows += [(-a, -y, width, length) for a in at]
-    return [{"num": str(i), "x": a, "y": b, "w": w, "h": h} for i, (a, b, w, h) in enumerate(rows, 1)]
+    pads = [{"num": str(i), "x": a, "y": b, "w": w, "h": h} for i, (a, b, w, h) in enumerate(rows, 1)]
+    if "pad1" in p:                                 # same outer end, so it only grows towards the middle
+        pads[0] |= {"x": round(pads[0]["x"] + (p["pad1"] - length) / 2, 4), "w": p["pad1"]}
+    return pads
 
 
 def thermal_text(p: dict, num: str) -> str:

@@ -1,0 +1,59 @@
+# TI TMUX1109, datasheet SCDS406A (December 2018, revised February 2024). Orderable from the package addendum.
+
+manufacturer = "Texas Instruments"
+datasheet_url = "https://www.ti.com/lit/ds/symlink/tmux1109.pdf"
+
+[[parts]]
+mpn = "TMUX1109RSVR"
+package = "RSV0016A"
+series = "TMUX1109"
+spec = "2x 4:1 MUX 1.8Ohm"
+description = "Differential 4:1 or dual 4:1 analog multiplexer, 1.08 to 5.5 V or +/-2.5 V, 1.8 Ohm, UQFN-16"
+function = "Analog multiplexer"
+configuration = "2x 4:1"
+supply = "1.08 to 5.5 V"                # VDD - VSS, section 5.3
+vss_min = "-2.75 V"
+# VDD = +2.5 V, VSS = -2.5 V, 25 C, section 5.7
+ron = "1.8 Ohm"                         # typical
+leakage = "0.1 nA"                      # channel on, maximum
+con = "38 pF"                           # channel on, typical
+charge = "-1 pC"                        # typical
+temperature = "-40 to 125 C"
+marking = "1D1"
+packing = "LARGE T&R 3000"
+# Table 4-1, UQFN column. Grouped by channel, inputs two grid steps apart to leave room for their filters.
+pins = [
+  [["16"], "EN", "input", "L", 0],
+  [["15"], "A0", "input", "L", 1],
+  [["14"], "A1", "input", "L", 2],
+  [["2"], "S1A", "passive", "L", 5],
+  [["3"], "S2A", "passive", "L", 7],
+  [["4"], "S3A", "passive", "L", 9],
+  [["5"], "S4A", "passive", "L", 11],
+  [["11"], "S1B", "passive", "L", 13],
+  [["10"], "S2B", "passive", "L", 15],
+  [["9"], "S3B", "passive", "L", 17],
+  [["8"], "S4B", "passive", "L", 19],
+  [["6"], "DA", "passive", "R", 8],
+  [["7"], "DB", "passive", "R", 16],
+  [["12"], "VDD", "power_in", "T", 0],
+  [["13"], "GND", "power_in", "B", -1],
+  [["1"], "VSS", "power_in", "B", 1],
+]
+
+[packages.RSV0016A]                     # outline, land pattern and stencil: the drawings at the end of the datasheet
+name = "UQFN-16-1.8x2.6_TI_RSV0016A"
+title = "UQFN-16 (RSV) 1.8x2.6 mm"
+drawing = "RSV0016A 4220314/C"
+land = "TI example board layout"
+style = "nolead"
+body = [1.8, 2.6]
+pins = 16
+pitch = 0.4
+pad = [0.6, 0.2]
+row = [0.8, 1.2]
+pad1 = 0.7                              # pin 1 is longer, towards the middle
+z = [0.02, 0.5]                         # 0.55 max
+foot = 0.4
+lead_w = 0.2
+side = 0.13
