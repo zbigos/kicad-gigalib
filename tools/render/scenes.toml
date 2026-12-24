@@ -504,6 +504,15 @@ rows = [
   ["D_DFN1006-2_Bidirectional_Nexperia_SOD882", "D_DFN1006-2_Nexperia_SOD882P-1", "D_DSN1006-2_Bidirectional_Nexperia_SOD993B"],
 ]
 
+[nexperia-esd]
+gap = 1.0
+margin = 1.0
+rows = [
+  ["D_SOD-323_Nexperia_SOD323", "D_SOD-323_Bidirectional_Nexperia_SOD323", "D_SC-90_Nexperia_SOD323F", "D_SC-79_Nexperia_SOD523", "D_SC-79_Bidirectional_Nexperia_SOD523"],
+  ["D_DSN0603-2_Nexperia_SOD962-2", "D_DSN0603-2_Bidirectional_Nexperia_SOD962-2", "D_DSN0603-2_Nexperia_SOD962", "D_DSN0603-2_Bidirectional_Nexperia_SOD962", "D_DFN1006-2_Nexperia_SOD882", "D_DFN1006-2_Bidirectional_Nexperia_SOD882"],
+  ["D_DFN1006BD-2_Nexperia_SOD882BD", "D_DFN1006BD-2_Bidirectional_Nexperia_SOD882BD", "D_DFN1006D-2_Nexperia_SOD882D", "D_DFN1006D-2_Bidirectional_Nexperia_SOD882D", "D_DFN1006-2_Nexperia_SOD882-S1", "D_DFN1006-2_Bidirectional_Nexperia_SOD882-S1"],
+]
+
 [references]
 gap = 1.5
 margin = 1.2

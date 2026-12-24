@@ -179,6 +179,16 @@ params = [
   { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4 },
 ]
 
+[esd]
+bases = ["D_ESD_"]
+package = "Footprint"
+params = [
+  { name = "Direction", field = "Direction", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Vrwm", field = "Vrwm", unit = "V", rule = "equal", tol = 0.1, weight = 4, required = true },
+  { name = "Capacitance", field = "Cd typ", unit = "F", rule = "max", weight = 2 },
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4 },
+]
+
 [mosfet]
 bases = ["Q_"]
 package = "Footprint"
