@@ -2,6 +2,130 @@
 	(version 20231120)
 	(generator "gigalib")
 	(generator_version "1.0")
+	(symbol "Q_NMOS_D9-10-11-12-13-14-15-16_G8_S1-2-3-4-5-6-7"
+		(pin_names (offset 0) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "Q_NMOS_D9-10-11-12-13-14-15-16_G8_S1-2-3-4-5-6-7"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "Q_NMOS_D9-10-11-12-13-14-15-16_G8_S1-2-3-4-5-6-7_0_1"
+			(polyline (pts (xy 0.254 1.905) (xy 0.254 -1.905))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.254 0) (xy -2.54 0))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 2.286) (xy 0.762 1.27))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 0.508) (xy 0.762 -0.508))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 -1.27) (xy 0.762 -2.286))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 2.54 2.54) (xy 2.54 1.778))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0))
+				(stroke (width 0.254) (type default)) (fill (type outline)))
+			(polyline (pts (xy 2.921 0.381) (xy 3.683 0.381))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 3.302 0.381) (xy 2.921 -0.508) (xy 3.683 -0.508) (xy 3.302 0.381))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(circle (center 1.651 0) (radius 2.794)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(circle (center 2.54 1.778) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+			(circle (center 2.54 -1.778) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+		)
+		(symbol "Q_NMOS_D9-10-11-12-13-14-15-16_G8_S1-2-3-4-5-6-7_1_1"
+			(pin passive line (at 2.54 -5.08 90) (length 2.54)
+				(name "S" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 -5.08 90) (length 2.54) hide
+				(name "S" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 -5.08 90) (length 2.54) hide
+				(name "S" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 -5.08 90) (length 2.54) hide
+				(name "S" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 -5.08 90) (length 2.54) hide
+				(name "S" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 -5.08 90) (length 2.54) hide
+				(name "S" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 -5.08 90) (length 2.54) hide
+				(name "S" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27))))
+			)
+			(pin input line (at -5.08 0 0) (length 2.54)
+				(name "G" (effects (font (size 1.27 1.27))))
+				(number "8" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 5.08 270) (length 2.54)
+				(name "D" (effects (font (size 1.27 1.27))))
+				(number "9" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 5.08 270) (length 2.54) hide
+				(name "D" (effects (font (size 1.27 1.27))))
+				(number "10" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 5.08 270) (length 2.54) hide
+				(name "D" (effects (font (size 1.27 1.27))))
+				(number "11" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 5.08 270) (length 2.54) hide
+				(name "D" (effects (font (size 1.27 1.27))))
+				(number "12" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 5.08 270) (length 2.54) hide
+				(name "D" (effects (font (size 1.27 1.27))))
+				(number "13" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 5.08 270) (length 2.54) hide
+				(name "D" (effects (font (size 1.27 1.27))))
+				(number "14" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 5.08 270) (length 2.54) hide
+				(name "D" (effects (font (size 1.27 1.27))))
+				(number "15" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 5.08 270) (length 2.54) hide
+				(name "D" (effects (font (size 1.27 1.27))))
+				(number "16" (effects (font (size 1.27 1.27))))
+			)
+		)
+	)
 	(symbol "Q_NMOS_D6_G5_S1"
 		(pin_names (offset 0) hide)
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
@@ -226,6 +350,102 @@
 			)
 		)
 	)
+	(symbol "Q_NMOS_D9_G1_S2-3-4-5-6-7-8"
+		(pin_names (offset 0) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "Q_NMOS_D9_G1_S2-3-4-5-6-7-8"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "Q_NMOS_D9_G1_S2-3-4-5-6-7-8_0_1"
+			(polyline (pts (xy 0.254 1.905) (xy 0.254 -1.905))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.254 0) (xy -2.54 0))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 2.286) (xy 0.762 1.27))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 0.508) (xy 0.762 -0.508))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 -1.27) (xy 0.762 -2.286))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 2.54 2.54) (xy 2.54 1.778))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0))
+				(stroke (width 0.254) (type default)) (fill (type outline)))
+			(polyline (pts (xy 2.921 0.381) (xy 3.683 0.381))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 3.302 0.381) (xy 2.921 -0.508) (xy 3.683 -0.508) (xy 3.302 0.381))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(circle (center 1.651 0) (radius 2.794)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(circle (center 2.54 1.778) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+			(circle (center 2.54 -1.778) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+		)
+		(symbol "Q_NMOS_D9_G1_S2-3-4-5-6-7-8_1_1"
+			(pin input line (at -5.08 0 0) (length 2.54)
+				(name "G" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 -5.08 90) (length 2.54)
+				(name "S" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 -5.08 90) (length 2.54) hide
+				(name "S" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 -5.08 90) (length 2.54) hide
+				(name "S" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 -5.08 90) (length 2.54) hide
+				(name "S" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 -5.08 90) (length 2.54) hide
+				(name "S" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 -5.08 90) (length 2.54) hide
+				(name "S" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 -5.08 90) (length 2.54) hide
+				(name "S" (effects (font (size 1.27 1.27))))
+				(number "8" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 5.08 270) (length 2.54)
+				(name "D" (effects (font (size 1.27 1.27))))
+				(number "9" (effects (font (size 1.27 1.27))))
+			)
+		)
+	)
 	(symbol "Q_NMOS_D6-7-8-9-10_G1_S2-3-4-5"
 		(pin_names (offset 0) hide)
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
@@ -326,6 +546,82 @@
 			)
 		)
 	)
+	(symbol "Q_NMOS_D2-4_G1_S3"
+		(pin_names (offset 0) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "Q_NMOS_D2-4_G1_S3"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "Q_NMOS_D2-4_G1_S3_0_1"
+			(polyline (pts (xy 0.254 1.905) (xy 0.254 -1.905))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.254 0) (xy -2.54 0))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 2.286) (xy 0.762 1.27))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 0.508) (xy 0.762 -0.508))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 -1.27) (xy 0.762 -2.286))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 2.54 2.54) (xy 2.54 1.778))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0))
+				(stroke (width 0.254) (type default)) (fill (type outline)))
+			(polyline (pts (xy 2.921 0.381) (xy 3.683 0.381))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 3.302 0.381) (xy 2.921 -0.508) (xy 3.683 -0.508) (xy 3.302 0.381))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(circle (center 1.651 0) (radius 2.794)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(circle (center 2.54 1.778) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+			(circle (center 2.54 -1.778) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+		)
+		(symbol "Q_NMOS_D2-4_G1_S3_1_1"
+			(pin input line (at -5.08 0 0) (length 2.54)
+				(name "G" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 5.08 270) (length 2.54)
+				(name "D" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 -5.08 90) (length 2.54)
+				(name "S" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 5.08 270) (length 2.54) hide
+				(name "D" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27))))
+			)
+		)
+	)
 	(symbol "Q_NMOS_D3_G1_S2"
 		(pin_names (offset 0) hide)
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
@@ -394,6 +690,146 @@
 			)
 			(pin passive line (at 2.54 5.08 270) (length 2.54)
 				(name "D" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+		)
+	)
+	(symbol "Q_NMOS_Depletion_D3_G1_S2"
+		(pin_names (offset 0) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "Q_NMOS_Depletion_D3_G1_S2"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel depletion-mode MOSFET"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "Q_NMOS_Depletion_D3_G1_S2_0_1"
+			(polyline (pts (xy 0.254 1.905) (xy 0.254 -1.905))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.254 0) (xy -2.54 0))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 2.286) (xy 0.762 -2.286))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 2.54 2.54) (xy 2.54 1.778))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0))
+				(stroke (width 0.254) (type default)) (fill (type outline)))
+			(polyline (pts (xy 2.921 0.381) (xy 3.683 0.381))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 3.302 0.381) (xy 2.921 -0.508) (xy 3.683 -0.508) (xy 3.302 0.381))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(circle (center 1.651 0) (radius 2.794)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(circle (center 2.54 1.778) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+			(circle (center 2.54 -1.778) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+		)
+		(symbol "Q_NMOS_Depletion_D3_G1_S2_1_1"
+			(pin input line (at -5.08 0 0) (length 2.54)
+				(name "G" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 -5.08 90) (length 2.54)
+				(name "S" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 5.08 270) (length 2.54)
+				(name "D" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+		)
+	)
+	(symbol "Q_NMOS_D2_G1_S3"
+		(pin_names (offset 0) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "Q_NMOS_D2_G1_S3"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "Q_NMOS_D2_G1_S3_0_1"
+			(polyline (pts (xy 0.254 1.905) (xy 0.254 -1.905))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.254 0) (xy -2.54 0))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 2.286) (xy 0.762 1.27))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 0.508) (xy 0.762 -0.508))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 -1.27) (xy 0.762 -2.286))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 2.54 2.54) (xy 2.54 1.778))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0))
+				(stroke (width 0.254) (type default)) (fill (type outline)))
+			(polyline (pts (xy 2.921 0.381) (xy 3.683 0.381))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 3.302 0.381) (xy 2.921 -0.508) (xy 3.683 -0.508) (xy 3.302 0.381))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(circle (center 1.651 0) (radius 2.794)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(circle (center 2.54 1.778) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+			(circle (center 2.54 -1.778) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+		)
+		(symbol "Q_NMOS_D2_G1_S3_1_1"
+			(pin input line (at -5.08 0 0) (length 2.54)
+				(name "G" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 5.08 270) (length 2.54)
+				(name "D" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 2.54 -5.08 90) (length 2.54)
+				(name "S" (effects (font (size 1.27 1.27))))
 				(number "3" (effects (font (size 1.27 1.27))))
 			)
 		)
@@ -547,78 +983,6 @@
 			(pin passive line (at 2.54 5.08 270) (length 2.54)
 				(name "D" (effects (font (size 1.27 1.27))))
 				(number "5" (effects (font (size 1.27 1.27))))
-			)
-		)
-	)
-	(symbol "Q_NMOS_D2_G1_S3"
-		(pin_names (offset 0) hide)
-		(exclude_from_sim no) (in_bom yes) (on_board yes)
-		(property "Reference" "Q"
-			(at 5.715 2.54 0)
-			(effects (font (size 1.27 1.27)) (justify left))
-		)
-		(property "Value" "Q_NMOS_D2_G1_S3"
-			(at 5.715 0 0)
-			(effects (font (size 1.27 1.27)) (justify left))
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
-			(effects (font (size 1.27 1.27)) hide)
-		)
-		(property "Datasheet" "~"
-			(at 0 0 0)
-			(effects (font (size 1.27 1.27)) hide)
-		)
-		(property "Description" "N-channel MOSFET"
-			(at 0 0 0)
-			(effects (font (size 1.27 1.27)) hide)
-		)
-		(property "ki_keywords" "MOSFET transistor N-channel"
-			(at 0 0 0)
-			(effects (font (size 1.27 1.27)) hide)
-		)
-		(symbol "Q_NMOS_D2_G1_S3_0_1"
-			(polyline (pts (xy 0.254 1.905) (xy 0.254 -1.905))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 0.254 0) (xy -2.54 0))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 0.762 2.286) (xy 0.762 1.27))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 0.762 0.508) (xy 0.762 -0.508))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 0.762 -1.27) (xy 0.762 -2.286))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 2.54 2.54) (xy 2.54 1.778))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0))
-				(stroke (width 0.254) (type default)) (fill (type outline)))
-			(polyline (pts (xy 2.921 0.381) (xy 3.683 0.381))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 3.302 0.381) (xy 2.921 -0.508) (xy 3.683 -0.508) (xy 3.302 0.381))
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(circle (center 1.651 0) (radius 2.794)
-				(stroke (width 0.254) (type default)) (fill (type none)))
-			(circle (center 2.54 1.778) (radius 0.254)
-				(stroke (width 0) (type default)) (fill (type outline)))
-			(circle (center 2.54 -1.778) (radius 0.254)
-				(stroke (width 0) (type default)) (fill (type outline)))
-		)
-		(symbol "Q_NMOS_D2_G1_S3_1_1"
-			(pin input line (at -5.08 0 0) (length 2.54)
-				(name "G" (effects (font (size 1.27 1.27))))
-				(number "1" (effects (font (size 1.27 1.27))))
-			)
-			(pin passive line (at 2.54 5.08 270) (length 2.54)
-				(name "D" (effects (font (size 1.27 1.27))))
-				(number "2" (effects (font (size 1.27 1.27))))
-			)
-			(pin passive line (at 2.54 -5.08 90) (length 2.54)
-				(name "S" (effects (font (size 1.27 1.27))))
-				(number "3" (effects (font (size 1.27 1.27))))
 			)
 		)
 	)
@@ -792,6 +1156,97 @@
 				(name "D" (effects (font (size 1.27 1.27))))
 				(number "6" (effects (font (size 1.27 1.27))))
 			)
+		)
+	)
+	(symbol "IAUTN06S5N008T"
+		(extends "Q_NMOS_D9-10-11-12-13-14-15-16_G8_S1-2-3-4-5-6-7")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IAUTN06S5N008T"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:TOLT_Infineon_PG-HDSOP-16-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-iautn06s5n008t-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 503 A, 0.79 mOhm max at 10 V, OptiMOS 5, TOLT (PG-HDSOP-16-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 503A 0.79mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IAUTN06S5N008T"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "503 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "0.79 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "2.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2.2/2.6/3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "210 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:S 2:S 3:S 4:S 5:S 6:S 7:S 8:G 9:D 10:D 11:D 12:D 13:D 14:D 15:D 16:D tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "TOLT (PG-HDSOP-16-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS 5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 5 TOLT"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
 		)
 	)
 	(symbol "IAUAN04S7N005"
@@ -1977,6 +2432,97 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 	)
+	(symbol "IAUTN06S5N008"
+		(extends "Q_NMOS_D9_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IAUTN06S5N008"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:TOLL_Infineon_PG-HSOF-8-1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-iautn06s5n008-datasheet-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 510 A, 0.76 mOhm max at 10 V, OptiMOS 5, TOLL (PG-HSOF-8-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 510A 0.76mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IAUTN06S5N008"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "510 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "0.76 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "2.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2.2/2.6/3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "210 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:S 4:S 5:S 6:S 7:S 8:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "TOLL (PG-HSOF-8-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS 5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 5 TOLL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
 	(symbol "IAUTN04S7N004"
 		(extends "Q_NMOS_D9_G1_S2")
 		(property "Reference" "Q"
@@ -2614,6 +3160,97 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 	)
+	(symbol "IAUTN06S5N008G"
+		(extends "Q_NMOS_D9_G1_S2-3-4-5-6-7-8")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IAUTN06S5N008G"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:TOLG_Infineon_PG-HSOG-8-1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-iautn06s5n008g-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 504 A, 0.78 mOhm max at 10 V, OptiMOS 5, TOLG (PG-HSOG-8-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 504A 0.78mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IAUTN06S5N008G"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "504 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "0.78 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "2.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2.2/2.6/3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "210 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:S 4:S 5:S 6:S 7:S 8:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "TOLG (PG-HSOG-8-1)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS 5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 5 TOLG"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
 	(symbol "IAUCN04S7N013T"
 		(extends "Q_NMOS_D6-7-8-9-10_G1_S2-3-4-5")
 		(property "Reference" "Q"
@@ -2974,6 +3611,97 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 7 SSO10T"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BSP295"
+		(extends "Q_NMOS_D2-4_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "BSP295"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:SOT-223_Infineon_PG-SOT223-4-21"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsp295-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 1.8 A, 300 mOhm max at 10 V, Small Signal, Small Power, SOT-223 (PG-SOT223-4-21)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 1.8A 300mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BSP295"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "1.8 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "300 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.1 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.8/1.1/1.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "14 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT-223 (PG-SOT223-4-21)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "Small Signal"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Features" "Small Power"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon Small Signal SOT-223"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -3508,6 +4236,378 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 	)
+	(symbol "BSS670S2L"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "BSS670S2L"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:SOT-23_Infineon_PG-SOT23-3-5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bss670s2l-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 55 V, 0.54 A, 650 mOhm max at 10 V, OptiMOS, Small Signal, SOT-23 (PG-SOT23-3-5)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "55V 0.54A 650mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BSS670S2L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "55 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "0.54 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "650 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.6/2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "1.7 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT-23 (PG-SOT23-3-5)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Features" "Small Signal"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS SOT-23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BSS138N"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "BSS138N"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:SOT-23_Infineon_PG-SOT23-3-5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bss138n-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 0.23 A, 3.5 Ohm max at 10 V, Small Signal, Small Signal, SOT-23 (PG-SOT23-3-5)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 0.23A 3.5Ohm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BSS138N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "0.23 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "3.5 Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.6/1/1.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "1 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT-23 (PG-SOT23-3-5)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "Small Signal"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Features" "Small Signal"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon Small Signal SOT-23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BSS159N"
+		(extends "Q_NMOS_Depletion_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "BSS159N"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:SOT-23_Infineon_PG-SOT23-3-5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bss159n-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 0.23 A, 3.5 Ohm max at 10 V, SIPMOS, Depletion mode, SOT-23 (PG-SOT23-3-5)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 0.23A 3.5Ohm depletion"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BSS159N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N depletion"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "0.23 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "3.5 Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "-2.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "-3.5/-2.8/-2.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT-23 (PG-SOT23-3-5)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "SIPMOS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Features" "Depletion mode"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon SIPMOS SOT-23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SN7002N"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "SN7002N"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:SOT-23_Infineon_PG-SOT23-3-5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-sn7002n-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 5 Ohm max at 10 V, Small Signal, Small Signal, SOT-23 (PG-SOT23-3-5)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 5Ohm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SN7002N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "5 Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.8/1.4/1.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "0.2 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT-23 (PG-SOT23-3-5)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "Small Signal"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Features" "Small Signal"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon Small Signal SOT-23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
 	(symbol "BSS214NW"
 		(extends "Q_NMOS_D3_G1_S2")
 		(property "Reference" "Q"
@@ -3678,6 +4778,180 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS SOT-323"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BSS138W"
+		(extends "Q_NMOS_D3_G1_S2")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "BSS138W"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:SOT-323_Infineon_PG-SOT323-3-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bss138w-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 0.28 A, SIPMOS, Small Signal, SOT-323 (PG-SOT323-3-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 0.28A"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BSS138W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "0.28 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "0.6/1/1.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT-323 (PG-SOT323-3-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..150 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "SIPMOS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Features" "Small Signal"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon SIPMOS SOT-323"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BSS606N"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "BSS606N"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:SOT-89_Infineon_PG-SOT89-4-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bss606n-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 3.2 A, 60 mOhm max at 10 V, OptiMOS 3, Small Power, SOT-89 (PG-SOT89-4-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 3.2A 60mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BSS606N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "3.2 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "60 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.3/1.8/2.3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOT-89 (PG-SOT89-4-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS 3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Features" "Small Power"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 3 SOT-89"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -4774,6 +6048,370 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 	)
+	(symbol "IAUC41N06S5L100"
+		(extends "Q_NMOS_D5_G4_S1")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IAUC41N06S5L100"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:PQFN-5x6_Infineon_PG-TDSON-8-33"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-iauc41n06s5l100-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 41 A, 10 mOhm max at 10 V, OptiMOS 5, PQFN-5x6 (PG-TDSON-8-33)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 41A 10mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IAUC41N06S5L100"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "41 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "10 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-16 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.7/2.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "12.7 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:S 2:S 3:S 4:G 5:D 6:D 7:D 8:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PQFN-5x6 (PG-TDSON-8-33)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS 5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 5 PQFN-5x6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IAUC41N06S5N102"
+		(extends "Q_NMOS_D5_G4_S1")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IAUC41N06S5N102"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:PQFN-5x6_Infineon_PG-TDSON-8-33"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-iauc41n06s5n102-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 41 A, 10.2 mOhm max at 10 V, OptiMOS 5, PQFN-5x6 (PG-TDSON-8-33)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 41A 10.2mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IAUC41N06S5N102"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "41 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "10.2 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "2.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2.2/2.8/3.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "12.5 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:S 2:S 3:S 4:G 5:D 6:D 7:D 8:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PQFN-5x6 (PG-TDSON-8-33)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS 5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 5 PQFN-5x6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IAUC60N06S5L073"
+		(extends "Q_NMOS_D5_G4_S1")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IAUC60N06S5L073"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:PQFN-5x6_Infineon_PG-TDSON-8-33"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-iauc60n06s5l073-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 60 A, 7.3 mOhm max at 10 V, OptiMOS 5, PQFN-5x6 (PG-TDSON-8-33)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 60A 7.3mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IAUC60N06S5L073"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "60 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "7.3 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-16 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.7/2.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "17.4 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:S 2:S 3:S 4:G 5:D 6:D 7:D 8:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PQFN-5x6 (PG-TDSON-8-33)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS 5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 5 PQFN-5x6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IAUC60N06S5N074"
+		(extends "Q_NMOS_D5_G4_S1")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IAUC60N06S5N074"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:PQFN-5x6_Infineon_PG-TDSON-8-33"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-iauc60n06s5n074-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 60 A, 7.4 mOhm max at 10 V, OptiMOS 5, PQFN-5x6 (PG-TDSON-8-33)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 60A 7.4mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IAUC60N06S5N074"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "60 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "7.4 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "2.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2.2/2.8/3.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "15.4 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:S 2:S 3:S 4:G 5:D 6:D 7:D 8:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PQFN-5x6 (PG-TDSON-8-33)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS 5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 5 PQFN-5x6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
 	(symbol "IAUCN04S7L009"
 		(extends "Q_NMOS_D5_G4_S1")
 		(property "Reference" "Q"
@@ -5320,6 +6958,370 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 	)
+	(symbol "IAUC120N06S5L022"
+		(extends "Q_NMOS_D5_G4_S1")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IAUC120N06S5L022"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:PQFN-5x6_Infineon_PG-TDSON-8-33"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-iauc120n06s5l022-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 120 A, 2.2 mOhm max at 10 V, OptiMOS 5, PQFN-5x6 (PG-TDSON-8-34)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 120A 2.2mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IAUC120N06S5L022"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "120 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "2.2 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.7/2.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "59 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:S 2:S 3:S 4:G 5:D 6:D 7:D 8:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PQFN-5x6 (PG-TDSON-8-34)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS 5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 5 PQFN-5x6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IAUC120N06S5L032"
+		(extends "Q_NMOS_D5_G4_S1")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IAUC120N06S5L032"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:PQFN-5x6_Infineon_PG-TDSON-8-33"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-iauc120n06s5l032-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 120 A, 3.2 mOhm max at 10 V, OptiMOS 5, PQFN-5x6 (PG-TDSON-8-34)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 120A 3.2mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IAUC120N06S5L032"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "120 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "3.2 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-16 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.7/2.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "39.6 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:S 2:S 3:S 4:G 5:D 6:D 7:D 8:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PQFN-5x6 (PG-TDSON-8-34)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS 5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 5 PQFN-5x6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IAUC120N06S5N022"
+		(extends "Q_NMOS_D5_G4_S1")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IAUC120N06S5N022"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:PQFN-5x6_Infineon_PG-TDSON-8-33"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-iauc120n06s5n022-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 120 A, 2.2 mOhm max at 10 V, OptiMOS 5, PQFN-5x6 (PG-TDSON-8-34)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 120A 2.2mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IAUC120N06S5N022"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "120 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "2.2 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "2.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2.2/2.8/3.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "52 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:S 2:S 3:S 4:G 5:D 6:D 7:D 8:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PQFN-5x6 (PG-TDSON-8-34)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS 5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 5 PQFN-5x6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IAUC120N06S5N032"
+		(extends "Q_NMOS_D5_G4_S1")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IAUC120N06S5N032"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:PQFN-5x6_Infineon_PG-TDSON-8-33"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-iauc120n06s5n032-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 120 A, 3.23 mOhm max at 10 V, OptiMOS 5, PQFN-5x6 (PG-TDSON-8-34)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 120A 3.23mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IAUC120N06S5N032"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "120 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "3.23 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "2.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2.2/2.8/3.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "36 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:S 2:S 3:S 4:G 5:D 6:D 7:D 8:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PQFN-5x6 (PG-TDSON-8-34)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS 5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 5 PQFN-5x6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
 	(symbol "IAUCN04S7L005"
 		(extends "Q_NMOS_D5_G4_S1")
 		(property "Reference" "Q"
@@ -5684,6 +7686,279 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 	)
+	(symbol "IAUC120N06S5L015"
+		(extends "Q_NMOS_D5_G4_S1")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IAUC120N06S5L015"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:PQFN-5x6_Infineon_PG-TDSON-8-33"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-iauc120n06s5l015-datasheet-10-infineon-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 120 A, 1.5 mOhm max at 10 V, OptiMOS 5, PQFN-5x6 (PG-TDSON-8-43)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 120A 1.5mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IAUC120N06S5L015"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "120 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "1.5 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.7/2.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "88 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:S 2:S 3:S 4:G 5:D 6:D 7:D 8:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PQFN-5x6 (PG-TDSON-8-43)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS 5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 5 PQFN-5x6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IAUC120N06S5N015"
+		(extends "Q_NMOS_D5_G4_S1")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IAUC120N06S5N015"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:PQFN-5x6_Infineon_PG-TDSON-8-33"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-iauc120n06s5n015-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 120 A, 1.5 mOhm max at 10 V, OptiMOS 5, PQFN-5x6 (PG-TDSON-8-43)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 120A 1.5mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IAUC120N06S5N015"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "120 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "1.5 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "2.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2.2/2.8/3.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "73.7 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:S 2:S 3:S 4:G 5:D 6:D 7:D 8:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PQFN-5x6 (PG-TDSON-8-43)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS 5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 5 PQFN-5x6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IAUC120N06S5N017"
+		(extends "Q_NMOS_D5_G4_S1")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IAUC120N06S5N017"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:PQFN-5x6_Infineon_PG-TDSON-8-33"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-iauc120n06s5n017-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 120 A, 1.7 mOhm max at 10 V, OptiMOS 5, PQFN-5x6 (PG-TDSON-8-43)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 120A 1.7mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IAUC120N06S5N017"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "120 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "1.7 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "2.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2.2/2.8/3.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "73.7 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:S 2:S 3:S 4:G 5:D 6:D 7:D 8:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PQFN-5x6 (PG-TDSON-8-43)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS 5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 5 PQFN-5x6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
 	(symbol "IAUCN04S7L004"
 		(extends "Q_NMOS_D5_G4_S1")
 		(property "Reference" "Q"
@@ -5862,6 +8137,188 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 7 PQFN-5x6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IAUC120N06S5L011"
+		(extends "Q_NMOS_D5_G4_S1")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IAUC120N06S5L011"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:PQFN-5x6_Infineon_PG-TDSON-8-33"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-iauc120n06s5l011-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 120 A, 1.1 mOhm max at 10 V, OptiMOS 5, PQFN-5x6 (PG-TDSON-8-53)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 120A 1.1mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IAUC120N06S5L011"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "120 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "1.1 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.7/2.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "123 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:S 2:S 3:S 4:G 5:D 6:D 7:D 8:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PQFN-5x6 (PG-TDSON-8-53)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS 5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 5 PQFN-5x6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IAUC120N06S5N011"
+		(extends "Q_NMOS_D5_G4_S1")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IAUC120N06S5N011"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:PQFN-5x6_Infineon_PG-TDSON-8-33"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-iauc120n06s5n011-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 120 A, 1.12 mOhm max at 10 V, OptiMOS 5, PQFN-5x6 (PG-TDSON-8-53)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 120A 1.12mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IAUC120N06S5N011"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "120 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "1.12 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "2.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2.2/2.8/3.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "105 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:S 2:S 3:S 4:G 5:D 6:D 7:D 8:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PQFN-5x6 (PG-TDSON-8-53)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS 5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 5 PQFN-5x6"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -6954,6 +9411,1826 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS T2 DPAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPD14N06S2-80"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPD14N06S2-80"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:DPAK_Infineon_PG-TO252-3-313"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd14n06s2-80-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 55 V, 17 A, 80 mOhm max at 10 V, OptiMOS, DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "55V 17A 80mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPD14N06S2-80"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "55 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "17 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "80 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2.1/3/4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "8 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS DPAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPD15N06S2L-64"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPD15N06S2L-64"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:DPAK_Infineon_PG-TO252-3-313"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd15n06s2l-64-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 55 V, 19 A, 64 mOhm max at 10 V, OptiMOS, DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "55V 19A 64mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPD15N06S2L-64"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "55 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "19 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "64 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.6/2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "11 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS DPAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPD26N06S2L-35"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPD26N06S2L-35"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:DPAK_Infineon_PG-TO252-3-313"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd26n06s2l-35-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 55 V, 30 A, 35 mOhm max at 10 V, OptiMOS, DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "55V 30A 35mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPD26N06S2L-35"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "55 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "30 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "35 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.6/2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "10 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS DPAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPD30N06S2-23"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPD30N06S2-23"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:DPAK_Infineon_PG-TO252-3-313"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd30n06s2-23-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 55 V, 30 A, 23 mOhm max at 10 V, OptiMOS, DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "55V 30A 23mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPD30N06S2-23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "55 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "30 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "23 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2.1/3/4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "25 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS DPAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPD30N06S2L-13"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPD30N06S2L-13"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:DPAK_Infineon_PG-TO252-3-313"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd30n06s2l-13-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 55 V, 30 A, 13 mOhm max at 10 V, OptiMOS, DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "55V 30A 13mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPD30N06S2L-13"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "55 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "30 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "13 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.6/2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "54 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS DPAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPD30N06S2L-23"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPD30N06S2L-23"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:DPAK_Infineon_PG-TO252-3-313"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd30n06s2l-23-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 55 V, 30 A, 23 mOhm max at 10 V, OptiMOS, DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "55V 30A 23mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPD30N06S2L-23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "55 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "30 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "23 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.6/2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "33 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS DPAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPD50N06S2-14"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPD50N06S2-14"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:DPAK_Infineon_PG-TO252-3-313"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd50n06s2-14-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 55 V, 50 A, 14.4 mOhm max at 10 V, OptiMOS, DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "55V 50A 14.4mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPD50N06S2-14"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "55 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "50 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "14.4 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2.1/3/4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "39 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS DPAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPD50N06S2L-13"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPD50N06S2L-13"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:DPAK_Infineon_PG-TO252-3-313"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd50n06s2l-13-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 55 V, 50 A, 12.7 mOhm max at 10 V, OptiMOS, DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "55V 50A 12.7mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPD50N06S2L-13"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "55 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "50 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "12.7 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.6/2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "54 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS DPAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPD25N06S4L-30"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPD25N06S4L-30"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:DPAK_Infineon_PG-TO252-3-313"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd25n06s4l-30-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 25 A, 30 mOhm max at 10 V, OptiMOS T2, DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 25A 30mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPD25N06S4L-30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "25 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "30 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-16 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.7/2.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "12.5 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS T2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS T2 DPAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPD30N06S4L-23"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPD30N06S4L-23"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:DPAK_Infineon_PG-TO252-3-313"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd30n06s4l-23-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 30 A, 23 mOhm max at 10 V, OptiMOS T2, DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 30A 23mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPD30N06S4L-23"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "30 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "23 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-16 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.7/2.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "16.1 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS T2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS T2 DPAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPD50N06S4-09"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPD50N06S4-09"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:DPAK_Infineon_PG-TO252-3-313"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd50n06s4-09-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 50 A, 9 mOhm max at 10 V, OptiMOS T2, DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 50A 9mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPD50N06S4-09"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "50 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "9 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2/3/4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "36 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS T2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS T2 DPAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPD50N06S4L-08"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPD50N06S4L-08"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:DPAK_Infineon_PG-TO252-3-313"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd50n06s4l-08-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 50 A, 7.8 mOhm max at 10 V, OptiMOS T2, DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 50A 7.8mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPD50N06S4L-08"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "50 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "7.8 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-16 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.7/2.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "49 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS T2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS T2 DPAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPD50N06S4L-12"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPD50N06S4L-12"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:DPAK_Infineon_PG-TO252-3-313"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd50n06s4l-12-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 50 A, 12 mOhm max at 10 V, OptiMOS T2, DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 50A 12mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPD50N06S4L-12"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "50 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "12 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-16 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.7/2.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "30 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS T2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS T2 DPAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPD90N06S4-04"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPD90N06S4-04"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:DPAK_Infineon_PG-TO252-3-313"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd90n06s4-04-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 90 A, 3.8 mOhm max at 10 V, OptiMOS T2, DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 90A 3.8mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPD90N06S4-04"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "90 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "3.8 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2/3/4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "99 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS T2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS T2 DPAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPD90N06S4-05"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPD90N06S4-05"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:DPAK_Infineon_PG-TO252-3-313"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd90n06s4-05-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 90 A, 5.1 mOhm max at 10 V, OptiMOS T2, DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 90A 5.1mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPD90N06S4-05"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "90 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "5.1 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2/3/4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "62 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS T2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS T2 DPAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPD90N06S4L-05"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPD90N06S4L-05"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:DPAK_Infineon_PG-TO252-3-313"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd90n06s4l-05-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 90 A, 4.6 mOhm max at 10 V, OptiMOS T2, DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 90A 4.6mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPD90N06S4L-05"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "90 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "4.6 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-16 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.7/2.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "83 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS T2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS T2 DPAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPD90N06S4L-06"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPD90N06S4L-06"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:DPAK_Infineon_PG-TO252-3-313"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd90n06s4l-06-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 90 A, 6.3 mOhm max at 10 V, OptiMOS T2, DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 90A 6.3mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPD90N06S4L-06"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "90 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "6.3 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-16 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.7/2.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "58 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS T2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS T2 DPAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPD22N08S2L-50"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPD22N08S2L-50"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:DPAK_Infineon_PG-TO252-3-313"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd22n08s2l-50-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 75 V, 27 A, 50 mOhm max at 10 V, OptiMOS, DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "75V 27A 50mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPD22N08S2L-50"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "75 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "27 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "50 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.6/2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "21 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS DPAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPD30N08S2-22"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPD30N08S2-22"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:DPAK_Infineon_PG-TO252-3-313"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd30n08s2-22-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 75 V, 30 A, 21.5 mOhm max at 10 V, OptiMOS, DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "75V 30A 21.5mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPD30N08S2-22"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "75 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "30 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "21.5 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "3.1 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2.1/3.1/4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "44 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS DPAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPD30N08S2L-21"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPD30N08S2L-21"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:DPAK_Infineon_PG-TO252-3-313"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd30n08s2l-21-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 75 V, 30 A, 20.5 mOhm max at 10 V, OptiMOS, DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "75V 30A 20.5mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPD30N08S2L-21"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "75 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "30 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "20.5 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.6/2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "56 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "DPAK (PG-TO252-3-11)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS DPAK"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -8687,6 +12964,916 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 	)
+	(symbol "IPB80N06S2-09"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPB80N06S2-09"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:D2PAK_Infineon_PG-TO263-3-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipp-b80n06s2-09-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 55 V, 80 A, 8.8 mOhm max at 10 V, OptiMOS, D2PAK (PG-TO263-3-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "55V 80A 8.8mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPB80N06S2-09"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "55 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "80 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "8.8 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2.1/3/4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "60 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "D2PAK (PG-TO263-3-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS D2PAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPB80N06S2-H5"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPB80N06S2-H5"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:D2PAK_Infineon_PG-TO263-3-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipp-b80n06s2-h5-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 55 V, 80 A, 5.2 mOhm max at 10 V, OptiMOS, D2PAK (PG-TO263-3-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "55V 80A 5.2mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPB80N06S2-H5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "55 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "80 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "5.2 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2.1/3/4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "116 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "D2PAK (PG-TO263-3-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS D2PAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPB80N06S2L-06"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPB80N06S2L-06"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:D2PAK_Infineon_PG-TO263-3-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipb80n06s2l-06-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 55 V, 80 A, 6 mOhm max at 10 V, OptiMOS, D2PAK (PG-TO263-3-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "55V 80A 6mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPB80N06S2L-06"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "55 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "80 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "6 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.6/2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "114 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "D2PAK (PG-TO263-3-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS D2PAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPB80N06S2L-07"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPB80N06S2L-07"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:D2PAK_Infineon_PG-TO263-3-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipp-b80n06s2l-07-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 55 V, 80 A, 6.7 mOhm max at 10 V, OptiMOS, D2PAK (PG-TO263-3-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "55V 80A 6.7mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPB80N06S2L-07"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "55 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "80 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "6.7 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.6/2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "95 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "D2PAK (PG-TO263-3-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS D2PAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPB80N06S2L-11"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPB80N06S2L-11"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:D2PAK_Infineon_PG-TO263-3-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipp-b-i80n06s2l-11-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 55 V, 80 A, 10.7 mOhm max at 10 V, OptiMOS, D2PAK (PG-TO263-3-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "55V 80A 10.7mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPB80N06S2L-11"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "55 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "80 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "10.7 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.6/2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "62 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "D2PAK (PG-TO263-3-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS D2PAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPB120N06S4-03"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPB120N06S4-03"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:D2PAK_Infineon_PG-TO263-3-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-i120n06s4-03-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 120 A, 2.8 mOhm max at 10 V, OptiMOS T2, D2PAK (PG-TO263-3-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 120A 2.8mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPB120N06S4-03"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "120 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "2.8 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2/3/4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "125 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "D2PAK (PG-TO263-3-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS T2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS T2 D2PAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPB80N06S4-05"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPB80N06S4-05"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:D2PAK_Infineon_PG-TO263-3-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-i80n06s4-05-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 80 A, 5.4 mOhm max at 10 V, OptiMOS T2, D2PAK (PG-TO263-3-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 80A 5.4mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPB80N06S4-05"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "80 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "5.4 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2/3/4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "62 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "D2PAK (PG-TO263-3-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS T2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS T2 D2PAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPB80N06S4-07"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPB80N06S4-07"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:D2PAK_Infineon_PG-TO263-3-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-i80n06s4-07-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 80 A, 7.1 mOhm max at 10 V, OptiMOS T2, D2PAK (PG-TO263-3-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 80A 7.1mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPB80N06S4-07"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "80 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "7.1 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2/3/4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "43 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "D2PAK (PG-TO263-3-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS T2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS T2 D2PAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPB80N06S4L-07"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPB80N06S4L-07"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:D2PAK_Infineon_PG-TO263-3-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipp-b-i80n06s4l-07-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 80 A, 6.4 mOhm max at 10 V, OptiMOS T2, D2PAK (PG-TO263-3-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 80A 6.4mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPB80N06S4L-07"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "80 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "6.4 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-16 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.7/2.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "58 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "D2PAK (PG-TO263-3-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS T2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS T2 D2PAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPB90N06S4L-04"
+		(extends "Q_NMOS_D2_G1_S3")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPB90N06S4L-04"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:D2PAK_Infineon_PG-TO263-3-2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-i90n06s4l-04-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 90 A, 3.4 mOhm max at 10 V, OptiMOS T2, D2PAK (PG-TO263-3-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 90A 3.4mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPB90N06S4L-04"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "90 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "3.4 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-16 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.7/2.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "133 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:D 3:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "D2PAK (PG-TO263-3-2)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS T2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS T2 D2PAK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
 	(symbol "IPB160N04S2L-03"
 		(extends "Q_NMOS_D4_G1_S2-3-5-6-7")
 		(property "Reference" "Q"
@@ -9411,6 +14598,461 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS T2 D2PAK-7"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IPB180N06S4-H1"
+		(extends "Q_NMOS_D4_G1_S2-3-5-6-7")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IPB180N06S4-H1"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:D2PAK-7_Infineon_PG-TO263-7-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipb180n06s4-h1-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 180 A, 1.7 mOhm max at 10 V, OptiMOS T2, D2PAK-7 (PG-TO263-7-3)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 180A 1.7mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IPB180N06S4-H1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "180 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "1.7 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2/3/4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "208 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:G 2:S 3:S 4:D 5:S 6:S 7:S tab:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "D2PAK-7 (PG-TO263-7-3)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS T2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS T2 D2PAK-7"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IAUZ30N06S5L140"
+		(extends "Q_NMOS_D5_G4_S1")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IAUZ30N06S5L140"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:PQFN-3.3x3.3_Infineon_PG-TSDSON-8-44"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-iauz30n06s5l140-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 30 A, 14 mOhm max at 10 V, OptiMOS 5, PQFN-3.3x3.3 (PG-TSDSON-8-32)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 30A 14mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IAUZ30N06S5L140"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "30 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "14 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-16 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.7/2.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "9.4 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:S 2:S 3:S 4:G 5:D 6:D 7:D 8:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PQFN-3.3x3.3 (PG-TSDSON-8-32)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS 5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 5 PQFN-3.3x3.3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IAUZ40N06S5N105"
+		(extends "Q_NMOS_D5_G4_S1")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IAUZ40N06S5N105"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:PQFN-3.3x3.3_Infineon_PG-TSDSON-8-44"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-iauz40n06s5n105-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 40 A, 10.5 mOhm max at 10 V, OptiMOS 5, PQFN-3.3x3.3 (PG-TSDSON-8-32)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 40A 10.5mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IAUZ40N06S5N105"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "40 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "10.5 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "2.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2.2/2.8/3.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "12.6 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:S 2:S 3:S 4:G 5:D 6:D 7:D 8:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PQFN-3.3x3.3 (PG-TSDSON-8-32)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS 5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 5 PQFN-3.3x3.3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IAUZ40N06S5L050"
+		(extends "Q_NMOS_D5_G4_S1")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IAUZ40N06S5L050"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:PQFN-3.3x3.3_Infineon_PG-TSDSON-8-44"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-iauz40n06s5l050-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 40 A, 5 mOhm max at 10 V, OptiMOS 5, PQFN-3.3x3.3 (PG-TSDSON-8-33)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 40A 5mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IAUZ40N06S5L050"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "40 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "5 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-16 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.7 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.2/1.7/2.2 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "28.2 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:S 2:S 3:S 4:G 5:D 6:D 7:D 8:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PQFN-3.3x3.3 (PG-TSDSON-8-33)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS 5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 5 PQFN-3.3x3.3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "IAUZ40N06S5N050"
+		(extends "Q_NMOS_D5_G4_S1")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IAUZ40N06S5N050"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:PQFN-3.3x3.3_Infineon_PG-TSDSON-8-44"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-iauz40n06s5n050-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 40 A, 5 mOhm max at 10 V, OptiMOS 5, PQFN-3.3x3.3 (PG-TSDSON-8-33)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 40A 5mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "IAUZ40N06S5N050"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "40 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "5 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "2.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "2.2/2.8/3.4 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qg" "23.5 nC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:S 2:S 3:S 4:G 5:D 6:D 7:D 8:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PQFN-3.3x3.3 (PG-TSDSON-8-33)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55..175 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS 5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 5 PQFN-3.3x3.3"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -10404,6 +16046,93 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS TSOP-6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BSL606SN"
+		(extends "Q_NMOS_D1-2-5-6_G3_S4")
+		(property "Reference" "Q"
+			(at 5.715 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "BSL606SN"
+			(at 5.715 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Infineon_MOSFETs:TSOP-6_Infineon_PG-TSOP6-6-6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsl606sn-datasheet-en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "N-channel MOSFET, 60 V, 4.5 A, 60 mOhm max at 10 V, OptiMOS 3, Small Power, TSOP-6 (PG-TSOP6-6-6)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60V 4.5A 60mOhm"
+			(at 5.715 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BSL606SN"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Channel" "N"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vds" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Id" "4.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rds(on)" "60 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs max" "+-20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th)" "1.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vgs(th) min/typ/max" "1.3/1.8/2.3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:D 2:D 3:G 4:S 5:D 6:D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "TSOP-6 (PG-TSOP6-6-6)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Technology" "OptiMOS 3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Features" "Small Power"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Qualification" "Automotive"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "MOSFET transistor N-channel Infineon OptiMOS 3 TSOP-6"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
