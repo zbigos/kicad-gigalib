@@ -1,15 +1,19 @@
 # Nexperia ESD protection diodes
 
-294 parts, all single-line, two-pin. This is the first batch: SOT23, the multi-line arrays, the wafer-level parts and
-the remaining two-pin packages (SOD882-2, SOD882L-1, SOD882LD-1, SOD962C, SOD962D, SOD972-S1, SOD992B) are not in yet. TVS diodes are in `parts/tvs/nexperia`.
+490 parts: 294 single-line two-pin ones and 196 in leaded SOT packages. Not in yet: the multi-line leadless
+packages, the wafer-level parts and the remaining two-pin packages (SOD882-2, SOD882L-1, SOD882LD-1, SOD962C,
+SOD962D, SOD972-S1, SOD992B). TVS diodes are in `parts/tvs/nexperia`.
 
 | Library | Parts |
 |---|---|
 | `Nexperia_ESD_DFN` | 224, DSN0603 and DFN1006 |
 | `Nexperia_ESD_SOD` | 70, SOD323, SC-90 and SC-79 |
+| `Nexperia_ESD_SOT` | 196, SOT23 to SOT666, one symbol per pinout |
 
 All are "Production" in Nexperia's ESD product table. Left out: PESD15VW1ACSF, PESD33VV1ASF and PESD36VV1ASF, whose
-two directions differ and need their own symbol.
+two directions differ and need their own symbol, and BZA408B, whose datasheet here turned out to be another part's.
+
+MMBZ15VA-T is listed as bidirectional in the product table; its datasheet says unidirectional, which is used.
 
 | Footprint | Parts |
 |---|---|
@@ -30,8 +34,17 @@ two directions differ and need their own symbol.
 | `D_SC-90_Nexperia_SOD323F` | 5 |
 | `D_SC-79_Nexperia_SOD523` | 26 |
 | `D_SC-79_Bidirectional_Nexperia_SOD523` | 6 |
+| `D_SOT23_Nexperia_SOT23` | 125 |
+| `D_TSOP6_Nexperia_SOT457` | 27 |
+| `D_SC-70_Nexperia_SOT323` | 13 |
+| `D_SOT665_Nexperia_SOT665` | 9 |
+| `D_SOT143B_Nexperia_SOT143B` | 8 |
+| `D_SOT663_Nexperia_SOT663` | 6 |
+| `D_TSSOP5_Nexperia_SOT353` | 5 |
+| `D_SOT666_Nexperia_SOT666` | 2 |
+| `D_TSSOP6_Nexperia_SOT363` | 1 |
 
-Unidirectional parts have the cathode on pad 1.
+Two-pin unidirectional parts have the cathode on pad 1. SOT pads are numbered as on Nexperia's outline drawings.
 
 ## Where the data comes from
 
@@ -49,12 +62,15 @@ python parts/esd/nexperia/make_models.py    # missing 3D models (needs cadquery-
 ```
 
 **Solder mask.** The SOD962 and SOD962-2 drawings show none (the board's default applies; their paste is a circle).
-The SOD323 and SOD323F drawings show it without a size; 0.05 mm per side is used.
+The SOD323 and SOD323F drawings show it without a size; 0.05 mm per side is used. The SOT353, SOT363, SOT663,
+SOT665 and SOT666 footprints use 0.05 mm, and SOT143B 0.075 mm, where the drawing gives no size.
 
 ## What was checked
 
-- Footprints overlaid on the drawings (within 0.04 mm); courtyard and silk with `tools/check_footprints.py`.
+- Footprints overlaid on the drawings (within 0.04 mm for two-pin, 0.06 mm for SOT); courtyard and silk with `tools/check_footprints.py`.
 - Vrwm and Cd: each value appears somewhere in the part's datasheet; the tables were not compared row by row.
   Ipp and ESD are as the product table has them.
-- Unidirectional parts: the datasheet's pinning table has the cathode on pin 1.
+- Two-pin unidirectional parts: the datasheet's pinning table has the cathode on pin 1.
+- SOT parts: each pinout is read from the datasheet's pinning table by script. Pad numbering compared with the
+  outline drawings. BZA856AVL's Vrwm of 3.3 V is the product table's; its datasheet states no standoff voltage.
 - All symbols and footprints export with KiCad 10. No ERC or netlist. Nothing has been soldered.
