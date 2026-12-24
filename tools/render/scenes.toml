@@ -521,6 +521,14 @@ rows = [
   ["D_DFN1006-3_Nexperia_SOT883-3", "D_DFN1006B-3_Nexperia_SOT883B", "D_XSON6_Nexperia_SOT886"],
 ]
 
+[logic]
+gap = 1.5
+margin = 1.2
+rows = [
+  ["SOIC-20-7.5x12.8_TI_DW0020A", "SSOP-20-5.3x7.2_TI_DB0020A", "TSSOP-20-4.4x6.5_TI_PW0020A"],
+  ["VSSOP-20-3.0x5.1_TI_DGS0020A", "VQFN-20-2.5x4.5_TI_RKS0020C", "X1QFN-20-2.5x3.3_TI_RWP0020A"],
+]
+
 [analog_muxes]
 gap = 1.5
 margin = 1.2

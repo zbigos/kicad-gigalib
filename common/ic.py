@@ -2,7 +2,9 @@
 
 A package is a table of data/*.toml: name, drawing, land (where its land pattern is from), body [x, y], pins, pitch, style
 ("gullwing", "nolead" or "dip"), pad [length, width], row [x, y] (pad centres of the left/right and the top/bottom row, from the
-middle), pad1 the length of pin 1's pad if it differs, and for the model z, foot, lead_w and span, t, lead_z or side. ep [w, h] is the thermal pad, with vias and paste.
+middle), pad1 the length of pin 1's pad if it differs,
+sides [n, m] the pins on the left/right and on the top/bottom if they differ, top_first how many pins on top are
+numbered before the left row, and for the model z, foot, lead_w and span, t, lead_z or side. ep [w, h] is the thermal pad, with vias and paste.
 A symbol is a list of pins: [numbers, name, type, side "L" "R" "T" "B", place]. The first number is shown, the others are stacked
 behind it. The place is a row on the left and right, and a distance from the middle in 2.54 mm on top and at the bottom.
 The writers need the standard library only, build_model needs cadquery-ocp.
@@ -75,14 +77,16 @@ def pads_of(p: dict) -> list[dict]:
     """Pins counter-clockwise from the top left. Packages with two rows have them on the left and right."""
     n, e, (length, width) = p["pins"], p["pitch"], p["pad"]
     x, y = p["row"] if len(p["row"]) > 1 else (p["row"][0], None)
-    side = n // (2 if y is None else 4)
-    at = [round((i - (side - 1) / 2) * e, 4) for i in range(side)]
+    side, end = p.get("sides", (n // (2 if y is None else 4),) * 2)
+    at, across = ([round((i - (k - 1) / 2) * e, 4) for i in range(k)] for k in (side, end))
     rows = [(-x, a, length, width) for a in at]
     if y is not None:
-        rows += [(a, y, width, length) for a in at]
+        rows += [(a, y, width, length) for a in across]
     rows += [(x, -a, length, width) for a in at]
     if y is not None:
-        rows += [(-a, -y, width, length) for a in at]
+        rows += [(-a, -y, width, length) for a in across]
+    shift = p.get("top_first", 0)                   # so many pins of the top row come before the left one
+    rows = rows[n - shift:] + rows[:n - shift]
     pads = [{"num": str(i), "x": a, "y": b, "w": w, "h": h} for i, (a, b, w, h) in enumerate(rows, 1)]
     if "pad1" in p:                                 # same outer end, so it only grows towards the middle
         pads[0] |= {"x": round(pads[0]["x"] + (p["pad1"] - length) / 2, 4), "w": p["pad1"]}
