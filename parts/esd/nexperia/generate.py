@@ -119,6 +119,15 @@ def footprint(package: str, p: dict, bi: bool) -> str:
         for x in (x0, x1):
             n = min(ay, y1 - half - gap) if shared and x == x0 else ay
             arms.append(("L", (x, y), (x, y + s * n)))
+    for side in (-1, 1):                                  # a lone lead (SOT23): its two corners close in on it
+        lone = [r for r in metal if (r[0] + r[2]) * side > 0]
+        if p.get("leaded") and len(lone) == 1:
+            x, clear = side * x1, g.SILK_CLEAR + sw / 2 + 0.01
+            ya, yb = lone[0][1] - clear, lone[0][3] + clear
+            n = min(ay, 0.3 * (yb - ya))                  # leaves a gap between the two
+            arms = [a for a in arms if a[1][0] != x]
+            for y, s in ((ya, 1), (yb, -1)):
+                arms += [("L", (x, y), (x - side * ax, y)), ("L", (x, y), (x, y + s * n))]
     silk = "".join(g.draw(g.clip_path([a], keep, min_len=0.04), "F.SilkS", sw) for a in arms)
     ring = [(bx0, by0), (bx1, by0), (bx1, by1), (bx0, by1)]
     fab = "".join(g.line(*a, *b, "F.Fab", g.FAB_W) for a, b in zip(ring, ring[1:] + ring[:1]))
