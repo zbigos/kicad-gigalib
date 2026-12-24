@@ -52,6 +52,12 @@ TABLES = {
     "Regulators": ("U_LDO_", ["Vout", "Iout", "Vin max", "Package"],
                    ["Function", "Vout", "Vin min", "Vin max", "Iout", "Accuracy", "Dropout", "Iq", "Noise", "PSRR",
                     "Package", "Pinout", "Operating temperature", "Series"]),
+    "OpAmps": ("U_OPA_", ["Channels", "GBW", "Noise", "Package"],
+               ["Function", "Channels", "GBW", "Noise", "Vin min", "Vin max", "Rail to rail", "Package", "Pinout",
+                "Operating temperature", "Series"]),
+    "References": ("U_REF_", ["Vout", "Accuracy", "Temperature coefficient", "Package"],
+                   ["Function", "Vout", "Accuracy", "Temperature coefficient", "Vin max", "Iout", "Package", "Pinout",
+                    "Operating temperature", "Series"]),
     "Flash": ("U_Flash_", ["Capacity", "Package", "Quad enable", "Manufacturer"],
               ["Function", "Capacity", "Vin min", "Vin max", "Package", "Quad enable", "Pinout",
                "Operating temperature", "Series"]),
@@ -166,7 +172,7 @@ def main() -> None:
                         f'VALUES ({", ".join("?" * len(keys))})', [rec[k] for k in keys])
         order = {"Inductors": "L_uH", "Resistors": "R_ohm", "Regulators": "MPN", "Spacers": "MPN",
                  "SfpCages": "MPN", "SfpConnectors": "MPN",
-                 "LEDs": "MPN", "FerriteBeads": "MPN", "Crystals": "F_Hz", "Oscillators": "F_Hz"}.get(table, "C_F")
+                 "LEDs": "MPN", "OpAmps": "MPN", "References": "MPN", "FerriteBeads": "MPN", "Crystals": "F_Hz", "Oscillators": "F_Hz"}.get(table, "C_F")
         con.execute(f'CREATE INDEX "{table}_order" ON "{table}" ("{order}")')
 
         def field(col, visible=False, chooser_col=False, name=None):

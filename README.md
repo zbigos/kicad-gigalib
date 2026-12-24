@@ -17,6 +17,8 @@ and 3D model filled in.
 | [Power inductors](parts/inductors/abracon/) | Abracon | AOTA-B201610S3R3-101-T, polarized, 3.3 uH; 0806 | 1 | 1 |
 | [Ferrite beads](parts/ferrites/murata/) | Murata | High-current BLM15PX, BLM18S, BLM21S, BLM31K/S, BLM41PG, BLE32P/S; 12 to 1000 Ohm, up to 20 A; 0402 to 1806 | 140 | 10 |
 | [LDOs](parts/ldo/ti/) | Texas Instruments | TPS7A20, TLV767, TLV1117, LM1117, LM3480; negative: TPS7A30, TPS7A33, TPS723, LM2991 | 225 | 17 |
+| [Op amps](parts/opamp/ti/) | Texas Instruments | OPAx350, OPAx376, TLV900x | 53 | 12 |
+| [Voltage references](parts/reference/ti/) | Texas Instruments | REF30, REF34, REF50 | 100 | 4 |
 | [MOSFETs](parts/mosfets/infineon/) | Infineon | OptiMOS, SIPMOS and small signal; P-channel 20 to 250 V, N-channel 15 to 75 V, industrial and automotive; SOT-323 to D2PAK | 442 | 42 |
 | [MOSFETs](parts/mosfets/nexperia/) | Nexperia | LFPAK33, 56 and 88; mostly N-channel, 20 to 200 V | 187 | 5 |
 | [Crystals](parts/crystals/abracon/) | Abracon | ABM8, ABM81, ABM82 (3.2 x 2.5 mm) and ABM10 (2.5 x 2.0 mm); 12 to 114.285 MHz | 258 | 5 |

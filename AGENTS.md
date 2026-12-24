@@ -25,6 +25,8 @@ python parts/polymer/panasonic/generate.py
 python parts/inductors/vishay/generate.py
 python parts/ferrites/murata/generate.py
 python parts/ldo/ti/generate.py
+python parts/opamp/ti/generate.py
+python parts/reference/ti/generate.py
 python parts/crystals/abracon/generate.py
 python parts/oscillators/abracon/generate.py
 python parts/mosfets/infineon/generate.py
