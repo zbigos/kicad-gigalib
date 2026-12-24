@@ -41,9 +41,11 @@ and 3D model filled in.
 | [Resistors](parts/resistors/panasonic/) | Panasonic | ERJ thick film: general, precision, anti-sulfur, current sense, wide terminal; 01005 to 2512 | 18,213 | 26 |
 | [Schottky diodes](parts/schottky/nexperia/) | Nexperia | Single, dual and quad Schottky diodes and rectifiers from DSN0603 to CFP15B | 796 | 31 |
 | [Spacers](parts/spacers/wurth/) | Wurth Elektronik | WA-SMST and WA-SMSA SMT spacers, through hole and M3 / M4 | 158 | 85 |
+| [Switching diodes](parts/switching/nexperia/) | Nexperia | Single, dual, triple and quad switching diodes, from DFN1006 to SOT457 | 187 | 23 |
 | [TVS diodes](parts/tvs/nexperia/) | Nexperia | SMA, SMB, SMC and CFP from 3.3 to 220 V standoff, plus small DFN and DSN parts | 935 | 17 |
 | [USB bridge](parts/usb/ftdi/) | FTDI | FT232H, USB 2.0 Hi-Speed to FIFO, UART, JTAG; LQFP-48, VQFN-48 | 4 | 2 |
 | [USB PD controller](parts/usb/ti/) | Texas Instruments | TPS25730S, sink up to 20 V 5 A set by resistors | 1 | 1 |
+| [Zener diodes](parts/zener/nexperia/) | Nexperia | Single and dual Zener diodes, 1.8 to 100 V, from DFN1006 to SOT223 | 3,505 | 16 |
 <!-- end of table -->
 
 Each vendor folder has a README on what is in it, where the data came from, how
