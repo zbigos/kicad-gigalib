@@ -111,6 +111,8 @@ def build(package: str, p: dict, mpn: str = "") -> list:
     out = []
     for shape, colour in solids:
         b = bbox([shape])
+        if p.get("unmark") and colour and colour[0] > colour[2] + 0.1:     # red marks drawn on the top face
+            continue
         if shape in plastic or all(b[i] > inner[i] + 0.02 and b[i + 3] < inner[i + 3] - 0.02 for i in range(3)):
             continue                                   # die and clip inside the plastic: never seen
         out.append((BRepBuilderAPI_Transform(shape, place, True).Shape(), TIN))

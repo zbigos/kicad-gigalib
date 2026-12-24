@@ -1,34 +1,51 @@
 mpn,package,channel,vds_V,rds_on_mOhm,rds_on_at_V,id_A,qg_nC,qg_at_V,vgs_max_V,vgs_min_V,vgsth_min_V,vgsth_typ_V,vgsth_max_V,qualification,temp_C,pinout,datasheet
 2N7002,SOT23,N,60,5000,10,0.3,,,30,-30,1,2,2.5,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/2N7002.pdf
+2N7002BKV,SOT666,N,60,1600,10,0.34,0.5,4.5,20,-20,1.1,1.6,2.1,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1,https://assets.nexperia.com/documents/data-sheet/2N7002BKV.pdf
 2N7002NXAK,SOT23,N,60,4500,10,0.3,0.33,4.5,20,-20,1.1,1.6,2.1,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/2N7002NXAK.pdf
 2N7002NXBK,SOT23,N,60,2800,10,0.33,1,10,20,-20,1.1,1.6,2.1,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/2N7002NXBK.pdf
+2N7002PV,SOT666,N,60,1600,10,0.35,0.6,4.5,20,-20,1.1,1.75,2.4,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1,https://assets.nexperia.com/documents/data-sheet/2N7002PV.pdf
 BSH103BK,SOT23,N,30,270,4.5,1,0.8,4.5,12,-12,0.75,1,1.25,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/BSH103BK.pdf
 BSH111BK,SOT23,N,55,4000,4.5,0.335,0.5,4.5,10,-10,0.6,1,1.3,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/BSH111BK.pdf
 BSN20BK,SOT23,N,60,2800,10,0.33,0.49,4.5,20,-20,0.6,1,1.4,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/BSN20BK.pdf
 BSS84AKMB,SOT883B,P,50,7500,10,0.23,,,20,-20,-1.1,-1.6,-2.1,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/BSS84AKMB.pdf
+BSS84AKV,SOT666,P,50,7500,10,0.17,0.26,5,20,-20,1.1,1.6,2.1,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1,https://assets.nexperia.com/documents/data-sheet/BSS84AKV.pdf
+NX1029X,SOT666,N/P,60/50,1600/7500,10,0.33/0.17,0.5/0.26,4.5/5,20,-20,1.1,1.6,2.1,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1,https://assets.nexperia.com/documents/data-sheet/NX1029X.pdf
 NX138AK,SOT23,N,60,4500,10,0.19,0.9,10,20,-20,0.8,1.1,1.5,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX138AK.pdf
 NX138AKH,SOT8001,N,60,4200,10,0.26,0.4,10,20,-20,0.8,1.1,1.5,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX138AKH.pdf
 NX138AKM,SOT883,N,60,4200,10,0.27,0.4,10,20,-20,0.8,1.1,1.5,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX138AKM.pdf
+NX138AKS,SOT363-3,N,60,4500,10,0.17,0.9,10,20,-20,0.8,1.1,1.5,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1,https://assets.nexperia.com/documents/data-sheet/NX138AKS.pdf
 NX138BK,SOT23,N,60,3500,10,0.33,0.49,4.5,20,-20,0.5,1,1.5,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX138BK.pdf
 NX138BKH,SOT8001,N,60,2300,10,0.38,0.5,10,20,-20,0.5,1,1.5,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX138BKH.pdf
 NX138BKM,SOT883,N,60,2300,10,0.38,0.5,10,20,-20,0.5,1,1.5,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX138BKM.pdf
+NX138BKS,SOT363-3,N,60,3500,10,0.33,0.5,10,20,-20,0.5,1,1.5,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1,https://assets.nexperia.com/documents/data-sheet/NX138BKS.pdf
 NX138BKW,SOT323,N,60,3500,10,0.33,0.5,10,20,-20,0.5,1,1.5,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX138BKW.pdf
+NX3008CBKV,SOT666,N/P,30,1400/4100,4.5,0.4/0.22,0.52/0.55,4.5,8,-8,0.6,0.9,1.1,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1,https://assets.nexperia.com/documents/data-sheet/NX3008CBKV.pdf
+NX3008NBKV,SOT666,N,30,1400,4.5,0.4,0.52,4.5,8,-8,0.6,0.9,1.1,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1,https://assets.nexperia.com/documents/data-sheet/NX3008NBKV.pdf
 NX3008PBK,SOT23,P,30,4100,4.5,0.23,0.55,4.5,8,-8,-0.6,-0.9,-1.1,Automotive,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX3008PBK.pdf
+NX3008PBKV,SOT666,P,30,4100,4.5,0.22,0.55,4.5,8,-8,0.6,0.9,1.1,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1,https://assets.nexperia.com/documents/data-sheet/NX3008PBKV.pdf
 NX3020NAK,SOT23,N,30,4500,10,0.2,0.34,4.5,20,-20,0.8,1.2,1.5,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX3020NAK.pdf
+NX3020NAKS,SOT363-3,N,30,4500,10,0.18,0.34,4.5,20,-20,0.8,1.2,1.5,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1,https://assets.nexperia.com/documents/data-sheet/NX3020NAKS.pdf
+NX3020NAKV,SOT666,N,30,4500,10,0.2,0.34,4.5,20,-20,0.8,1.2,1.4,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1,https://assets.nexperia.com/documents/data-sheet/NX3020NAKV.pdf
 NX3020NAKW,SOT323,N,30,4500,10,0.18,0.34,4.5,20,-20,0.8,1.2,1.5,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX3020NAKW.pdf
 NX5008NBKH,SOT8001,N,50,2800,4.5,0.35,0.47,4.5,8,-8,0.4,0.7,0.9,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX5008NBKH.pdf
 NX5008NBKM,SOT883,N,50,2800,4.5,0.35,0.47,4.5,8,-8,0.4,0.7,0.9,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX5008NBKM.pdf
 NX5020UNBK,SOT23,N,50,1800,10,0.68,0.6,10,20,-20,0.5,0.7,0.95,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX5020UNBK.pdf
+NX5020UNBKS,SOT363-3,N,50,1800,10,0.48,0.6,10,20,-20,0.5,0.7,0.95,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1,https://assets.nexperia.com/documents/data-sheet/NX5020UNBKS.pdf
 NX5020UNBKW,SOT323,N,50,1800,10,0.64,0.6,10,20,-20,0.5,0.7,0.95,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX5020UNBKW.pdf
 NX6008NBK,SOT23,N,60,2800,4.5,0.27,0.5,4.5,8,-8,0.4,0.6,0.9,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX6008NBK.pdf
+NX6008NBKS,SOT363-3,N,60,2700,4.5,0.22,0.46,4.5,8,-8,0.4,0.6,0.9,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1,https://assets.nexperia.com/documents/data-sheet/NX6008NBKS.pdf
 NX6008NBKW,SOT323,N,60,2800,4.5,0.25,0.4,4.5,8,-8,0.4,0.6,0.9,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX6008NBKW.pdf
+NX6020CAKS,SOT363-3,N/P,60/50,4500/7500,10,0.17/0.16,0.33/0.26,4.5/5,20,-20,1.1,1.6,2.1,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1,https://assets.nexperia.com/documents/data-sheet/NX6020CAKS.pdf
 NX7002AK,SOT23,N,60,4500,10,0.3,0.33,4.5,20,-20,1.1,1.6,2.1,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX7002AK.pdf
+NX7002AKS,SOT363-3,N,60,4500,10,0.17,0.33,4.5,20,-20,1.1,1.6,2.1,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1,https://assets.nexperia.com/documents/data-sheet/NX7002AKS.pdf
 NX7002AKW,SOT323,N,60,4500,10,0.17,0.33,4.5,20,-20,1.1,1.6,2.1,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX7002AKW.pdf
 NX7002BK,SOT23,N,60,2800,10,0.33,1,10,20,-20,1.1,1.6,2.1,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX7002BK.pdf
 NX7002BKH,SOT8001,N,60,2800,10,0.35,0.55,10,20,-20,1.1,1.6,2.1,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX7002BKH.pdf
 NX7002BKM,SOT883,N,60,2800,10,0.35,1,10,20,-20,1.1,1.6,2.1,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX7002BKM.pdf
 NX7002BKMB,SOT883B,N,60,2800,10,0.35,1,10,20,-20,1.1,1.6,2.1,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX7002BKMB.pdf
+NX7002BKS,SOT363-3,N,60,2800,10,0.33,1,10,20,-20,1.1,1.6,2.1,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1,https://assets.nexperia.com/documents/data-sheet/NX7002BKS.pdf
 NX7002BKW,SOT323,N,60,2800,10,0.33,1,10,20,-20,1.1,1.6,2.1,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX7002BKW.pdf
+NX7002BKXB,SOT1216,N,60,2800,10,0.33,1,10,20,-20,1.1,1.6,2.1,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1 7:D1 8:D2,https://assets.nexperia.com/documents/data-sheet/NX7002BKXB.pdf
 NX7005BK,SOT23,N,60,2800,10,0.33,1,10,30,-30,1.1,1.6,2.1,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NX7005BK.pdf
 NXV100XP,SOT23,P,30,140,4.5,1.5,4.2,4.5,12,-12,-0.5,-0.6,-0.9,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NXV100XP.pdf
 NXV40UN,SOT23,N,20,50,4.5,2.5,6,4.5,8,-8,0.45,0.7,0.95,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/NXV40UN.pdf
@@ -44,10 +61,35 @@ PHB29N08T,SOT404,N,75,50,11,27,19,10,30,-30,3,4,5,,-55..175,1:G 2:D 3:S tab:D,ht
 PHB32N06LT,SOT404,N,60,37,10,34,17,5,15,-15,1,1.5,2,,-55..175,1:G 2:D 3:S tab:D,https://assets.nexperia.com/documents/data-sheet/PHB32N06LT.pdf
 PHB45NQ10T,SOT404,N,100,25,10,47,61,10,20,-20,2,3,4,,-55..175,1:G 2:D 3:S tab:D,https://assets.nexperia.com/documents/data-sheet/PHB45NQ10T.pdf
 PHB47NQ10T,SOT404,N,100,28,10,47,66,10,20,-20,2,3,4,,-55..175,1:G 2:D 3:S tab:D,https://assets.nexperia.com/documents/data-sheet/PHB47NQ10T.pdf
+PMCPB5530X,SOT1118,N/P,20,34/70,4.5,5.3/4.5,14.4/8.1,4.5/5,12,-12,0.4/0.47,0.65,0.9,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1 7:D1 8:D2,https://assets.nexperia.com/documents/data-sheet/PMCPB5530X.pdf
+PMCXB1000UE,SOT1216,N/P,30,670/1400,4.5,0.59/0.41,0.6/0.7,4.5,8,-8,0.45,0.7,0.95,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1 7:D1 8:D2,https://assets.nexperia.com/documents/data-sheet/PMCXB1000UE.pdf
+PMCXB290UE,SOT1216,N/P,20,320/770,4.5,3.5/2.3,0.6,4.5,8,-8,0.45,0.7,1,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1 7:D1 8:D2,https://assets.nexperia.com/documents/data-sheet/PMCXB290UE.pdf
+PMCXB900UE,SOT1216,N/P,20,620/1400,4.5,0.6/0.5,0.4/1.19,4.5,8,-8,0.45,0.7,0.95,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1 7:D1 8:D2,https://assets.nexperia.com/documents/data-sheet/PMCXB900UE.pdf
+PMCXB900UEL,SOT1216,N/P,20,620/1400,4.5,0.6/0.5,0.4/1.19,4.5,8,-8,0.45,0.7,0.95,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1 7:D1 8:D2,https://assets.nexperia.com/documents/data-sheet/PMCXB900UEL.pdf
+PMDPB30XN,SOT1118,N,20,40,4.5,5.3,14.4,4.5,12,-12,0.4,0.65,0.9,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1 7:D1 8:D2,https://assets.nexperia.com/documents/data-sheet/PMDPB30XN.pdf
+PMDPB55XP,SOT1118,P,20,70,4.5,4.5,16.5,5,12,-12,0.47,0.65,0.9,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1 7:D1 8:D2,https://assets.nexperia.com/documents/data-sheet/PMDPB55XP.pdf
+PMDPB58UPE,SOT1118,P,20,67,4.5,4.5,6.3,4.5,8,-8,0.45,0.7,0.95,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1 7:D1 8:D2,https://assets.nexperia.com/documents/data-sheet/PMDPB58UPE.pdf
+PMDPB70XP,SOT1118,P,30,87,4.5,3.8,5.2,5,12,-12,0.45,0.7,1,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1 7:D1 8:D2,https://assets.nexperia.com/documents/data-sheet/PMDPB70XP.pdf
+PMDPB70XPE,SOT1118,P,20,79,4.5,4.2,5,4.5,12,-12,0.75,1,1.25,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1 7:D1 8:D2,https://assets.nexperia.com/documents/data-sheet/PMDPB70XPE.pdf
+PMDPB80XP,SOT1118,P,20,102,4.5,3.7,5.7,4.5,12,-12,0.4,0.6,1,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1 7:D1 8:D2,https://assets.nexperia.com/documents/data-sheet/PMDPB80XP.pdf
+PMDPB85UPE,SOT1118,P,20,103,4.5,3.7,5.4,4.5,8,-8,0.45,0.7,0.95,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1 7:D1 8:D2,https://assets.nexperia.com/documents/data-sheet/PMDPB85UPE.pdf
+PMDPB95XNE2,SOT1118,N,30,99,4.5,3,2.9,4.5,12,-12,0.75,1,1.25,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1 7:D1 8:D2,https://assets.nexperia.com/documents/data-sheet/PMDPB95XNE2.pdf
+PMDT290UCE,SOT666,N/P,20,380/850,4.5,0.8/0.55,0.45/0.76,4.5,8,-8,0.5,0.75/0.8,0.95/1.3,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1,https://assets.nexperia.com/documents/data-sheet/PMDT290UCE.pdf
+PMDT290UNE,SOT666,N,20,380,4.5,0.8,0.45,4.5,8,-8,0.5,0.75,0.95,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1,https://assets.nexperia.com/documents/data-sheet/PMDT290UNE.pdf
+PMDT670UPE,SOT666,P,20,850,4.5,0.55,0.76,4.5,8,-8,0.5,0.8,1.3,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1,https://assets.nexperia.com/documents/data-sheet/PMDT670UPE.pdf
+PMDXB1200UPE,SOT1216,P,30,1400,4.5,0.41,0.7,4.5,8,-8,0.45,0.7,0.95,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1 7:D1 8:D2,https://assets.nexperia.com/documents/data-sheet/PMDXB1200UPE.pdf
+PMDXB290UNE,SOT1216,N,20,320,4.5,3.5,0.6,4.5,8,-8,0.5,0.7,1,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1 7:D1 8:D2,https://assets.nexperia.com/documents/data-sheet/PMDXB290UNE.pdf
+PMDXB550UNE,SOT1216,N,30,670,4.5,0.59,0.6,4.5,8,-8,0.45,0.7,0.95,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1 7:D1 8:D2,https://assets.nexperia.com/documents/data-sheet/PMDXB550UNE.pdf
+PMDXB590UPE,SOT1216,P,20,770,4.5,2.3,0.6,4.5,8,-8,0.45,0.7,1,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1 7:D1 8:D2,https://assets.nexperia.com/documents/data-sheet/PMDXB590UPE.pdf
+PMDXB600UNE,SOT1216,N,20,620,4.5,0.6,0.4,4.5,8,-8,0.45,0.7,0.95,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1 7:D1 8:D2,https://assets.nexperia.com/documents/data-sheet/PMDXB600UNE.pdf
+PMDXB600UNEL,SOT1216,N,20,620,4.5,0.6,0.4,4.5,8,-8,0.45,0.7,0.95,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1 7:D1 8:D2,https://assets.nexperia.com/documents/data-sheet/PMDXB600UNEL.pdf
+PMDXB950UPE,SOT1216,P,20,1400,4.5,0.5,1.19,4.5,8,-8,0.45,0.7,0.95,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1 7:D1 8:D2,https://assets.nexperia.com/documents/data-sheet/PMDXB950UPE.pdf
+PMDXB950UPEL,SOT1216,P,20,1400,4.5,0.5,1.19,4.5,8,-8,0.45,0.7,0.95,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1 7:D1 8:D2,https://assets.nexperia.com/documents/data-sheet/PMDXB950UPEL.pdf
 PMF170XP,SOT323,P,20,200,4.5,1,2.6,4.5,12,-12,-0.65,-0.9,-1.15,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/PMF170XP.pdf
 PMF250XNE,SOT323,N,30,254,4.5,1,1.05,4.5,12,-12,0.75,1,1.25,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/PMF250XNE.pdf
 PMF63UNE,SOT323,N,20,65,4.5,2.2,3.9,4.5,8,-8,0.45,0.7,1,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/PMF63UNE.pdf
 PMG85XP,SOT363-3,P,20,115,4.5,2,4.8,4.5,12,-12,-0.65,-0.9,-1.15,,-55..150,1:D 2:D 3:G 4:S 5:D 6:D,https://assets.nexperia.com/documents/data-sheet/PMG85XP.pdf
+PMGD175XNE,SOT363-3,N,30,252,4.5,0.95,1.05,4.5,12,-12,0.75,1,1.25,,-55..150,1:S1 2:G1 3:D2 4:S2 5:G2 6:D1,https://assets.nexperia.com/documents/data-sheet/PMGD175XNE.pdf
 PMH1200UPE,SOT8001,P,30,1600,4.5,0.52,,,10,-10,-0.45,-0.7,-0.95,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/PMH1200UPE.pdf
 PMH550UNE,SOT8001,N,30,670,4.5,0.77,,,8,-8,0.45,0.7,0.95,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/PMH550UNE.pdf
 PMH600UNE,SOT8001,N,20,620,4.5,0.8,0.29,4.5,8,-8,0.45,0.7,0.95,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/PMH600UNE.pdf
@@ -180,21 +222,28 @@ PMZB950UPE,SOT883B,P,20,1400,4.5,0.5,1.19,4.5,8,-8,-0.45,-0.7,-0.95,,-55..150,1:
 PMZB950UPEL,SOT883B,P,20,1400,4.5,0.5,1.19,4.5,8,-8,-0.45,-0.7,-0.95,,-55..150,1:G 2:S 3:D,https://assets.nexperia.com/documents/data-sheet/PMZB950UPEL.pdf
 PSMN010-80YL,SOT669,N,80,10,10,84,84.7,10,20,-20,1.4,1.7,2.1,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN010-80YL.pdf
 PSMN011-30YLC,SOT669,N,30,11.6,10,37,10.3,10,20,-20,1.05,1.57,1.95,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN011-30YLC.pdf
+PSMN011-60HL,SOT1205,N,60,10.7,10,35,24.5,5,10,-10,1.4,1.7,2.1,,-55..175,1:S1 2:G1 3:S2 4:G2 5:D2 6:D2 7:D1 8:D1,https://assets.nexperia.com/documents/data-sheet/PSMN011-60HL.pdf
 PSMN011-60ML,SOT1210,N,60,11.3,10,61,37.2,10,20,-20,1.3,1.7,2.15,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN011-60ML.pdf
 PSMN011-60MS,SOT1210,N,60,11.3,10,61,23,10,20,-20,2.3,3,4,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN011-60MS.pdf
 PSMN011-80YS,SOT669,N,80,11,10,67,45,10,20,-20,2,3,4,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN011-80YS.pdf
 PSMN012-100YL,SOT669,N,100,11.9,10,85,118,10,20,-20,1.4,1.7,2.1,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN012-100YL.pdf
 PSMN012-100YS,SOT669,N,100,12,10,60,64,10,20,-20,2,3,4,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN012-100YS.pdf
 PSMN012-100YSF,SOT669,N,100,11.8,10,65,29,10,20,-20,2,3,4,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN012-100YSF.pdf
+PSMN012-60HL,SOT1205,N,60,11.2,10,40,22.4,5,10,-10,1.4,1.7,2.1,,-55..175,1:S1 2:G1 3:S2 4:G2 5:D2 6:D2 7:D1 8:D1,https://assets.nexperia.com/documents/data-sheet/PSMN012-60HL.pdf
 PSMN012-60MS,SOT1210,N,60,12,10,53,24.8,10,20,-20,2.4,3,4,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN012-60MS.pdf
 PSMN012-60YS,SOT669,N,60,11.1,10,59,28.4,10,20,-20,2,3,4,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN012-60YS.pdf
 PSMN012-80BS,SOT404,N,80,11,10,74,43,10,20,-20,2,3,4,,-55..175,1:G 2:D 3:S tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN012-80BS.pdf
 PSMN013-100YSE,SOT669,N,100,13,10,82,75,10,20,-20,2,3,4,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN013-100YSE.pdf
 PSMN013-30MLC,SOT1210,N,30,13.6,10,39,8,10,20,-20,1.3,1.66,1.95,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN013-30MLC.pdf
 PSMN013-30YLC,SOT669,N,30,13.6,10,32,8.3,10,20,-20,1.05,1.68,1.95,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN013-30YLC.pdf
+PSMN013-40VLD,SOT1205,N,40,13.6,10,42,7.3,5,20,-20,1.5,1.85,2.2,,-55..175,1:S2 2:G2 3:S1 4:G1 5:D1 6:D1 7:S1/D2 8:S1/D2,https://assets.nexperia.com/documents/data-sheet/PSMN013-40VLD.pdf
+PSMN013-60HL,SOT1205,N,60,11.2,10,40,22.4,5,10,-10,1.4,1.7,2.1,,-55..175,1:S1 2:G1 3:S2 4:G2 5:D2 6:D2 7:D1 8:D1,https://assets.nexperia.com/documents/data-sheet/PSMN013-60HL.pdf
+PSMN013-60HS,SOT1205,N,60,10,10,40,30.1,10,20,-20,2.4,3,4,,-55..175,1:S1 2:G1 3:S2 4:G2 5:D2 6:D2 7:D1 8:D1,https://assets.nexperia.com/documents/data-sheet/PSMN013-60HS.pdf
 PSMN013-60YL,SOT669,N,60,13,10,53,33.2,10,20,-20,1.4,1.7,2.1,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN013-60YL.pdf
 PSMN013-80YS,SOT669,N,80,12.9,10,60,37,10,20,-20,2,3,4,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN013-80YS.pdf
+PSMN014-40HLD,SOT1205,N,40,13.6,10,42,13,10,20,-20,1.5,1.85,2.2,,-55..175,1:S1 2:G1 3:S2 4:G2 5:D2 6:D2 7:D1 8:D1,https://assets.nexperia.com/documents/data-sheet/PSMN014-40HLD.pdf
 PSMN014-40YS,SOT669,N,40,14,10,46,12,10,20,-20,2,3,4,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN014-40YS.pdf
+PSMN014-60HS,SOT1205,N,60,14,10,30,23.6,10,20,-20,2.4,3,4,,-55..175,1:S1 2:G1 3:S2 4:G2 5:D2 6:D2 7:D1 8:D1,https://assets.nexperia.com/documents/data-sheet/PSMN014-60HS.pdf
 PSMN014-80YL,SOT669,N,80,14,10,62,56.9,10,20,-20,1.4,1.7,2.1,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN014-80YL.pdf
 PSMN015-100YL,SOT669,N,100,14.7,10,69,86.3,10,20,-20,1.4,1.7,2.1,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN015-100YL.pdf
 PSMN015-100YSF,SOT669,N,100,15.5,10,55,24,10,20,-20,2,3,4,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN015-100YSF.pdf
@@ -208,15 +257,21 @@ PSMN019-100YL,SOT669,N,100,18,10,56,72.4,10,20,-20,1.4,1.7,2.1,,-55..175,1:S 2:S
 PSMN020-100YS,SOT669,N,100,20.5,10,43,41,10,20,-20,2,3,4,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN020-100YS.pdf
 PSMN020-30MLC,SOT1210,N,30,18.1,10,31.8,9.5,10,20,-20,1.05,1.62,1.95,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN020-30MLC.pdf
 PSMN021-100YL,SOT669,N,100,21.5,10,49,65.6,10,20,-20,1.4,1.7,2.1,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN021-100YL.pdf
+PSMN025-100HS,SOT1205,N,100,24.5,10,29.5,38.1,10,20,-20,2.4,3,4,,-55..175,1:S1 2:G1 3:S2 4:G2 5:D2 6:D2 7:D1 8:D1,https://assets.nexperia.com/documents/data-sheet/PSMN025-100HS.pdf
 PSMN025-80YL,SOT669,N,80,25,10,37,34.3,10,20,-20,1.4,1.7,2.1,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN025-80YL.pdf
 PSMN026-80YS,SOT669,N,80,27.5,10,34,20,10,20,-20,2,3,4,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN026-80YS.pdf
+PSMN028-100HS,SOT1205,N,100,27.5,10,29,34,10,20,-20,2.4,3,4,,-55..175,1:S1 2:G1 3:S2 4:G2 5:D2 6:D2 7:D1 8:D1,https://assets.nexperia.com/documents/data-sheet/PSMN028-100HS.pdf
 PSMN028-100YS,SOT669,N,100,27.5,10,42,33,10,20,-20,2,3,4,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN028-100YS.pdf
+PSMN029-100HL,SOT1205,N,100,27,10,30,29.6,5,10,-10,1.4,1.7,2.1,,-55..175,1:S1 2:G1 3:S2 4:G2 5:D2 6:D2 7:D1 8:D1,https://assets.nexperia.com/documents/data-sheet/PSMN029-100HL.pdf
 PSMN030-60YS,SOT669,N,60,24.7,10,29,13,10,20,-20,2,3,4,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN030-60YS.pdf
+PSMN033-100HL,SOT1205,N,100,31,10,26,27.3,5,10,-10,1.4,1.7,2.1,,-55..175,1:S1 2:G1 3:S2 4:G2 5:D2 6:D2 7:D1 8:D1,https://assets.nexperia.com/documents/data-sheet/PSMN033-100HL.pdf
 PSMN034-100BS,SOT404,N,100,34.5,10,32,23.8,10,20,-20,2,3,4,,-55..175,1:G 2:D 3:S tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN034-100BS.pdf
+PSMN038-100HS,SOT1205,N,100,37.6,10,21.4,25.9,10,20,-20,2.4,3,4,,-55..175,1:S1 2:G1 3:S2 4:G2 5:D2 6:D2 7:D1 8:D1,https://assets.nexperia.com/documents/data-sheet/PSMN038-100HS.pdf
 PSMN038-100YL,SOT669,N,100,37.5,10,30,39.2,10,20,-20,1.4,1.7,2.1,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN038-100YL.pdf
 PSMN039-100YS,SOT669,N,100,39.5,10,28.1,23,10,20,-20,2,3,4,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN039-100YS.pdf
 PSMN040-100MSE,SOT1210,N,100,36.6,10,30,30,10,20,-20,2.3,3.3,4,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN040-100MSE.pdf
 PSMN041-80YL,SOT669,N,80,41,10,25,21.9,10,20,-20,1.4,1.7,2.1,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN041-80YL.pdf
+PSMN045-100HL,SOT1205,N,100,42,10,21,18.5,5,10,-10,1.4,1.7,2.1,,-55..175,1:S1 2:G1 3:S2 4:G2 5:D2 6:D2 7:D1 8:D1,https://assets.nexperia.com/documents/data-sheet/PSMN045-100HL.pdf
 PSMN045-80YS,SOT669,N,80,45,10,24,12.5,10,20,-20,2,3,4,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN045-80YS.pdf
 PSMN047-100NSE,SOT1220-2,N,100,53.4,10,18.4,9,10,20,-20,2,2.8,3.6,,-55..175,1:D 2:D 3:G 4:S 5:D 6:D 7:D 8:S,https://assets.nexperia.com/documents/data-sheet/PSMN047-100NSE.pdf
 PSMN057-200B,SOT404,N,200,57,10,39,96,10,20,-20,2,3,4,,-55..175,1:G 2:D 3:S tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN057-200B.pdf
@@ -336,6 +391,7 @@ PSMN4R0-60YS,SOT669,N,60,4,10,100,56,10,20,-20,2,3,4,,-55..175,1:S 2:S 3:S 4:G t
 PSMN4R1-30YLC,SOT669,N,30,4.35,10,92,23,10,20,-20,1.05,1.58,1.95,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN4R1-30YLC.pdf
 PSMN4R1-60YL,SOT669,N,60,4.1,10,100,103,10,20,-20,1.4,1.7,2.1,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN4R1-60YL.pdf
 PSMN4R2-30MLD,SOT1210,N,30,4.3,10,70,19.6,10,20,-20,1.2,1.7,2.2,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN4R2-30MLD.pdf
+PSMN4R2-40VSH,SOT1205,N,40,4.2,10,98,26,10,20,-20,2.4,3,3.6,,-55..175,1:S2 2:G2 3:S1 4:G1 5:D1 6:D1 7:S1/D2 8:S1/D2,https://assets.nexperia.com/documents/data-sheet/PSMN4R2-40VSH.pdf
 PSMN4R2-80YSE,SOT1023,N,80,4.2,10,170,73,10,20,-20,2,2.6,3.6,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN4R2-80YSE.pdf
 PSMN4R3-30BL,SOT404,N,30,4.1,10,100,41.5,10,20,-20,1.3,1.7,2.15,,-55..175,1:G 2:D 3:S tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN4R3-30BL.pdf
 PSMN4R3-40MLH,SOT1210,N,40,4.3,10,95,31,10,20,-20,1.45,1.77,2.15,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN4R3-40MLH.pdf
@@ -364,11 +420,13 @@ PSMN6R0-30YLB,SOT669,N,30,6.5,10,71,19,10,20,-20,1.05,1.48,1.95,,-55..175,1:S 2:
 PSMN6R0-30YLD,SOT669,N,30,6,10,66,14.1,10,20,-20,1.2,1.83,2.2,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN6R0-30YLD.pdf
 PSMN6R1-25MLD,SOT1210,N,25,7.24,10,60,10.7,10,20,-20,1.2,1.76,2.2,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN6R1-25MLD.pdf
 PSMN6R1-30YLD,SOT669,N,30,6,10,66,13.6,10,20,-20,1.2,1.68,2.2,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN6R1-30YLD.pdf
+PSMN6R1-40HL,SOT1205,N,40,6.1,10,40,22.2,5,15,-15,1.4,1.7,2.1,,-55..175,1:S1 2:G1 3:S2 4:G2 5:D2 6:D2 7:D1 8:D1,https://assets.nexperia.com/documents/data-sheet/PSMN6R1-40HL.pdf
 PSMN6R4-30MLD,SOT1210,N,30,6.3,10,66,13.7,10,20,-20,1.2,1.7,2.2,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN6R4-30MLD.pdf
 PSMN6R5-25YLC,SOT669,N,25,6.5,10,64,17.5,10,20,-20,1.05,1.54,1.95,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN6R5-25YLC.pdf
 PSMN6R5-80BS,SOT404,N,80,6.9,10,100,71,10,20,-20,2.3,3,4,,-55..175,1:G 2:D 3:S tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN6R5-80BS.pdf
 PSMN6R7-40MLD,SOT1210,N,40,6.7,10,50,22,10,20,-20,1.45,1.77,2.15,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN6R7-40MLD.pdf
 PSMN6R7-40MSD,SOT1210,N,40,6.7,10,50,16,10,20,-20,2.4,3,3.6,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN6R7-40MSD.pdf
+PSMN6R8-40HS,SOT1205,N,40,6.8,10,40,28.9,10,20,-20,2.4,3,4,,-55..175,1:S1 2:G1 3:S2 4:G2 5:D2 6:D2 7:D1 8:D1,https://assets.nexperia.com/documents/data-sheet/PSMN6R8-40HS.pdf
 PSMN7R0-100BS,SOT404,N,100,6.8,10,100,125,10,20,-20,2,3,4,,-55..175,1:G 2:D 3:S tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN7R0-100BS.pdf
 PSMN7R0-30MLC,SOT1210,N,30,7,10,67,17.9,10,20,-20,1.45,1.75,2.15,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN7R0-30MLC.pdf
 PSMN7R0-60YS,SOT669,N,60,6.4,10,89,45,10,20,-20,2,3,4,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN7R0-60YS.pdf
@@ -379,15 +437,18 @@ PSMN7R5-60YL,SOT669,N,60,7.5,10,86,60.6,10,20,-20,1.4,1.7,2.1,,-55..175,1:S 2:S 
 PSMN7R6-100BSE,SOT404,N,100,7.6,10,75,128,10,20,-20,2,3,4,,-55..175,1:G 2:D 3:S tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN7R6-100BSE.pdf
 PSMN7R6-60BS,SOT404,N,60,7.8,10,92,38.7,10,20,-20,2,3,4,,-55..175,1:G 2:D 3:S tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN7R6-60BS.pdf
 PSMN8R0-40BS,SOT404,N,40,7.6,10,77,21,10,20,-20,2,3,4,,-55..175,1:G 2:D 3:S tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN8R0-40BS.pdf
+PSMN8R0-40HL,SOT1205,N,40,8,10,30,15.7,5,15,-15,1.4,1.7,2.1,,-55..175,1:S1 2:G1 3:S2 4:G2 5:D2 6:D2 7:D1 8:D1,https://assets.nexperia.com/documents/data-sheet/PSMN8R0-40HL.pdf
 PSMN8R0-80YL,SOT669,N,80,8,10,100,104,10,20,-20,1.4,1.7,2.1,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN8R0-80YL.pdf
 PSMN8R2-80YS,SOT669,N,80,8.5,10,82,55,10,20,-20,2,3,4,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN8R2-80YS.pdf
 PSMN8R3-40YS,SOT669,N,40,8.6,10,70,20,10,20,-20,2,3,4,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN8R3-40YS.pdf
+PSMN8R5-40HS,SOT1205,N,40,8.5,10,30,21.8,10,20,-20,2.4,3,4,,-55..175,1:S1 2:G1 3:S2 4:G2 5:D2 6:D2 7:D1 8:D1,https://assets.nexperia.com/documents/data-sheet/PSMN8R5-40HS.pdf
 PSMN8R5-40MLD,SOT1210,N,40,8.5,10,60,19,10,20,-20,1.45,1.77,2.15,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN8R5-40MLD.pdf
 PSMN8R5-40MSD,SOT1210,N,40,8.5,10,60,13.4,10,20,-20,2.4,3.12,3.6,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN8R5-40MSD.pdf
 PSMN8R5-60YS,SOT669,N,60,8,10,76,39,10,20,-20,2,3,3.8,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN8R5-60YS.pdf
 PSMN8R7-80BS,SOT404,N,80,8.7,10,90,52,10,20,-20,2.3,3,4,,-55..175,1:G 2:D 3:S tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN8R7-80BS.pdf
 PSMN8R9-100BSE,SOT404,N,100,10,10,75,114,10,20,-20,1.8,2.7,4,,-55..175,1:G 2:D 3:S tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN8R9-100BSE.pdf
 PSMN9R0-25MLC,SOT1210,N,25,8.65,10,55,11.7,10,20,-20,1.3,1.5,1.95,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN9R0-25MLC.pdf
+PSMN9R3-60HS,SOT1205,N,60,9.3,10,40,34.2,10,20,-20,2.4,3,4,,-55..175,1:S1 2:G1 3:S2 4:G2 5:D2 6:D2 7:D1 8:D1,https://assets.nexperia.com/documents/data-sheet/PSMN9R3-60HS.pdf
 PSMN9R5-100BS,SOT404,N,100,9.6,10,89,82,10,20,-20,2,3,4,,-55..175,1:G 2:D 3:S tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN9R5-100BS.pdf
 PSMN9R5-30YLC,SOT669,N,30,9.8,10,44,10.4,10,20,-20,1.05,1.66,1.95,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN9R5-30YLC.pdf
 PSMN9R8-100YSF,SOT669,N,100,10.2,10,80,34,10,20,-20,2,3,4,,-55..175,1:S 2:S 3:S 4:G tab:D,https://assets.nexperia.com/documents/data-sheet/PSMN9R8-100YSF.pdf
