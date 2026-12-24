@@ -1,17 +1,22 @@
 # Renders
 
-A pull request that adds or changes parts needs three pictures:
+**Don't commit pictures.** After every merge that changes parts, GitHub Actions
+([`renders.yml`](../.github/workflows/renders.yml)) draws them all and puts them on the branch
+[`renders`](https://github.com/zbigos/kicad-gigalib/tree/renders). The READMEs show them from there, a few minutes later.
+That branch only keeps the latest pictures.
 
 | Picture | Made by | Where it goes |
 |---|---|---|
-| The family's parts on their footprints | `tools/render/render.py <family>` | committed, `docs/renders/<family>.png` |
-| The board with every family, shown in the main README | `tools/render/render.py all` | committed, `docs/renders/all.png` |
-| The footprints, flat | `tools/render/footprints.py` | attached to the pull request, not committed |
+| Each family's parts on their footprints | `tools/render/render.py <family>` | drawn after the merge |
+| The board with every family, shown in the main README | `tools/render/render.py all` | drawn after the merge |
+| The footprints, flat | `tools/render/footprints.py` | attached to the pull request |
+
+In a pull request, choose the parts (1), draw your family's picture to check it (2 and 3), and commit `scenes.toml` (4).
 
 KiCad isn't needed. Install once:
 
 ```sh
-pip install cadquery-ocp shapely numpy pillow numba matplotlib
+pip install -r tools/render/requirements.txt
 ```
 
 ## 1. Choose the parts
@@ -44,14 +49,14 @@ anything unusual.
 ## 2. Draw
 
 ```sh
-python tools/render/render.py ldos all
+python tools/render/render.py ldos
 python tools/render/footprints.py --out footprints.png parts/ldo/ti/footprints/TI_Packages.pretty
 ```
 
 A picture takes seconds, `all` about a minute. The first run takes several minutes: marked models and the triangles
 of every 3D model are made once and kept in `tools/render/marked/` (not in git). Both are made again when what they
 come from changes, so deleting the folder is only needed to free space. Without a name, `render.py` draws all of
-them; only do that if something changed for every family.
+them; leave that to GitHub Actions. The files in `docs/renders/` are ignored by git.
 
 For a big library, give `footprints.py` a few `.kicad_mod` files instead of the whole folder.
 
@@ -65,8 +70,8 @@ The renders show mistakes that the checks don't:
 
 ## 4. Commit
 
-1. New family: add its picture to [`docs/renders/README.md`](renders/README.md).
-2. Commit the pictures with `scenes.toml`.
-3. Show the family's picture in the pull request too, and attach the footprint picture.
+1. New family: add its picture to [`docs/renders/README.md`](renders/README.md), with the same kind of link as the others.
+2. Commit `scenes.toml`, not the pictures.
+3. Attach the family's picture and the footprint picture to the pull request.
 
 Keep the look as it is: aligned rows, transparent background, no captions, no solder fillets.

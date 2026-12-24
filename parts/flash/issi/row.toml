@@ -1,0 +1,3 @@
+type = "SPI NOR flash"
+vendor = "ISSI"
+contents = "IS25LP (3 V) and IS25WP (1.8 V); 16 to 128 Mbit, 8-pin"
