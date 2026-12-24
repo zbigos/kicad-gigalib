@@ -79,7 +79,7 @@ No solder models.
 - Inductance, tolerance, DC resistance, SRF, Q and currents of all 1038 symbols match the rating
   tables in the reference specifications.
 - All 23 footprints pass `tools/check_footprints.py`.
-- Nothing has been opened in KiCad itself yet, or compared with distributor stock.
+- KiCad 10 opens the symbol library and all 23 footprints. Nothing was compared with distributor stock.
 
 ## Check before use
 
