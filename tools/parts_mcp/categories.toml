@@ -333,3 +333,14 @@ params = [
   { name = "Termination", field = "Termination", unit = "text", rule = "same", weight = 4 },
   { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
 ]
+
+[schottky]
+bases = ["D_Schottky_"]
+package = "Footprint"
+params = [
+  { name = "Configuration", field = "Configuration", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Vr", field = "Vr max", unit = "V", rule = "min", weight = 4, required = true },
+  { name = "Current", field = "If(AV) max", unit = "A", rule = "min", weight = 3 },
+  { name = "Vf", field = "Vf max", unit = "V", rule = "max", weight = 2 },
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4 },
+]

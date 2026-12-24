@@ -1,0 +1,797 @@
+mpn,package,config,vr_V,ifav_A,if_A,vf_mV,ir_uA,ifsm_A,cd_pF,qualification,pinout,datasheet
+1PS70SB10,SOT323,single,30,,0.2,800,2,0.6,10,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/1PS70SB10.pdf
+1PS70SB10-Q,SOT323,single,30,,0.2,800,2,0.6,10,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/1PS70SB10-Q.pdf
+1PS70SB14,SOT323,dual series,30,,0.2,800,2,0.6,10,,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/1PS70SB14.pdf
+1PS70SB14-Q,SOT323,dual series,30,,0.2,800,2,0.6,10,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/1PS70SB14-Q.pdf
+1PS70SB15,SOT323,dual common cathode,30,,0.2,800,2,0.6,10,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/1PS70SB15.pdf
+1PS70SB15-Q,SOT323,dual common cathode,30,,0.2,800,2,0.6,10,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/1PS70SB15-Q.pdf
+1PS70SB16,SOT323,dual common anode,30,,0.2,800,2,0.6,10,,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/1PS70SB16.pdf
+1PS70SB16-Q,SOT323,dual common anode,30,,0.2,800,2,0.6,10,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/1PS70SB16-Q.pdf
+1PS70SB20,SOT323,single,40,,0.5,550,10000,2,90,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/1PS70SB20.pdf
+1PS70SB20-Q,SOT323,single,40,,0.5,550,10000,2,90,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/1PS70SB20-Q.pdf
+1PS70SB40,SOT323,single,40,,0.12,1000,10,0.2,5,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/1PS70SB40.pdf
+1PS70SB40-Q,SOT323,single,40,,0.12,1000,10,0.2,5,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/1PS70SB40-Q.pdf
+1PS70SB44,SOT323,dual series,40,,0.12,1000,10,0.2,5,,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/1PS70SB44.pdf
+1PS70SB44-Q,SOT323,dual series,40,,0.12,1000,10,0.2,5,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/1PS70SB44-Q.pdf
+1PS70SB45,SOT323,dual common cathode,40,,0.12,1000,10,0.2,5,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/1PS70SB45.pdf
+1PS70SB45-Q,SOT323,dual common cathode,40,,0.12,1000,10,0.2,5,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/1PS70SB45-Q.pdf
+1PS70SB46,SOT323,dual common anode,40,,0.12,1000,10,0.2,5,,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/1PS70SB46.pdf
+1PS70SB46-Q,SOT323,dual common anode,40,,0.12,1000,10,0.2,5,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/1PS70SB46-Q.pdf
+1PS74SB23,SOT457,single,25,,1,450,1000,25,,AEC-Q101,1:A 2:K 3:A 4:A 5:K 6:A,https://assets.nexperia.com/documents/data-sheet/1PS74SB23.pdf
+1PS74SB23-Q,SOT457,single,25,,1,450,1000,25,,AEC-Q101,1:A 2:K 3:A 4:A 5:K 6:A,https://assets.nexperia.com/documents/data-sheet/1PS74SB23-Q.pdf
+1PS76SB10,SOD323,single,30,,0.2,800,2,0.6,10,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/1PS76SB10.pdf
+1PS76SB10-Q,SOD323,single,30,,0.2,800,2,0.6,10,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/1PS76SB10-Q.pdf
+1PS76SB21,SOD323,single,40,,0.2,550,3000,1,50,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/1PS76SB21.pdf
+1PS76SB21-Q,SOD323,single,40,,0.2,550,3000,1,50,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/1PS76SB21-Q.pdf
+1PS76SB40,SOD323,single,40,,0.12,1000,10,0.2,5,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/1PS76SB40.pdf
+1PS76SB40-Q,SOD323,single,40,,0.12,1000,10,0.2,5,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/1PS76SB40-Q.pdf
+1PS76SB70,SOD323,single,70,,0.07,1000,10,0.1,2,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/1PS76SB70.pdf
+1PS76SB70-Q,SOD323,single,70,,0.07,1000,10,0.1,2,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/1PS76SB70-Q.pdf
+1PS79SB10,SOD523,single,30,,0.2,800,2,0.6,10,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/1PS79SB10.pdf
+1PS79SB10-Q,SOD523,single,30,,0.2,800,2,0.6,10,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/1PS79SB10-Q.pdf
+1PS79SB30,SOD523,single,40,,0.2,600,0.5,1,20,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/1PS79SB30.pdf
+1PS79SB30-Q,SOD523,single,40,,0.2,600,0.5,1,20,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/1PS79SB30-Q.pdf
+1PS79SB31,SOD523,single,30,,0.2,500,30,1,25,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/1PS79SB31.pdf
+1PS79SB31-Q,SOD523,single,30,,0.2,500,30,1,25,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/1PS79SB31-Q.pdf
+1PS79SB40,SOD523,single,40,,0.12,1000,10,0.2,5,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/1PS79SB40.pdf
+1PS79SB40-Q,SOD523,single,40,,0.12,1000,10,0.2,5,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/1PS79SB40-Q.pdf
+1PS79SB70,SOD523,single,70,,0.07,1000,10,0.1,2,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/1PS79SB70.pdf
+1PS79SB70-Q,SOD523,single,70,,0.07,1000,10,0.1,2,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/1PS79SB70-Q.pdf
+1PS88SB48,SOT363-3,"quad, common cathode pairs",40,,0.12,1000,10,0.2,5,,"1:A1 2:A2 3:K3,K4 4:A3 5:A4 6:K1,K2",https://assets.nexperia.com/documents/data-sheet/1PS88SB48.pdf
+BAS40,SOT23,single,40,,0.12,1000,10,0.2,5,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS40.pdf
+BAS40-04,SOT23,dual series,40,,0.12,1000,10,0.2,5,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAS40-04.pdf
+BAS40-04-Q,SOT23,dual series,40,,0.12,1000,10,0.2,5,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAS40-04-Q.pdf
+BAS40-04W,SOT323,dual series,40,,0.12,1000,10,0.2,5,,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAS40-04W.pdf
+BAS40-04W-Q,SOT323,dual series,40,,0.12,1000,10,0.2,5,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAS40-04W-Q.pdf
+BAS40-05,SOT23,dual common cathode,40,,0.12,1000,10,0.2,5,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAS40-05.pdf
+BAS40-05-Q,SOT23,dual common cathode,40,,0.12,1000,10,0.2,5,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAS40-05-Q.pdf
+BAS40-05V,SOT666,"quad, common cathode pairs",40,,0.12,1000,10,0.2,5,,"1:A1 2:A2 3:K3,K4 4:A3 5:A4 6:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAS40-05V.pdf
+BAS40-05W,SOT323,dual common cathode,40,,0.12,1000,10,0.2,5,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAS40-05W.pdf
+BAS40-05W-Q,SOT323,dual common cathode,40,,0.12,1000,10,0.2,5,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAS40-05W-Q.pdf
+BAS40-06,SOT23,dual common anode,40,,0.12,1000,10,0.2,5,,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAS40-06.pdf
+BAS40-06-Q,SOT23,dual common anode,40,,0.12,1000,10,0.2,5,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAS40-06-Q.pdf
+BAS40-06W,SOT323,dual common anode,40,,0.12,1000,10,0.2,5,,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAS40-06W.pdf
+BAS40-06W-Q,SOT323,dual common anode,40,,0.12,1000,10,0.2,5,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAS40-06W-Q.pdf
+BAS40-07,SOT143B,dual isolated,40,,0.12,1000,10,0.2,5,,1:K1 2:K2 3:A2 4:A1,https://assets.nexperia.com/documents/data-sheet/BAS40-07.pdf
+BAS40-07-Q,SOT143B,dual isolated,40,,0.12,1000,10,0.2,5,AEC-Q101,1:K1 2:K2 3:A2 4:A1,https://assets.nexperia.com/documents/data-sheet/BAS40-07-Q.pdf
+BAS40-07V,SOT666,dual isolated,40,,0.12,1000,10,0.2,5,,1:A1 2:NC 3:K2 4:A2 5:NC 6:K1,https://assets.nexperia.com/documents/data-sheet/BAS40-07V.pdf
+BAS40-Q,SOT23,single,40,,0.12,1000,10,0.2,5,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS40-Q.pdf
+BAS40DY,SOT363-3,dual isolated,40,,0.12,1000,10,8.5,5,,1:A1 2:NC 3:K2 4:A2 5:NC 6:K1,https://assets.nexperia.com/documents/data-sheet/BAS40DY.pdf
+BAS40H,SOD123F,single,40,,0.12,1000,10,0.2,5,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS40H.pdf
+BAS40H-Q,SOD123F,single,40,,0.12,1000,10,0.2,5,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS40H-Q.pdf
+BAS40L,SOD882,single,40,,0.12,1000,10,0.2,5,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS40L.pdf
+BAS40L-Q,SOD882,single,40,,0.12,1000,10,0.2,5,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS40L-Q.pdf
+BAS40LS,SOD882BD,single,40,,0.12,1000,10,0.2,5,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS40LS.pdf
+BAS40VY,SOT363-3,triple isolated,40,,0.12,1000,10,8.5,5,,1:A1 2:A2 3:A3 4:K3 5:K2 6:K1,https://assets.nexperia.com/documents/data-sheet/BAS40VY.pdf
+BAS40W,SOT323,single,40,,0.12,1000,10,0.2,5,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS40W.pdf
+BAS40W-Q,SOT323,single,40,,0.12,1000,10,0.2,5,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS40W-Q.pdf
+BAS40XY,SOT363-3,"quad, series pairs",40,,0.12,1000,10,0.2,5,AEC-Q101,"1:A1 2:K2 3:A3,K4 4:A4 5:K3 6:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAS40XY.pdf
+BAS40XY-Q,SOT363-3,"quad, series pairs",40,,0.12,1000,10,0.2,5,AEC-Q101,"1:A1 2:K2 3:A3,K4 4:A4 5:K3 6:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAS40XY-Q.pdf
+BAS70,SOT23,single,70,,0.07,1000,10,0.1,2,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS70.pdf
+BAS70-04,SOT23,dual series,70,,0.07,1000,10,0.1,2,,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAS70-04.pdf
+BAS70-04-Q,SOT23,dual series,70,,0.07,1000,10,0.1,2,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAS70-04-Q.pdf
+BAS70-04W,SOT323,dual series,70,,0.07,1000,10,0.1,2,,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAS70-04W.pdf
+BAS70-04W-Q,SOT323,dual series,70,,0.07,1000,10,0.1,2,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAS70-04W-Q.pdf
+BAS70-05,SOT23,dual common cathode,70,,0.07,1000,10,0.1,2,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAS70-05.pdf
+BAS70-05-Q,SOT23,dual common cathode,70,,0.07,1000,10,0.1,2,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAS70-05-Q.pdf
+BAS70-05W,SOT323,dual common cathode,70,,0.07,1000,10,0.1,2,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAS70-05W.pdf
+BAS70-05W-Q,SOT323,dual common cathode,70,,0.07,1000,10,0.1,2,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAS70-05W-Q.pdf
+BAS70-06,SOT23,dual common anode,70,,0.07,1000,10,0.1,2,,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAS70-06.pdf
+BAS70-06-Q,SOT23,dual common anode,70,,0.07,1000,10,0.1,2,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAS70-06-Q.pdf
+BAS70-06W,SOT323,dual common anode,70,,0.07,1000,10,0.1,2,,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAS70-06W.pdf
+BAS70-06W-Q,SOT323,dual common anode,70,,0.07,1000,10,0.1,2,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAS70-06W-Q.pdf
+BAS70-07,SOT143B,dual isolated,70,,0.07,1000,10,0.1,2,,1:K1 2:K2 3:A2 4:A1,https://assets.nexperia.com/documents/data-sheet/BAS70-07.pdf
+BAS70-07-Q,SOT143B,dual isolated,70,,0.07,1000,10,0.1,2,AEC-Q101,1:K1 2:K2 3:A2 4:A1,https://assets.nexperia.com/documents/data-sheet/BAS70-07-Q.pdf
+BAS70-07S,SOT363-3,dual isolated,70,,0.07,1000,10,0.1,2,,1:A1 2:NC 3:K2 4:A2 5:NC 6:K1,https://assets.nexperia.com/documents/data-sheet/BAS70-07S.pdf
+BAS70-07S-Q,SOT363-3,dual isolated,70,,0.07,1000,10,0.1,2,AEC-Q101,1:A1 2:NC 3:K2 4:A2 5:NC 6:K1,https://assets.nexperia.com/documents/data-sheet/BAS70-07S-Q.pdf
+BAS70-07V,SOT666,dual isolated,70,,0.07,1000,10,0.1,2,,1:A1 2:NC 3:K2 4:A2 5:NC 6:K1,https://assets.nexperia.com/documents/data-sheet/BAS70-07V.pdf
+BAS70-Q,SOT23,single,70,,0.07,1000,10,0.1,2,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS70-Q.pdf
+BAS70H,SOD123F,single,70,,0.07,1000,10,0.1,2,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS70H.pdf
+BAS70H-Q,SOD123F,single,70,,0.07,1000,10,0.1,2,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS70H-Q.pdf
+BAS70L,SOD882,single,70,,0.07,1000,10,0.1,2,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS70L.pdf
+BAS70L-Q,SOD882,single,70,,0.07,1000,10,0.1,2,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS70L-Q.pdf
+BAS70LS,SOD882BD,single,70,,0.07,1000,10,0.1,2,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS70LS.pdf
+BAS70VV,SOT666,triple isolated,70,,0.07,1000,10,0.1,2,,1:A1 2:A2 3:A3 4:K3 5:K2 6:K1,https://assets.nexperia.com/documents/data-sheet/BAS70VV.pdf
+BAS70VY,SOT363-3,triple isolated,70,,0.07,1000,10,5,2,,1:A1 2:A2 3:A3 4:K3 5:K2 6:K1,https://assets.nexperia.com/documents/data-sheet/BAS70VY.pdf
+BAS70W,SOT323,single,70,,0.07,1000,10,0.1,2,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS70W.pdf
+BAS70W-Q,SOT323,single,70,,0.07,1000,10,0.1,2,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAS70W-Q.pdf
+BAS70XY,SOT363-3,"quad, series pairs",70,,0.07,1000,10,0.1,2,,"1:A1 2:K2 3:A3,K4 4:A4 5:K3 6:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAS70XY.pdf
+BAS70XY-Q,SOT363-3,"quad, series pairs",70,,0.07,1000,10,0.1,2,AEC-Q101,"1:A1 2:K2 3:A3,K4 4:A4 5:K3 6:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAS70XY-Q.pdf
+BAS86,SOD80C,single,50,0.2,0.2,900,5,5,8,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAS86.pdf
+BAT120A,SOT223,dual common anode,25,,1,450,10000,10,100,,"1:K1 2:NC 3:K2 4:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAT120A.pdf
+BAT120A-Q,SOT223,dual common anode,25,,1,450,10000,10,100,AEC-Q101,"1:K1 2:NC 3:K2 4:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAT120A-Q.pdf
+BAT120C,SOT223,dual common cathode,25,,1,450,10000,10,100,,"1:A1 2:NC 3:A2 4:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAT120C.pdf
+BAT120C-Q,SOT223,dual common cathode,25,,1,450,10000,10,100,AEC-Q101,"1:A1 2:NC 3:A2 4:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAT120C-Q.pdf
+BAT120S,SOT223,dual series,25,,1,450,10000,10,100,,"1:A1 2:NC 3:K2 4:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAT120S.pdf
+BAT120S-Q,SOT223,dual series,25,,1,450,10000,10,100,AEC-Q101,"1:A1 2:NC 3:K2 4:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAT120S-Q.pdf
+BAT160A,SOT223,dual common anode,60,,1,,8000,10,60,,"1:K1 2:NC 3:K2 4:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAT160A.pdf
+BAT160A-Q,SOT223,dual common anode,60,,1,,8000,10,60,AEC-Q101,"1:K1 2:NC 3:K2 4:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAT160A-Q.pdf
+BAT160C,SOT223,dual common cathode,60,,1,,8000,10,60,,"1:A1 2:NC 3:A2 4:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAT160C.pdf
+BAT160S,SOT223,dual series,60,,1,,8000,10,60,,"1:A1 2:NC 3:K2 4:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAT160S.pdf
+BAT160S-Q,SOT223,dual series,60,,1,,8000,10,60,AEC-Q101,"1:A1 2:NC 3:K2 4:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAT160S-Q.pdf
+BAT165A,SOD323,single,40,0.5,0.75,740,8000,8,12,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT165A.pdf
+BAT165A-Q,SOD323,single,40,0.5,0.75,740,8000,8,12,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT165A-Q.pdf
+BAT32ALS,SOD882BD,single,30,,0.2,480,50,3,25,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT32ALS.pdf
+BAT32LS,SOD882BD,single,30,,0.2,600,2,3,20,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT32LS.pdf
+BAT42LS,SOD882BD,single,40,,0.2,650,10,3,20,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT42LS.pdf
+BAT46GW,SOD123,single,100,,0.25,850,600,2.5,21,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT46GW.pdf
+BAT46GW-Q,SOD123,single,100,,0.25,850,600,2.5,21,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT46GW-Q.pdf
+BAT46WH,SOD123F,single,100,,0.25,850,600,2.5,39,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT46WH.pdf
+BAT46WH-Q,SOD123F,single,100,,0.25,850,600,2.5,39,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT46WH-Q.pdf
+BAT46WJ,SOD323F,single,100,,0.25,850,600,2.5,39,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT46WJ.pdf
+BAT46WJ-Q,SOD323F,single,100,,0.25,850,600,2.5,39,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT46WJ-Q.pdf
+BAT54,SOT23,single,30,,0.2,800,2,0.6,10,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAT54.pdf
+BAT54-Q,SOT23,single,30,,0.2,800,2,0.6,10,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAT54-Q.pdf
+BAT54A,SOT23,dual common anode,30,,0.2,800,2,0.6,10,,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAT54A.pdf
+BAT54A-Q,SOT23,dual common anode,30,,0.2,800,2,0.6,10,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAT54A-Q.pdf
+BAT54AW,SOT323,dual common anode,30,,0.2,800,2,0.6,10,,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAT54AW.pdf
+BAT54AW-Q,SOT323,dual common anode,30,,0.2,800,2,0.6,10,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAT54AW-Q.pdf
+BAT54C,SOT23,dual common cathode,30,,0.2,800,2,0.6,10,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAT54C.pdf
+BAT54C-Q,SOT23,dual common cathode,30,,0.2,800,2,0.6,10,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAT54C-Q.pdf
+BAT54CM,SOT883,dual common cathode,30,,0.2,800,2,0.6,10,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAT54CM.pdf
+BAT54CM-Q,SOT883,dual common cathode,30,,0.2,800,2,0.6,10,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAT54CM-Q.pdf
+BAT54CV,SOT666,"quad, common cathode pairs",30,,0.2,800,2,2,10,,"1:A1 2:A2 3:K3,K4 4:A3 5:A4 6:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAT54CV.pdf
+BAT54CW,SOT323-1,dual common cathode,30,,0.2,800,2,0.6,10,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAT54CW.pdf
+BAT54CW-Q,SOT323,dual common cathode,30,,0.2,800,2,0.6,10,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAT54CW-Q.pdf
+BAT54CY,SOT363-3,"quad, common cathode pairs",30,,0.2,800,2,11,10,,"1:A1 2:A2 3:K3,K4 4:A3 5:A4 6:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAT54CY.pdf
+BAT54CY-Q,SOT363-3,"quad, common cathode pairs",30,,0.2,800,2,11,10,AEC-Q101,"1:A1 2:A2 3:K3,K4 4:A3 5:A4 6:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAT54CY-Q.pdf
+BAT54GW,SOD123,single,30,,0.2,800,2,0.6,,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT54GW.pdf
+BAT54GW-Q,SOD123,single,30,,0.2,800,2,0.6,,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT54GW-Q.pdf
+BAT54H,SOD123F,single,30,,0.2,800,2,0.6,10,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT54H.pdf
+BAT54H-Q,SOD123F,single,30,,0.2,800,2,0.6,10,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT54H-Q.pdf
+BAT54HGW,SOD323,single,30,,0.2,800,2,0.6,10,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT54HGW.pdf
+BAT54HGW-Q,SOD323,single,30,,0.2,800,2,0.6,10,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT54HGW-Q.pdf
+BAT54J,SOD323F,single,30,,0.2,800,2,0.6,10,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT54J.pdf
+BAT54J-Q,SOD323F,single,30,,0.2,800,2,0.6,10,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT54J-Q.pdf
+BAT54L,SOD882,single,30,,0.2,800,2,0.6,10,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT54L.pdf
+BAT54L-Q,SOD882,single,30,,0.2,800,2,0.6,10,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT54L-Q.pdf
+BAT54LS,SOD882BD,single,30,,0.2,800,2,0.6,10,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT54LS.pdf
+BAT54LS-Q,SOD882BD,single,30,,0.2,800,2,0.6,10,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT54LS-Q.pdf
+BAT54S,SOT23,dual series,30,,0.2,800,2,0.6,10,,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAT54S.pdf
+BAT54S-Q,SOT23,dual series,30,,0.2,800,2,0.6,10,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAT54S-Q.pdf
+BAT54SW,SOT323,dual series,30,,0.2,800,2,0.6,10,,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAT54SW.pdf
+BAT54SW-Q,SOT323,dual series,30,,0.2,800,2,0.6,10,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAT54SW-Q.pdf
+BAT54VV,SOT666,triple isolated,30,,0.2,800,2,0.6,10,,1:A1 2:A2 3:A3 4:K3 5:K2 6:K1,https://assets.nexperia.com/documents/data-sheet/BAT54VV.pdf
+BAT54VY,SOT363-3,triple isolated,30,,0.2,800,2,11,10,,1:A1 2:A2 3:A3 4:K3 5:K2 6:K1,https://assets.nexperia.com/documents/data-sheet/BAT54VY.pdf
+BAT54VY-Q,SOT363-3,triple isolated,30,,0.2,800,2,0.6,10,AEC-Q101,1:A1 2:A2 3:A3 4:K3 5:K2 6:K1,https://assets.nexperia.com/documents/data-sheet/BAT54VY-Q.pdf
+BAT54W,SOT323,single,30,,0.2,800,2,0.6,10,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAT54W.pdf
+BAT54W-Q,SOT323,single,30,,0.2,800,2,0.6,10,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAT54W-Q.pdf
+BAT54XY,SOT363-3,"quad, series pairs",30,,0.2,800,2,0.6,10,AEC-Q101,"1:A1 2:K2 3:A3,K4 4:A4 5:K3 6:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAT54XY.pdf
+BAT54XY-Q,SOT363-3,"quad, series pairs",30,,0.2,800,2,0.6,10,AEC-Q101,"1:A1 2:K2 3:A3,K4 4:A4 5:K3 6:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAT54XY-Q.pdf
+BAT720,SOT23,single,40,,0.5,550,10000,2,90,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAT720.pdf
+BAT720-Q,SOT23,single,40,,0.5,550,10000,2,90,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAT720-Q.pdf
+BAT721,SOT23,single,40,,0.2,550,3000,1,50,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAT721.pdf
+BAT721-Q,SOT23,single,40,,0.2,550,3000,1,50,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAT721-Q.pdf
+BAT721A,SOT23,dual common anode,40,,0.2,550,3000,1,50,,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAT721A.pdf
+BAT721A-Q,SOT23,dual common anode,40,,0.2,550,3000,1,50,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAT721A-Q.pdf
+BAT721C,SOT23,dual common cathode,40,,0.2,550,3000,1,50,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAT721C.pdf
+BAT721C-Q,SOT23,dual common cathode,40,,0.2,550,3000,1,50,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAT721C-Q.pdf
+BAT721S,SOT23,dual series,40,,0.2,550,3000,1,50,,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAT721S.pdf
+BAT721S-Q,SOT23,dual series,40,,0.2,550,3000,1,50,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAT721S-Q.pdf
+BAT74,SOT143B,dual isolated,30,,0.2,400,2,0.6,10,,1:K1 2:K2 3:A2 4:A1,https://assets.nexperia.com/documents/data-sheet/BAT74.pdf
+BAT74S,SOT363-3,dual isolated,30,,0.11,800,2,0.6,10,AEC-Q101,1:A1 2:NC 3:K2 4:A2 5:NC 6:K1,https://assets.nexperia.com/documents/data-sheet/BAT74S.pdf
+BAT74S-Q,SOT363-3,dual isolated,30,,0.11,800,2,0.6,10,AEC-Q101,1:A1 2:NC 3:K2 4:A2 5:NC 6:K1,https://assets.nexperia.com/documents/data-sheet/BAT74S-Q.pdf
+BAT74V,SOT666,dual isolated,30,,0.2,800,2,0.6,10,,1:A1 2:NC 3:K2 4:A2 5:NC 6:K1,https://assets.nexperia.com/documents/data-sheet/BAT74V.pdf
+BAT754,SOT23,single,30,,0.2,420,2,0.6,10,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAT754.pdf
+BAT754-Q,SOT23,single,30,,0.2,420,2,0.6,10,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAT754-Q.pdf
+BAT754A,SOT23,dual common anode,30,,0.2,420,2,0.6,10,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAT754A.pdf
+BAT754C,SOT23,dual common cathode,30,,0.2,420,2,0.6,10,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAT754C.pdf
+BAT754C-Q,SOT23,dual common cathode,30,,0.2,420,2,0.6,10,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAT754C-Q.pdf
+BAT754L,SOT363-3,triple isolated,30,,0.2,750,2,0.6,10,,1:A1 2:A2 3:A3 4:K3 5:K2 6:K1,https://assets.nexperia.com/documents/data-sheet/BAT754L.pdf
+BAT754L-Q,SOT363-3,triple isolated,30,,0.2,750,2,0.6,10,AEC-Q101,1:A1 2:A2 3:A3 4:K3 5:K2 6:K1,https://assets.nexperia.com/documents/data-sheet/BAT754L-Q.pdf
+BAT754S,SOT23,dual series,30,,0.2,420,2,0.6,10,,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAT754S.pdf
+BAT754S-Q,SOT23,dual series,30,,0.2,420,2,0.6,10,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAT754S-Q.pdf
+BAT760,SOD323,single,20,,1,550,50,5,25,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT760.pdf
+BAT760-Q,SOD323,single,20,,1,550,50,5,25,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/BAT760-Q.pdf
+BAT854AW,SOT323,dual common anode,40,,0.2,550,0.5,1,20,,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAT854AW.pdf
+BAT854AW-Q,SOT323,dual common anode,40,,0.2,550,0.5,1,20,AEC-Q101,"1:K1 2:K2 3:A1,A2",https://assets.nexperia.com/documents/data-sheet/BAT854AW-Q.pdf
+BAT854CW,SOT323,dual common cathode,40,,0.2,550,0.5,1,20,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAT854CW.pdf
+BAT854CW-Q,SOT323,dual common cathode,40,,0.2,550,0.5,1,20,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/BAT854CW-Q.pdf
+BAT854SW,SOT323,dual series,40,,0.2,550,0.5,1,20,,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAT854SW.pdf
+BAT854SW-Q,SOT323,dual series,40,,0.2,550,0.5,1,20,AEC-Q101,"1:A1 2:K2 3:K1,A2",https://assets.nexperia.com/documents/data-sheet/BAT854SW-Q.pdf
+BAT854W,SOT323,single,40,,0.2,550,0.5,1,20,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAT854W.pdf
+BAT854W-Q,SOT323,single,40,,0.2,550,0.5,1,20,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/BAT854W-Q.pdf
+PMBD353,SOT23,dual series,4,,0.03,,0.25,,1,,"1:K1 2:A2 3:A1,K2",https://assets.nexperia.com/documents/data-sheet/PMBD353.pdf
+PMEG030V030EPD,SOT1289,single,30,3,4.2,450,30,120,495,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG030V030EPD.pdf
+PMEG030V030EPE,SOT1289B,single,30,3,4.2,,150,120,470,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG030V030EPE.pdf
+PMEG030V030EPE-Q,SOT1289B,single,30,3,4.2,,150,120,470,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG030V030EPE-Q.pdf
+PMEG030V050EPD,SOT1289,single,30,5,7,500,30,120,495,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG030V050EPD.pdf
+PMEG030V050EPE,SOT1289B,single,30,5,7,500,,120,470,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG030V050EPE.pdf
+PMEG040V030EPD,SOT1289,single,40,3,4.2,490,120,120,395,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG040V030EPD.pdf
+PMEG040V030EPE,SOT1289B,single,40,3,4.2,,,120,370,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG040V030EPE.pdf
+PMEG040V050EPD,SOT1289,single,40,5,7,520,120,120,395,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG040V050EPD.pdf
+PMEG040V050EPE,SOT1289B,single,40,5,7,520,,120,370,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG040V050EPE.pdf
+PMEG045T030EPD,SOT1289,single,45,3,4.2,480,44,45,830,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG045T030EPD.pdf
+PMEG045T050EPD,SOT1289,single,45,5,7,525,44,45,830,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG045T050EPD.pdf
+PMEG045T100EPD,SOT1289,single,45,10,14,545,80,130,1400,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG045T100EPD.pdf
+PMEG045T100EPE,SOT1289B,single,45,10,14,545,80,130,1400,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG045T100EPE.pdf
+PMEG045T100EPE-Q,SOT1289B,single,45,10,14,545,80,130,1400,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG045T100EPE-Q.pdf
+PMEG045T150EIPD,SOT1289,single,45,15,21,570,98,130,1700,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG045T150EIPD.pdf
+PMEG045T150EPD,SOT1289,single,45,15,21,550,100,210,2200,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG045T150EPD.pdf
+PMEG045V050EPD,SOT1289,single,45,5,7,490,300,160,580,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG045V050EPD.pdf
+PMEG045V050EPE,SOT1289B,single,45,5,7,,,160,540,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG045V050EPE.pdf
+PMEG045V100EIPE,SOT1289B,single,45,10,14,540,,210,700,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG045V100EIPE.pdf
+PMEG045V100EPD,SOT1289,single,45,10,14,490,600,210,1190,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG045V100EPD.pdf
+PMEG045V100EPE,SOT1289B,single,45,10,14,490,,300,1140,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG045V100EPE.pdf
+PMEG045V150EPD,SOT1289,single,45,15,21,490,900,270,1870,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG045V150EPD.pdf
+PMEG045V150EPE,SOT1289B,single,45,15,21,570,,300,1140,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG045V150EPE.pdf
+PMEG050T150EIPD,SOT1289,single,50,15,21,570,200,130,1700,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG050T150EIPD.pdf
+PMEG050T150EPD,SOT1289,single,50,15,21,550,100,210,2200,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG050T150EPD.pdf
+PMEG050V030EPD,SOT1289,single,50,3,4.2,530,30,120,350,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG050V030EPD.pdf
+PMEG050V030EPE,SOT1289B,single,50,3,4.2,530,,120,323,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG050V030EPE.pdf
+PMEG050V150EPD,SOT1289,single,50,15,21,500,1000,240,1750,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG050V150EPD.pdf
+PMEG050V150EPE,SOT1289B,single,50,15,21,650,,300,833,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG050V150EPE.pdf
+PMEG050V150EPE-Q,SOT1289B,single,50,15,21,650,,300,833,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG050V150EPE-Q.pdf
+PMEG060T030ELPE,SOT1289B,single,60,3,4.2,620,9000,80,560,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG060T030ELPE.pdf
+PMEG060T030ELPE-Q,SOT1289B,single,60,3,4.2,620,9000,80,560,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG060T030ELPE-Q.pdf
+PMEG060T040CLPE,SOT1289B,dual common cathode,60,2,2.83,620,2000,110,350,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG060T040CLPE.pdf
+PMEG060T040CLPE-Q,SOT1289B,dual common cathode,60,2,2.83,620,2000,110,350,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG060T040CLPE-Q.pdf
+PMEG060T050ELPE,SOT1289B,single,60,5,7,690,9000,80,560,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG060T050ELPE.pdf
+PMEG060T050ELPE-Q,SOT1289B,single,60,5,7,690,9000,80,560,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG060T050ELPE-Q.pdf
+PMEG060T060CLPE,SOT1289B,dual common cathode,60,3,4.2,620,3000,150,560,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG060T060CLPE.pdf
+PMEG060T060CLPE-Q,SOT1289B,dual common cathode,60,3,4.2,620,3000,150,560,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG060T060CLPE-Q.pdf
+PMEG060T080CLPE,SOT1289B,dual common cathode,60,4,5.7,660,3000,150,560,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG060T080CLPE.pdf
+PMEG060T080CLPE-Q,SOT1289B,dual common cathode,60,4,5.7,660,3000,150,560,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG060T080CLPE-Q.pdf
+PMEG060T100CLPE,SOT1289B,dual common cathode,60,5,7.1,690,3000,150,560,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG060T100CLPE.pdf
+PMEG060T100CLPE-Q,SOT1289B,dual common cathode,60,5,7.1,690,3000,150,560,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG060T100CLPE-Q.pdf
+PMEG060V030EPD,SOT1289,single,60,3,4.2,530,30,120,350,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG060V030EPD.pdf
+PMEG060V030EPE,SOT1289B,single,60,3,4.2,530,,120,323,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG060V030EPE.pdf
+PMEG060V030EPE-Q,SOT1289B,single,60,3,4.2,530,,120,323,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG060V030EPE-Q.pdf
+PMEG060V050EPD,SOT1289,single,60,5,7,560,400,160,510,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG060V050EPD.pdf
+PMEG060V050EPE,SOT1289B,single,60,5,7,400,,160,429,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG060V050EPE.pdf
+PMEG060V050EPE-Q,SOT1289B,single,60,5,7,400,,160,429,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG060V050EPE-Q.pdf
+PMEG060V100EPD,SOT1289,single,60,10,14,560,700,210,1050,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG060V100EPD.pdf
+PMEG060V100EPE,SOT1289B,single,60,10,14,560,,280,833,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG060V100EPE.pdf
+PMEG060V100EPE-Q,SOT1289B,single,60,10,14,560,,280,833,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG060V100EPE-Q.pdf
+PMEG10010CELXD,SOD323HP,single,100,1,1.4,840,1800,20,15,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10010CELXD.pdf
+PMEG10010CELXD-Q,SOD323HP,single,100,1,1.4,840,1800,20,15,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10010CELXD-Q.pdf
+PMEG10010ELR,SOD123W,single,100,1,1.4,770,500,50,70,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10010ELR.pdf
+PMEG10010ELR-Q,SOD123W,single,100,1,1.4,770,500,50,70,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10010ELR-Q.pdf
+PMEG10010ELXD,SOD323HP,single,100,1,1.4,810,2800,25,19,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10010ELXD.pdf
+PMEG10010ELXD-Q,SOD323HP,single,100,1,1.4,810,2800,25,19,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10010ELXD-Q.pdf
+PMEG10010ELXE,SOD123HP,single,100,1,1.4,780,500,50,55,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10010ELXE.pdf
+PMEG10010ELXE-Q,SOD123HP,single,100,1,1.4,780,500,50,55,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10010ELXE-Q.pdf
+PMEG10020AELP,SOD128,single,100,2,2.83,770,1000,50,135,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10020AELP.pdf
+PMEG10020AELP-Q,SOD128,single,100,2,2.83,770,1000,50,135,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10020AELP-Q.pdf
+PMEG10020AELR,SOD123W,single,100,2,2.83,770,1000,50,135,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10020AELR.pdf
+PMEG10020AELR-Q,SOD123W,single,100,2,2.83,770,1000,50,135,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10020AELR-Q.pdf
+PMEG10020ELR,SOD123W,single,100,2,2.8,830,500,50,70,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10020ELR.pdf
+PMEG10020ELR-Q,SOD123W,single,100,2,2.8,830,500,50,70,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10020ELR-Q.pdf
+PMEG10020ELXD,SOD323HP,single,100,2,2.8,875,2800,25,19,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10020ELXD.pdf
+PMEG10020ELXD-Q,SOD323HP,single,100,2,2.8,875,2800,25,19,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10020ELXD-Q.pdf
+PMEG10020ELXE,SOD123HP,single,100,2,2.8,840,500,50,55,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10020ELXE.pdf
+PMEG10020ELXE-Q,SOD123HP,single,100,2,2.8,840,500,50,55,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10020ELXE-Q.pdf
+PMEG10030CELP,SOD128,single,100,3,,850,1000,50,135,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10030CELP.pdf
+PMEG10030CELP-Q,SOD128,single,100,3,,850,1000,50,135,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10030CELP-Q.pdf
+PMEG10030ELP,SOD128,single,100,3,4.2,770,1500,70,200,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10030ELP.pdf
+PMEG10030ELP-Q,SOD128,single,100,3,4.2,770,1500,70,200,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10030ELP-Q.pdf
+PMEG10050ELP,SOD128,single,100,5,,880,1500,70,200,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10050ELP.pdf
+PMEG10050ELP-Q,SOD128,single,100,5,,880,1500,70,200,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG10050ELP-Q.pdf
+PMEG100T030ELPE,SOT1289B,single,100,3,4.2,710,12000,100,410,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100T030ELPE.pdf
+PMEG100T030ELPE-Q,SOT1289B,single,100,3,4.2,710,12000,100,410,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100T030ELPE-Q.pdf
+PMEG100T050ELPE,SOT1289B,single,100,5,7,810,12000,100,410,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100T050ELPE.pdf
+PMEG100T050ELPE-Q,SOT1289B,single,100,5,7,810,12000,100,410,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100T050ELPE-Q.pdf
+PMEG100T080ELPE,SOT1289B,single,100,8,11.3,810,23000,170,680,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100T080ELPE.pdf
+PMEG100T080ELPE-Q,SOT1289B,single,100,8,11.3,810,23000,170,680,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100T080ELPE-Q.pdf
+PMEG100T100ELPE,SOT1289B,single,100,10,14.1,810,25000,180,850,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100T100ELPE.pdf
+PMEG100T100ELPE-Q,SOT1289B,single,100,10,14.1,810,25000,180,850,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100T100ELPE-Q.pdf
+PMEG100T10ELR,SOD123W,single,100,1,1.4,750,3500,40,125,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100T10ELR.pdf
+PMEG100T10ELR-Q,SOD123W,single,100,1,1.4,750,3500,40,125,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100T10ELR-Q.pdf
+PMEG100T10ELXD,SOD323HP,single,100,1,1.4,795,3000,27,95,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100T10ELXD.pdf
+PMEG100T10ELXD-Q,SOD323HP,single,100,1,1.4,795,3000,27,95,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100T10ELXD-Q.pdf
+PMEG100T120ELPE,SOT1289B,single,100,12,16.9,840,30000,230,1050,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100T120ELPE.pdf
+PMEG100T150ELPE,SOT1289B,single,100,15,21.2,840,35000,260,1340,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100T150ELPE.pdf
+PMEG100T200ELPE,SOT1289B,single,100,20,28.2,840,48000,260,1600,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100T200ELPE.pdf
+PMEG100T20ELP,SOD128,single,100,2,2.8,800,5500,70,200,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100T20ELP.pdf
+PMEG100T20ELP-Q,SOD128,single,100,2,2.8,800,5500,70,200,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100T20ELP-Q.pdf
+PMEG100T20ELR,SOD123W,single,100,2,2.8,800,5500,50,200,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100T20ELR.pdf
+PMEG100T20ELR-Q,SOD123W,single,100,2,2.8,800,5500,50,200,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100T20ELR-Q.pdf
+PMEG100T20ELXD,SOD323HP,single,100,2,2.8,880,4000,33,120,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100T20ELXD.pdf
+PMEG100T20ELXD-Q,SOD323HP,single,100,2,2.8,880,4000,33,120,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100T20ELXD-Q.pdf
+PMEG100T30ELP,SOD128,single,100,3,4.2,800,8000,90,300,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100T30ELP.pdf
+PMEG100T30ELP-Q,SOD128,single,100,3,4.2,800,8000,90,300,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100T30ELP-Q.pdf
+PMEG100T30ELR,SOD123W,single,100,3,4.2,800,8000,70,310,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100T30ELR.pdf
+PMEG100T30ELR-Q,SOD123W,single,100,3,4.2,800,8000,70,310,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100T30ELR-Q.pdf
+PMEG100T50ELP,SOD128,single,100,5,7.1,895,8000,90,300,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100T50ELP.pdf
+PMEG100T50ELP-Q,SOD128,single,100,5,7.1,895,8000,90,300,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100T50ELP-Q.pdf
+PMEG100V060ELPD,SOT1289,single,100,6,8.4,840,2000,130,200,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100V060ELPD.pdf
+PMEG100V060ELPE,SOT1289B,single,100,6,8.4,840,4500,130,175,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100V060ELPE.pdf
+PMEG100V060ELPE-Q,SOT1289B,single,100,6,8.4,840,4500,130,175,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100V060ELPE-Q.pdf
+PMEG100V080ELPD,SOT1289,single,100,8,11.2,850,2000,160,275,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100V080ELPD.pdf
+PMEG100V080ELPD-Q,SOT1289,single,100,8,11.2,850,2000,160,275,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100V080ELPD-Q.pdf
+PMEG100V080ELPE,SOT1289B,single,100,8,11.2,850,6000,180,236,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100V080ELPE.pdf
+PMEG100V080ELPE-Q,SOT1289B,single,100,8,11.2,850,6000,180,236,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100V080ELPE-Q.pdf
+PMEG100V100ELPD,SOT1289,single,100,10,14,850,3500,210,365,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100V100ELPD.pdf
+PMEG100V100ELPE,SOT1289B,single,100,10,14,850,7500,210,276,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100V100ELPE.pdf
+PMEG100V100ELPE-Q,SOT1289B,single,100,10,14,850,7500,210,276,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100V100ELPE-Q.pdf
+PMEG100Y080ELPE,SOT1289B,single,100,8,11.3,810,15000,150,500,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100Y080ELPE.pdf
+PMEG100Y080ELPE-Q,SOT1289B,single,100,8,11.3,810,15000,150,500,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100Y080ELPE-Q.pdf
+PMEG100Y100ELPE,SOT1289B,single,100,10,14.1,825,23000,160,590,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100Y100ELPE.pdf
+PMEG100Y100ELPE-Q,SOT1289B,single,100,10,14.1,825,23000,160,590,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100Y100ELPE-Q.pdf
+PMEG100Y10ELR,SOD123W,single,100,1,1.4,770,2000,40,76,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100Y10ELR.pdf
+PMEG100Y10ELR-Q,SOD123W,single,100,1,1.4,770,2000,40,76,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100Y10ELR-Q.pdf
+PMEG100Y10ELXD,SOD323HP,single,100,1,1.4,790,2000,25,68,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100Y10ELXD.pdf
+PMEG100Y10ELXD-Q,SOD323HP,single,100,1,1.4,790,2000,25,68,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100Y10ELXD-Q.pdf
+PMEG100Y120ELPE,SOT1289B,single,100,12,16.9,840,25000,170,745,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100Y120ELPE.pdf
+PMEG100Y120ELPE-Q,SOT1289B,single,100,12,16.9,840,25000,170,745,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100Y120ELPE-Q.pdf
+PMEG100Y150ELPE,SOT1289B,single,100,15,21.2,840,30000,230,850,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100Y150ELPE.pdf
+PMEG100Y150ELPE-Q,SOT1289B,single,100,15,21.2,840,30000,230,850,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100Y150ELPE-Q.pdf
+PMEG100Y200ELPE,SOT1289B,single,100,20,28.2,910,30000,230,850,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100Y200ELPE.pdf
+PMEG100Y200ELPE-Q,SOT1289B,single,100,20,28.2,910,30000,230,850,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG100Y200ELPE-Q.pdf
+PMEG100Y20ELR,SOD123W,single,100,2,2.8,860,2500,40,100,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100Y20ELR.pdf
+PMEG100Y20ELR-Q,SOD123W,single,100,2,2.8,860,2500,40,100,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100Y20ELR-Q.pdf
+PMEG100Y20ELXD,SOD323HP,single,100,2,2.8,880,2000,28,81,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100Y20ELXD.pdf
+PMEG100Y20ELXD-Q,SOD323HP,single,100,2,2.8,880,2000,28,81,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100Y20ELXD-Q.pdf
+PMEG100Y20ELXE,SOD123HP,single,100,2,2.8,860,2500,40,100,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100Y20ELXE.pdf
+PMEG100Y20ELXE-Q,SOD123HP,single,100,2,2.8,860,2500,40,100,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100Y20ELXE-Q.pdf
+PMEG100Y30ELR,SOD123W,single,100,3,4.2,800,4500,60,197,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100Y30ELR.pdf
+PMEG100Y30ELR-Q,SOD123W,single,100,3,4.2,800,4500,60,197,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100Y30ELR-Q.pdf
+PMEG100Y30ELXE,SOD123HP,single,100,3,4.2,800,4500,70,197,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100Y30ELXE.pdf
+PMEG100Y30ELXE-Q,SOD123HP,single,100,3,4.2,800,4500,70,197,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100Y30ELXE-Q.pdf
+PMEG100Y50ELP,SOD128,single,100,5,7.1,895,4500,80,200,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100Y50ELP.pdf
+PMEG100Y50ELP-Q,SOD128,single,100,5,7.1,895,4500,80,200,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG100Y50ELP-Q.pdf
+PMEG1020EA,SOD323,single,10,,2,460,3000,9,45,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG1020EA.pdf
+PMEG1020EA-Q,SOD323,single,10,,2,460,3000,9,45,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG1020EA-Q.pdf
+PMEG1020EH,SOD123F,single,10,,2,460,3000,9,50,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG1020EH.pdf
+PMEG1020EJ,SOD323F,single,10,,2,460,3000,9,50,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG1020EJ.pdf
+PMEG1020EJ-Q,SOD323F,single,10,,2,460,3000,9,50,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG1020EJ-Q.pdf
+PMEG1030EH,SOD123F,single,10,,3,530,3000,9,85,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG1030EH.pdf
+PMEG1030EH-Q,SOD123F,single,10,,3,530,3000,9,85,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG1030EH-Q.pdf
+PMEG1030EJ,SOD323F,single,10,,3,530,3000,9,85,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG1030EJ.pdf
+PMEG1030EJ-Q,SOD323F,single,10,,3,530,3000,9,85,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG1030EJ-Q.pdf
+PMEG2002AESF,SOD962-2,single,20,0.2,0.28,420,45,4.5,25,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2002AESF.pdf
+PMEG2002ESF,SOD962-2,single,20,0.2,0.28,490,3.5,4.5,25,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2002ESF.pdf
+PMEG2005AEA,SOD323,single,20,,0.5,390,200,10,80,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005AEA.pdf
+PMEG2005AEA-Q,SOD323,single,20,,0.5,390,200,10,80,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005AEA-Q.pdf
+PMEG2005AEL,SOD882,single,20,,0.5,440,1500,3,25,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005AEL.pdf
+PMEG2005AEL-Q,SOD882,single,20,,0.5,440,1500,3,25,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005AEL-Q.pdf
+PMEG2005AELD,SOD882D,single,20,0.5,,440,1500,3,25,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005AELD.pdf
+PMEG2005AELD-Q,SOD882D,single,20,0.5,,440,1500,3,25,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005AELD-Q.pdf
+PMEG2005AESF,SOD962-2,single,20,0.5,0.71,550,45,4.5,25,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005AESF.pdf
+PMEG2005BELD,SOD882D,single,20,0.5,0.5,390,200,6,40,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005BELD.pdf
+PMEG2005CT,SOT23,dual common cathode,20,0.5,,390,200,10,80,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG2005CT.pdf
+PMEG2005CT-Q,SOT23,dual common cathode,20,0.5,,390,200,10,80,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG2005CT-Q.pdf
+PMEG2005EB,SOD523,single,20,,0.5,480,30,6,24,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005EB.pdf
+PMEG2005EB-Q,SOD523,single,20,,0.5,480,30,6,24,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005EB-Q.pdf
+PMEG2005EGW,SOD123,single,20,0.5,0.5,390,200,10,66,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005EGW.pdf
+PMEG2005EGW-Q,SOD123,single,20,0.5,0.5,390,200,10,66,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005EGW-Q.pdf
+PMEG2005EH,SOD123F,single,20,,0.5,390,200,10,80,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005EH.pdf
+PMEG2005EH-Q,SOD123F,single,20,,0.5,390,200,10,80,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005EH-Q.pdf
+PMEG2005EJ,SOD323F,single,20,,0.5,390,200,10,80,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005EJ.pdf
+PMEG2005EJ-Q,SOD323F,single,20,,0.5,390,200,10,80,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005EJ-Q.pdf
+PMEG2005EL,SOD882,single,20,,0.5,500,30,3,30,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005EL.pdf
+PMEG2005EL-Q,SOD882,single,20,,0.5,500,30,3,30,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005EL-Q.pdf
+PMEG2005ELD,SOD882D,single,20,0.5,0,500,30,3,30,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005ELD.pdf
+PMEG2005ELD-Q,SOD882D,single,20,0.5,,500,30,3,30,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005ELD-Q.pdf
+PMEG2005EPK,SOD1608,single,20,0.5,0.7,410,300,3,35,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005EPK.pdf
+PMEG2005EPK-Q,SOD1608,single,20,0.5,0.7,410,300,3,35,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005EPK-Q.pdf
+PMEG2005ESF,SOD962-2,single,20,0.5,0.71,620,3.5,4.5,25,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2005ESF.pdf
+PMEG2005ET,SOT23,single,20,,0.5,390,200,10,80,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG2005ET.pdf
+PMEG2005ET-Q,SOT23,single,20,,0.5,390,200,10,80,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG2005ET-Q.pdf
+PMEG2010AEB,SOD523,single,20,,1,620,1500,6,25,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010AEB.pdf
+PMEG2010AEB-Q,SOD523,single,20,,1,620,1500,6,25,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010AEB-Q.pdf
+PMEG2010AEH,SOD123F,single,20,,1,430,200,9,70,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010AEH.pdf
+PMEG2010AEH-Q,SOD123F,single,20,,1,430,200,9,70,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010AEH-Q.pdf
+PMEG2010AEJ,SOD323F,single,20,,1,550,70,10,50,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010AEJ.pdf
+PMEG2010AEJ-Q,SOD323F,single,20,,1,550,70,10,50,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010AEJ-Q.pdf
+PMEG2010AET,SOT23,single,20,,1,430,200,9,70,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG2010AET.pdf
+PMEG2010AET-Q,SOT23,single,20,,1,430,200,9,70,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG2010AET-Q.pdf
+PMEG2010BEA,SOD323,single,20,,1,500,200,10,80,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010BEA.pdf
+PMEG2010BEA-Q,SOD323,single,20,,1,500,200,10,80,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010BEA-Q.pdf
+PMEG2010BELD,SOD882D,single,20,1,1,490,200,6,40,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010BELD.pdf
+PMEG2010BER,SOD123W,single,20,1,,450,50,50,185,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010BER.pdf
+PMEG2010BER-Q,SOD123W,single,20,1,,450,50,50,185,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010BER-Q.pdf
+PMEG2010EA,SOD323,single,20,,1,550,50,5,25,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010EA.pdf
+PMEG2010EA-Q,SOD323,single,20,,1,550,50,5,25,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010EA-Q.pdf
+PMEG2010EH,SOD123F,single,20,,1,500,200,9,80,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010EH.pdf
+PMEG2010EH-Q,SOD123F,single,20,,1,500,200,9,80,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010EH-Q.pdf
+PMEG2010EJ,SOD323F,single,20,,1,500,200,9,80,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010EJ.pdf
+PMEG2010EJ-Q,SOD323F,single,20,,1,500,200,9,80,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010EJ-Q.pdf
+PMEG2010EPA,SOT1061,single,20,1,,375,1900,17,175,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG2010EPA.pdf
+PMEG2010EPA-Q,SOT1061,single,20,1,,375,1900,17,175,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG2010EPA-Q.pdf
+PMEG2010EPAS,SOT1061D,single,20,1,1.4,375,1900,17,175,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG2010EPAS.pdf
+PMEG2010EPAS-Q,SOT1061D,single,20,1,1.4,375,1900,17,175,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG2010EPAS-Q.pdf
+PMEG2010EPK,SOD1608,single,20,1,1.4,415,600,5,65,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010EPK.pdf
+PMEG2010EPK-Q,SOD1608,single,20,1,1.4,415,600,5,65,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010EPK-Q.pdf
+PMEG2010ER,SOD123W,single,20,1,,340,1000,50,175,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010ER.pdf
+PMEG2010ER-Q,SOD123W,single,20,1,,340,1000,50,175,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010ER-Q.pdf
+PMEG2010ET,SOT23,single,20,,1,500,200,9,80,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG2010ET.pdf
+PMEG2010ET-Q,SOT23,single,20,,1,500,200,9,80,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG2010ET-Q.pdf
+PMEG2010EXD,SOD323HP,single,20,1,1.4,500,20000,25,37,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010EXD.pdf
+PMEG2010EXD-Q,SOD323HP,single,20,1,1.4,500,20000,25,37,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2010EXD-Q.pdf
+PMEG2015EA,SOD323,single,20,,1.5,660,50000,10,25,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2015EA.pdf
+PMEG2015EA-Q,SOD323,single,20,,1.5,660,50000,10,25,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2015EA-Q.pdf
+PMEG2015EH,SOD123F,single,20,,1.5,660,70,9,50,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2015EH.pdf
+PMEG2015EH-Q,SOD123F,single,20,,1.5,660,70,9,50,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2015EH-Q.pdf
+PMEG2015EJ,SOD323F,single,20,,1.5,660,70,9,50,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2015EJ.pdf
+PMEG2015EJ-Q,SOD323F,single,20,,1.5,660,70,9,50,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2015EJ-Q.pdf
+PMEG2015EPK,SOD1608,single,20,1.5,2.1,420,900,5,120,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2015EPK.pdf
+PMEG2015EPK-Q,SOD1608,single,20,1.5,2.1,420,900,5,120,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2015EPK-Q.pdf
+PMEG2020AEA,SOD323,single,20,,2,525,200,9,70,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2020AEA.pdf
+PMEG2020AEA-Q,SOD323,single,20,,2,525,200,9,70,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2020AEA-Q.pdf
+PMEG2020CER,SOD123W,single,20,2,2.8,520,25000,50,145,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2020CER.pdf
+PMEG2020CER-Q,SOD123W,single,20,2,2.8,520,25000,50,145,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2020CER-Q.pdf
+PMEG2020CPA,SOT1061,dual common cathode,20,2,,420,1000,9,65,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG2020CPA.pdf
+PMEG2020CPA-Q,SOT1061,dual common cathode,20,2,,420,1000,9,65,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG2020CPA-Q.pdf
+PMEG2020CPAS,SOT1061D,dual common cathode,20,2,2.8,420,1000,9,175,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG2020CPAS.pdf
+PMEG2020CPAS-Q,SOT1061D,dual common cathode,20,2,2.8,420,1000,9,175,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG2020CPAS-Q.pdf
+PMEG2020EH,SOD123F,single,20,,2,525,200,9,60,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2020EH.pdf
+PMEG2020EH-Q,SOD123F,single,20,,2,525,200,9,60,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2020EH-Q.pdf
+PMEG2020EJ,SOD323F,single,20,,2,525,200,9,60,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2020EJ.pdf
+PMEG2020EPA,SOT1061,single,20,2,,420,1900,17,65,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG2020EPA.pdf
+PMEG2020EPA-Q,SOT1061,single,20,2,,420,1900,17,65,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG2020EPA-Q.pdf
+PMEG2020EPAS,SOT1061D,single,20,2,2.8,420,1900,17,175,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG2020EPAS.pdf
+PMEG2020EPAS-Q,SOT1061D,single,20,2,2.8,420,1900,17,175,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG2020EPAS-Q.pdf
+PMEG2020EPK,SOD1608,single,20,2,2.83,450,900,5,120,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2020EPK.pdf
+PMEG2020EPK-Q,SOD1608,single,20,2,2.83,450,900,5,120,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2020EPK-Q.pdf
+PMEG2020EXD,SOD323HP,single,20,2,2.8,580,20000,25,37,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2020EXD.pdf
+PMEG2020EXD-Q,SOD323HP,single,20,2,2.8,580,20000,25,37,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2020EXD-Q.pdf
+PMEG2030CER,SOD123W,single,20,3,4.2,580,25000,50,145,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2030CER.pdf
+PMEG2030CER-Q,SOD123W,single,20,3,4.2,580,25000,50,145,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG2030CER-Q.pdf
+PMEG3001EEF,SOD972E,single,30,0.1,0.14,840,0.5,3,4,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3001EEF.pdf
+PMEG3002AEB,SOD523,single,30,,0.2,480,10,1,25,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3002AEB.pdf
+PMEG3002AEB-Q,SOD523,single,30,,0.2,480,10,1,25,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3002AEB-Q.pdf
+PMEG3002AEL,SOD882,single,30,,0.2,480,50,3,25,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3002AEL.pdf
+PMEG3002AELD,SOD882D,single,30,0.2,,480,50,3,25,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3002AELD.pdf
+PMEG3002AELD-Q,SOD882D,single,30,0.2,,480,50,3,25,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3002AELD-Q.pdf
+PMEG3002AESF,SOD962-2,single,30,0.2,0.28,470,80,4,22,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3002AESF.pdf
+PMEG3002EEF,SOD972E,single,30,0.2,0.28,520,15,4.5,17,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3002EEF.pdf
+PMEG3002EJ,SOD323F,single,30,0.2,,480,40,2.75,7,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3002EJ.pdf
+PMEG3002EJ-Q,SOD323F,single,30,0.2,,480,40,2.75,7,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3002EJ-Q.pdf
+PMEG3002ESF,SOD962-2,single,30,0.2,0.28,535,9,3.5,21,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3002ESF.pdf
+PMEG3002TV,SOT666,dual isolated,30,,0.2,480,30,2.5,20,,1:A1 2:NC 3:K2 4:A2 5:NC 6:K1,https://assets.nexperia.com/documents/data-sheet/PMEG3002TV.pdf
+PMEG3005AEA,SOD323,single,30,,0.5,430,150,10,70,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3005AEA.pdf
+PMEG3005AEA-Q,SOD323,single,30,,0.5,430,150,10,70,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3005AEA-Q.pdf
+PMEG3005AESF,SOD962-2,single,30,0.5,0.7,630,80,4,22,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3005AESF.pdf
+PMEG3005CT,SOT23,dual common cathode,30,0.5,,430,150,10,70,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG3005CT.pdf
+PMEG3005CT-Q,SOT23,dual common cathode,30,0.5,,430,150,10,70,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG3005CT-Q.pdf
+PMEG3005EB,SOD523,single,30,,0.5,500,500,3,30,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3005EB.pdf
+PMEG3005EB-Q,SOD523,single,30,,0.5,500,500,3,30,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3005EB-Q.pdf
+PMEG3005EEF,SOD972E,single,30,0.5,0.71,670,15,4.5,17,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3005EEF.pdf
+PMEG3005EGW,SOD123,single,30,0.5,0.5,430,150,10,55,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3005EGW.pdf
+PMEG3005EGW-Q,SOD123,single,30,0.5,0.5,430,150,10,55,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3005EGW-Q.pdf
+PMEG3005EH,SOD123F,single,30,,0.5,430,150,10,70,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3005EH.pdf
+PMEG3005EH-Q,SOD123F,single,30,,0.5,430,150,10,70,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3005EH-Q.pdf
+PMEG3005EJ,SOD323F,single,30,,0.5,430,150,10,70,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3005EJ.pdf
+PMEG3005EJ-Q,SOD323F,single,30,,0.5,430,150,10,70,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3005EJ-Q.pdf
+PMEG3005EL,SOD882,single,30,,0.5,500,500,3,30,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3005EL.pdf
+PMEG3005EL-Q,SOD882,single,30,,0.5,500,500,3,30,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3005EL-Q.pdf
+PMEG3005ELD,SOD882D,single,30,0.5,,500,500,3,30,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3005ELD.pdf
+PMEG3005ELD-Q,SOD882D,single,30,0.5,,500,500,3,30,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3005ELD-Q.pdf
+PMEG3005ELS,SOD882BD,single,30,,0.5,500,500,3,30,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3005ELS.pdf
+PMEG3005ESF,SOD962-2,single,30,0.5,0.71,720,9,3.5,21,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3005ESF.pdf
+PMEG3005ET,SOT23,single,30,,0.5,430,150,10,70,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG3005ET.pdf
+PMEG3005ET-Q,SOT23,single,30,,0.5,430,150,10,70,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG3005ET-Q.pdf
+PMEG3010AESA,SOD995,single,30,1,1.4,480,1250,10,86,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010AESA.pdf
+PMEG3010AESB,SOD993,single,30,1,1.4,480,1250,10,86,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010AESB.pdf
+PMEG3010BEA,SOD323,single,30,,1,560,150,10,70,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010BEA.pdf
+PMEG3010BEA-Q,SOD323,single,30,,1,560,150,10,70,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010BEA-Q.pdf
+PMEG3010BEP,SOD128,single,30,1,,450,50,50,170,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010BEP.pdf
+PMEG3010BEP-Q,SOD128,single,30,1,,450,50,50,170,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010BEP-Q.pdf
+PMEG3010BER,SOD123W,single,30,1,,450,50,50,170,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010BER.pdf
+PMEG3010BER-Q,SOD123W,single,30,1,,450,50,50,170,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010BER-Q.pdf
+PMEG3010CEH,SOD123F,single,30,,1,520,50,9,100,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010CEH.pdf
+PMEG3010CEH-Q,SOD123F,single,30,,1,520,50,9,100,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010CEH-Q.pdf
+PMEG3010CEJ,SOD323F,single,30,,1,520,50,10,100,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010CEH_PMEG3010CEJ.pdf
+PMEG3010CEJ-Q,SOD323F,single,30,,1,520,50,10,100,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010CEJ-Q.pdf
+PMEG3010EB,SOD523,single,30,,1,680,500,5,30,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010EB.pdf
+PMEG3010EB-Q,SOD523,single,30,,1,680,500,5,30,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010EB-Q.pdf
+PMEG3010EGW,SOD123,single,30,1,1,560,150,9,55,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010EGW.pdf
+PMEG3010EGW-Q,SOD123,single,30,1,1,560,150,9,55,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010EGW-Q.pdf
+PMEG3010EH,SOD123F,single,30,,1,560,150,9,70,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010EH.pdf
+PMEG3010EH-Q,SOD123F,single,30,,1,560,150,9,70,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010EH-Q.pdf
+PMEG3010EJ,SOD323F,single,30,,1,560,150,9,70,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010EJ.pdf
+PMEG3010EJ-Q,SOD323F,single,30,,1,560,150,9,70,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010EJ-Q.pdf
+PMEG3010EP,SOD128,single,30,1,,360,1500,50,170,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010EP.pdf
+PMEG3010EP-Q,SOD128,single,30,1,,360,1500,50,170,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010EP-Q.pdf
+PMEG3010ER,SOD123W,single,30,1,,360,1500,50,170,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010ER.pdf
+PMEG3010ER-Q,SOD123W,single,30,1,,360,1500,50,170,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010ER-Q.pdf
+PMEG3010ESB,SOD993,single,30,1,1.4,565,45,10,86,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010ESB.pdf
+PMEG3010ET,SOT23,single,30,,1,560,150,9,70,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG3010ET.pdf
+PMEG3010ET-Q,SOT23,single,30,,1,560,150,9,70,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG3010ET-Q.pdf
+PMEG3010EXD,SOD323HP,single,30,1,1.4,500,25000,25,37,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010EXD.pdf
+PMEG3010EXD-Q,SOD323HP,single,30,1,1.4,500,25000,25,37,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010EXD-Q.pdf
+PMEG3010EXE,SOD123HP,single,30,1,1.4,450,25000,50,145,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010EXE.pdf
+PMEG3010EXE-Q,SOD123HP,single,30,1,1.4,450,25000,50,145,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3010EXE-Q.pdf
+PMEG3015EH,SOD123F,single,30,,1.5,550,1000,9,72,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3015EH.pdf
+PMEG3015EH-Q,SOD123F,single,30,,1.5,550,1000,9,72,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3015EH-Q.pdf
+PMEG3015EJ,SOD323F,single,30,,1.5,550,1000,9,72,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3015EJ.pdf
+PMEG3015EJ-Q,SOD323F,single,30,,1.5,550,1000,9,72,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3015EJ-Q.pdf
+PMEG3020BEP,SOD128,single,30,2,,450,100,50,340,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020BEP.pdf
+PMEG3020BEP-Q,SOD128,single,30,2,,450,100,50,340,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020BEP-Q.pdf
+PMEG3020BER,SOD123W,single,30,2,,520,50,50,170,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020BER.pdf
+PMEG3020BER-Q,SOD123W,single,30,2,,520,50,50,170,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020BER-Q.pdf
+PMEG3020CEP,SOD128,single,30,2,,420,1500,50,170,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020CEP.pdf
+PMEG3020CEP-Q,SOD128,single,30,2,,420,1500,50,170,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020CEP-Q.pdf
+PMEG3020CER,SOD123W,single,30,2,2.8,520,25000,50,145,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020CER.pdf
+PMEG3020CER-Q,SOD123W,single,30,2,2.8,520,25000,50,145,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020CER-Q.pdf
+PMEG3020CPA,SOT1061,dual common cathode,30,2,,440,2000,9,60,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG3020CPA.pdf
+PMEG3020CPA-Q,SOT1061,dual common cathode,30,2,,440,2000,9,60,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG3020CPA-Q.pdf
+PMEG3020CPAS,SOT1061D,dual common cathode,30,2,2.8,440,2000,9,170,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG3020CPAS.pdf
+PMEG3020CPAS-Q,SOT1061D,dual common cathode,30,2,2.8,440,2000,9,170,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG3020CPAS-Q.pdf
+PMEG3020DEP,SOD128,single,30,2,,520,50,50,170,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020DEP.pdf
+PMEG3020DEP-Q,SOD128,single,30,2,,520,50,50,170,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020DEP-Q.pdf
+PMEG3020EGW,SOD123,single,30,2,2,620,1000,9,60,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020EGW.pdf
+PMEG3020EGW-Q,SOD123,single,30,2,2,620,1000,9,60,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020EGW-Q.pdf
+PMEG3020EH,SOD123F,single,30,,2,620,1000,9,72,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020EH.pdf
+PMEG3020EH-Q,SOD123F,single,30,,2,620,1000,9,72,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020EH-Q.pdf
+PMEG3020EJ,SOD323F,single,30,,2,620,1000,9,72,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020EJ.pdf
+PMEG3020EJ-Q,SOD323F,single,30,,2,620,1000,9,72,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020EJ-Q.pdf
+PMEG3020EP,SOD128,single,30,2,,360,3000,50,325,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020EP.pdf
+PMEG3020EP-Q,SOD128,single,30,2,,360,3000,50,325,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020EP-Q.pdf
+PMEG3020EPA,SOT1061,single,30,2,,470,2500,17,55,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG3020EPA.pdf
+PMEG3020EPA-Q,SOT1061,single,30,2,,470,2500,17,55,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG3020EPA-Q.pdf
+PMEG3020EPAS,SOT1061D,single,30,2,2.8,470,2500,17,150,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG3020EPAS.pdf
+PMEG3020EPAS-Q,SOT1061D,single,30,2,2.8,470,2500,17,150,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG3020EPAS-Q.pdf
+PMEG3020ER,SOD123W,single,30,2,,420,1500,50,170,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020ER.pdf
+PMEG3020ER-Q,SOD123W,single,30,2,,420,1500,50,170,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020ER-Q.pdf
+PMEG3020EXD,SOD323HP,single,30,2,2.8,580,25000,25,37,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020EXD.pdf
+PMEG3020EXD-Q,SOD323HP,single,30,2,2.8,580,25000,25,37,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020EXD-Q.pdf
+PMEG3020EXE,SOD123HP,single,30,2,2.8,520,25000,50,145,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020EXE.pdf
+PMEG3020EXE-Q,SOD123HP,single,30,2,2.8,520,25000,50,145,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3020EXE-Q.pdf
+PMEG3030BEP,SOD128,single,30,3,,450,150,50,500,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3030BEP.pdf
+PMEG3030BEP-Q,SOD128,single,30,3,,450,150,50,500,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3030BEP-Q.pdf
+PMEG3030CEP,SOD128,single,30,3,,500,100,50,340,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3030CEP.pdf
+PMEG3030CEP-Q,SOD128,single,30,3,,500,100,50,340,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3030CEP-Q.pdf
+PMEG3030CER,SOD123W,single,30,3,4.2,580,25000,50,145,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3030CER.pdf
+PMEG3030CER-Q,SOD123W,single,30,3,4.2,580,25000,50,145,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3030CER-Q.pdf
+PMEG3030EP,SOD128,single,30,3,,360,5000,50,470,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3030EP.pdf
+PMEG3030EP-Q,SOD128,single,30,3,,360,5000,50,470,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3030EP-Q.pdf
+PMEG3030EXE,SOD123HP,single,30,3,4.2,580,25000,50,145,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3030EXE.pdf
+PMEG3030EXE-Q,SOD123HP,single,30,3,4.2,580,25000,50,145,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3030EXE-Q.pdf
+PMEG3050BEP,SOD128,single,30,5,,450,250,70,800,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3050BEP.pdf
+PMEG3050BEP-Q,SOD128,single,30,5,,450,250,70,800,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3050BEP-Q.pdf
+PMEG3050CEP,SOD128,single,30,5,,560,100,50,340,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3050CEP.pdf
+PMEG3050CEP-Q,SOD128,single,30,5,,560,100,50,340,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3050CEP-Q.pdf
+PMEG3050EP,SOD128,single,30,5,,360,8000,70,800,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3050EP.pdf
+PMEG3050EP-Q,SOD128,single,30,5,,360,8000,70,800,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG3050EP-Q.pdf
+PMEG4002AESF,SOD962-2,single,40,0.2,0.28,525,80,3.5,18,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4002AESF.pdf
+PMEG4002EB,SOD523,single,40,,0.2,600,0.5,1,20,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4002EB.pdf
+PMEG4002EB-Q,SOD523,single,40,,0.2,600,0.5,1,20,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4002EB-Q.pdf
+PMEG4002EJ,SOD323F,single,40,0.2,,600,10,2.75,6,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4002EJ.pdf
+PMEG4002EJ-Q,SOD323F,single,40,0.2,,600,10,2.75,6,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4002EJ-Q.pdf
+PMEG4002EL,SOD882,single,40,,0.2,600,10,3,20,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4002EL.pdf
+PMEG4002EL-Q,SOD882,single,40,,0.2,600,10,3,20,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4002EL-Q.pdf
+PMEG4002ELD,SOD882D,single,40,0.2,,600,10,3,20,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4002ELD.pdf
+PMEG4002ELD-Q,SOD882D,single,40,0.2,,600,10,3,20,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4002ELD-Q.pdf
+PMEG4002ESF,SOD962-2,single,40,0.2,0.28,600,6.5,3.5,17,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4002ESF.pdf
+PMEG4005AEA,SOD323,single,40,,0.5,470,100,10,50,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4005AEA.pdf
+PMEG4005AEA-Q,SOD323,single,40,,0.5,470,100,10,50,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4005AEA-Q.pdf
+PMEG4005AESF,SOD962-2,single,40,0.5,0.71,820,80,3.5,18,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4005AESF.pdf
+PMEG4005CEA,SOD323,single,40,0.5,0.5,640,8000,8,24,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4005CEA.pdf
+PMEG4005CEA-Q,SOD323,single,40,0.5,0.5,640,8000,8,24,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4005CEA-Q.pdf
+PMEG4005CEJ,SOD323F,single,40,0.5,0.7,640,8000,8,24,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4005CEJ.pdf
+PMEG4005CEJ-Q,SOD323F,single,40,0.5,0.7,640,8000,8,24,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4005CEJ-Q.pdf
+PMEG4005CT,SOT23,dual common cathode,40,0.5,,470,100,10,50,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG4005CT.pdf
+PMEG4005CT-Q,SOT23,dual common cathode,40,0.5,,470,100,10,50,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG4005CT-Q.pdf
+PMEG4005EGW,SOD123,single,40,0.5,0.5,470,100,10,43,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4005EGW.pdf
+PMEG4005EGW-Q,SOD123,single,40,0.5,0.5,470,100,10,43,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4005EGW-Q.pdf
+PMEG4005EH,SOD123F,single,40,,0.5,470,100,10,50,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4005EH.pdf
+PMEG4005EH-Q,SOD123F,single,40,,0.5,470,100,10,50,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4005EH-Q.pdf
+PMEG4005EJ,SOD323F,single,40,,0.5,470,100,10,50,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4005EJ.pdf
+PMEG4005EJ-Q,SOD323F,single,40,,0.5,470,100,10,50,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4005EJ-Q.pdf
+PMEG4005EPK,SOD1608,single,40,0.5,0.7,590,10,3,35,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4005EPK.pdf
+PMEG4005EPK-Q,SOD1608,single,40,0.5,0.7,590,10,3,35,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4005EPK-Q.pdf
+PMEG4005ESF,SOD962-2,single,40,0.5,0.71,880,6.5,3.5,17,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4005ESF.pdf
+PMEG4005ET,SOT23,single,40,,0.5,470,100,10,50,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG4005ET.pdf
+PMEG4005ET-Q,SOT23,single,40,,0.5,470,100,10,50,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG4005ET-Q.pdf
+PMEG4010AESB,SOD993,single,40,1,1.4,505,1250,10,75,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010AESB.pdf
+PMEG4010BEA,SOD323,single,40,,1,640,100,10,50,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010BEA.pdf
+PMEG4010BEA-Q,SOD323,single,40,,1,640,100,10,50,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010BEA-Q.pdf
+PMEG4010CEA,SOD323,single,40,1,1,840,8000,8,24,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010CEA.pdf
+PMEG4010CEA-Q,SOD323,single,40,1,1,840,8000,8,24,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010CEA-Q.pdf
+PMEG4010CEGW,SOD123,single,40,1,1,570,50,9,69,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010CEGW.pdf
+PMEG4010CEGW-Q,SOD123,single,40,1,1,570,50,9,69,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010CEGW-Q.pdf
+PMEG4010CEH,SOD123F,single,40,,1,570,50,9,77,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010CEH.pdf
+PMEG4010CEH-Q,SOD123F,single,40,,1,570,50,9,77,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010CEH-Q.pdf
+PMEG4010CEJ,SOD323F,single,40,,1,570,50,10,77,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010CEJ.pdf
+PMEG4010CEJ-Q,SOD323F,single,40,,1,570,50,10,77,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010CEJ-Q.pdf
+PMEG4010CPA,SOT1061,dual common cathode,40,1,,500,55,9,50,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG4010CPA.pdf
+PMEG4010CPA-Q,SOT1061,dual common cathode,40,1,,500,55,9,50,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG4010CPA-Q.pdf
+PMEG4010CPAS,SOT1061D,dual common cathode,40,1,1.4,500,55,9,130,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG4010CPAS.pdf
+PMEG4010CPAS-Q,SOT1061D,dual common cathode,40,1,1.4,500,55,9,130,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG4010CPAS-Q.pdf
+PMEG4010EGW,SOD123,single,40,1,1,640,100,9,43,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010EGW.pdf
+PMEG4010EGW-Q,SOD123,single,40,1,1,640,100,9,43,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010EGW-Q.pdf
+PMEG4010EH,SOD123F,single,40,,1,640,100,9,50,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010EH.pdf
+PMEG4010EH-Q,SOD123F,single,40,,1,640,100,9,50,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010EH-Q.pdf
+PMEG4010EJ,SOD323F,single,40,,1,640,100,9,50,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010EJ.pdf
+PMEG4010EJ-Q,SOD323F,single,40,,1,640,100,9,50,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010EJ-Q.pdf
+PMEG4010EP,SOD128,single,40,1,,490,50,50,130,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010EP.pdf
+PMEG4010EP-Q,SOD128,single,40,1,,490,50,50,130,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010EP-Q.pdf
+PMEG4010EPK,SOD1608,single,40,1,1.4,600,20,5,60,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010EPK.pdf
+PMEG4010EPK-Q,SOD1608,single,40,1,1.4,600,20,5,60,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010EPK-Q.pdf
+PMEG4010ER,SOD123W,single,40,1,,490,50,50,130,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010ER.pdf
+PMEG4010ER-Q,SOD123W,single,40,1,,490,50,50,130,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010ER-Q.pdf
+PMEG4010ESB,SOD993,single,40,1,1.4,610,40,10,75,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010ESB.pdf
+PMEG4010ET,SOT23,single,40,,1,640,100,9,50,,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG4010ET.pdf
+PMEG4010ET-Q,SOT23,single,40,,1,640,100,9,50,AEC-Q101,1:A 2:NC 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG4010ET-Q.pdf
+PMEG4010ETP,SOD128,single,40,1,,490,50,50,130,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010ETP.pdf
+PMEG4010ETP-Q,SOD128,single,40,1,,490,50,50,130,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010ETP-Q.pdf
+PMEG4010ETR,SOD123W,single,40,1,1.4,490,30000,50,130,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010ETR.pdf
+PMEG4010ETR-Q,SOD123W,single,40,1,1.4,490,30000,50,130,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010ETR-Q.pdf
+PMEG4010EXD,SOD323HP,single,40,1,1.4,530,25000,25,29,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010EXD.pdf
+PMEG4010EXD-Q,SOD323HP,single,40,1,1.4,530,25000,25,29,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010EXD-Q.pdf
+PMEG4010EXE,SOD123HP,single,40,1,1.4,490,25000,50,115,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010EXE.pdf
+PMEG4010EXE-Q,SOD123HP,single,40,1,1.4,490,25000,50,115,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4010EXE-Q.pdf
+PMEG4015EPK,SOD1608,single,40,1.5,2.1,610,30,5,90,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4015EPK.pdf
+PMEG4015EPK-Q,SOD1608,single,40,1.5,2.1,610,30,5,90,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4015EPK-Q.pdf
+PMEG4020CER,SOD123W,single,40,2,2.8,570,25000,50,113,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4020CER.pdf
+PMEG4020CER-Q,SOD123W,single,40,2,2.8,570,25000,50,113,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4020CER-Q.pdf
+PMEG4020EP,SOD128,single,40,2,,490,100,50,250,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4020EP.pdf
+PMEG4020EP-Q,SOD128,single,40,2,,490,100,50,250,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4020EP-Q.pdf
+PMEG4020EPA,SOT1061,single,40,2,,535,100,18,100,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG4020EPA.pdf
+PMEG4020EPA-Q,SOT1061,single,40,2,,535,100,18,100,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG4020EPA-Q.pdf
+PMEG4020EPAS,SOT1061D,single,40,2,2.8,535,100,18,270,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG4020EPAS.pdf
+PMEG4020EPAS-Q,SOT1061D,single,40,2,2.8,535,100,18,270,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG4020EPAS-Q.pdf
+PMEG4020EPK,SOD1608,single,40,2,2.83,660,30,5,90,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4020EPK.pdf
+PMEG4020EPK-Q,SOD1608,single,40,2,2.83,660,30,5,90,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4020EPK-Q.pdf
+PMEG4020ER,SOD123W,single,40,2,,490,100,50,250,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4020ER.pdf
+PMEG4020ER-Q,SOD123W,single,40,2,,490,100,50,250,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4020ER-Q.pdf
+PMEG4020ETP,SOD128,single,40,2,,490,100,50,250,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4020ETP.pdf
+PMEG4020ETP-Q,SOD128,single,40,2,,490,100,50,250,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4020ETP-Q.pdf
+PMEG4020ETR,SOD123W,single,40,2,,490,100,50,250,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4020ETR.pdf
+PMEG4020ETR-Q,SOD123W,single,40,2,,490,100,50,250,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4020ETR-Q.pdf
+PMEG4020EXD,SOD323HP,single,40,2,2.8,610,25000,25,29,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4020EXD.pdf
+PMEG4020EXD-Q,SOD323HP,single,40,2,2.8,610,25000,25,29,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4020EXD-Q.pdf
+PMEG4020EXE,SOD123HP,single,40,2,2.8,570,25000,50,115,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4020EXE.pdf
+PMEG4020EXE-Q,SOD123HP,single,40,2,2.8,570,25000,50,115,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4020EXE-Q.pdf
+PMEG4030AEXE,SOD123HP,single,40,3,4.2,520,70000,80,265,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4030AEXE.pdf
+PMEG4030AEXE-Q,SOD123HP,single,40,3,4.2,520,70000,80,265,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4030AEXE-Q.pdf
+PMEG4030CEP,SOD128,single,40,3,,540,100,50,95,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4030CEP.pdf
+PMEG4030CEP-Q,SOD128,single,40,3,,540,100,50,95,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4030CEP-Q.pdf
+PMEG4030CER,SOD123W,single,40,3,4.2,630,25000,50,113,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4030CER.pdf
+PMEG4030CER-Q,SOD123W,single,40,3,4.2,630,25000,50,113,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4030CER-Q.pdf
+PMEG4030EP,SOD128,single,40,3,,490,200,50,350,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4030EP.pdf
+PMEG4030EP-Q,SOD128,single,40,3,,490,200,50,350,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4030EP-Q.pdf
+PMEG4030ER,SOD123W,single,40,3,,540,100,50,250,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4030ER.pdf
+PMEG4030ER-Q,SOD123W,single,40,3,,540,100,50,250,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4030ER-Q.pdf
+PMEG4030ETP,SOD128,single,40,3,,490,200,50,350,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4030ETP.pdf
+PMEG4030ETP-Q,SOD128,single,40,3,,490,200,50,350,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4030ETP-Q.pdf
+PMEG4030ETR,SOD123W,single,40,3,,540,100,50,250,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4030ETR.pdf
+PMEG4030ETR-Q,SOD123W,single,40,3,,540,100,50,250,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4030ETR-Q.pdf
+PMEG4030EXE,SOD123HP,single,40,3,4.2,630,25000,50,115,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4030EXE.pdf
+PMEG4030EXE-Q,SOD123HP,single,40,3,4.2,630,25000,50,115,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4030EXE-Q.pdf
+PMEG4050CEP,SOD128,single,40,5,,620,100,50,250,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4050CEP.pdf
+PMEG4050CEP-Q,SOD128,single,40,5,,620,100,50,250,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4050CEP-Q.pdf
+PMEG4050EP,SOD128,single,40,5,,490,300,70,600,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4050EP.pdf
+PMEG4050EP-Q,SOD128,single,40,5,,490,300,70,600,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4050EP-Q.pdf
+PMEG4050ETP,SOD128,single,40,5,,490,300,70,600,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4050ETP.pdf
+PMEG4050ETP-Q,SOD128,single,40,5,,490,300,70,600,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG4050ETP-Q.pdf
+PMEG40T10ER,SOD123W,single,40,1,1.4,460,22,20,350,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG40T10ER.pdf
+PMEG40T10ER-Q,SOD123W,single,40,1,1.4,460,22,20,350,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG40T10ER-Q.pdf
+PMEG40T20EP,SOD128,single,40,2,2.8,515,22,20,355,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG40T20EP.pdf
+PMEG40T20EP-Q,SOD128,single,40,2,2.8,515,22,20,355,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG40T20EP-Q.pdf
+PMEG40T20ER,SOD123W,single,40,2,2.8,515,22,20,350,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG40T20ER.pdf
+PMEG40T20ER-Q,SOD123W,single,40,2,2.8,515,22,20,350,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG40T20ER-Q.pdf
+PMEG40T30EP,SOD128,single,40,3,4.2,525,28,55,560,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG40T30EP.pdf
+PMEG40T30EP-Q,SOD128,single,40,3,4.2,525,28,55,560,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG40T30EP-Q.pdf
+PMEG40T30ER,SOD123W,single,40,3,4.2,525,28,40,560,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG40T30ER.pdf
+PMEG40T30ER-Q,SOD123W,single,40,3,4.2,525,28,40,560,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG40T30ER-Q.pdf
+PMEG40T50EP,SOD128,single,40,5,7,525,41,55,820,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG40T50EP.pdf
+PMEG40T50EP-Q,SOD128,single,40,5,7,525,41,55,820,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG40T50EP-Q.pdf
+PMEG45A10EPD,SOT1289,single,45,10,14,540,500,170,715,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG45A10EPD.pdf
+PMEG45T10EXD,SOD323HP,single,45,1,1.4,520,35000,15,130,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG45T10EXD.pdf
+PMEG45T10EXD-Q,SOD323HP,single,45,1,1.4,520,35000,15,130,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG45T10EXD-Q.pdf
+PMEG45T15EPD,SOT1289,single,45,15,21,580,100,210,2200,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG45T15EPD.pdf
+PMEG45T20EXD,SOD323HP,single,45,2,2.8,560,40000,22,160,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG45T20EXD.pdf
+PMEG45T20EXD-Q,SOD323HP,single,45,2,2.8,560,40000,22,160,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG45T20EXD-Q.pdf
+PMEG45U10EPD,SOT1289,single,45,10,14,490,600,180,1170,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG45U10EPD.pdf
+PMEG6002EB,SOD523,single,60,,0.2,600,100,2.5,20,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6002EB.pdf
+PMEG6002EB-Q,SOD523,single,60,,0.2,600,100,2.5,20,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6002EB-Q.pdf
+PMEG6002EJ,SOD323F,single,60,0.2,,600,100,2.75,6,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6002EJ.pdf
+PMEG6002EJ-Q,SOD323F,single,60,0.2,,600,100,2.75,6,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6002EJ-Q.pdf
+PMEG6002ELD,SOD882D,single,60,0.2,0.28,600,100,3,20,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6002ELD.pdf
+PMEG6002ELD-Q,SOD882D,single,60,0.2,0.28,600,100,3,20,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6002ELD-Q.pdf
+PMEG6002TV,SOT666,dual isolated,60,,0.2,600,100,2.5,20,,1:A1 2:NC 3:K2 4:A2 5:NC 6:K1,https://assets.nexperia.com/documents/data-sheet/PMEG6002TV.pdf
+PMEG6010AESB,SOD993,single,60,1,1.4,625,650,10,57,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6010AESB.pdf
+PMEG6010CEGW,SOD123,single,60,1,1,660,50,9,60,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6010CEGW.pdf
+PMEG6010CEGW-Q,SOD123,single,60,1,1,660,50,9,60,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6010CEGW-Q.pdf
+PMEG6010CEH,SOD123F,single,60,,1,660,50,9,68,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6010CEH.pdf
+PMEG6010CEH-Q,SOD123F,single,60,,1,660,50,9,68,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6010CEH-Q.pdf
+PMEG6010CEJ,SOD323F,single,60,,1,660,50,10,68,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6010CEJ.pdf
+PMEG6010CEJ-Q,SOD323F,single,60,,1,660,50,10,68,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6010CEJ-Q.pdf
+PMEG6010CPA,SOT1061,dual common cathode,60,1,,540,100,9,40,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG6010CPA.pdf
+PMEG6010CPA-Q,SOT1061,dual common cathode,60,1,,540,100,9,40,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG6010CPA-Q.pdf
+PMEG6010CPAS,SOT1061D,dual common cathode,60,1,1.4,540,100,9,120,,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG6010CPAS.pdf
+PMEG6010CPAS-Q,SOT1061D,dual common cathode,60,1,1.4,540,100,9,120,AEC-Q101,"1:A1 2:A2 3:K1,K2",https://assets.nexperia.com/documents/data-sheet/PMEG6010CPAS-Q.pdf
+PMEG6010ELR,SOD123W,single,60,1,1.41,660,0.3,50,110,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6010ELR.pdf
+PMEG6010ELR-Q,SOD123W,single,60,1,1.41,660,0.3,50,110,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6010ELR-Q.pdf
+PMEG6010ELXD-Q,SOD323HP,single,60,1,1.4,660,3400,25,30,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6010ELXD-Q.pdf
+PMEG6010EP,SOD128,single,60,1,,530,60,50,120,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6010EP.pdf
+PMEG6010EP-Q,SOD128,single,60,1,,530,60,50,120,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6010EP-Q.pdf
+PMEG6010ER,SOD123W,single,60,1,,530,60,50,120,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6010ER.pdf
+PMEG6010ER-Q,SOD123W,single,60,1,,530,60,50,120,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6010ER-Q.pdf
+PMEG6010ESB,SOD993,single,60,1,1.4,730,30,10,55,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6010ESB.pdf
+PMEG6010ETR,SOD123W,single,60,1,1.4,530,50000,50,120,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6010ETR.pdf
+PMEG6010ETR-Q,SOD123W,single,60,1,1.4,530,50000,50,120,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6010ETR-Q.pdf
+PMEG6010EXD,SOD323HP,single,60,1,1.4,580,25000,25,27,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6010EXD.pdf
+PMEG6010EXD-Q,SOD323HP,single,60,1,1.4,580,25000,25,27,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6010EXD-Q.pdf
+PMEG6010EXE,SOD123HP,single,60,1,1.4,530,50000,50,100,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6010EXE.pdf
+PMEG6010EXE-Q,SOD123HP,single,60,1,1.4,530,50000,50,100,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6010EXE-Q.pdf
+PMEG6020AELP,SOD128,single,60,2,2.83,670,1400,50,220,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6020AELP.pdf
+PMEG6020AELP-Q,SOD128,single,60,2,2.83,670,1400,50,220,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6020AELP-Q.pdf
+PMEG6020AELR,SOD123W,single,60,2,2.83,670,1400,50,220,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6020AELR.pdf
+PMEG6020AELR-Q,SOD123W,single,60,2,2.83,670,1400,50,220,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6020AELR-Q.pdf
+PMEG6020CER,SOD123W,single,60,2,2.8,650,50000,50,100,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6020CER.pdf
+PMEG6020CER-Q,SOD123W,single,60,2,2.8,650,50000,50,100,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6020CER-Q.pdf
+PMEG6020ELR,SOD123W,single,60,2,2.83,760,0.3,50,110,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6020ELR.pdf
+PMEG6020ELR-Q,SOD123W,single,60,2,2.83,760,0.3,50,110,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6020ELR-Q.pdf
+PMEG6020ELXD,SOD323HP,single,60,2,2.8,770,3400,25,30,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6020ELXD.pdf
+PMEG6020ELXD-Q,SOD323HP,single,60,2,2.8,770,3400,25,30,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6020ELXD-Q.pdf
+PMEG6020EP,SOD128,single,60,2,,530,150,50,240,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6020EP.pdf
+PMEG6020EP-Q,SOD128,single,60,2,,530,150,50,240,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6020EP-Q.pdf
+PMEG6020EPA,SOT1061,single,60,2,,575,250,18,90,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG6020EPA.pdf
+PMEG6020EPA-Q,SOT1061,single,60,2,,575,250,18,90,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG6020EPA-Q.pdf
+PMEG6020EPAS,SOT1061D,single,60,2,2.8,575,250,18,250,,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG6020EPAS.pdf
+PMEG6020EPAS-Q,SOT1061D,single,60,2,2.8,575,250,18,250,AEC-Q101,1:A 2:A 3:K,https://assets.nexperia.com/documents/data-sheet/PMEG6020EPAS-Q.pdf
+PMEG6020ER,SOD123W,single,60,2,,530,150,50,240,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6020ER.pdf
+PMEG6020ER-Q,SOD123W,single,60,2,,530,150,50,240,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6020ER-Q.pdf
+PMEG6020ETP,SOD128,single,60,2,2.8,530,100000,50,240,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6020ETP.pdf
+PMEG6020ETP-Q,SOD128,single,60,2,2.8,530,100000,50,240,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6020ETP-Q.pdf
+PMEG6020ETR,SOD123W,single,60,2,2.8,530,100000,50,240,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6020ETR.pdf
+PMEG6020ETR-Q,SOD123W,single,60,2,2.8,530,100000,50,240,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6020ETR-Q.pdf
+PMEG6020EXD,SOD323HP,single,60,2,2.8,720,25000,25,27,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6020EXD.pdf
+PMEG6020EXD-Q,SOD323HP,single,60,2,2.8,720,25000,25,27,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6020EXD-Q.pdf
+PMEG6020EXE,SOD123HP,single,60,2,2.8,650,50000,50,100,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6020EXE.pdf
+PMEG6020EXE-Q,SOD123HP,single,60,2,2.8,650,50000,50,100,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6020EXE-Q.pdf
+PMEG6030AEXE,SOD123HP,single,60,3,4.2,560,120000,80,235,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6030AEXE.pdf
+PMEG6030AEXE-Q,SOD123HP,single,60,3,4.2,560,120000,80,235,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6030AEXE-Q.pdf
+PMEG6030CELP,SOD128,single,60,3,,750,1400,50,220,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6030CELP.pdf
+PMEG6030CELP-Q,SOD128,single,60,3,,750,1400,50,220,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6030CELP-Q.pdf
+PMEG6030CEP,SOD128,single,60,3,,460,150,50,240,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6030CEP.pdf
+PMEG6030CEP-Q,SOD128,single,60,3,,460,150,50,240,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6030CEP-Q.pdf
+PMEG6030CER,SOD123W,single,60,3,4.2,760,50000,50,100,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6030CER.pdf
+PMEG6030CER-Q,SOD123W,single,60,3,4.2,760,50000,50,100,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6030CER-Q.pdf
+PMEG6030ELP,SOD128,single,60,3,4.2,670,2100,70,315,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6030ELP.pdf
+PMEG6030ELP-Q,SOD128,single,60,3,4.2,670,2100,70,315,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6030ELP-Q.pdf
+PMEG6030EP,SOD128,single,60,3,,530,200,50,360,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6030EP.pdf
+PMEG6030EP-Q,SOD128,single,60,3,,530,200,50,360,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6030EP-Q.pdf
+PMEG6030ETP,SOD128,single,60,3,4.2,530,150000,50,360,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6030ETP.pdf
+PMEG6030ETP-Q,SOD128,single,60,3,4.2,530,150000,50,360,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6030ETP-Q.pdf
+PMEG6030EVP,SOD128,single,60,3,4.2,475,300000,70,575,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6030EVP.pdf
+PMEG6030EVP-Q,SOD128,single,60,3,4.2,475,300000,70,575,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6030EVP-Q.pdf
+PMEG6030EXE,SOD123HP,single,60,3,4.2,760,50000,50,100,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6030EXE.pdf
+PMEG6030EXE-Q,SOD123HP,single,60,3,4.2,760,50000,50,100,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6030EXE-Q.pdf
+PMEG6045ETP,SOD128,single,60,4.5,6.3,530,300000,70,575,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6045ETP.pdf
+PMEG6045ETP-Q,SOD128,single,60,4.5,6.3,530,300000,70,575,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6045ETP-Q.pdf
+PMEG6050CEP,SOD128,single,60,5,,460,150,50,240,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6050CEP.pdf
+PMEG6050CEP-Q,SOD128,single,60,5,,460,150,50,240,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6050CEP-Q.pdf
+PMEG6050ELP,SOD128,single,60,5,,585,2100,70,315,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6050ELP.pdf
+PMEG6050ELP-Q,SOD128,single,60,5,,585,2100,70,315,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG6050ELP-Q.pdf
+PMEG60T10ELP,SOD128,single,60,1,1.4,590,0.8,35,280,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG60T10ELP.pdf
+PMEG60T10ELP-Q,SOD128,single,60,1,1.4,590,0.8,35,280,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG60T10ELP-Q.pdf
+PMEG60T10ELR,SOD123W,single,60,1,1.4,600,0.65,30,245,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG60T10ELR.pdf
+PMEG60T10ELR-Q,SOD123W,single,60,1,1.4,600,0.65,30,245,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG60T10ELR-Q.pdf
+PMEG60T10ELXD,SOD323HP,single,60,1,1.4,640,2000,27,155,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG60T10ELXD.pdf
+PMEG60T10ELXD-Q,SOD323HP,single,60,1,1.4,640,2000,27,155,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG60T10ELXD-Q.pdf
+PMEG60T20ELP,SOD128,single,60,2,2.8,620,1.2,40,400,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG60T20ELP.pdf
+PMEG60T20ELP-Q,SOD128,single,60,2,2.8,620,1.2,40,400,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG60T20ELP-Q.pdf
+PMEG60T20ELR,SOD123W,single,60,2,2.8,620,1.2,50,370,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG60T20ELR.pdf
+PMEG60T20ELR-Q,SOD123W,single,60,2,2.8,620,1.2,50,370,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG60T20ELR-Q.pdf
+PMEG60T20ELXD,SOD323HP,single,60,2,2.8,700,2600,35,210,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG60T20ELXD.pdf
+PMEG60T20ELXD-Q,SOD323HP,single,60,2,2.8,700,2600,35,210,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG60T20ELXD-Q.pdf
+PMEG60T30ELP,SOD128,single,60,3,4.2,620,1.8,50,560,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG60T30ELP.pdf
+PMEG60T30ELP-Q,SOD128,single,60,3,4.2,620,1.8,50,560,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG60T30ELP-Q.pdf
+PMEG60T30ELR,SOD123W,single,60,3,4.2,620,1.8,60,580,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG60T30ELR.pdf
+PMEG60T30ELR-Q,SOD123W,single,60,3,4.2,620,1.8,60,580,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG60T30ELR-Q.pdf
+PMEG60T50ELP,SOD128,single,60,5,7,690,1.8,50,560,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG60T50ELP.pdf
+PMEG60T50ELP-Q,SOD128,single,60,5,7,690,1.8,50,560,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/PMEG60T50ELP-Q.pdf
+RB520CS3002L,SOD882,single,30,0.2,,640,0.5,3,10,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/RB520CS3002L.pdf
+RB520CS3002L-Q,SOD882,single,30,0.2,,640,0.5,3,10,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/RB520CS3002L-Q.pdf
+RB520CS30L,SOD882,single,30,0.1,,450,0.5,3,,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/RB520CS30L.pdf
+RB520CS30L-Q,SOD882,single,30,0.1,,450,0.5,3,,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/RB520CS30L-Q.pdf
+RB520S30,SOD523,single,30,0.2,,600,1,1,20,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/RB520S30.pdf
+RB520S30-Q,SOD523,single,30,0.2,,600,1,1,20,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/RB520S30-Q.pdf
+RB521CS30L,SOD882,single,30,0.1,,350,10,3,8,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/RB521CS30L.pdf
+RB521CS30L-Q,SOD882,single,30,0.1,,350,10,3,8,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/RB521CS30L-Q.pdf
+RB521S30,SOD523,single,30,0.2,,500,30,1,25,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/RB521S30.pdf
+RB530S40,SOD523,single,40,0.3,0.42,600,0.5,1,20,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/RB530S40.pdf
+RB530S40-Q,SOD523,single,40,0.3,0.42,600,0.5,1,20,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/RB530S40-Q.pdf
+RB751CS40,SOD882,single,40,,0.12,370,0.5,0.2,2,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/RB751CS40.pdf
+RB751CS40-Q,SOD882,single,40,,0.12,370,0.5,0.2,2,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/RB751CS40-Q.pdf
+RB751S40,SOD523,single,40,,0.12,370,0.5,0.2,2,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/RB751S40.pdf
+RB751S40-Q,SOD523,single,40,,0.12,370,0.5,0.2,2,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/RB751S40-Q.pdf
+RB751V40,SOD323,single,40,,0.12,370,0.5,0.2,2,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/RB751V40.pdf
+RB751V40-Q,SOD323,single,40,,0.12,370,0.5,0.2,2,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/RB751V40-Q.pdf
+RB751V45,SOD323,single,40,,0.12,1000,10,1,5,,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/RB751V45.pdf
+RB751V45-Q,SOD323,single,40,,0.12,1000,10,1,5,AEC-Q101,1:K 2:A,https://assets.nexperia.com/documents/data-sheet/RB751V45-Q.pdf
