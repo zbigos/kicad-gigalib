@@ -6,7 +6,7 @@ import math
 
 from OCP.BRepBuilderAPI import BRepBuilderAPI_MakeEdge, BRepBuilderAPI_MakeFace, BRepBuilderAPI_MakeWire
 from OCP.BRepGProp import BRepGProp
-from OCP.BRepOffsetAPI import BRepOffsetAPI_MakePipe
+from OCP.BRepOffsetAPI import BRepOffsetAPI_MakePipe, BRepOffsetAPI_ThruSections
 from OCP.BRepPrimAPI import BRepPrimAPI_MakePrism, BRepPrimAPI_MakeSphere
 from OCP.GC import GC_MakeArcOfCircle
 from OCP.GeomAPI import GeomAPI_Interpolate
@@ -65,11 +65,15 @@ def tube(points: list[tuple], d: float, piece: int = 0) -> list:
     return out
 
 
-def ellipse_post(a: float, b: float, z0: float, z1: float):
-    """Upright post, semi-axis a along x and b along y."""
-    big, small, x = (a, b, gp_Dir(1, 0, 0)) if a >= b else (b, a, gp_Dir(0, 1, 0))
-    e = BRepBuilderAPI_MakeEdge(gp_Elips(gp_Ax2(gp_Pnt(0, 0, z0), gp_Dir(0, 0, 1), x), big, small)).Edge()
-    return BRepPrimAPI_MakePrism(BRepBuilderAPI_MakeFace(BRepBuilderAPI_MakeWire(e).Wire()).Face(), gp_Vec(0, 0, z1 - z0)).Shape()
+def barrel(sections: list[tuple]):
+    """Upright body, round or oval, through sections (half width x, half width y, z)."""
+    loft = BRepOffsetAPI_ThruSections(True, False)
+    for a, b, z in sections:
+        big, small, x = (a, b, gp_Dir(1, 0, 0)) if a >= b else (b, a, gp_Dir(0, 1, 0))
+        e = BRepBuilderAPI_MakeEdge(gp_Elips(gp_Ax2(gp_Pnt(0, 0, z), gp_Dir(0, 0, 1), x), big, small)).Edge()
+        loft.AddWire(BRepBuilderAPI_MakeWire(e).Wire())
+    loft.Build()
+    return loft.Shape()
 
 
 def prism(outline: list[tuple], z0: float, z1: float):
