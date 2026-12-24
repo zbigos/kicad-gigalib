@@ -35,6 +35,7 @@ and 3D model filled in.
 | [Voltage references](parts/reference/ti/) | Texas Instruments | REF30, REF34, REF50 | 100 | 4 |
 | [Resistors](parts/resistors/panasonic/) | Panasonic | ERJ thick film: general, precision, anti-sulfur, current sense, wide terminal; 01005 to 2512 | 18,213 | 26 |
 | [Spacers](parts/spacers/wurth/) | Wurth Elektronik | WA-SMST and WA-SMSA SMT spacers, through hole and M3 / M4 | 158 | 85 |
+| [TVS diodes](parts/tvs/nexperia/) | Nexperia | SMA, SMB, SMC and CFP from 3.3 to 220 V standoff, plus small DFN and DSN parts | 935 | 17 |
 <!-- end of table -->
 
 Each vendor folder has a README on what is in it, where the data came from, how
