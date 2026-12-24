@@ -40,28 +40,30 @@ PINOUTS = {
 AT = (2.54, 4 * G)
 
 
-def amplifier(out: int, minus: int, plus: int, shdn: int | None = None) -> str:
+def amplifier(out: int, minus: int, plus: int) -> str:
     h = 5.08                              # one triangle for all, the size of KiCad's own op amps
     body = ic.poly((-h, h), (h, 0), (-h, -h), (-h, h))
     body += ic.text("+", 1.27 - h, 2.54) + ic.text("-", 1.27 - h, -2.54)
     body += ic.pin(plus, "~", I, -h - G, 2.54, 0) + ic.pin(minus, "~", I, -h - G, -2.54, 0)
-    body += ic.pin(out, "~", O, h + G, 0, 180)
-    if shdn:                                               # low = off; the pin meets the lower edge
-        body += ic.pin(shdn, "~{SHDN}", I, 0, -7.62, 90, 5.08).replace(   # smaller name: fits inside
-            '"~{SHDN}" (effects (font (size 1.27 1.27))))', '"~{SHDN}" (effects (font (size 1 1))))')
+    return body + ic.pin(out, "~", O, h + G, 0, 180)
+
+
+def supply(vp: int, vn: int, shdn: list[tuple[int, str]]) -> str:
+    """The unit with the supply pins and, on its left side, any shutdown pins (low = off)."""
+    x0 = -7.62 if shdn else -2.54                          # wider, to fit the SHDN names
+    body = ic.rect(x0, 5.08, 2.54, -5.08)
+    body += ic.pin(vp, "V+", PW, 0, 7.62, 270) + ic.pin(vn, "V-", PW, 0, -7.62, 90)
+    for (num, s), y in zip(shdn, (0,) if len(shdn) == 1 else (1.27, -1.27)):
+        body += ic.pin(num, f"~{{SHDN{s}}}", I, x0 - G, y, 0)
     return body
 
 
 def base_symbol(base: str) -> str:
     amps, vp, vn, nc = PINOUTS[base]
-    units = [amplifier(*a) for a in amps]
-    hidden = "".join(ic.pin(n, "NC", "no_connect", -5.08, 0, 0) for n in nc)
-    if len(amps) == 1:                                     # power pins on the amplifier itself
-        units[0] += (ic.pin(vp, "V+", PW, -2.54, 7.62, 270, 3.81)     # pins end on the triangle
-                     + ic.pin(vn, "V-", PW, -2.54, -7.62, 90, 3.81) + hidden)
-    else:                                                  # KLC S3.8: a unit for the shared supply
-        units.append(ic.rect(-2.54, 5.08, 2.54, -5.08) + ic.pin(vp, "V+", PW, 0, 7.62, 270)
-                     + ic.pin(vn, "V-", PW, 0, -7.62, 90) + hidden)
+    units = [amplifier(*a[:3]) for a in amps]
+    hidden = "".join(ic.pin(n, "NC", "no_connect", -2.54, 0, 0) for n in nc)
+    shdn = [(a[3], "" if len(amps) == 1 else "ABCD"[i]) for i, a in enumerate(amps) if len(a) == 4]
+    units.append(supply(vp, vn, shdn) + hidden)            # KLC S3.8: a unit for the supply
     return ic.base_symbol(f"U_OPA_{base}", units, AT, "Operational amplifier",
                           "SOIC* VSSOP* TSSOP* SSOP* SOT?23* SC70*")
 
