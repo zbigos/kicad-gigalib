@@ -1,51 +1,51 @@
 ## LEDs
 
-![LEDs](leds.png)
+![LEDs](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/leds.png)
 
 ## MLCCs
 
-![MLCCs](mlcc.png)
+![MLCCs](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/mlcc.png)
 
 ## Resistors
 
-![Resistors](resistors.png)
+![Resistors](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/resistors.png)
 
 ## Can capacitors
 
-![Can capacitors](cans.png)
+![Can capacitors](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/cans.png)
 
 ## Polymer capacitors
 
-![Polymer capacitors](polymer.png)
+![Polymer capacitors](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/polymer.png)
 
 ## Power inductors
 
-![Power inductors](inductors.png)
+![Power inductors](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/inductors.png)
 
 ## Ferrite beads
 
-![Ferrite beads](ferrites.png)
+![Ferrite beads](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/ferrites.png)
 
 ## Spacers
 
-![Spacers](spacers.png)
+![Spacers](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/spacers.png)
 
 ## LDOs
 
-![LDOs](ldos.png)
+![LDOs](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/ldos.png)
 
 ## Crystals
 
-![Crystals](crystals.png)
+![Crystals](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/crystals.png)
 
 ## Oscillators
 
-![Oscillators](oscillators.png)
+![Oscillators](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/oscillators.png)
 
 ## MOSFETs
 
-![MOSFETs](mosfets.png)
+![MOSFETs](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/mosfets.png)
 
 ## SFP connectors and cages
 
-![SFP connectors and cages](sfp.png)
+![SFP connectors and cages](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/sfp.png)
