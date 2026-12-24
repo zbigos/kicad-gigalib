@@ -456,3 +456,11 @@ rows = [
   ["SFP_Cage_1x2_Amphenol_U77-A2114", "SFP_Cage_1x2_Amphenol_U77-A261M-X081"],
   ["SFP_Cage_1x1_Amphenol_U77-A1118", "SFP_Cage_1x1_Amphenol_U77-A1618", "SFP_Connector_Amphenol_UE75-A20", "SFP_Connector_Amphenol_UE76-A20"],
 ]
+
+[nexperia-mosfets]
+gap = 1.5
+margin = 1.5
+rows = [
+  ["LFPAK88_Nexperia_SOT1235"],
+  ["LFPAK56E_Nexperia_SOT1023", "LFPAK56-UL2595_Nexperia_SOT1023A", "LFPAK56_Nexperia_SOT669", "LFPAK33_Nexperia_SOT1210"],
+]
