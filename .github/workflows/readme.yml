@@ -1,0 +1,36 @@
+# Rebuilds the table in README.md after every merge that changes parts, and commits it to master.
+name: README table
+
+on:
+  push:
+    branches: [master]
+    paths: ["parts/**", "tools/readme_table.py", ".github/workflows/readme.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme
+
+jobs:
+  table:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - run: python tools/readme_table.py
+
+      - name: Commit
+        run: |
+          git diff --quiet README.md && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -qm "Update the README table" README.md
+          git push -q

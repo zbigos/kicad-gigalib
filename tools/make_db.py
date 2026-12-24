@@ -52,6 +52,9 @@ TABLES = {
     "Regulators": ("U_LDO_", ["Vout", "Iout", "Vin max", "Package"],
                    ["Function", "Vout", "Vin min", "Vin max", "Iout", "Accuracy", "Dropout", "Iq", "Noise", "PSRR",
                     "Package", "Pinout", "Operating temperature", "Series"]),
+    "ADCs": ("U_ADC_", ["Channels", "Resolution", "Data rate", "Package"],
+             ["Function", "Channels", "Resolution", "Data rate", "Input noise", "AVDD", "DVDD", "Package", "Pinout",
+              "Operating temperature", "Series"]),
     "Flash": ("U_Flash_", ["Capacity", "Package", "Quad enable", "Manufacturer"],
               ["Function", "Capacity", "Vin min", "Vin max", "Package", "Quad enable", "Pinout",
                "Operating temperature", "Series"]),
@@ -168,7 +171,7 @@ def main() -> None:
             keys = list(rec)
             con.execute(f'INSERT INTO "{table}" ({", ".join(chr(34) + k + chr(34) for k in keys)}) '
                         f'VALUES ({", ".join("?" * len(keys))})', [rec[k] for k in keys])
-        order = {"Inductors": "L_uH", "Resistors": "R_ohm", "Regulators": "MPN", "Spacers": "MPN",
+        order = {"Inductors": "L_uH", "Resistors": "R_ohm", "Regulators": "MPN", "ADCs": "MPN", "Spacers": "MPN",
                  "SfpCages": "MPN", "SfpConnectors": "MPN",
                  "LEDs": "MPN", "FerriteBeads": "MPN", "Crystals": "F_Hz", "Oscillators": "F_Hz"}.get(table, "C_F")
         con.execute(f'CREATE INDEX "{table}_order" ON "{table}" ("{order}")')

@@ -298,6 +298,13 @@ rows = [
   ],
 ]
 
+[adcs]
+gap = 1.5
+margin = 1.2
+rows = [
+  ["TQFP-64_TI_PAG0064A"],
+]
+
 [ldos]
 gap = 1.5
 margin = 1.2
