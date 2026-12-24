@@ -30,7 +30,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(symbol "D_Zener_K11_K22_0_1"
+		(symbol "D_Zener_K11_K22_1_1"
 			(polyline (pts (xy -5.08 0) (xy 0 0))
 				(stroke (width 0) (type default)) (fill (type none)))
 			(polyline (pts (xy -1.524 1.016) (xy -1.524 -1.016) (xy -3.556 0) (xy -1.524 1.016))
@@ -43,8 +43,6 @@
 				(stroke (width 0.254) (type default)) (fill (type none)))
 			(polyline (pts (xy 4.064 1.016) (xy 3.556 1.016) (xy 3.556 -1.016) (xy 3.048 -1.016))
 				(stroke (width 0.254) (type default)) (fill (type none)))
-		)
-		(symbol "D_Zener_K11_K22_1_1"
 			(pin passive line (at -7.62 0 0) (length 2.54)
 				(name "K1" (effects (font (size 1.27 1.27))))
 				(number "1" (effects (font (size 1.27 1.27))))
@@ -83,15 +81,13 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(symbol "D_Zener_K1_A2_0_1"
+		(symbol "D_Zener_K1_A2_1_1"
 			(polyline (pts (xy -1.27 0) (xy 1.27 0))
 				(stroke (width 0) (type default)) (fill (type none)))
 			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016) (xy -1.016 0) (xy 1.016 1.016))
 				(stroke (width 0.254) (type default)) (fill (type none)))
 			(polyline (pts (xy -1.524 1.016) (xy -1.016 1.016) (xy -1.016 -1.016) (xy -0.508 -1.016))
 				(stroke (width 0.254) (type default)) (fill (type none)))
-		)
-		(symbol "D_Zener_K1_A2_1_1"
 			(pin passive line (at -3.81 0 0) (length 2.54)
 				(name "K" (effects (font (size 1.27 1.27))))
 				(number "1" (effects (font (size 1.27 1.27))))
