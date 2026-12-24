@@ -1,0 +1,273 @@
+# Murata LQH bodies and recommended reflow lands, mm.
+#
+# Source: the reference specifications in datasheets/ (JELF243A-<number>.pdf), chapter 5
+# "Appearance and Dimensions" and chapter 12.1 "Land dimensions" (9165: chapters 5 and 10.1).
+# `docs` lists every document the numbers were read from; all of them print the same ones.
+#
+# L, W, T    nominal length, width, thickness (T of LQH5BP_T4 is a maximum)
+# e, ew      electrode length and width seen from below
+# top        length and width of the upper flange
+# coil       "wire" = bare winding, "resin" = winding under magnetic resin
+# CHECK: ew, and every e marked "scaled", are measured off the drawing. They only shape the 3D model.
+#
+# Land (pads mirrored about x = 0):
+#   a, b        gap between the pads, outer edge to outer edge
+#   c           pad width
+#   T-shaped:   head d long and e wide at the gap, then a neck c wide out to b, where Murata's
+#               solder resist starts
+#   ch, eo      the head's outer corners are cut: ch along x, leaving eo of its width
+#   ci          pad width at the gap, where it differs from c (trapezoid)
+
+[packages."LQH2MC_0806_T0.9"]
+L = 2.0
+W = 1.6
+T = 0.9
+e = 0.6
+ew = 1.0
+top = [2.0, 1.6]
+coil = "wire"
+land = { a = 0.8, b = 2.6, c = 1.0 }
+docs = ["0053"]
+
+[packages."LQH2MC_0806_T0.65"]
+L = 2.0
+W = 1.6
+T = 0.65
+e = 0.6
+ew = 1.0
+top = [2.0, 1.6]
+coil = "wire"
+land = { a = 0.8, b = 2.6, c = 1.0 }
+docs = ["0060"]
+
+[packages."LQH2MP_0806_T0.9"]
+L = 2.0
+W = 1.6
+T = 0.9
+e = 0.65
+ew = 1.0
+top = [2.0, 1.6]
+coil = "resin"
+land = { a = 0.8, b = 2.6, c = 1.0 }
+docs = ["0142", "9134"]
+
+[packages."LQH2HN_1008_T0.9"]
+L = 2.5
+W = 2.0
+T = 0.9
+e = 0.62
+ew = 2.0
+top = [2.5, 2.0]
+coil = "wire"
+land = { a = 1.25, b = 2.9, c = 2.0 }
+docs = ["9157"]
+
+[packages."LQH2HPH_1008_T0.9"]             # longer land than LQH2HPN and LQH2HPZ
+L = 2.5
+W = 2.0
+T = 0.9
+e = 0.62
+ew = 2.0
+top = [2.5, 2.0]
+coil = "resin"
+land = { a = 1.25, b = 2.9, c = 2.0 }
+docs = ["9161"]
+
+[packages."LQH2HP_1008_T0.55"]
+L = 2.5
+W = 2.0
+T = 0.55
+e = 0.85
+ew = 1.57
+top = [2.5, 2.0]
+coil = "resin"
+land = { a = 0.83, b = 2.5, c = 1.6 }
+docs = ["0157", "9143"]
+
+[packages."LQH2HP_1008_T0.9"]
+L = 2.5
+W = 2.0
+T = 0.9
+e = 0.62
+ew = 2.0
+top = [2.5, 2.0]
+coil = "resin"
+land = { a = 1.25, b = 2.5, c = 2.0 }
+docs = ["0103", "9128"]
+
+[packages."LQH2HP_1008_T1.1"]              # the coil may bulge to 2.75 x 2.25
+L = 2.5
+W = 2.0
+T = 1.1
+e = 0.65
+ew = 2.0
+top = [2.5, 2.0]
+coil = "resin"
+land = { a = 1.25, b = 2.5, c = 2.0 }
+docs = ["9129"]
+
+[packages."LQH3NP_1212_T1.1"]
+L = 3.0
+W = 3.0
+T = 1.1
+e = 0.9
+ew = 2.7
+top = [3.0, 3.0]
+coil = "resin"
+land = { a = 1.4, b = 3.0, c = 2.7 }
+docs = ["0114", "9131"]
+
+[packages."LQH3NP_1212_T1.4"]
+L = 3.0
+W = 3.0
+T = 1.4
+e = 0.8
+ew = 2.7
+top = [3.0, 3.0]
+coil = "resin"
+land = { a = 1.4, b = 3.0, c = 2.7 }
+docs = ["0153", "9140", "9148"]
+
+[packages."LQH32_1210_T2"]                 # LQH32CH/CN_33: the coil may bulge to 2.8 on 2.2, 4.7 and 10 uH
+L = 3.2
+W = 2.5
+T = 2.0
+e = 0.9
+ew = 2.1
+top = [2.5, 2.5]
+coil = "wire"
+land = { a = 1.3, b = 5.5, c = 1.0, d = 1.0, e = 2.0 }
+docs = ["0039", "0040", "0117", "0163", "9028", "9111", "9121", "9144", "9146", "9165"]
+
+[packages."LQH32_1210_T1.55"]              # the coil may bulge to 2.8
+L = 3.2
+W = 2.5
+T = 1.55
+e = 0.9
+ew = 2.1
+top = [2.5, 2.5]
+coil = "wire"
+land = { a = 1.3, b = 5.5, c = 1.0, d = 1.0, e = 2.0 }
+docs = ["0030", "0118", "9019", "9106"]
+
+[packages."LQH32P_1210_T1.55"]             # _N0: the coil may bulge to 2.8
+L = 3.2
+W = 2.5
+T = 1.55
+e = 0.9
+ew = 2.1
+top = [2.7, 2.5]
+coil = "resin"
+land = { a = 1.3, b = 3.8, c = 2.0 }
+docs = ["0061", "0091", "0098", "0099", "9123", "9124", "9135", "9136"]
+
+[packages."LQH43_1812_T2.6"]
+L = 4.5
+W = 3.2
+T = 2.6
+e = 1.5                                  # scaled; 1.0 min.
+ew = 2.6
+top = [3.6, 3.2]
+coil = "wire"
+land = { a = 1.5, b = 7.5, c = 1.5, d = 1.5, e = 3.0 }
+docs = ["0042", "0088", "0164"]
+
+[packages."LQH43N_1812_T2.6"]              # the coil may bulge to 3.5
+L = 4.5
+W = 3.2
+T = 2.6
+e = 1.5                                  # scaled; 1.0 min.
+ew = 2.6
+top = [3.6, 3.2]
+coil = "wire"
+land = { a = 1.5, b = 7.5, c = 1.5, d = 1.5, e = 2.8, ch = 0.3, eo = 2.1 }
+docs = ["0116", "9125", "9150"]
+
+[packages."LQH43P_1812_T2.6"]
+L = 4.5
+W = 3.2
+T = 2.6
+e = 1.5                                  # scaled; 1.0 min.
+ew = 2.6
+top = [3.6, 3.2]
+coil = "resin"
+land = { a = 1.5, b = 7.5, c = 1.5, d = 1.5, e = 3.0 }
+docs = ["0093", "0104", "9126"]
+
+[packages."LQH43PH_1812_T2.6"]             # other land than the rest of LQH43P
+L = 4.5
+W = 3.2
+T = 2.6
+e = 1.5                                  # scaled; 1.0 min.
+ew = 2.6
+top = [3.6, 3.2]
+coil = "resin"
+land = { a = 1.5, b = 7.5, c = 1.5, d = 1.5, e = 2.8, ch = 0.3, eo = 2.1 }
+docs = ["9137"]
+
+[packages."LQH44N_1515_T4.3"]
+L = 4.0
+W = 4.0
+T = 4.3
+e = 1.1
+ew = 2.6
+top = [4.0, 4.0]
+coil = "wire"
+land = { a = 1.3, b = 4.4, c = 3.0 }
+docs = ["0097"]
+
+[packages."LQH44P_1515_T1.65"]
+L = 4.0
+W = 4.0
+T = 1.65
+e = 1.1
+ew = 3.3
+top = [3.7, 4.0]
+coil = "resin"
+land = { a = 1.5, b = 4.4, c = 2.7, ci = 3.3 }
+docs = ["0190", "9153"]
+
+[packages."LQH5BP_2020_T2"]
+L = 5.0
+W = 5.0
+T = 2.0
+e = 1.5
+ew = 3.9
+top = [5.0, 5.0]
+coil = "resin"
+land = { a = 1.8, b = 5.5, c = 4.1 }
+docs = ["0086", "0108", "9127", "9149"]
+
+[packages."LQH5BP_2020_T4"]
+L = 4.9
+W = 4.9
+T = 4.0
+e = 1.5
+ew = 3.9
+top = [4.9, 4.9]
+coil = "resin"
+land = { a = 1.8, b = 5.5, c = 4.1 }
+docs = ["0122"]
+
+[packages."LQH55D_2220_T4.7"]
+L = 5.7
+W = 5.0
+T = 4.7
+e = 1.8                                  # scaled; 1.3 min.
+ew = 3.4
+top = [5.0, 5.0]
+coil = "wire"
+land = { a = 2.0, b = 8.0, c = 3.5 }
+docs = ["0045"]
+
+[packages."LQH66S_2525_T4.7"]              # ferrite cup over the coil; the foot below it is smaller
+L = 6.3
+W = 6.3
+T = 4.7
+e = 1.8                                  # scaled; 1.3 min.
+ew = 3.4
+top = [6.3, 6.3]
+foot = [5.7, 5.0]                        # scaled
+coil = "cup"
+land = { a = 2.0, b = 8.0, c = 3.5 }
+docs = ["0047"]
