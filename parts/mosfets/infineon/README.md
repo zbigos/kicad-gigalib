@@ -5,8 +5,8 @@ The parts come in batches, one symbol library each. So far:
 | Library | Parts | | Footprints |
 |---|---|---|---|
 | `Infineon_MOSFETs_P` | 85 | P-channel, 20 to 250 V, 51 of them automotive | 13 |
-| `Infineon_MOSFETs_N_40V` | 58 | N-channel, 15 to 30 V | 16 |
-| `Infineon_MOSFETs_N_Auto` | 14 | N-channel, 20 to 30 V, automotive | 4 |
+| `Infineon_MOSFETs_N_40V` | 112 | N-channel, 15 to 40 V | 24 |
+| `Infineon_MOSFETs_N_Auto` | 106 | N-channel, 20 to 40 V, automotive | 13 |
 
 All are "active and preferred" at Infineon on 2026-12-23, surface mount, one silicon transistor per package.
 
@@ -61,18 +61,29 @@ The lettering reads with pin 1 at the lower left. It isn't what Infineon prints 
 
 - Every pad against Infineon's footprint drawing, by laying one over the other.
 - Every model: its metal sits on the pads.
+- Fused or separate source leads on the 5x6 and 3.3x3.3 parts, against the datasheets.
 - Every package: the function of each pad (gate, large pad) against the pinout.
 - Pinouts and gate voltages: values that came from OCR or from a picture were compared with the datasheet by eye. For 30
   parts there were two independent readings, and they agree.
 - All footprints pass `tools/check_footprints.py`.
-- Nothing has been opened in KiCad itself yet.
+- KiCad's command-line tool loads and draws every symbol and footprint. That was KiCad 7 with converted copies; the files
+  themselves need KiCad 8.
 
 ## Check before use
 
-- **Rds(on) and Qg at 10 V are missing** on 18 and 20 parts, most of them not rated at 10 V, and Id on 2. Infineon's table
+- **Rds(on) and Qg at 10 V are missing** on 18 and 21 parts, most of them not rated at 10 V, and Id on 2. Infineon's table
   doesn't have them.
-- **Vgs(th) without a typical value** (20 parts): the datasheet only gives min and max.
+- **Vgs(th) without a typical value** (34 parts): the datasheet only gives min and max.
+- **6 parts follow their datasheet instead of the product table.** The table has no package variant for ISC016N04NM7V,
+  ISCH54N04NM7V and ISCH69N04NM7V, and names one with separate source leads for BSC014N04LS, BSC059N04LS6 and
+  BSZ060NE2LS, while their datasheets show fused leads. PG-TDSON-8-FL is our name for the "TDSON-8 Fused Leads" drawing.
+- **Some 5x6 datasheets show another edition of the fused-lead footprint** than Infineon's page for that package variant.
+  The drain pad edge differs by up to 0.28 mm, the others by about 0.1 mm. The footprint follows the package page.
 
 Left out of the P-channel parts: BSR315P, BSR316P, BSR92P (SC-59) and BSV236SP (SOT-363) without a package drawing,
-BSZ086P03NS3E G with an unclear package variant, and the dual BSL308PE. Left out of the N-channel parts up to 30 V: BSR802N
-(SC-59) without a package drawing, and BSZ065N03LS, IQDH29NE2LM5CG and IQDH35N03LM5CG with an unclear package variant.
+BSZ086P03NS3E G with an unclear package variant, and the dual BSL308PE.
+
+Left out of the N-channel parts up to 40 V: BSR802N (SC-59), BSC022N04LS6 and ISC028N04NM5 (PG-TDSON-8-37) without a
+package drawing, BSZ065N03LS, IQDH29NE2LM5CG, IQDH35N03LM5CG, IQD005N04NM6CG and IQDH45N04LM6CG with an unclear package
+variant, and the duals: ISG0613N04NM6H, ISG0613N04NM6HSC, ITD50N04S4L-07 and the seven automotive half bridges
+(IAUCN04S7L023H, L025AH, L037H, L050H and IAUCN04S7N024H, N040H, N054H).

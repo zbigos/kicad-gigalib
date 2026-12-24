@@ -232,13 +232,19 @@ def unit(value: str, suffix: str) -> str:
     return f"{value} {suffix}" if value else ""
 
 
+def ohms(milli: str, gap: str = " ") -> str:
+    """'0.9' -> '0.9 mOhm', '8000' -> '8 Ohm'."""
+    if not milli:
+        return ""
+    return f"{float(milli) / 1000:g}{gap}Ohm" if float(milli) >= 1000 else f"{milli}{gap}mOhm"
+
+
 def part_symbol(r: dict, base: str, p: dict) -> str:
     minus = "-" if r["channel"] == "P" else ""
-    rds = f"{r['rds_on_mOhm']}mOhm" if r["rds_on_mOhm"] else ""
-    spec = " ".join(t for t in (f"{r['vds_V']}V", f"{r['id_A']}A" if r["id_A"] else "", rds) if t)
+    spec = " ".join(t for t in (f"{r['vds_V']}V", f"{r['id_A']}A" if r["id_A"] else "", ohms(r["rds_on_mOhm"], "")) if t)
     descr = ", ".join(t for t in (
         f"{r['channel']}-channel MOSFET", f"{minus}{r['vds_V']} V", f"{minus}{r['id_A']} A" if r["id_A"] else "",
-        f"{r['rds_on_mOhm']} mOhm max at {minus}10 V" if r["rds_on_mOhm"] else "", r["technology"], r["features"],
+        f"{ohms(r['rds_on_mOhm'])} max at {minus}10 V" if r["rds_on_mOhm"] else "", r["technology"], r["features"],
         f"{p['name']} ({r['package']})") if t)
     vgs = ""
     if r["vgs_max_V"]:
@@ -246,7 +252,7 @@ def part_symbol(r: dict, base: str, p: dict) -> str:
         vgs = f"+-{hi} V" if lo == hi else f"-{lo}/+{hi} V"
     th = "/".join(v.lstrip("-") or "-" for v in (r["vgsth_min_V"], r["vgsth_typ_V"], r["vgsth_max_V"]))
     fields = [("Manufacturer", "Infineon"), ("MPN", r["mpn"]), ("Channel", r["channel"]), ("Vds", unit(r["vds_V"], "V")),
-              ("Id", unit(r["id_A"], "A")), ("Rds(on)", unit(r["rds_on_mOhm"], "mOhm")), ("Vgs max", vgs),
+              ("Id", unit(r["id_A"], "A")), ("Rds(on)", ohms(r["rds_on_mOhm"])), ("Vgs max", vgs),
               ("Vgs(th)", unit(r["vgsth_typ_V"].lstrip("-"), "V")),
               ("Vgs(th) min/typ/max", f"{th} V" if r["vgsth_min_V"] or r["vgsth_max_V"] else ""),
               ("Qg", unit(r["qg_nC"], "nC")), ("Pinout", r["pinout"]), ("Package", f"{p['name']} ({r['package']})"),

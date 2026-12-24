@@ -1304,11 +1304,11 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "P-channel MOSFET, -100 V, -0.68 A, 1800 mOhm max at -10 V, Small Signal, Small Power, SOT-223 (PG-SOT223-4-21)"
+		(property "Description" "P-channel MOSFET, -100 V, -0.68 A, 1.8 Ohm max at -10 V, Small Signal, Small Power, SOT-223 (PG-SOT223-4-21)"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Spec" "100V 0.68A 1800mOhm"
+		(property "Spec" "100V 0.68A 1.8Ohm"
 			(at 5.715 -2.54 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
@@ -1332,7 +1332,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Rds(on)" "1800 mOhm"
+		(property "Rds(on)" "1.8 Ohm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -1668,11 +1668,11 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "P-channel MOSFET, -100 V, -0.99 A, 2000 mOhm max at -10 V, Small Signal, SOT-223 (PG-SOT223-4-21)"
+		(property "Description" "P-channel MOSFET, -100 V, -0.99 A, 2 Ohm max at -10 V, Small Signal, SOT-223 (PG-SOT223-4-21)"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Spec" "100V 0.99A 2000mOhm"
+		(property "Spec" "100V 0.99A 2Ohm"
 			(at 5.715 -2.54 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
@@ -1696,7 +1696,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Rds(on)" "2000 mOhm"
+		(property "Rds(on)" "2 Ohm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -1850,11 +1850,11 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "P-channel MOSFET, -150 V, -1.29 A, 1380 mOhm max at -10 V, Small Signal, SOT-223 (PG-SOT223-4-21)"
+		(property "Description" "P-channel MOSFET, -150 V, -1.29 A, 1.38 Ohm max at -10 V, Small Signal, SOT-223 (PG-SOT223-4-21)"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Spec" "150V 1.29A 1380mOhm"
+		(property "Spec" "150V 1.29A 1.38Ohm"
 			(at 5.715 -2.54 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
@@ -1878,7 +1878,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Rds(on)" "1380 mOhm"
+		(property "Rds(on)" "1.38 Ohm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -1941,11 +1941,11 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "P-channel MOSFET, -250 V, -0.43 A, 4000 mOhm max at -10 V, Small Signal, Small Power, SOT-223 (PG-SOT223-4-21)"
+		(property "Description" "P-channel MOSFET, -250 V, -0.43 A, 4 Ohm max at -10 V, Small Signal, Small Power, SOT-223 (PG-SOT223-4-21)"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Spec" "250V 0.43A 4000mOhm"
+		(property "Spec" "250V 0.43A 4Ohm"
 			(at 5.715 -2.54 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
@@ -1969,7 +1969,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Rds(on)" "4000 mOhm"
+		(property "Rds(on)" "4 Ohm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -2218,11 +2218,11 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "P-channel MOSFET, -60 V, -0.55 A, 1700 mOhm max at -10 V, Small Signal, Small Signal, SOT-23 (PG-SOT23-3-18)"
+		(property "Description" "P-channel MOSFET, -60 V, -0.55 A, 1.7 Ohm max at -10 V, Small Signal, Small Signal, SOT-23 (PG-SOT23-3-18)"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Spec" "60V 0.55A 1700mOhm"
+		(property "Spec" "60V 0.55A 1.7Ohm"
 			(at 5.715 -2.54 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
@@ -2246,7 +2246,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Rds(on)" "1700 mOhm"
+		(property "Rds(on)" "1.7 Ohm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -2313,11 +2313,11 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "P-channel MOSFET, -60 V, -0.29 A, 5500 mOhm max at -10 V, Small Signal, Small Signal, SOT-23 (PG-SOT23-3-18)"
+		(property "Description" "P-channel MOSFET, -60 V, -0.29 A, 5.5 Ohm max at -10 V, Small Signal, Small Signal, SOT-23 (PG-SOT23-3-18)"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Spec" "60V 0.29A 5500mOhm"
+		(property "Spec" "60V 0.29A 5.5Ohm"
 			(at 5.715 -2.54 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
@@ -2341,7 +2341,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Rds(on)" "5500 mOhm"
+		(property "Rds(on)" "5.5 Ohm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -2772,11 +2772,11 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "P-channel MOSFET, -60 V, -0.33 A, 2000 mOhm max at -10 V, Small Signal, Small Signal, SOT-23 (PG-SOT23-3-5)"
+		(property "Description" "P-channel MOSFET, -60 V, -0.33 A, 2 Ohm max at -10 V, Small Signal, Small Signal, SOT-23 (PG-SOT23-3-5)"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Spec" "60V 0.33A 2000mOhm"
+		(property "Spec" "60V 0.33A 2Ohm"
 			(at 5.715 -2.54 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
@@ -2800,7 +2800,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Rds(on)" "2000 mOhm"
+		(property "Rds(on)" "2 Ohm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -2867,11 +2867,11 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "P-channel MOSFET, -60 V, -0.17 A, 8000 mOhm max at -10 V, Small Signal, Small Signal, SOT-23 (PG-SOT23-3-5)"
+		(property "Description" "P-channel MOSFET, -60 V, -0.17 A, 8 Ohm max at -10 V, Small Signal, Small Signal, SOT-23 (PG-SOT23-3-5)"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Spec" "60V 0.17A 8000mOhm"
+		(property "Spec" "60V 0.17A 8Ohm"
 			(at 5.715 -2.54 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
@@ -2895,7 +2895,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Rds(on)" "8000 mOhm"
+		(property "Rds(on)" "8 Ohm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -3049,11 +3049,11 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "P-channel MOSFET, -60 V, -0.15 A, 8000 mOhm max at -10 V, Small Signal, Small Signal, SOT-323 (PG-SOT323-3-2)"
+		(property "Description" "P-channel MOSFET, -60 V, -0.15 A, 8 Ohm max at -10 V, Small Signal, Small Signal, SOT-323 (PG-SOT323-3-2)"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Spec" "60V 0.15A 8000mOhm"
+		(property "Spec" "60V 0.15A 8Ohm"
 			(at 5.715 -2.54 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
@@ -3077,7 +3077,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Rds(on)" "8000 mOhm"
+		(property "Rds(on)" "8 Ohm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -3231,11 +3231,11 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "P-channel MOSFET, -250 V, -0.19 A, 12000 mOhm max at -10 V, Small Signal, Small Power, SOT-89 (PG-SOT89-4-2)"
+		(property "Description" "P-channel MOSFET, -250 V, -0.19 A, 12 Ohm max at -10 V, Small Signal, Small Power, SOT-89 (PG-SOT89-4-2)"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Spec" "250V 0.19A 12000mOhm"
+		(property "Spec" "250V 0.19A 12Ohm"
 			(at 5.715 -2.54 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
@@ -3259,7 +3259,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Rds(on)" "12000 mOhm"
+		(property "Rds(on)" "12 Ohm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -7773,11 +7773,11 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "P-channel MOSFET, -150 V, -2.7 A, 1500 mOhm max at -10 V, OptiMOS P, PQFN-3.3x3.3 (PG-TSDSON-8-26)"
+		(property "Description" "P-channel MOSFET, -150 V, -2.7 A, 1.5 Ohm max at -10 V, OptiMOS P, PQFN-3.3x3.3 (PG-TSDSON-8-26)"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Spec" "150V 2.7A 1500mOhm"
+		(property "Spec" "150V 2.7A 1.5Ohm"
 			(at 5.715 -2.54 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
@@ -7801,7 +7801,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Rds(on)" "1500 mOhm"
+		(property "Rds(on)" "1.5 Ohm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)

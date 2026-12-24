@@ -113,17 +113,70 @@ def pins_for(s, key, adj, pads) -> list[dict]:
     return out
 
 
-def side(name: str, typ: str) -> str:
+def side(name: str, typ: str, neg: bool) -> str:
     n = name.upper()
     if n.startswith(("IN", "EN", "~{ON}")):
         return "L"
-    if n.startswith("OUT") or n in ("FB", "SNS", "SENSE/FB", "NR", "ADJ"):
-        return "R" if n != "ADJ" else "B"
-    if n in ("GND", "EP"):
-        return "B"
+    if n in ("GND", "EP") or (n == "ADJ" and not neg):
+        return "B"                                # a negative regulator's ADJ is its feedback pin
     if typ == "no_connect" or n == "NC":
         return "NC"
-    return "R"                                    # ANY-OUT bit pins etc.
+    return "R"                                    # OUT, FB, NR, ANY-OUT bit pins etc.
+
+
+# pin-name boxes, used to size the body so that no two names meet (mm)
+CHAR_W, TEXT_H, INSET = 1.2, 1.3, 0.5
+SIDE_GAP, GAP, CORNER_GAP = 1.0, 0.7, 0.3    # side by side (reads as one word), stacked, corner to corner
+
+
+def text_len(name: str) -> float:
+    return len(name.replace("~{", "").replace("}", "")) * CHAR_W
+
+
+def meet(a: tuple, b: tuple) -> bool:
+    dx = max(a[0] - b[2], b[0] - a[2])            # free space between the boxes, < 0 if they overlap
+    dy = max(a[1] - b[3], b[1] - a[3])
+    if dy <= 0:
+        return dx < SIDE_GAP
+    if dx <= 0:
+        return dy < GAP
+    return math.hypot(dx, dy) < CORNER_GAP
+
+
+def side_box(name: str, y: float, edge: float, inward: int) -> tuple:
+    x0, x1 = sorted((edge + inward * INSET, edge + inward * (INSET + text_len(name))))
+    return (x0, y - TEXT_H / 2, x1, y + TEXT_H / 2)
+
+
+def fit_body(half_w: float, min_rows: int, left: list, right: list, bottom: list) -> tuple[float, float, list, list]:
+    """Lowest body of the given half width where no two pin names meet; a body is never widened
+    for the bottom names. left is (name, row), right is names top to bottom, bottom is names.
+    Returns top, bottom edge, the row of each right pin and the x of each bottom pin."""
+    G = 2.54
+    n = len(bottom)
+    # a right name that would meet the left name in its row moves one row down
+    taken = {row: name for name, row in left}
+    right_rows, row = [], 0
+    for name in right:
+        row += 1
+        while row in taken and meet(side_box(taken[row], 0, -half_w, 1), side_box(name, 0, half_w, -1)):
+            row += 1
+        right_rows.append(row)
+    rows = max([r for _, r in left] + right_rows + [min_rows])
+    xs = [(i - (n - 1) / 2) * 2 * G for i in range(n)]       # centred, 5.08 mm apart
+    for total in range(rows, rows + 8):
+        top = math.ceil(total / 2) * G
+        bot = top - (total + 1) * G
+        # the NR pin goes to the bottom row, or stays in its own if a bottom name is in the way
+        lowest = [total if t.startswith("NR") else r for t, r in zip(right, right_rows)]
+        for at in (lowest, right_rows):
+            sides = ([side_box(t, top - r * G, -half_w, 1) for t, r in left]
+                     + [side_box(t, top - r * G, half_w, -1) for t, r in zip(right, at)])
+            boxes = [(x - TEXT_H / 2, bot + INSET, x + TEXT_H / 2, bot + INSET + text_len(t))
+                     for x, t in zip(xs, bottom)]
+            if not any(meet(a, b) for a in boxes for b in sides):
+                return top, bot, at, xs
+    raise ValueError("pin names do not fit")
 
 
 def base_symbol(name: str, pins: list[dict]) -> str:
@@ -131,11 +184,12 @@ def base_symbol(name: str, pins: list[dict]) -> str:
     neg = "_NEG_" in name
     groups = {"L": [], "R": [], "B": [], "NC": []}
     for p in pins:
-        groups[side(p["name"], p["type"])].append(p)
-    if neg:                                        # IN above EN / ~{ON}
-        groups["L"].sort(key=lambda p: not p["name"].upper().startswith("IN"))
-        # right side: OUT, then FB; the NR capacitor pin goes to the bottom right
-        groups["R"].sort(key=lambda p: 0 if p["name"].startswith("OUT") else 1 if p["name"] == "FB" else 2)
+        groups[side(p["name"], p["type"], neg)].append(p)
+    groups["L"].sort(key=lambda p: not p["name"].startswith("IN"))          # IN above EN
+    # right side: OUT, then feedback; the noise reduction capacitor goes to the bottom right
+    groups["R"].sort(key=lambda p: (0 if p["name"].startswith("OUT") else
+                                    1 if p["name"] in ("FB", "SNS", "SENSE/FB", "ADJ") else
+                                    3 if p["name"].startswith("NR") else 2))
 
     def stack(lst):
         """Same-name pins stack on one position (first visible)."""
@@ -149,28 +203,23 @@ def base_symbol(name: str, pins: list[dict]) -> str:
         return order
 
     L, R, B = stack(groups["L"]), stack(groups["R"]), stack(groups["B"])
-    # negative regulators keep their unconnected pins hidden (TPS7A33 has 12)
-    nc = [] if neg else groups["NC"]
-    hidden_nc = groups["NC"] if neg else []
-    rows = max(len(L) + (len(nc) and len(nc) + 1), len(R), 2)
-    lw = max([len(x[0]["name"]) for x in L] + [0])
-    rw = max([len(x[0]["name"]) for x in R] + [0])
-    half_w = max(math.ceil(((lw + rw) * 0.7 + 2.5) / 2 / G) * G, math.ceil(len(B) * G / 2 / G + 0.5) * G, 2 * G)
-    xs = [(k - (len(B) - 1) / 2) * 2 * G for k in range(len(B))]
-    top = math.ceil(rows / 2) * G
-    if neg:        # compact: 3 rows (the third is for NR), just wide enough that no names meet
-        rows = 3
-        plain = lambda grps: max([len(x[0]["name"].replace("~{", "").replace("}", "")) for x in grps] + [0])
-        need = ((plain(L) + plain(R[:2])) * 1.1 + 2.0) / 2
-        half_w = max(math.ceil(need / G) * G, 2 * G)
-        if any(x[0]["name"] == "NR/SS" for x in R):
-            xs = [-G]                  # GND moves left to make room for the long label
-        top = 2 * G
-    bot = top - (rows + 1) * G
-    POS[name] = (top + 1.27 + G * 0.5, bot - 2 * G)
+    hidden_nc = groups["NC"]                       # unconnected pins are not drawn
+    plain = lambda grps: max([len(x[0]["name"].replace("~{", "").replace("}", "")) for x in grps] + [0])
+    if neg:
+        half_w = max(math.ceil(((plain(L) + plain(R[:2])) * 1.1 + 2.0) / 2 / G) * G, 2 * G)
+    else:
+        lw = max([len(x[0]["name"]) for x in L] + [0])
+        rw = max([len(x[0]["name"]) for x in R] + [0])
+        half_w = max(math.ceil(((lw + rw) * 0.7 + 2.5) / 2 / G) * G, math.ceil(len(B) * G / 2 / G + 0.5) * G, 2 * G)
+    left = [(x[0]["name"], i + 1) for i, x in enumerate(L)]
+    min_rows = 3 if neg or any(x[0]["name"].startswith("NR") for x in R) else 2
+    top, bot, right_rows, xs = fit_body(half_w, min_rows, left, [x[0]["name"] for x in R], [x[0]["name"] for x in B])
+    left_at = [top - G * (i + 1) for i in range(len(L))]
+    right_at = [top - G * r for r in right_rows]
+    POS[name] = (top + 3 * G, top + 2 * G)         # all text above: wires leave below, at GND
     out = [f"\t(symbol {g.q(name)}\n\t\t(exclude_from_sim no) (in_bom yes) (on_board yes)\n",
-           g.symbol_property("Reference", "U", 0, top + 1.27 + G * 0.5, hidden=False),
-           g.symbol_property("Value", name, 0, bot - 2 * G, hidden=False),
+           g.symbol_property("Reference", "U", 0, POS[name][0], hidden=False),
+           g.symbol_property("Value", name, 0, POS[name][1], hidden=False),
            g.symbol_property("Footprint", "", 0, 0),
            g.symbol_property("Datasheet", "~", 0, 0),
            g.symbol_property("Description", "Negative linear regulator (LDO)" if neg else "Linear regulator (LDO)", 0, 0),
@@ -186,22 +235,12 @@ def base_symbol(name: str, pins: list[dict]) -> str:
                 f"\t\t\t\t(name {g.q(p['name'])} (effects (font (size 1.27 1.27))))\n"
                 f"\t\t\t\t(number {g.q(p['num'])} (effects (font (size 1.27 1.27))))\n\t\t\t)\n")
 
-    y = top - G
-    for grp in L:
+    for grp, y in zip(L, left_at):
         for i, p in enumerate(grp):
             out.append(pin(p, -half_w - G, y, 0, hide=i > 0))
-        y -= G
-    if nc:
-        y -= G
-        for p in nc:
-            out.append(pin(p, -half_w - G, y, 0))
-            y -= G
-    y = top - G
-    for grp in R:
-        at = bot + G if neg and grp[0]["name"].startswith("NR") else y
+    for grp, y in zip(R, right_at):
         for i, p in enumerate(grp):
-            out.append(pin(p, half_w + G, at, 180, hide=i > 0))
-        y -= G
+            out.append(pin(p, half_w + G, y, 180, hide=i > 0))
     for x, grp in zip(xs, B):
         for i, p in enumerate(grp):
             out.append(pin(p, x, bot - G, 90, hide=i > 0))
