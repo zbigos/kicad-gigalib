@@ -17,7 +17,7 @@ and 3D model filled in.
 | [SFP+ cages](parts/connectors/te/) | TE Connectivity | Press-fit with EMI springs; 1x1, 1x2, 1x4 | 3 | 3 |
 | [Crystals](parts/crystals/abracon/) | Abracon | ABM8, ABM81, ABM82 (3.2 x 2.5 mm) and ABM10 (2.5 x 2.0 mm); 12 to 114.285 MHz | 258 | 5 |
 | [Can capacitors](parts/electrolytic/panasonic/) | Panasonic | Aluminium FK, FN, TG and polymer hybrid Z series, incl. anti-vibration; 4 to 18 mm | 1,176 | 31 |
-| [ESD protection diodes](parts/esd/nexperia/) | Nexperia | Single-line two-pin parts, DSN0603 to SOD323, and SOT23 to SOT666 arrays | 491 | 26 |
+| [ESD protection diodes](parts/esd/nexperia/) | Nexperia | Two-pin parts from DSN0402 to SOD323, leadless arrays up to DFN2510, and SOT23 to SOT666 arrays | 590 | 53 |
 | [Ferrite beads](parts/ferrites/murata/) | Murata | High-current BLM15PX, BLM18S, BLM21S, BLM31K/S, BLM41PG, BLE32P/S; 12 to 1000 Ohm, up to 20 A; 0402 to 1806 | 140 | 10 |
 | [SPI NOR flash](parts/flash/gigadevice/) | GigaDevice | GD25Q..E (3.3 V) and GD25LQ..E (1.8 V); 16 to 128 Mbit, 8-pin | 106 | 9 |
 | [SPI NOR flash](parts/flash/issi/) | ISSI | IS25LP (3 V) and IS25WP (1.8 V); 16 to 128 Mbit, 8-pin | 80 | 9 |

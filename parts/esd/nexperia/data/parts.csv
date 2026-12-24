@@ -121,6 +121,10 @@ PESD5V0X1BL,SOD882,bi,5,0.9,,9,Production,1:A1 2:A2,,https://assets.nexperia.com
 PESD5V0X1BL-Q,SOD882,bi,5,0.9,,9,Production,1:A1 2:A2,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD5V0X1BL-Q.pdf
 PESD6V3S1UL,SOD882,uni,6.3,82,10.4,30,Production,1:K 2:A,,https://assets.nexperia.com/documents/data-sheet/PESD6V3S1UL.pdf
 PESD8V0S1UL,SOD882,uni,8,70,8.5,30,Production,1:K 2:A,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD8V0S1UL.pdf
+PESD5V5C1BL,SOD882-2,bi,,0.245,6.5,15,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD5V5C1BL.pdf
+PESD5V5C1BL-Q,SOD882-2,bi,,0.245,6.5,15,Production,1:A1 2:A2,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD5V5C1BL-Q.pdf
+PESD5V5C1UL,SOD882-2,uni,,0.5,6.5,15,Production,1:K 2:A,,https://assets.nexperia.com/documents/data-sheet/PESD5V5C1UL.pdf
+PESD5V5C1UL-Q,SOD882-2,uni,,0.5,6.5,15,Production,1:K 2:A,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD5V5C1UL-Q.pdf
 PESD12VL1BCSL,SOD882-S1,bi,12,7.7,7.3,30,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD12VL1BCSL.pdf
 PESD12VL1BSL,SOD882-S1,bi,12,7.7,7.3,30,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD12VL1BSL.pdf
 PESD3V3L1BSL,SOD882-S1,bi,3.3,15.5,7.5,25,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD3V3L1BSL.pdf
@@ -188,6 +192,8 @@ PESD5V0X1ULD,SOD882D,uni,5.5,0.95,1.5,8,Production,1:K 2:A,,https://assets.nexpe
 PESD5V0X1ULD-Q,SOD882D,uni,5.5,0.95,1.5,8,Production,1:K 2:A,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD5V0X1ULD-Q.pdf
 PESD8V0S1ULD,SOD882D,uni,8,70,13,15,Production,1:K 2:A,,https://assets.nexperia.com/documents/data-sheet/PESD8V0S1ULD.pdf
 PESD8V0S1ULD-Q,SOD882D,uni,8,70,13,15,Production,1:K 2:A,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD8V0S1ULD-Q.pdf
+PESD5V0H1BLL-Q,SOD882L-1,bi,5,0.25 max.,6.5,15,Production,1:A1 2:A2,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD5V0H1BLL-Q.pdf
+PESD5V0H1BLG-Q,SOD882LD-1,bi,5,0.25 max.,6.25,15,Production,1:A1 2:A2,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD5V0H1BLG-Q.pdf
 PESD12VA-SF,SOD962,bi,12,17,6.1,30,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD12VA-SF.pdf
 PESD18VV1BBSF,SOD962,bi,,4.1,3,25,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD18VV1BBSF.pdf
 PESD5V0F1BRSF,SOD962,bi,5,0.25,2.2,10,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD5V0F1BRSF.pdf
@@ -205,6 +211,7 @@ PESD12VW1BCSF,SOD962-2,bi,,0.45,20,30,Production,1:A1 2:A2,,https://assets.nexpe
 PESD12VY1BSF,SOD962-2,bi,12,0.37,7,16.2,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD12VY1BSF_SDS.pdf
 PESD15VR1BSF,SOD962-2,bi,15,0.11,3.6,,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD15VR1BSF_SDS.pdf
 PESD15VV1BSF,SOD962-2,bi,15,15,9,30,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD15VV1BSF.pdf
+PESD15VW1ACSF,SOD962-2,asym,15,0.52,24.4,30,Production,1:K1 2:K2,,https://assets.nexperia.com/documents/data-sheet/PESD15VW1ACSF_SDS.pdf
 PESD15VW1UCSF,SOD962-2,uni,,1,24 A average,30,Production,1:K 2:A,,https://assets.nexperia.com/documents/data-sheet/PESD15VW1UCSF_SDS.pdf
 PESD15VY1BSF,SOD962-2,bi,15,0.17,,,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD15VY1BSF_SDS.pdf
 PESD18VF1BBSF,SOD962-2,bi,18,0.23,,10,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD18VF1BBSF.pdf
@@ -234,6 +241,8 @@ PESD2V8Y1BSF,SOD962-2,bi,,0.16,6.9 A average,14,Production,1:A1 2:A2,,https://as
 PESD30VF1BSF,SOD962-2,bi,30,0.19,,10,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD30VF1BSF.pdf
 PESD30VV1BSF,SOD962-2,bi,,4.8,2.1,15,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD30VV1BSF.pdf
 PESD30VY1BSF,SOD962-2,bi,30,0.16,,10,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD30VY1BSF_SDS.pdf
+PESD33VV1ASF,SOD962-2,asym,33,4.8,1.9,13,Production,1:K1 2:K2,,https://assets.nexperia.com/documents/data-sheet/PESD33VV1ASF.pdf
+PESD36VV1ASF,SOD962-2,asym,36,4.5,1.8,12,Production,1:K1 2:K2,,https://assets.nexperia.com/documents/data-sheet/PESD36VV1ASF.pdf
 PESD3V3C1BSF,SOD962-2,bi,3.3,0.2,9,20,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD3V3C1BSF.pdf
 PESD3V3C1UBSF,SOD962-2,uni,3.3,0.58,,18,Production,1:K 2:A,,https://assets.nexperia.com/documents/data-sheet/PESD3V3C1UBSF_SDS.pdf
 PESD3V3F1BSF,SOD962-2,bi,3.3,0.78,20,20,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD3V3F1BSF_SDS.pdf
@@ -286,13 +295,49 @@ PESD5V5V1BCSF,SOD962-2,bi,5.5,8,7.1,20,Production,1:A1 2:A2,,https://assets.nexp
 PESD6V5C1USF,SOD962-2,uni,6.5,0.45,9,20,Production,1:K 2:A,,https://assets.nexperia.com/documents/data-sheet/PESD6V5C1USF.pdf
 PESD7V0C1BSF,SOD962-2,bi,,0.2,9,20,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD7V0C1BSF.pdf
 PESD7V0H1BSF,SOD962-2,bi,,0.15,7,15,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD7V0H1BSF.pdf
-PESD7V0R1BSF,SOD962-2,bi,7,0.1,4.5,2026-10-15,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD7V0R1BSF.pdf
+PESD7V0R1BSF,SOD962-2,bi,7,0.1,4.5,,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD7V0R1BSF.pdf
 PESD7V1R1BCSF,SOD962-2,bi,7.1,0.108,3.5,8,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD7V1R1BCSF_SDS.pdf
 PESD7V1R1BDSF,SOD962-2,bi,7.1,0.13,4.8,12,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD7V1R1BDSF_SDS.pdf
 PESD9V0C1BSF,SOD962-2,bi,,0.2,8.5,18,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD9V0C1BSF_SDS.pdf
 PESD9V0W1BCSF,SOD962-2,bi,9,0.5,20,30,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD9V0W1BCSF_SDS.pdf
 PESD9V0W1BDSF,SOD962-2,bi,,0.49,20,30,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD9V0W1BDSF_SDS.pdf
 PESD9V0Z1BDSF,SOD962-2,bi,,0.32,15,30,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD9V0Z1BDSF_SDS.pdf
+PESD2V0Y1BXM,SOD962C,bi,2,0.7,5.5,18,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD2V0Y1BXM_SDS.pdf
+PESD18VY1BBIF,SOD962D,bi,18,0.15,,10,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD18VY1BBIF_SDS.pdf
+PESD1V0Y1BIF,SOD962D,bi,1,0.18,7.9,15,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD1V0Y1BIF_SDS.pdf
+PESD3V3L1BLF,SOD972-S1,bi,3.3,,8,30,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD3V3L1BLF.pdf
+PESD5V0L1BLF,SOD972-S1,bi,5,,7,30,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD5V0L1BLF.pdf
+PESD5V0H1BSN,SOD992B,bi,5,0.17,7,15,Production,1:A1 2:A2,,https://assets.nexperia.com/documents/data-sheet/PESD5V0H1BSN.pdf
+PTVS24VZ1UPA,SOT1061-3,uni,24,620,150,30,Production,1:K 2:K 3:A,,https://assets.nexperia.com/documents/data-sheet/PTVS24VZ1UPA.pdf
+PTVS30VZ1UPA,SOT1061-3,uni,30,540,150,30,Production,1:K 2:K 3:A,,https://assets.nexperia.com/documents/data-sheet/PTVS30VZ1UPA.pdf
+IP4283CZ10-TBA,SOT1165-1,uni,5.5,0.26,,8,Production,1:K 2:K 3:GND 4:K 5:K 6:NC 7:NC 8:GND 9:NC 10:NC,,https://assets.nexperia.com/documents/data-sheet/IP4283CZ10_SER.pdf
+PESD1LVDS,SOT1165-1,uni,5.5,0.6,,8,Production,1:K 2:K 3:GND 4:K 5:K 6:NC 7:NC 8:GND 9:NC 10:NC,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD1LVDS.pdf
+PHDMI2FC4,SOT1165-3,uni,5,0.29,7.9,15,Production,1:K 2:K 3:GND 4:K 5:K 6:NC 7:NC 8:GND 9:NC 10:NC,,https://assets.nexperia.com/documents/data-sheet/PHDMI2FC4_SDS.pdf
+PUSB3FC4,SOT1165-3,uni,3.3,0.29,7.9,15,Production,1:K 2:K 3:GND 4:K 5:K 6:NC 7:NC 8:GND 9:NC 10:NC,,https://assets.nexperia.com/documents/data-sheet/PUSB3FC4.pdf
+IP4283CZ10-TBR,SOT1176-1,uni,5.5,0.6,3,8,Production,1:K 2:K 3:GND 4:K 5:K 6:NC 7:NC 8:GND 9:NC 10:NC,,https://assets.nexperia.com/documents/data-sheet/IP4283CZ10_SER.pdf
+IP4294CZ10-TBR,SOT1176-1,uni,3,0.5,4,10,Production,1:K 2:K 3:GND 4:K 5:K 6:NC 7:NC 8:GND 9:NC 10:NC,,https://assets.nexperia.com/documents/data-sheet/IP4294CZ10-TBR.pdf
+PHDMI2AB4,SOT1176-1,bi,5,0.17,7,15,Production,1:IO 2:IO 3:GND 4:IO 5:IO 6:NC 7:NC 8:GND 9:NC 10:NC,,https://assets.nexperia.com/documents/data-sheet/PHDMI2AB4.pdf
+PHDMI2FR4,SOT1176-1,uni,5,0.29,7,15,Production,1:K 2:K 3:GND 4:K 5:K 6:NC 7:NC 8:GND 9:NC 10:NC,,https://assets.nexperia.com/documents/data-sheet/PHDMI2FR4.pdf
+PUSB3AB4,SOT1176-1,bi,3.3,0.17,7,15,Production,1:IO 2:IO 3:GND 4:IO 5:IO 6:NC 7:NC 8:GND 9:NC 10:NC,,https://assets.nexperia.com/documents/data-sheet/PUSB3AB4.pdf
+PUSB3F96,SOT1176-1,uni,5.5,0.5,,,Production,1:K 2:K 3:GND 4:K 5:K 6:NC 7:NC 8:GND 9:NC 10:NC,,https://assets.nexperia.com/documents/data-sheet/PUSB3F96.pdf
+PUSB3F97,SOT1176-1,uni,5.5,0.5,,,Production,1:K 2:K 3:GND 4:K 5:K 6:NC 7:NC 8:GND 9:NC 10:NC,,https://assets.nexperia.com/documents/data-sheet/PUSB3F97.pdf
+PUSB3F99,SOT1176-1,uni,3.3,0.5,,,Production,1:K 2:K 3:GND 4:K 5:K 6:NC 7:NC 8:GND 9:NC 10:NC,,https://assets.nexperia.com/documents/data-sheet/PUSB3F99.pdf
+PUSB3FA1,SOT1176-1,uni,1.65,0.29,7,15,Production,1:K 2:K 3:GND 4:K 5:K 6:NC 7:NC 8:GND 9:NC 10:NC,,https://assets.nexperia.com/documents/data-sheet/PUSB3FA1.pdf
+PUSB3FA2,SOT1176-1,bi,1.65,0.17,7,15,Production,1:IO 2:IO 3:GND 4:IO 5:IO 6:NC 7:NC 8:GND 9:NC 10:NC,,https://assets.nexperia.com/documents/data-sheet/PUSB3FA2.pdf
+PUSB3FA3,SOT1176-1,uni,2,0.29,7,15,Production,1:K 2:K 3:GND 4:K 5:K 6:NC 7:NC 8:GND 9:NC 10:NC,,https://assets.nexperia.com/documents/data-sheet/PUSB3FA3.pdf
+PUSB3FR4,SOT1176-1,uni,3.3,0.29,7,15,Production,1:K 2:K 3:GND 4:K 5:K 6:NC 7:NC 8:GND 9:NC 10:NC,,https://assets.nexperia.com/documents/data-sheet/PUSB3FR4.pdf
+PHDMI2BB4,SOT1176-2,bi,3.3,0.17,6.5,15,Production,1:IO 2:IO 3:GND 4:IO 5:IO 6:NC 7:NC 8:GND 9:NC 10:NC,,https://assets.nexperia.com/documents/data-sheet/PHDMI2BB4_SDS.pdf
+PHDMI2FS4,SOT1176-2,uni,5,0.29,8.2,15,Production,1:K 2:K 3:GND 4:K 5:K 6:NC 7:NC 8:GND 9:NC 10:NC,,https://assets.nexperia.com/documents/data-sheet/PHDMI2FS4_SDS.pdf
+PUSB3BB4,SOT1176-2,bi,3.3,0.17,,15,Production,1:IO 2:IO 3:GND 4:IO 5:IO 6:NC 7:NC 8:GND 9:NC 10:NC,,https://assets.nexperia.com/documents/data-sheet/PUSB3BB4_SDS.pdf
+PUSB3CB4,SOT1176-2,bi,3.3,0.19,8.2,15,Production,1:IO 2:IO 3:GND 4:IO 5:IO 6:NC 7:NC 8:GND 9:NC 10:NC,,https://assets.nexperia.com/documents/data-sheet/PUSB3CB4_SDS.pdf
+PUSB3FS4,SOT1176-2,uni,3.3,0.29,7,15,Production,1:K 2:K 3:GND 4:K 5:K 6:NC 7:NC 8:GND 9:NC 10:NC,,https://assets.nexperia.com/documents/data-sheet/PUSB3FS4_SDS.pdf
+NUP1301QA,SOT1215,rail,80,2.3,11,30,Production,1:GND 2:VCC 3:IO,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/NUP1301QA.pdf
+NUP1301QA-Q,SOT1215,rail,80,2.3,11,30,Production,1:GND 2:VCC 3:IO,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/NUP1301QA-Q.pdf
+PESD5V0S2BQA,SOT1215,bi,5,35,14,30,Production,1:IO 2:IO 3:COM,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD5V0S2BQA.pdf
+PESD5V0S2BQA-Q,SOT1215,bi,5,35,14,30,Production,1:IO 2:IO 3:COM,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD5V0S2BQA-Q.pdf
+PUSB3AB6,SOT1358-1,bi,3.3,0.15,7,15,Production,1:IO 2:GND 3:IO 4:IO 5:IO 6:IO 7:IO,,https://assets.nexperia.com/documents/data-sheet/PUSB3AB6.pdf
+PUSB3FR6,SOT1358-1,uni,3.3,0.35,7,15,Production,1:K 2:GND 3:K 4:K 5:K 6:K 7:K,,https://assets.nexperia.com/documents/data-sheet/PUSB3FR6.pdf
+PUSB3TB6,SOT1358-1,bi,5.5,0.27,,,Production,1:IO 2:GND 3:IO 4:IO 5:IO 6:IO 7:IO,,https://assets.nexperia.com/documents/data-sheet/PUSB3TB6.pdf
 PESD2ETH-AX,SOT143B,rail,5.5,1.8,,12,Production,1:GND 2:IO1 3:IO2 4:VCC,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD2ETH-AX.pdf
 PESD2ETH-X,SOT143B,rail,5.5,1,,8,Production,1:GND 2:IO1 3:IO2 4:VCC,,https://assets.nexperia.com/documents/data-sheet/PESD2ETH-X.pdf
 PESD2ETHAX-Q,SOT143B,rail,5.5,1.8,,12,Production,1:GND 2:IO1 3:IO2 4:VCC,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD2ETHAX-Q.pdf
@@ -445,6 +490,7 @@ BZA862A,SOT353,uni,4,,,8,Production,1:K 2:A 3:K 4:K 5:K,,https://assets.nexperia
 PESD3V3L4UG,SOT353,uni,3.3,22,3,20,Production,1:K 2:A 3:K 4:K 5:K,,https://assets.nexperia.com/documents/data-sheet/PESDXL4UF_G_W.pdf
 PESD5V0L4UG,SOT353,uni,5,16,2.5,20,Production,1:K 2:A 3:K 4:K 5:K,,https://assets.nexperia.com/documents/data-sheet/PESDXL4UF_G_W.pdf
 PESD5V0L5UY,SOT363,uni,5,16,2.5,20,Production,1:K 2:A 3:K 4:K 5:K 6:K,,https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf
+PESD3V3L5UY,SOT363-3,uni,3.3,22,2.5,20,Production,1:K 2:A 3:K 4:K 5:K 6:K,,https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf
 BZA408B,SOT457,bi,5,,,15,Production,1:IO 2:COM 3:IO 4:IO 5:COM 6:IO,,https://assets.nexperia.com/documents/data-sheet/BZA408B.pdf
 BZA420A,SOT457,uni,15,,,8,Production,1:K 2:A 3:K 4:K 5:A 6:K,,https://assets.nexperia.com/documents/data-sheet/BZA420A.pdf
 BZA456A,SOT457,uni,3,,,8,Production,1:K 2:A 3:K 4:K 5:A 6:K,,https://assets.nexperia.com/documents/data-sheet/BZA456A.pdf
@@ -490,3 +536,56 @@ PESD5V0U4BW,SOT665,bi,5,2.9,,10,Production,1:IO 2:COM 3:IO 4:IO 5:IO,,https://as
 PESD5V0V4UW,SOT665,uni,5,12,1.5,12,Production,1:K 2:A 3:K 4:K 5:K,,https://assets.nexperia.com/documents/data-sheet/PESDXV4UF_G_W.pdf
 PESD5V0L5UV,SOT666,uni,5,16,2.5,15,Production,1:K 2:A 3:K 4:K 5:K 6:K,,https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf
 PESD5V0U5BV,SOT666,bi,5,2.9,,10,Production,1:IO 2:COM 3:IO 4:IO 5:IO 6:IO,,https://assets.nexperia.com/documents/data-sheet/PESD5V0U5BV.pdf
+PESD3V3L4BHC,SOT8006,bi,3.3,7.2,6,20,Production,1:IO 2:COM 3:IO 4:IO 5:COM 6:IO,,https://assets.nexperia.com/documents/data-sheet/PESD3V3L4BHC.pdf
+PESD3V3X4UHC,SOT8006,uni,3.3,0.8,11,25,Production,1:K 2:A 3:K 4:K 5:A 6:K,,https://assets.nexperia.com/documents/data-sheet/PESD3V3X4UHC.pdf
+PESD3V3X4UHM,SOT8006B,uni,3.3,0.8,11,25,Production,1:K 2:A 3:K 4:K 5:A 6:K,,https://assets.nexperia.com/documents/data-sheet/PESD3V3X4UHM.pdf
+MMBZ27VB-QC,SOT8009,bi,24,6,2.6,23,Production,1:IO 2:IO 3:COM,,https://assets.nexperia.com/documents/data-sheet/MMBZ27VB-QC.pdf
+MMBZ27VBQC-Q,SOT8009,bi,24,6,2.6,23,Production,1:IO 2:IO 3:COM,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/MMBZ27VBQC-Q.pdf
+MMBZ33VB-QC,SOT8009,bi,27,6,2.5,20,Production,1:IO 2:IO 3:COM,,https://assets.nexperia.com/documents/data-sheet/MMBZ33VB-QC.pdf
+MMBZ33VBQC-Q,SOT8009,bi,27,6,2.5,20,Production,1:IO 2:IO 3:COM,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/MMBZ33VBQC-Q.pdf
+PESD2CANFD36LQC-Q,SOT8009,bi,36,8.7,2.9,20,Production,1:IO 2:IO 3:COM,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD2CANFD36LQC-Q.pdf
+PESD2CANFD36UQC-Q,SOT8009,bi,36,3.9,1.6,12,Production,1:IO 2:IO 3:COM,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD2CANFD36UQC-Q.pdf
+PESD2CANFD36VQC-Q,SOT8009,bi,36,5.4,2.3,20,Production,1:IO 2:IO 3:COM,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD2CANFD36VQC-Q.pdf
+PESD4V0Z2BCDF,SOT8013,bi,4,0.31,11,25,Production,1:IO 2:COM 3:IO,,https://assets.nexperia.com/documents/data-sheet/PESD4V0Z2BCDF.pdf
+PESD5V0C2BDF,SOT8013,bi,5,0.21,8.5,20,Production,1:IO 2:COM 3:IO,,https://assets.nexperia.com/documents/data-sheet/PESD5V0C2BDF.pdf
+PUSB3AB2DF,SOT8013,bi,4,0.26,,20,Production,1:IO 2:COM 3:IO,,https://assets.nexperia.com/documents/data-sheet/PUSB3AB2DF.pdf
+PUSB3BB2DF,SOT8013,bi,4,0.26,8,20,Production,1:IO 2:COM 3:IO,,https://assets.nexperia.com/documents/data-sheet/PUSB3BB2DF.pdf
+MMBZ27VBQB-Q,SOT8015,bi,24,6,2.6,23,Production,1:IO 2:IO 3:COM,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/MMBZ27VBQB-Q.pdf
+MMBZ33VB-QB,SOT8015,bi,27,6,2.5,20,Production,1:IO 2:IO 3:COM,,https://assets.nexperia.com/documents/data-sheet/MMBZ33VB-QB.pdf
+MMBZ33VBQB-Q,SOT8015,bi,27,6,2.5,20,Production,1:IO 2:IO 3:COM,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/MMBZ33VBQB-Q.pdf
+PESD2CANFD33UQB-Q,SOT8015,bi,33,4.1,2,17,Production,1:IO 2:IO 3:COM,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD2CANFD33UQB-Q.pdf
+PESD2CANFD36LQB-Q,SOT8015,bi,36,8.7,2.9,20,Production,1:IO 2:IO 3:COM,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD2CANFD36LQB-Q.pdf
+PESD2CANFD36UQB-Q,SOT8015,bi,36,3.9,1.6,12,Production,1:IO 2:IO 3:COM,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD2CANFD36UQB-Q.pdf
+PESD2CANFD36VQB-Q,SOT8015,bi,36,5.4,2.3,20,Production,1:IO 2:IO 3:COM,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD2CANFD36VQB-Q.pdf
+PESD5V0H2BFG-Q,SOT8079LD-1,bi,5,0.25 max.,6.25,15,Production,1:IO 2:IO 3:COM,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD5V0H2BFG-Q.pdf
+PESD3V3L2UM,SOT883,uni,3.3,22,3,15,Production,1:K 2:K 3:A,,https://assets.nexperia.com/documents/data-sheet/PESDXL2UM_SER.pdf
+PESD5V0L2UM,SOT883,uni,5,16,2.5,15,Production,1:K 2:K 3:A,,https://assets.nexperia.com/documents/data-sheet/PESDXL2UM_SER.pdf
+PESD5V0U2BM,SOT883,bi,5,2.9,,10,Production,1:IO 2:IO 3:COM,,https://assets.nexperia.com/documents/data-sheet/PESD5V0U2BM.pdf
+PESD5V0U2BM-Q,SOT883,bi,5,2.9,,10,Production,1:IO 2:IO 3:COM,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD5V0U2BM-Q.pdf
+PESD5V0V2BM,SOT883,bi,5,18,9,30,Production,1:IO 2:IO 3:COM,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD5V0V2BM.pdf
+PESD5V0X2UAM,SOT883,uni,5,0.8,2.5,15,Production,1:K 2:K 3:A,,https://assets.nexperia.com/documents/data-sheet/PESD5V0X2UAM.pdf
+PESD5V0X2UAM-Q,SOT883,uni,5,0.8,2.5,15,Production,1:K 2:K 3:A,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD5V0X2UAM-Q.pdf
+PESD5V0X2UM,SOT883,uni,5,0.5,1.5,,Production,1:K 2:K 3:A,,https://assets.nexperia.com/documents/data-sheet/PESD5V0X2UM.pdf
+PESD5V0X2UM-Q,SOT883,uni,5,0.5,1.5,10,Production,1:K 2:K 3:A,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD5V0X2UM-Q.pdf
+PESD3V3C2UM,SOT883-2,uni,3.3,0.4,6.5,15,Production,1:K 2:K 3:A,,https://assets.nexperia.com/documents/data-sheet/PESD3V3C2UM.pdf
+PESD5V0C2UM,SOT883-2,uni,5,0.5,6.5,15,Production,1:K 2:K 3:A,,https://assets.nexperia.com/documents/data-sheet/PESD5V0C2UM.pdf
+PESD5V0C2UM-Q,SOT883-2,uni,5,0.5,6.5,15,Production,1:K 2:K 3:A,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD5V0C2UM-Q.pdf
+PESD4V0X2UM,SOT883-3,uni,4,0.82,11.5,20,Production,1:K 2:K 3:A,,https://assets.nexperia.com/documents/data-sheet/PESD4V0X2UM.pdf
+PESD5V0L2UMB,SOT883B,uni,5,16,2.5,15,Production,1:K 2:K 3:A,,https://assets.nexperia.com/documents/data-sheet/PESD5V0L2UMB.pdf
+PESD5V0L2UMB-Q,SOT883B,uni,5,16,2.5,15,Production,1:K 2:K 3:A,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD5V0L2UMB-Q.pdf
+PESD5V0U2BMB,SOT883B,bi,5,2.9,1.5,10,Production,1:IO 2:IO 3:COM,,https://assets.nexperia.com/documents/data-sheet/PESD5V0U2BMB.pdf
+PESD5V0U2BMB-Q,SOT883B,bi,5,2.9,1.5,10,Production,1:IO 2:IO 3:COM,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD5V0U2BMB-Q.pdf
+PESD5V0V2BMB,SOT883B,bi,5,18,9,30,Production,1:IO 2:IO 3:COM,,https://assets.nexperia.com/documents/data-sheet/PESD5V0V2BMB.pdf
+PESD5V0V2BMB-Q,SOT883B,bi,5,18,9,30,Production,1:IO 2:IO 3:COM,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD5V0V2BMB-Q.pdf
+PESD5V0X2UAMB,SOT883B,uni,5,0.8,2.5,15,Production,1:K 2:K 3:A,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD5V0X2UAMB.pdf
+PESD5V0X2UMB,SOT883B,uni,5,0.5,1.5,,Production,1:K 2:K 3:A,,https://assets.nexperia.com/documents/data-sheet/PESD5V0X2UMB.pdf
+PESD5V0X2UMB-Q,SOT883B,uni,5,0.8,1.5,15,Production,1:K 2:K 3:A,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD5V0X2UMB-Q.pdf
+PESD3V3L4UF,SOT886,uni,3.3,22,3,20,Production,1:K 2:A 3:K 4:K 5:A 6:K,,https://assets.nexperia.com/documents/data-sheet/PESDXL4UF_G_W.pdf
+PESD3V3L5UF,SOT886,uni,3.3,22,2.5,20,Production,1:K 2:A 3:K 4:K 5:K 6:K,,https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf
+PESD3V3S4UF,SOT886,uni,3.3,110,10,30,Production,1:K 2:A 3:K 4:K 5:A 6:K,,https://assets.nexperia.com/documents/data-sheet/PESD3V3S4UF_PESD5V0S4UF.pdf
+PESD5V0L4UF,SOT886,uni,5,16,2.5,20,Production,1:K 2:A 3:K 4:K 5:A 6:K,,https://assets.nexperia.com/documents/data-sheet/PESDXL4UF_G_W.pdf
+PESD5V0L5UF,SOT886,uni,5,16,2.5,20,Production,1:K 2:A 3:K 4:K 5:K 6:K,,https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf
+PESD5V0S4UF,SOT886,uni,5,85,10,30,Production,1:K 2:A 3:K 4:K 5:A 6:K,,https://assets.nexperia.com/documents/data-sheet/PESD3V3S4UF_PESD5V0S4UF.pdf
+PESD5V0U4BF,SOT886,bi,5,2.9,,10,Production,1:IO 2:COM 3:IO 4:IO 5:COM 6:IO,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD5V0U4BF.pdf
+PESD5V0U5BF,SOT886,bi,5,2.9,,10,Production,1:IO 2:COM 3:IO 4:IO 5:IO 6:IO,AEC-Q101,https://assets.nexperia.com/documents/data-sheet/PESD5V0U5BF.pdf
+PRTR5V0U2F,SOT886,rail,5.5,1,,8,Production,1:IO1 2:GND 3:IO2 4:IO2 5:VCC 6:IO1,,https://assets.nexperia.com/documents/data-sheet/PRTR5V0U2F_PRTR5V0U2K.pdf
