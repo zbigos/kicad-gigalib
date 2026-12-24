@@ -207,6 +207,28 @@ params = [
   { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
 ]
 
+[opamp]
+bases = ["U_OPA_"]
+package = "Footprint"
+params = [
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Channels", field = "Channels", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "GBW", field = "GBW", unit = "Hz", rule = "min", weight = 2 },
+  { name = "Vin max", field = "Vin max", unit = "V", rule = "min", weight = 2 },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
+
+[vref]
+bases = ["U_REF_"]
+package = "Footprint"
+params = [
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Vout", field = "Vout", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Accuracy", field = "Accuracy", unit = "text", rule = "info" },
+  { name = "Vin max", field = "Vin max", unit = "V", rule = "min", weight = 2 },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
+
 [ic]
 bases = ["U_"]
 package = "Footprint"

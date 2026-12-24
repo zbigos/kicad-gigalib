@@ -2,6 +2,14 @@
 
 ![ADCs](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/adcs.png)
 
+## Op amps
+
+![Op amps](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/opamps.png)
+
+## Voltage references
+
+![Voltage references](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/references.png)
+
 ## LEDs
 
 ![LEDs](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/leds.png)
