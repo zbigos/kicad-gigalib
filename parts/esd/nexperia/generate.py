@@ -79,9 +79,19 @@ def footprint(package: str, p: dict, bi: bool) -> str:
     def keep(q):
         return min(max(r[0] - q[0], q[0] - r[2], r[1] - q[1], q[1] - r[3]) - g.SILK_CLEAR - SW / 2 for r in metal)
 
-    # silk: the long sides of the body, kept off the pads
+    # silk: four corners at the body, or around the pads where those are in the way
     d = SW / 2 + 0.08
-    x0, y0, x1, y1 = bx0 - d, by0 - d, bx1 + d, by1 + d
+    x1, y1 = bx1 + d, by1 + d
+    polar = not bi and not package.startswith("SOT")
+    mx = max(max(-r[0], r[2]) for r in metal)            # outermost copper, either side of the centre
+    my = max(max(-r[1], r[3]) for r in metal)
+    bar_x = mx + g.SILK_CLEAR + 0.1                       # cathode bar, right against pad 1
+    if min(keep((i * x1, j * y1)) for i in (-1, 1) for j in (-1, 1)) < 0:
+        clear = g.SILK_CLEAR + SW / 2 + 0.01                 # a hair more, or rounding clips the arms away
+        x1, y1 = max(x1, mx + clear), max(y1, my + clear)
+        if polar:
+            x1 = max(x1, bar_x + 0.1 + 0.1 + SW / 2)      # corners go round the bar
+    x0, y0 = -x1, -y1
     ax, ay = max(0.3, 0.3 * (x1 - x0)), max(0.2, 0.3 * (y1 - y0))
     arms = [("L", (x, y), (x + s * ax, y)) for x, s in ((x0, 1), (x1, -1)) for y in (y0, y1)]
     arms += [("L", (x, y), (x, y + s * ay)) for y, s in ((y0, 1), (y1, -1)) for x in (x0, x1)]
@@ -94,11 +104,10 @@ def footprint(package: str, p: dict, bi: bool) -> str:
     crt = g.draw(g.grown_outline(g.union_outline(hull), g.CRT_MARGIN, g.CRT_FILLET), "F.CrtYd", g.CRT_W)
     if package.startswith("SOT"):                          # pin 1 is a corner pad
         one = metal[0]
-        silk += g.pin1_triangle(left - g.CRT_MARGIN - g.CRT_W, (one[1] + one[3]) / 2, 0.4)
-    elif not bi:                                           # cathode: bar beyond pad 1, and on the body
-        x = left - g.CRT_MARGIN - 0.15
-        half = max(0.3, min(bh, metal[0][3] - metal[0][1]) / 2)
-        silk += g.line(x, -half, x, half, "F.SilkS", 0.2)
+        silk += g.pin1_triangle(x0 - SW / 2 - 0.06, (one[1] + one[3]) / 2, 0.4)
+    elif polar:                                            # cathode: bar beside pad 1, and on the body
+        half = max(0.25, (metal[0][3] - metal[0][1]) / 2 - 0.1)
+        silk += g.line(-bar_x, -half, -bar_x, half, "F.SilkS", 0.2)
         bar = bx0 + 0.2 * bw
         fab += g.line(bar, by0, bar, by1, "F.Fab", g.FAB_W)
 
