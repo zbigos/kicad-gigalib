@@ -462,9 +462,10 @@ gap = 1.5
 margin = 1.5
 rows = [
   ["CCPAK1212_Nexperia_SOT8000A", "CCPAK1212i_Nexperia_SOT8005A", "D2PAK_Nexperia_SOT404"],
-  ["LFPAK88_Nexperia_SOT1235"],
+  ["LFPAK88_Nexperia_SOT1235", "LFPAK56D_Nexperia_SOT1205"],
   ["LFPAK56E_Nexperia_SOT1023", "LFPAK56-UL2595_Nexperia_SOT1023A", "LFPAK56_Nexperia_SOT669", "LFPAK33_Nexperia_SOT1210"],
   ["MLPAK33_Nexperia_SOT8002-1", "MLPAK33_Nexperia_SOT8002-2", "DFN2020MD-6_Nexperia_SOT1220", "DFN2020M-6_Nexperia_SOT1220-2", "TSSOP6_Nexperia_SOT363-3"],
+  ["DFN2020-6_Nexperia_SOT1118", "DFN1010B-6_Nexperia_SOT1216", "SOT666_Nexperia_SOT666"],
   ["SOT223_Nexperia_SOT223", "TSOP6_Nexperia_SOT457", "SOT23_Nexperia_SOT23", "TO-236_Nexperia_SOT23-1", "SC-70_Nexperia_SOT323"],
   ["DFN1010D-3_Nexperia_SOT1215", "DFN1006-3_Nexperia_SOT883", "DFN1006B-3_Nexperia_SOT883B", "DFN0606-3_Nexperia_SOT8001", "DFN0603-3_Nexperia_SOT8013"],
 ]
