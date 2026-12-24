@@ -520,6 +520,13 @@ rows = [
   ["D_DFN1006-3_Nexperia_SOT883-3", "D_DFN1006B-3_Nexperia_SOT883B", "D_XSON6_Nexperia_SOT886"],
 ]
 
+[analog_muxes]
+gap = 1.5
+margin = 1.2
+rows = [
+  ["UQFN-16-1.8x2.6_TI_RSV0016A"],
+]
+
 [clock_buffers]
 gap = 1.5
 margin = 1.2
