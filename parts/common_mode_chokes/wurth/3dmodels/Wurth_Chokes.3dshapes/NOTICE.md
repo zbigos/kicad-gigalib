@@ -8,4 +8,4 @@ Changed by gigalib: sample lettering on the top removed, a pin 1 dot added on WE
 file and product names. The changes are made by `make_models.py`.
 
 The models stay under Würth Elektronik's
-[licence terms](https://github.com/WurthElektronik/KiCad-Library/blob/main/License_Terms_WE_KiCad_library.pdf).
+[licence terms](https://github.com/WurthElektronik/KiCad-Library/blob/master/License_Terms_WE_KiCad_library.pdf).
