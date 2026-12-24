@@ -76,6 +76,8 @@ use the footprint with the pin 1 bar.
 | `D_DFN1006-3_Nexperia_SOT883-3` | 1 |
 
 Two-pin unidirectional parts have the cathode on pad 1. SOT pads are numbered as on Nexperia's outline drawings.
+SOT8013 parts are drawn with pin 2 as the common pin (the datasheet's recommended ground). On SOT1358-1 pin 2 is GND;
+PUSB3AB6 allows any pin.
 On SOT1215 the bar between the pads (pin 4) has no land in Nexperia's footprint, so it has no pad.
 
 ## Where the data comes from
@@ -93,16 +95,20 @@ python parts/esd/nexperia/generate.py       # symbols, footprints
 python parts/esd/nexperia/make_models.py    # missing 3D models (needs cadquery-ocp)
 ```
 
-**Solder mask.** The SOD962 and SOD962-2 drawings show none (the board's default applies; their paste is a circle).
+**Solder mask.** The SOD962, SOD962-2, SOD962C, SOD992B and SOT8013 drawings show none or a single opening over all lands
+(the board's default applies).
 The SOD323 and SOD323F drawings show it without a size; 0.05 mm per side is used. The SOT353, SOT363, SOT663,
 SOT665 and SOT666 footprints use 0.05 mm, and SOT143B 0.075 mm, where the drawing gives no size.
 
 ## What was checked
 
-- Footprints overlaid on the drawings (within 0.04 mm for two-pin, 0.06 mm for SOT); courtyard and silk with `tools/check_footprints.py`.
+- Footprints overlaid on the drawings (within 0.06 mm; the script could not read the SOT1165-1,
+  SOT1176-1 and SOT1176-2 drawings, whose pads are from their dimension tables); courtyard and silk with `tools/check_footprints.py`.
 - Vrwm and Cd: each value appears somewhere in the part's datasheet; the tables were not compared row by row.
   Ipp and ESD are as the product table has them.
 - Two-pin unidirectional parts: the datasheet's pinning table has the cathode on pin 1.
 - SOT parts: each pinout is read from the datasheet's pinning table by script. Pad numbering compared with the
   outline drawings. BZA856AVL's Vrwm of 3.3 V is the product table's; its datasheet states no standoff voltage.
+- The last 99 parts: pinouts from the datasheets' pinning tables and, per family, a pattern; not every datasheet was
+  read by eye. Their ratings were compared with the datasheet text by script only.
 - All symbols and footprints export with KiCad 10. No ERC or netlist. Nothing has been soldered.
