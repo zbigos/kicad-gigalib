@@ -298,6 +298,13 @@ rows = [
   ],
 ]
 
+[adcs]
+gap = 1.5
+margin = 1.2
+rows = [
+  ["TQFP-64_TI_PAG0064A"],
+]
+
 [ldos]
 gap = 1.5
 margin = 1.2
@@ -463,6 +470,8 @@ margin = 1.5
 rows = [
   ["LFPAK88_Nexperia_SOT1235"],
   ["LFPAK56E_Nexperia_SOT1023", "LFPAK56-UL2595_Nexperia_SOT1023A", "LFPAK56_Nexperia_SOT669", "LFPAK33_Nexperia_SOT1210"],
+  ["SOT223_Nexperia_SOT223", "TSOP6_Nexperia_SOT457", "SOT23_Nexperia_SOT23", "TO-236_Nexperia_SOT23-1", "SC-70_Nexperia_SOT323"],
+  ["DFN1010D-3_Nexperia_SOT1215", "DFN1006-3_Nexperia_SOT883", "DFN1006B-3_Nexperia_SOT883B", "DFN0606-3_Nexperia_SOT8001", "DFN0603-3_Nexperia_SOT8013"],
 ]
 
 [references]

@@ -1,3 +1,7 @@
+## ADCs
+
+![ADCs](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/adcs.png)
+
 ## Op amps
 
 ![Op amps](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/opamps.png)
