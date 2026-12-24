@@ -65,7 +65,9 @@ python parts/oscillators/abracon/mark_models.py --mhz 12   # copies with OSCILLA
 ```
 
 `mark_models.py` also takes part numbers (`--mpn`), a board (`--pcb`) and your own text
-(`--text "PCIE CLK" 100MHz`). The library models stay blank.
+(`--text "PCIE CLK" 100MHz`). The library models stay blank, except for the parts listed in
+`data/marked.csv`: each gets a footprint of its own, named with the frequency, whose model is marked (now
+ASE-2.048MHZ-L-C-T). `make_models.py` builds it.
 
 **Footprints:** pin 1 is bottom left, as in Abracon's top view. The pin 1 triangle sits outside the courtyard. AK2 and
 AK2A share a footprint, and so do AX3 and AK3A: the drawings are the same.

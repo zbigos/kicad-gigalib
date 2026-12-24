@@ -41,7 +41,10 @@ def load():
     rows = [r for f in sorted((DATA / "parts").glob("*.csv")) for r in csv.DictReader(f.read_text().splitlines())]
     if len(rows) != len({r["mpn"] for r in rows}):
         raise SystemExit("duplicate part numbers")
-    parts = [{**decode(r["mpn"], series), "also": r["also"]} for r in rows]
+    marked = set((DATA / "marked.csv").read_text().split()[1:])      # parts that get a marked model of their own
+    if marked - {r["mpn"] for r in rows}:
+        raise SystemExit("data/marked.csv names a part that isn't listed")
+    parts = [{**decode(r["mpn"], series), "also": r["also"], "marked": r["mpn"] in marked} for r in rows]
     return packages, sorted(parts, key=lambda p: (p["series"], p["freq"], p["mpn"]))
 
 
@@ -131,6 +134,16 @@ def footprint_name(package: str, P: dict) -> str:
     return f"Oscillator_Abracon_{package}_{g.num(P[package]['body_l'], 1)}x{g.num(P[package]['body_w'], 1)}"
 
 
+def mhz_text(freq: float) -> str:
+    """The frequency as it is printed on a marked model."""
+    return f"{freq:g}MHz" if freq == round(freq, 2) else f"{freq!r}MHz"
+
+
+def part_footprint(p: dict, P: dict) -> str:
+    """The package's footprint, or for a marked part its own, with the frequency on the 3D model."""
+    return footprint_name(p["package"], P) + (f"_{mhz_text(p['freq'])}" if p["marked"] else "")
+
+
 # Pins of every base symbol: number -> (name, type, place). Left side: VDD, enable, GND from top to bottom.
 CMOS_PINS = {"1": ("EN", "input", "L"), "2": ("GND", "power_in", "GND"), "3": ("OUT", "output", "R"), "4": ("VDD", "power_in", "VDD")}
 HX, HY = 7.62, 3.81     # half the box
@@ -204,7 +217,7 @@ def part_symbol(p: dict, P: dict) -> str:
              f"max {p['idd']}, {size} Abracon {p['series']}")
     kind = {"cmos": "", "mems": "", "diff": p["output"]}[p["kind"]]
     vdd = p["vdd"].replace(" to ", "-").replace(" ", "")
-    return c.part_symbol(p["mpn"], p["base"], "X", TEXT_POS, f"{LIB}:{footprint_name(p['package'], P)}",
+    return c.part_symbol(p["mpn"], p["base"], "X", TEXT_POS, f"{LIB}:{part_footprint(p, P)}",
                          p["datasheet"], descr, " ".join(x for x in (mhz.replace(" ", ""), vdd, kind) if x), fields,
                          " ".join(x for x in (f"clock oscillator XO {mhz.replace(' ', '')} {p['output']} Abracon {p['series']}",
                                               "MEMS" if p["kind"] == "mems" else "", p["also"]) if x))
@@ -220,9 +233,8 @@ def main() -> None:
     fpdir.mkdir(parents=True, exist_ok=True)
     for old in fpdir.glob("*.kicad_mod"):
         old.unlink()
-    used = sorted({p["package"] for p in parts})
-    for k in used:
-        name = footprint_name(k, P)
+    used = sorted({(part_footprint(p, P), p["package"]) for p in parts})
+    for name, k in used:
         (fpdir / f"{name}.kicad_mod").write_text(c.footprint(
             name, P[k], f"{a.model_root.rstrip('/')}/{LIB}.3dshapes",
             f"Abracon {k} oscillator, {g.num(P[k]['body_l'], 1)} x {g.num(P[k]['body_w'], 1)} mm, "
