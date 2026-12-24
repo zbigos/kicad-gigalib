@@ -102,7 +102,8 @@ def build(package: str, p: dict, mpn: str = "") -> list:
     pads = [b for q in p["pads"] for b in gen.slabs(gen.points(q))]
     move = gp_Trsf()                                   # centre of the part along the leads on that of the copper
     move.SetTranslation(gp_Vec((min(r[0] for r in pads) + max(r[2] for r in pads)) / 2 - (x0 + x1) / 2,
-                               -(body_box[1] + body_box[4]) / 2, -low))
+                               -(body_box[1] + body_box[4]) / 2,
+                               -low - p.get("sink", 0)))   # sink: one lead or lip of a file hangs lower than the rest
     place = move.Multiplied(turn)
     # the plastic may come in two halves: join them, so that there is one body to clean and letter
     plastic = [s for s, c in solids if s is body[0] or max(c or (1,)) < 0.1]
@@ -117,20 +118,31 @@ def build(package: str, p: dict, mpn: str = "") -> list:
     for other in plastic[1:]:
         whole = BRepAlgoAPI_Fuse(whole, other).Shape()
     out.insert(0, (clean(BRepBuilderAPI_Transform(whole, place, True).Shape()), BODY))
-    return out + marking(out[0][0], mpn)
+    return out + marking(out[0][0], mpn, p.get("rim"))
 
 
-def marking(body, mpn: str) -> list:
-    """Pin 1 dot, maker's name and part number, on top of the body."""
+def marking(body, mpn: str, metal: float | None = None) -> list:
+    """Pin 1 dot, maker's name and part number, on top of the body.
+
+    metal: half width of a heatsink pad on top; the lettering then runs along the plastic left and right of it.
+    """
     out = []
     bx0, by0, _, bx1, by1, high = bbox([body])
     w, h = bx1 - bx0, by1 - by0
+    cx, cy = (bx0 + bx1) / 2, (by0 + by1) / 2
+    lines = ["NEXPERIA"] + ([mpn.upper()] if mpn else [])
+    if metal:
+        rim = w / 2 - metal
+        x = metal + rim / 2
+        out.append((BRepPrimAPI_MakeCylinder(gp_Ax2(gp_Pnt(cx - x, by1 - 1.2, high - 0.004), gp_Dir(0, 0, 1)),
+                                             0.35 * rim, 0.008).Shape(), DOT))
+        for i, text in enumerate(lines):
+            out.append((text_solid(text, cx + (x if i else -x), cy, high, 0.75 * rim, 0.6 * h, rot90=-1), INK))
+        return out
     r = max(0.05, min(0.5, 0.06 * min(w, h)))
     m = 2.2 * r + 0.05                                 # pin 1: left and, in the model's y-up, top
     out.append((BRepPrimAPI_MakeCylinder(gp_Ax2(gp_Pnt(bx0 + m, by1 - m, high - 0.004), gp_Dir(0, 0, 1)),
                                          r, 0.008).Shape(), DOT))
-    cx, cy = (bx0 + bx1) / 2, (by0 + by1) / 2
-    lines = ["NEXPERIA"] + ([mpn.upper()] if mpn else [])
     for i, text in enumerate(lines):
         up = (0.14 - 0.28 * i) * w if mpn else 0.0
         out.append((text_solid(text, cx + up, cy, high, 0.17 * w, (0.8 if i else 0.62) * h, rot90=-1), INK))

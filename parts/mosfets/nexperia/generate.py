@@ -23,6 +23,7 @@ LIB = "Nexperia_MOSFETs"
 MODELS = f"${{GIGALIB_DIR}}/{HERE.relative_to(REPO).as_posix()}/3dmodels/{LIB}.3dshapes"
 SW = 0.12            # silk width
 BESIDE = 0.08        # silk to the body, so that no line runs under the part
+ALIAS = {"SOT1220-4": "SOT1220-2"}     # the same body and reflow footprint under two package numbers
 Pt = tuple[float, float]
 
 
@@ -274,7 +275,7 @@ def ohms(milli: str, gap: str = " ") -> str:
     return f"{float(milli) / 1000:g}{gap}Ohm" if float(milli) >= 1000 else f"{milli}{gap}mOhm"
 
 
-def part_symbol(r: dict, base: str, package: str, p: dict) -> str:
+def part_symbol(r: dict, base: str, package: str, p: dict, land: str) -> str:
     minus = "-" if r["channel"] == "P" else ""
     spec = " ".join(t for t in (f"{r['vds_V']}V", f"{r['id_A']}A" if r["id_A"] else "", ohms(r["rds_on_mOhm"], "")) if t)
     descr = ", ".join(t for t in (
@@ -297,7 +298,7 @@ def part_symbol(r: dict, base: str, package: str, p: dict) -> str:
     prop = g.symbol_property
     return (f"\t(symbol {g.q(r['mpn'])}\n\t\t(extends {g.q(base)})\n"
             + shown("Reference", "Q", 2.54) + shown("Value", r["mpn"], 0)
-            + prop("Footprint", f"{LIB}:{footprint_name(package, p)}", 0, 0)
+            + prop("Footprint", f"{LIB}:{footprint_name(land, p)}", 0, 0)
             + prop("Datasheet", r["datasheet"], 0, 0) + prop("Description", descr, 0, 0) + shown("Spec", spec, -2.54)
             + "".join(prop(k, v, 0, 0) for k, v in fields if v)
             + prop("ki_keywords", f"MOSFET transistor {r['channel']}-channel Nexperia {p['name']}", 0, 0)
@@ -340,12 +341,13 @@ def symbols(packages: dict) -> None:
         for r in parts:
             if library(r) != lib:
                 continue
-            p = packages[r["package"]]
+            land = ALIAS.get(r["package"], r["package"])
+            p = packages[land]
             pins = pin_map(r["pinout"], p)
             base = symbol_name(r["channel"], pins)
             if base not in bases:
                 bases[base] = base_symbol(base, r["channel"], pins)
-            derived.append(part_symbol(r, base, r["package"], p))
+            derived.append(part_symbol(r, base, r["package"], p, land))
         (folder / f"{lib}.kicad_sym").write_text(
             f"(kicad_symbol_lib\n\t(version {g.SYM_VERSION})\n\t(generator {g.q(g.GENERATOR)})\n"
             f'\t(generator_version "1.0")\n' + "".join(bases.values()) + "".join(derived) + ")\n", encoding="utf-8")
