@@ -48,6 +48,7 @@ python tools/render/render.py <family>
    count and geometry check still passed.
 5. Parts added or changed: draw the family's picture and look at it ([docs/rendering.md](docs/rendering.md)).
    Don't commit pictures: GitHub Actions redraws them all after the merge.
+6. Don't edit the table in the main README. Edit the folder's `row.toml`; GitHub Actions rebuilds the table.
 
 ## Things to know
 

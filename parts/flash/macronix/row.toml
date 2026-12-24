@@ -1,0 +1,3 @@
+type = "SPI NOR flash"
+vendor = "Macronix"
+contents = "MX25L (3 V) and MX25U (1.8 V); 16 to 128 Mbit, 8-pin"
