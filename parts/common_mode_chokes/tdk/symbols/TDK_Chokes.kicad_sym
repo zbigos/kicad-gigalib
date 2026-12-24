@@ -1,0 +1,1599 @@
+(kicad_symbol_lib
+	(version 20231120)
+	(generator "gigalib")
+	(generator_version "1.0")
+	(symbol "FL_CMC_TDK_14_23"
+		(pin_names (offset 0.254) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "FL_CMC_TDK_14_23"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "TDK common mode choke, generic, windings 1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "common mode choke filter EMI TDK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" "CMC_TDK_*"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "FL_CMC_TDK_14_23_0_1"
+			(arc (start -2.54 2.54) (mid -1.905 1.905) (end -1.27 2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start -1.27 2.54) (mid -0.635 1.905) (end 0 2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start 0 2.54) (mid 0.635 1.905) (end 1.27 2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start 1.27 2.54) (mid 1.905 1.905) (end 2.54 2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(circle (center -3.048 1.524) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+			(polyline (pts (xy -3.81 2.54) (xy -2.54 2.54))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy 3.81 2.54) (xy 2.54 2.54))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start -2.54 -2.54) (mid -1.905 -1.905) (end -1.27 -2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start -1.27 -2.54) (mid -0.635 -1.905) (end 0 -2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start 0 -2.54) (mid 0.635 -1.905) (end 1.27 -2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start 1.27 -2.54) (mid 1.905 -1.905) (end 2.54 -2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(circle (center -3.048 -1.524) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+			(polyline (pts (xy -3.81 -2.54) (xy -2.54 -2.54))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy 3.81 -2.54) (xy 2.54 -2.54))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -2.54 0.381) (xy 2.54 0.381))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -2.54 -0.381) (xy 2.54 -0.381))
+				(stroke (width 0) (type default)) (fill (type none)))
+		)
+		(symbol "FL_CMC_TDK_14_23_1_1"
+			(pin passive line (at -5.08 2.54 0) (length 1.27)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 2.54 180) (length 1.27)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -5.08 -2.54 0) (length 1.27)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 -2.54 180) (length 1.27)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "ACM4520-231-2P-T000"
+		(extends "FL_CMC_TDK_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ACM4520-231-2P-T000"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TDK_Chokes:CMC_TDK_4.7x4.5mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_commercial_power_acm4520_en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "ACM4520 common mode choke, 230Ohm at 100 MHz, 3.0 A, 50 mOhm max per line, 50 V, 4.7x4.5x2.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "230Ohm 3A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "ACM4520-231-2P-T000"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "230Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "180Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "3.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "60 C ambient"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 85C" "2.6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "50 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "50 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "4.7x4.5x2.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "ACM4520"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line TDK ACM4520"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "ACM4520-421-2P-T000"
+		(extends "FL_CMC_TDK_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ACM4520-421-2P-T000"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TDK_Chokes:CMC_TDK_4.7x4.5mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_commercial_power_acm4520_en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "ACM4520 common mode choke, 420Ohm at 100 MHz, 2.8 A, 55 mOhm max per line, 50 V, 4.7x4.5x2.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "420Ohm 2.8A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "ACM4520-421-2P-T000"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "420Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "300Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "2.8 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "60 C ambient"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 85C" "2.4 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "55 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "50 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "4.7x4.5x2.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "ACM4520"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line TDK ACM4520"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "ACM4520-901-2P-T000"
+		(extends "FL_CMC_TDK_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ACM4520-901-2P-T000"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TDK_Chokes:CMC_TDK_4.7x4.5mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_commercial_power_acm4520_en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "ACM4520 common mode choke, 900Ohm at 100 MHz, 2.3 A, 60 mOhm max per line, 50 V, 4.7x4.5x2.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "900Ohm 2.3A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "ACM4520-901-2P-T000"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "900Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "650Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "2.3 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "60 C ambient"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 85C" "2.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "60 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "50 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "4.7x4.5x2.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "ACM4520"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line TDK ACM4520"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "ACM4520-142-2P-T000"
+		(extends "FL_CMC_TDK_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ACM4520-142-2P-T000"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TDK_Chokes:CMC_TDK_4.7x4.5mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_commercial_power_acm4520_en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "ACM4520 common mode choke, 1400Ohm at 100 MHz, 1.7 A, 80 mOhm max per line, 50 V, 4.7x4.5x2.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "1400Ohm 1.7A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "ACM4520-142-2P-T000"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "1400Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "1000Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "1.7 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "60 C ambient"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 85C" "1.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "80 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "50 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "4.7x4.5x2.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "ACM4520"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line TDK ACM4520"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "ACM55V-701-2PL-TL00"
+		(extends "FL_CMC_TDK_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ACM55V-701-2PL-TL00"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TDK_Chokes:CMC_TDK_5.5x5.5mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_automotive_power_acm55v_en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "ACM55V common mode choke, 700Ohm at 100 MHz, 4.7 A, 17 mOhm max per line, 80 V, 5.5x5.5x3.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "700Ohm 4.7A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "ACM55V-701-2PL-TL00"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "700Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "500Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "4.7 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "up to 85 C ambient"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 105C" "4.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "3.1 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "17 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "5.5x5.5x3.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "ACM55V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line TDK ACM55V AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "ACM7060-301-2PL-TL01"
+		(extends "FL_CMC_TDK_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ACM7060-301-2PL-TL01"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TDK_Chokes:CMC_TDK_7.0x6.0mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_commercial_power_acm7060_en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "ACM7060 common mode choke, 300Ohm at 100 MHz, 5.0 A, 10 mOhm max per line, 80 V, 7.0x6.0x3.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "300Ohm 5A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "ACM7060-301-2PL-TL01"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "300Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "225Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "5.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "10 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "7.0x6.0x3.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "ACM7060"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line TDK ACM7060"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "ACM7060-701-2PL-TL01"
+		(extends "FL_CMC_TDK_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ACM7060-701-2PL-TL01"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TDK_Chokes:CMC_TDK_7.0x6.0mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_commercial_power_acm7060_en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "ACM7060 common mode choke, 700Ohm at 100 MHz, 4.0 A, 15 mOhm max per line, 80 V, 7.0x6.0x3.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "700Ohm 4A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "ACM7060-701-2PL-TL01"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "700Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "500Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "4.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "15 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "7.0x6.0x3.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "ACM7060"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line TDK ACM7060"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "ACM70V-701-2PL-TL00"
+		(extends "FL_CMC_TDK_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ACM70V-701-2PL-TL00"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TDK_Chokes:CMC_TDK_7.0x6.0mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_automotive_power_acm70v_en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "ACM70V common mode choke, 700Ohm at 100 MHz, 5.5 A, 15 mOhm max per line, 80 V, 7.0x6.0x3.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "700Ohm 5.5A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "ACM70V-701-2PL-TL00"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "700Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "500Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "5.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "up to 85 C ambient"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 105C" "4.8 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "4.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "15 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "7.0x6.0x3.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "ACM70V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line TDK ACM70V AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "ACM9070-701-2PL-TL01"
+		(extends "FL_CMC_TDK_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ACM9070-701-2PL-TL01"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TDK_Chokes:CMC_TDK_9.0x7.0mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_commercial_power_acm9070_en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "ACM9070 common mode choke, 700Ohm at 100 MHz, 5.0 A, 10 mOhm max per line, 80 V, 9.0x7.0x4.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "700Ohm 5A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "ACM9070-701-2PL-TL01"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "700Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "500Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "5.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "10 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "9.0x7.0x4.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "ACM9070"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line TDK ACM9070"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "ACM90V-701-2PL-TL00"
+		(extends "FL_CMC_TDK_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ACM90V-701-2PL-TL00"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TDK_Chokes:CMC_TDK_9.0x7.0mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_automotive_power_acm90v_en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "ACM90V common mode choke, 700Ohm at 100 MHz, 8.0 A, 10 mOhm max per line, 80 V, 9.0x7.0x4.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "700Ohm 8A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "ACM90V-701-2PL-TL00"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "700Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "500Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "8.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "up to 85 C ambient"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 105C" "7.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "5.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "10 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "9.0x7.0x4.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "ACM90V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line TDK ACM90V AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "ACM90V-152-2PL-TL00"
+		(extends "FL_CMC_TDK_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ACM90V-152-2PL-TL00"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TDK_Chokes:CMC_TDK_9.0x7.0mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_automotive_power_acm90v_en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "ACM90V common mode choke, 1500Ohm at 100 MHz, 5.4 A, 16 mOhm max per line, 80 V, 9.0x7.0x4.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "1500Ohm 5.4A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "ACM90V-152-2PL-TL00"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "1500Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "1100Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "5.4 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "up to 85 C ambient"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 105C" "4.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "3.6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "16 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "9.0x7.0x4.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "ACM90V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line TDK ACM90V AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "ACM1211-701-2PL-TL01"
+		(extends "FL_CMC_TDK_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ACM1211-701-2PL-TL01"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TDK_Chokes:CMC_TDK_12.0x11.0mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_commercial_power_acm1211_en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "ACM1211 common mode choke, 700Ohm at 100 MHz, 8.0 A, 6 mOhm max per line, 80 V, 12.0x11.0x6.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "700Ohm 8A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "ACM1211-701-2PL-TL01"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "700Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "500Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "8.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "6 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "12.0x11.0x6.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "ACM1211"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line TDK ACM1211"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "ACM1211-102-2PL-TL01"
+		(extends "FL_CMC_TDK_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ACM1211-102-2PL-TL01"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TDK_Chokes:CMC_TDK_12.0x11.0mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_commercial_power_acm1211_en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "ACM1211 common mode choke, 1000Ohm at 100 MHz, 6.0 A, 14 mOhm max per line, 80 V, 12.0x11.0x6.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "1000Ohm 6A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "ACM1211-102-2PL-TL01"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "1000Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "750Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "6.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "14 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "12.0x11.0x6.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "ACM1211"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line TDK ACM1211"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "ACM12V-351-2PL-TL00"
+		(extends "FL_CMC_TDK_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ACM12V-351-2PL-TL00"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TDK_Chokes:CMC_TDK_12.0x11.0mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_automotive_power_acm12v_en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "ACM12V common mode choke, 350Ohm at 100 MHz, 16.0 A, 2.9 mOhm max per line, 80 V, 12.0x11.0x6.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "350Ohm 16A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "ACM12V-351-2PL-TL00"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "350Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "240Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "16.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "up to 85 C ambient"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 105C" "14.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "10.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "2.9 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "12.0x11.0x6.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "ACM12V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line TDK ACM12V AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "ACM12V-701-2PL-TL00"
+		(extends "FL_CMC_TDK_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ACM12V-701-2PL-TL00"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TDK_Chokes:CMC_TDK_12.0x11.0mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_automotive_power_acm12v_en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "ACM12V common mode choke, 700Ohm at 100 MHz, 13.0 A, 6 mOhm max per line, 80 V, 12.0x11.0x6.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "700Ohm 13A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "ACM12V-701-2PL-TL00"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "700Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "500Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "13.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "up to 85 C ambient"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 105C" "11.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "8.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "6 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "12.0x11.0x6.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "ACM12V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line TDK ACM12V AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "ACM12V-172-2PL-TL00"
+		(extends "FL_CMC_TDK_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ACM12V-172-2PL-TL00"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TDK_Chokes:CMC_TDK_12.0x11.0mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_automotive_power_acm12v_en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "ACM12V common mode choke, 1700Ohm at 100 MHz, 7.0 A, 12 mOhm max per line, 80 V, 12.0x11.0x6.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "1700Ohm 7A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "ACM12V-172-2PL-TL00"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "1700Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "1200Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "7.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "up to 85 C ambient"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 105C" "6.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "4.8 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "12 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "12.0x11.0x6.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "ACM12V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line TDK ACM12V AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "ACM12V-701-2PL-TL05"
+		(extends "FL_CMC_TDK_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ACM12V-701-2PL-TL05"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TDK_Chokes:CMC_TDK_12.0x11.0mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_automotive_power_acm12v-tl05_en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "ACM12V common mode choke, 700Ohm at 100 MHz, 13.0 A, 6 mOhm max per line, 500 V, 12.0x11.0x6.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "700Ohm 13A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "ACM12V-701-2PL-TL05"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "700Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "500Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "13.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "up to 85 C ambient"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 105C" "11.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current 125C" "8.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "6 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "500 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "12.0x11.0x6.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "ACM12V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line TDK ACM12V AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "ACM1513-551-2PL-TLHF"
+		(extends "FL_CMC_TDK_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ACM1513-551-2PL-TLHF"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TDK_Chokes:CMC_TDK_15.0x13.0mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_commercial_power_acm1513_en.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "ACM1513 common mode choke, 550Ohm at 100 MHz, 10.0 A, 4 mOhm max per line, 50 V, 15.0x13.0x6.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "550Ohm 10A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "ACM1513-551-2PL-TLHF"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "550Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance min" "450Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "10.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "4 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "50 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "15.0x13.0x6.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "ACM1513"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line TDK ACM1513"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+)

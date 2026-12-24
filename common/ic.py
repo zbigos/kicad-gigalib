@@ -103,7 +103,7 @@ def footprint(p: dict, vendor: str, models: str) -> str:
     grown = [b.grow(ti.CLEAR + ti.SW / 2 + 0.005) for b in boxes]
     off = ti.SW / 2 + 0.05 if p["style"] == "nolead" else 0.0
     silk = g.draw(g.clip_path(g.RRect(0, 0, bx / 2 + off, by / 2 + off, 0).prims(),
-                              lambda pt: min(b.sdf(pt) for b in grown), min_len=0.1), "F.SilkS", ti.SW)
+                              lambda pt: min(b.sdf(pt) for b in grown), min_len=0.4), "F.SilkS", ti.SW)
     c = min(1.0, 0.25 * min(bx, by))
     pts = [(x0 + c, y0), (x1, y0), (x1, y1), (x0, y1), (x0, y0 + c)]
     fab = "".join(g.line(*pts[i], *pts[(i + 1) % 5], "F.Fab", g.FAB_W) for i in range(5))

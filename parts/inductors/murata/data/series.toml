@@ -1,0 +1,413 @@
+# Murata LQH series: package, reference specification, and what the rated current means.
+#
+#   package     key in packages.toml
+#   doc         reference specification, JELF243A-<doc>.pdf; doc_by_part overrides it for the
+#               part numbers listed
+#   drop        inductance change allowed at the rated current, percent
+#   rise        temperature rise allowed at the rated current, K; rise_by_part overrides it
+#   split       true: Murata rates the two separately (Isat, Iheat). false: one rated current
+#               that meets both limits, so Isat and Iheat get the same value.
+#
+# drop and rise are read from chapter 7 "Electrical Performance" or the notes under the rating
+# table. LQH2HNH: Murata gives no limit for the inductance change, so these parts have no Isat.
+# LQH2HPN101MGR: 20 K, JELF243A-0103 note *3.
+
+[series.LQH2HNH_03]
+package = "LQH2HN_1008_T0.9"
+doc = "9157"
+rise = 20
+split = false
+
+[series.LQH2HPH_GR]
+package = "LQH2HPH_1008_T0.9"
+doc = "9161"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH2HPN_DR]
+package = "LQH2HP_1008_T0.55"
+doc = "0157"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH2HPN_GR]
+package = "LQH2HP_1008_T0.9"
+doc = "0103"
+drop = 30
+rise = 40
+rise_by_part = { LQH2HPN101MGRL = 20 }
+split = true
+
+[series.LQH2HPZ_DR]
+package = "LQH2HP_1008_T0.55"
+doc = "9143"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH2HPZ_GR]
+package = "LQH2HP_1008_T0.9"
+doc = "9128"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH2HPZ_JR]
+package = "LQH2HP_1008_T1.1"
+doc = "9129"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH2MCN_02]
+package = "LQH2MC_0806_T0.9"
+doc = "0053"
+drop = 10
+rise = 40
+split = false
+
+[series.LQH2MCN_52]
+package = "LQH2MC_0806_T0.65"
+doc = "0060"
+drop = 10
+rise = 40
+split = false
+
+[series.LQH2MPN_GR]
+package = "LQH2MP_0806_T0.9"
+doc = "0142"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH2MPZ_GR]
+package = "LQH2MP_0806_T0.9"
+doc = "9134"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH32CH_23]
+package = "LQH32_1210_T2"
+doc = "9111"
+drop = 10
+rise = 20
+split = false
+
+[series.LQH32CH_33]
+package = "LQH32_1210_T2"
+doc = "9121"
+drop = 10
+rise = 20
+split = false
+
+[series.LQH32CH_53]
+package = "LQH32_1210_T1.55"
+doc = "9106"
+drop = 10
+rise = 20
+split = false
+
+[series.LQH32CN_23]
+package = "LQH32_1210_T2"
+doc = "0039"
+drop = 10
+rise = 20
+split = false
+
+[series.LQH32CN_33]
+package = "LQH32_1210_T2"
+doc = "0040"
+drop = 10
+rise = 20
+split = false
+
+[series.LQH32CN_53]
+package = "LQH32_1210_T1.55"
+doc = "0030"
+drop = 10
+rise = 20
+split = false
+
+[series.LQH32DN_23]
+package = "LQH32_1210_T2"
+doc = "0117"
+drop = 10
+rise = 20
+split = false
+
+[series.LQH32DN_53]
+package = "LQH32_1210_T1.55"
+doc = "0118"
+drop = 10
+rise = 20
+split = false
+
+[series.LQH32DZ_23]
+package = "LQH32_1210_T2"
+doc = "9028"
+drop = 10
+rise = 20
+split = false
+
+[series.LQH32DZ_53]
+package = "LQH32_1210_T1.55"
+doc = "9019"
+drop = 10
+rise = 20
+split = false
+
+[series.LQH32MN_23]
+package = "LQH32_1210_T2"
+doc = "0163"
+drop = 10
+rise = 20
+split = false
+
+[series.LQH32NH_23]
+package = "LQH32_1210_T2"
+doc = "9146"
+doc_by_part = { LQH32NH100X23L05 = "9165", LQH32NH100X23L10 = "9165", LQH32NH3R3X23L05 = "9165", LQH32NH3R3X23L10 = "9165" }
+drop = 10
+rise = 20
+split = false
+
+[series.LQH32NZ_23]
+package = "LQH32_1210_T2"
+doc = "9144"
+drop = 10
+rise = 20
+split = false
+
+[series.LQH32PB_N0]
+package = "LQH32P_1210_T1.55"
+doc = "0099"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH32PB_NC]
+package = "LQH32P_1210_T1.55"
+doc = "0098"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH32PH_N0]
+package = "LQH32P_1210_T1.55"
+doc = "9136"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH32PH_NC]
+package = "LQH32P_1210_T1.55"
+doc = "9135"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH32PN_N0]
+package = "LQH32P_1210_T1.55"
+doc = "0061"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH32PN_NC]
+package = "LQH32P_1210_T1.55"
+doc = "0091"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH32PZ_N0]
+package = "LQH32P_1210_T1.55"
+doc = "9123"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH32PZ_NC]
+package = "LQH32P_1210_T1.55"
+doc = "9124"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH3NPH_ME]
+package = "LQH3NP_1212_T1.4"
+doc = "9148"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH3NPN_JR]
+package = "LQH3NP_1212_T1.1"
+doc = "0114"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH3NPN_ME]
+package = "LQH3NP_1212_T1.4"
+doc = "0153"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH3NPZ_JR]
+package = "LQH3NP_1212_T1.1"
+doc = "9131"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH3NPZ_ME]
+package = "LQH3NP_1212_T1.4"
+doc = "9140"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH43CN_03]
+package = "LQH43_1812_T2.6"
+doc = "0042"
+drop = 10
+rise = 20
+split = false
+
+[series.LQH43CN_33]
+package = "LQH43_1812_T2.6"
+doc = "0088"
+drop = 20
+rise = 40
+split = false
+
+[series.LQH43MN_03]
+package = "LQH43_1812_T2.6"
+doc = "0164"
+drop = 10
+rise = 20
+split = false
+
+[series.LQH43NH_03]
+package = "LQH43N_1812_T2.6"
+doc = "9150"
+drop = 10
+rise = 20
+split = false
+
+[series.LQH43NN_03]
+package = "LQH43N_1812_T2.6"
+doc = "0116"
+drop = 10
+rise = 20
+split = false
+
+[series.LQH43NZ_03]
+package = "LQH43N_1812_T2.6"
+doc = "9125"
+drop = 10
+rise = 20
+split = false
+
+[series.LQH43PB_26]
+package = "LQH43P_1812_T2.6"
+doc = "0104"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH43PH_26]
+package = "LQH43PH_1812_T2.6"
+doc = "9137"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH43PN_26]
+package = "LQH43P_1812_T2.6"
+doc = "0093"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH43PZ_26]
+package = "LQH43P_1812_T2.6"
+doc = "9126"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH44NN_03]
+package = "LQH44N_1515_T4.3"
+doc = "0097"
+drop = 30
+rise = 40
+split = false
+
+[series.LQH44PH_PR]
+package = "LQH44P_1515_T1.65"
+doc = "9153"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH44PN_PR]
+package = "LQH44P_1515_T1.65"
+doc = "0190"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH55DN_03]
+package = "LQH55D_2220_T4.7"
+doc = "0045"
+drop = 40
+rise = 40
+split = false
+
+[series.LQH5BPB_T0]
+package = "LQH5BP_2020_T2"
+doc = "0108"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH5BPH_T0]
+package = "LQH5BP_2020_T2"
+doc = "9149"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH5BPN_38]
+package = "LQH5BP_2020_T4"
+doc = "0122"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH5BPN_T0]
+package = "LQH5BP_2020_T2"
+doc = "0086"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH5BPZ_T0]
+package = "LQH5BP_2020_T2"
+doc = "9127"
+drop = 30
+rise = 40
+split = true
+
+[series.LQH66SN_03]
+package = "LQH66S_2525_T4.7"
+doc = "0047"
+drop = 40
+rise = 40
+split = false

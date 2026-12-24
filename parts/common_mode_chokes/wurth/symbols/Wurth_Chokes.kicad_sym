@@ -1,0 +1,3009 @@
+(kicad_symbol_lib
+	(version 20231120)
+	(generator "gigalib")
+	(generator_version "1.0")
+	(symbol "FL_CMC_Wurth_12_43"
+		(pin_names (offset 0.254) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "FL_CMC_Wurth_12_43"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Wurth common mode choke, generic, windings 1-2, 4-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "common mode choke filter EMI Wurth"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" "CMC_Wurth_*"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "FL_CMC_Wurth_12_43_0_1"
+			(arc (start -2.54 2.54) (mid -1.905 1.905) (end -1.27 2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start -1.27 2.54) (mid -0.635 1.905) (end 0 2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start 0 2.54) (mid 0.635 1.905) (end 1.27 2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start 1.27 2.54) (mid 1.905 1.905) (end 2.54 2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(circle (center -3.048 1.524) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+			(polyline (pts (xy -3.81 2.54) (xy -2.54 2.54))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy 3.81 2.54) (xy 2.54 2.54))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start -2.54 -2.54) (mid -1.905 -1.905) (end -1.27 -2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start -1.27 -2.54) (mid -0.635 -1.905) (end 0 -2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start 0 -2.54) (mid 0.635 -1.905) (end 1.27 -2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start 1.27 -2.54) (mid 1.905 -1.905) (end 2.54 -2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(circle (center -3.048 -1.524) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+			(polyline (pts (xy -3.81 -2.54) (xy -2.54 -2.54))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy 3.81 -2.54) (xy 2.54 -2.54))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -2.54 0.381) (xy 2.54 0.381))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -2.54 -0.381) (xy 2.54 -0.381))
+				(stroke (width 0) (type default)) (fill (type none)))
+		)
+		(symbol "FL_CMC_Wurth_12_43_1_1"
+			(pin passive line (at -5.08 2.54 0) (length 1.27)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 2.54 180) (length 1.27)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -5.08 -2.54 0) (length 1.27)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 -2.54 180) (length 1.27)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "FL_CMC_Wurth_45_18"
+		(pin_names (offset 0.254) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "FL_CMC_Wurth_45_18"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Wurth common mode choke, generic, windings 4-5, 1-8"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "common mode choke filter EMI Wurth"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" "CMC_Wurth_*"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "FL_CMC_Wurth_45_18_0_1"
+			(arc (start -2.54 2.54) (mid -1.905 1.905) (end -1.27 2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start -1.27 2.54) (mid -0.635 1.905) (end 0 2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start 0 2.54) (mid 0.635 1.905) (end 1.27 2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start 1.27 2.54) (mid 1.905 1.905) (end 2.54 2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(circle (center -3.048 1.524) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+			(polyline (pts (xy -3.81 2.54) (xy -2.54 2.54))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy 3.81 2.54) (xy 2.54 2.54))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start -2.54 -2.54) (mid -1.905 -1.905) (end -1.27 -2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start -1.27 -2.54) (mid -0.635 -1.905) (end 0 -2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start 0 -2.54) (mid 0.635 -1.905) (end 1.27 -2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start 1.27 -2.54) (mid 1.905 -1.905) (end 2.54 -2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(circle (center -3.048 -1.524) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+			(polyline (pts (xy -3.81 -2.54) (xy -2.54 -2.54))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy 3.81 -2.54) (xy 2.54 -2.54))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -2.54 0.381) (xy 2.54 0.381))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -2.54 -0.381) (xy 2.54 -0.381))
+				(stroke (width 0) (type default)) (fill (type none)))
+		)
+		(symbol "FL_CMC_Wurth_45_18_1_1"
+			(pin passive line (at -5.08 2.54 0) (length 1.27)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 2.54 180) (length 1.27)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -5.08 -2.54 0) (length 1.27)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 -2.54 180) (length 1.27)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "8" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "FL_CMC_Wurth_14_23"
+		(pin_names (offset 0.254) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "FL_CMC_Wurth_14_23"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Wurth common mode choke, generic, windings 1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "common mode choke filter EMI Wurth"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" "CMC_Wurth_*"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "FL_CMC_Wurth_14_23_0_1"
+			(arc (start -2.54 2.54) (mid -1.905 1.905) (end -1.27 2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start -1.27 2.54) (mid -0.635 1.905) (end 0 2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start 0 2.54) (mid 0.635 1.905) (end 1.27 2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start 1.27 2.54) (mid 1.905 1.905) (end 2.54 2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(circle (center -3.048 1.524) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+			(polyline (pts (xy -3.81 2.54) (xy -2.54 2.54))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy 3.81 2.54) (xy 2.54 2.54))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start -2.54 -2.54) (mid -1.905 -1.905) (end -1.27 -2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start -1.27 -2.54) (mid -0.635 -1.905) (end 0 -2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start 0 -2.54) (mid 0.635 -1.905) (end 1.27 -2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(arc (start 1.27 -2.54) (mid 1.905 -1.905) (end 2.54 -2.54)
+				(stroke (width 0) (type default)) (fill (type none)))
+			(circle (center -3.048 -1.524) (radius 0.254)
+				(stroke (width 0) (type default)) (fill (type outline)))
+			(polyline (pts (xy -3.81 -2.54) (xy -2.54 -2.54))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy 3.81 -2.54) (xy 2.54 -2.54))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -2.54 0.381) (xy 2.54 0.381))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy -2.54 -0.381) (xy 2.54 -0.381))
+				(stroke (width 0) (type default)) (fill (type none)))
+		)
+		(symbol "FL_CMC_Wurth_14_23_1_1"
+			(pin passive line (at -5.08 2.54 0) (length 1.27)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 2.54 180) (length 1.27)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -5.08 -2.54 0) (length 1.27)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 -2.54 180) (length 1.27)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "744235900"
+		(extends "FL_CMC_Wurth_12_43")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744235900"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-CNSW-1812"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744235900.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-CNSW common mode choke, 90Ohm at 100 MHz, 2.0 A, 50 mOhm max per line, 60 V, 3.2x4.5x2.8 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "90Ohm 2A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744235900"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "90Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance tolerance" "±25%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "0.30uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance tolerance" "±20%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "2.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "50 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "125 V AC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Winding" "bifilar"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-2, 4-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "3.2x4.5x2.8 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-CNSW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-CNSW AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744235601"
+		(extends "FL_CMC_Wurth_12_43")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744235601"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-CNSW-1812"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744235601.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-CNSW common mode choke, 600Ohm at 100 MHz, 1.2 A, 100 mOhm max per line, 60 V, 3.2x4.5x2.8 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "600Ohm 1.2A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744235601"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "600Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance tolerance" "±25%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "1uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance tolerance" "±20%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "1.2 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "100 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "125 V AC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Winding" "bifilar"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-2, 4-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "3.2x4.5x2.8 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-CNSW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-CNSW AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744235801"
+		(extends "FL_CMC_Wurth_12_43")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744235801"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-CNSW-1812"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744235801.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-CNSW common mode choke, 800Ohm at 100 MHz, 1.0 A, 120 mOhm max per line, 60 V, 3.2x4.5x2.8 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "800Ohm 1A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744235801"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "800Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance tolerance" "±25%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "1.3uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance tolerance" "±20%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "1.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "120 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "125 V AC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Winding" "bifilar"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-2, 4-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "3.2x4.5x2.8 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-CNSW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-CNSW AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744206"
+		(extends "FL_CMC_Wurth_45_18")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744206"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744206.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SL common mode choke, 60uH, 1600Ohm peak, 2.0 A, 65 mOhm max per line, leakage 86 nH, 80 V, 12.4x10.2x5.4 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "60uH 2A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744206"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak impedance" "1600Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "60uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance tolerance" "±35%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Leakage inductance" "86 nH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "2.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "65 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "500 V AC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Winding" "bifilar"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "4-5, 1-8"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "12.4x10.2x5.4 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744207"
+		(extends "FL_CMC_Wurth_45_18")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744207"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744207.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SL common mode choke, 35uH, 1100Ohm peak, 2.7 A, 35 mOhm max per line, leakage 63 nH, 80 V, 12.4x10.2x5.4 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "35uH 2.7A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744207"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak impedance" "1100Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "35uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance tolerance" "±35%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Leakage inductance" "63 nH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "2.7 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "35 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "500 V AC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Winding" "bifilar"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "4-5, 1-8"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "12.4x10.2x5.4 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744223"
+		(extends "FL_CMC_Wurth_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744223"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SL2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744223.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SL2 common mode choke, 500uH, 3300Ohm peak, 1.0 A, 150 mOhm max per line, leakage 75 nH, 80 V, 9.2x6.0x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "500uH 1A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744223"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak impedance" "3300Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "500uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance tolerance" "±50%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Leakage inductance" "75 nH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "1.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "150 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "500 V AC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Winding" "bifilar"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "9.2x6.0x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SL2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SL2 AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744224"
+		(extends "FL_CMC_Wurth_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744224"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SL2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744224.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SL2 common mode choke, 250uH, 1800Ohm peak, 1.2 A, 130 mOhm max per line, leakage 60 nH, 80 V, 9.2x6.0x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "250uH 1.2A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744224"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak impedance" "1800Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "250uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance tolerance" "±50%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Leakage inductance" "60 nH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "1.2 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "130 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "500 V AC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Winding" "bifilar"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "9.2x6.0x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SL2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SL2 AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744226"
+		(extends "FL_CMC_Wurth_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744226"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SL2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744226.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SL2 common mode choke, 10uH, 920Ohm peak, 1.6 A, 80 mOhm max per line, leakage 55 nH, 80 V, 9.2x6.0x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "10uH 1.6A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744226"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak impedance" "920Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "10uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance tolerance" "±30%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Leakage inductance" "55 nH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "1.6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "80 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "500 V AC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Winding" "bifilar"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "9.2x6.0x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SL2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SL2 AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744226S"
+		(extends "FL_CMC_Wurth_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744226S"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SL2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744226S.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SL2 common mode choke, 10uH, 920Ohm peak, 1.6 A, 80 mOhm max per line, leakage 850 nH, 80 V, 9.2x6.0x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "10uH 1.6A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744226S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak impedance" "920Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "10uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance tolerance" "±30%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Leakage inductance" "850 nH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "1.6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "80 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "500 V AC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Winding" "sectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "9.2x6.0x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SL2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SL2 AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744227"
+		(extends "FL_CMC_Wurth_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744227"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SL2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744227.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SL2 common mode choke, 51uH, 5500Ohm peak, 1.0 A, 160 mOhm max per line, leakage 85 nH, 80 V, 9.2x6.0x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "51uH 1A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744227"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak impedance" "5500Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "51uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance tolerance" "±30%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Leakage inductance" "85 nH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "1.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "160 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "500 V AC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Winding" "bifilar"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "9.2x6.0x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SL2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SL2 AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744227S"
+		(extends "FL_CMC_Wurth_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744227S"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SL2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744227S.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SL2 common mode choke, 51uH, 5500Ohm peak, 1.0 A, 160 mOhm max per line, leakage 3150 nH, 80 V, 9.2x6.0x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "51uH 1A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744227S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak impedance" "5500Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "51uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance tolerance" "±30%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Leakage inductance" "3150 nH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "1.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "160 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "500 V AC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Winding" "sectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "9.2x6.0x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SL2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SL2 AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744228"
+		(extends "FL_CMC_Wurth_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744228"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SL2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744228.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SL2 common mode choke, 25uH, 2800Ohm peak, 1.0 A, 120 mOhm max per line, leakage 60 nH, 80 V, 9.2x6.0x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "25uH 1A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744228"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak impedance" "2800Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "25uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance tolerance" "±30%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Leakage inductance" "60 nH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "1.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "120 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "500 V AC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Winding" "bifilar"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "9.2x6.0x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SL2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SL2 AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744228S"
+		(extends "FL_CMC_Wurth_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744228S"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SL2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744228S.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SL2 common mode choke, 25uH, 2800Ohm peak, 1.0 A, 120 mOhm max per line, leakage 1500 nH, 80 V, 9.2x6.0x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "25uH 1A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744228S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak impedance" "2800Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "25uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance tolerance" "±30%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Leakage inductance" "1500 nH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "1.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "120 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "500 V AC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Winding" "sectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "9.2x6.0x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SL2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SL2 AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744272121"
+		(extends "FL_CMC_Wurth_12_43")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744272121"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SL5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744272121.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SL5 common mode choke, 400Ohm at 100 MHz, 3.0 A, 25 mOhm max per line, leakage 860 nH, 80 V, 8.7x10.0x6.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "400Ohm 3A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744272121"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "400Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak impedance" "450Ohm at 10 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance 10MHz" "450Ohm at 10 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "120uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance tolerance" "±40%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Leakage inductance" "860 nH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "3.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "25 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "1000 V AC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Winding" "sectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-2, 4-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "8.7x10.0x6.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SL5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SL5 AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744272221"
+		(extends "FL_CMC_Wurth_12_43")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744272221"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SL5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744272221.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SL5 common mode choke, 600Ohm at 100 MHz, 2.5 A, 32 mOhm max per line, leakage 1300 nH, 80 V, 8.7x10.0x6.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "600Ohm 2.5A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744272221"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "600Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak impedance" "800Ohm at 10 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance 10MHz" "800Ohm at 10 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "220uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance tolerance" "±40%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Leakage inductance" "1300 nH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "2.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "32 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "1000 V AC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Winding" "sectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-2, 4-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "8.7x10.0x6.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SL5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SL5 AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744272251"
+		(extends "FL_CMC_Wurth_12_43")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744272251"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SL5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744272251.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SL5 common mode choke, 800Ohm at 100 MHz, 2.8 A, 35 mOhm max per line, leakage 1500 nH, 80 V, 8.7x10.0x6.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "800Ohm 2.8A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744272251"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "800Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak impedance" "1200Ohm at 20 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance 10MHz" "1000Ohm at 10 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "250uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance tolerance" "±40%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Leakage inductance" "1500 nH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "2.8 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "35 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "1000 V AC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Winding" "sectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-2, 4-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "8.7x10.0x6.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SL5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SL5 AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744272471"
+		(extends "FL_CMC_Wurth_12_43")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744272471"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SL5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744272471.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SL5 common mode choke, 800Ohm at 100 MHz, 1.8 A, 65 mOhm max per line, leakage 3000 nH, 80 V, 8.7x10.0x6.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "800Ohm 1.8A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744272471"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "800Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak impedance" "1800Ohm at 10 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance 10MHz" "1800Ohm at 10 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "470uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance tolerance" "±40%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Leakage inductance" "3000 nH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "1.8 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "65 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "1000 V AC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Winding" "sectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-2, 4-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "8.7x10.0x6.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SL5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SL5 AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744273102"
+		(extends "FL_CMC_Wurth_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744273102"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SL5HC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744273102.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SL5HC common mode choke, 1000Ohm at 100 MHz, 2.5 A, 30 mOhm max per line, leakage 1300 nH, 80 V, 9.5x8.3x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "1000Ohm 2.5A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744273102"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "1000Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance tolerance" "±25%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "11uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Leakage inductance" "1300 nH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "2.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "30 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "500 V AC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Winding" "sectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "9.5x8.3x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SL5HC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SL5HC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744273222"
+		(extends "FL_CMC_Wurth_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744273222"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SL5HC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744273222.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SL5HC common mode choke, 2200Ohm at 100 MHz, 1.4 A, 60 mOhm max per line, leakage 3500 nH, 80 V, 9.5x8.3x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "2200Ohm 1.4A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744273222"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "2200Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance tolerance" "±25%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "30uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Leakage inductance" "3500 nH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "1.4 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "60 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "500 V AC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Winding" "sectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "9.5x8.3x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SL5HC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SL5HC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744273501"
+		(extends "FL_CMC_Wurth_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744273501"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SL5HC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744273501.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SL5HC common mode choke, 500Ohm at 100 MHz, 5.0 A, 5.5 mOhm max per line, leakage 570 nH, 80 V, 9.5x8.3x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "500Ohm 5A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744273501"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "500Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance tolerance" "±25%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "5uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Leakage inductance" "570 nH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "5.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "5.5 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "500 V AC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Winding" "sectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "9.5x8.3x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SL5HC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SL5HC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744273801"
+		(extends "FL_CMC_Wurth_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744273801"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SL5HC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744273801.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SL5HC common mode choke, 800Ohm at 100 MHz, 3.5 A, 11 mOhm max per line, leakage 970 nH, 80 V, 9.5x8.3x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "800Ohm 3.5A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744273801"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "800Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance tolerance" "±25%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "9uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Leakage inductance" "970 nH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "3.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "11 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "80 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "500 V AC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Winding" "sectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "9.5x8.3x5.0 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SL5HC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SL5HC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744241101"
+		(extends "FL_CMC_Wurth_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744241101"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SLSP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744241101.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SLSP common mode choke, 100Ohm at 100 MHz, 6.0 A, 15 mOhm max per line, 100 V, 5.0x5.0x2.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "100Ohm 6A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744241101"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "100Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak impedance" "150Ohm at 500 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance 10MHz" "15Ohm at 10 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "0.27uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "6.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "15 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "100 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "300 V DC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "5.0x5.0x2.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SLSP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SLSP AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744241102"
+		(extends "FL_CMC_Wurth_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744241102"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SLSP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744241102.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SLSP common mode choke, 1000Ohm at 100 MHz, 2.0 A, 45 mOhm max per line, 100 V, 5.0x5.0x2.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "1000Ohm 2A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744241102"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "1000Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak impedance" "1000Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance 10MHz" "130Ohm at 10 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "1.85uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "2.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "45 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "100 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "300 V DC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "5.0x5.0x2.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SLSP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SLSP AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744241142"
+		(extends "FL_CMC_Wurth_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744241142"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SLSP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744241142.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SLSP common mode choke, 1400Ohm at 100 MHz, 1.5 A, 55 mOhm max per line, 100 V, 5.0x5.0x2.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "1400Ohm 1.5A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744241142"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "1400Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak impedance" "1500Ohm at 90 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance 10MHz" "200Ohm at 10 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "2.6uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "1.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "55 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "100 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "300 V DC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "5.0x5.0x2.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SLSP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SLSP AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744241202"
+		(extends "FL_CMC_Wurth_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744241202"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SLSP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744241202.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SLSP common mode choke, 1800Ohm at 100 MHz, 1.3 A, 73 mOhm max per line, 100 V, 5.0x5.0x2.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "1800Ohm 1.3A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744241202"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "1800Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak impedance" "2050Ohm at 80 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance 10MHz" "230Ohm at 10 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "3.6uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "1.3 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "73 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "100 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "300 V DC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "5.0x5.0x2.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SLSP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SLSP AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744241251"
+		(extends "FL_CMC_Wurth_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744241251"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SLSP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744241251.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SLSP common mode choke, 250Ohm at 100 MHz, 5.0 A, 20 mOhm max per line, 100 V, 5.0x5.0x2.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "250Ohm 5A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744241251"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "250Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak impedance" "350Ohm at 200 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance 10MHz" "40Ohm at 10 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "0.55uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "5.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "20 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "100 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "300 V DC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "5.0x5.0x2.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SLSP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SLSP AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744241501"
+		(extends "FL_CMC_Wurth_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744241501"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SLSP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744241501.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SLSP common mode choke, 530Ohm at 100 MHz, 4.0 A, 30 mOhm max per line, 100 V, 5.0x5.0x2.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "530Ohm 4A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744241501"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "530Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak impedance" "600Ohm at 150 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance 10MHz" "65Ohm at 10 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "0.96uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "4.0 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "30 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "100 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "300 V DC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "5.0x5.0x2.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SLSP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SLSP AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "744241701"
+		(extends "FL_CMC_Wurth_14_23")
+		(property "Reference" "FL"
+			(at 0 7.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "744241701"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_Chokes:CMC_Wurth_WE-SLSP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744241701.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "WE-SLSP common mode choke, 1000Ohm at 100 MHz, 3.5 A, 35 mOhm max per line, 100 V, 5.0x5.0x2.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "1000Ohm 3.5A"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "744241701"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance" "1000Ohm at 100 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak impedance" "1000Ohm at 150 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Impedance 10MHz" "90Ohm at 10 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "1.8uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current" "3.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Rated current at" "40 C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "35 mOhm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "100 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Test voltage" "300 V DC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1-4, 2-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "5.0x5.0x2.5 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WE-SLSP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "yes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "common mode choke filter EMI power line Wurth WE-SLSP AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+)

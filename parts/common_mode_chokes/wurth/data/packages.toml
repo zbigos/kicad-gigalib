@@ -1,0 +1,135 @@
+# Wuerth power line chokes: bodies and recommended lands, mm, from the first page of the
+# datasheet named with each package (datasheets/<part number>.pdf).
+#
+# L, W, T    body along x, along y, height
+# windings   pins at the two ends of each winding, dotted end first ("Schematic")
+# pin1_mark  the part has a dot at pin 1. WE-SL2 has a dot too, but it stands for a bifilar winding
+# pad, pads  pad size, and number, x, y of each pad (y down, seen from above)
+# source     Wuerth's own model, see fetch_models.py
+# model      blank copy of it, see make_models.py; model_z lifts it
+# top, lettering   height of the model's top and the area (x0, y0, x1, y1) with sample lettering to remove
+# dot        x, y, diameter of the pin 1 dot printed on every part
+# code       x, y, height, width of the marking, see mark_models.py
+# WE-SLSP marking (chokes.csv): the datasheet only says "Z-Code". That is the impedance code, the last
+# three digits of the part number: datasheet of the sister series WE-CMDC, 744240501, rev 001.002,
+# "Z-Code (Impedance): 501 (Impedance Code)", https://www.we-online.com/components/products/datasheet/744240501.pdf
+# CHECK: WE-SLSP: Wuerth's KiCad footprint numbers the pads differently, has them turned 90 degrees
+#        against its own model, and sinks the model 0.85 mm. This one follows the datasheet.
+
+[packages."WE-CNSW-1812"]          # 744235900; turned 90 degrees from the drawing, like Wuerth's own footprint
+L = 3.2
+W = 4.5
+T = 2.8
+windings = [["1", "2"], ["4", "3"]]
+pin1_mark = false
+pad = [1.55, 1.15]
+pads = [
+  ["1", -1.125, -1.825],
+  ["2", -1.125, 1.825],
+  ["3", 1.125, 1.825],
+  ["4", 1.125, -1.825],
+]
+source = "wurth/L_Wurth_WE-CNSW-1812.step"
+model = "CMC_Wurth_WE-CNSW-1812_modified.step"
+
+[packages."WE-SL"]          # 744206; pads 2, 3, 6 and 7 are soldered but not connected
+L = 12.4
+W = 10.2
+T = 5.4
+windings = [["4", "5"], ["1", "8"]]
+pin1_mark = false
+pad = [2.2, 1.0]
+pads = [
+  ["1", -5.75, -3.75],
+  ["2", -5.75, -1.25],
+  ["3", -5.75, 1.25],
+  ["4", -5.75, 3.75],
+  ["8", 5.75, -3.75],
+  ["7", 5.75, -1.25],
+  ["6", 5.75, 1.25],
+  ["5", 5.75, 3.75],
+]
+source = "wurth/L_Wurth_WE-SL-74420x.step"
+model = "CMC_Wurth_WE-SL_modified.step"
+top = 4.9
+lettering = [-2.5, -0.8, 2.5, 0.8]
+code = [0, 0, 1.6, 3.6]
+
+[packages."WE-SL2"]          # 744226
+L = 9.2
+W = 6.0
+T = 5.0
+windings = [["1", "4"], ["2", "3"]]
+pin1_mark = false
+pad = [2.0, 1.2]
+pads = [
+  ["1", -3.75, -1.27],
+  ["2", -3.75, 1.27],
+  ["3", 3.75, 1.27],
+  ["4", 3.75, -1.27],
+]
+source = "wurth/L_Wurth_WE-SL2-74422x.step"
+model = "CMC_Wurth_WE-SL2_modified.step"
+top = 5.0
+lettering = [-4.1, -2.0, 3.5, 2.6]
+code = [0.5, -0.35, 1.7, 5]
+
+[packages."WE-SL5"]          # 744272121; T is a maximum. Turned 90 degrees from the land drawing
+L = 8.7
+W = 10.0
+T = 6.5
+windings = [["1", "2"], ["4", "3"]]
+pin1_mark = true
+pad = [2.7, 2.7]
+pads = [
+  ["1", -3.11, -3.81],
+  ["2", -3.11, 3.81],
+  ["3", 3.11, 3.81],
+  ["4", 3.11, -3.81],
+]
+source = "wurth/L_Wurth_WE-SL5-744272x.step"
+model = "CMC_Wurth_WE-SL5_modified.step"
+top = 5.6
+lettering = [-3.5, -0.8, 2.5, 1.8]
+dot = [-2.9, 1.25, 0.7]
+code = [0, 0, 1.5, 3.6]
+
+[packages."WE-SL5HC"]          # 744273501; L and W are maxima
+L = 9.5
+W = 8.3
+T = 5.0
+windings = [["1", "4"], ["2", "3"]]
+pin1_mark = true
+pad = [2.7, 2.7]
+pads = [
+  ["1", -3.8, -3.1],
+  ["2", -3.8, 3.1],
+  ["3", 3.8, 3.1],
+  ["4", 3.8, -3.1],
+]
+source = "wurth/L_Wurth_WE-SL5HC-744273x.step"
+model = "CMC_Wurth_WE-SL5HC_modified.step"
+top = 5.3
+lettering = [0, 0, 1, 1]
+dot = [-3.0, 2.3, 0.9]
+code = [0, 0, 1.6, 4.5]
+
+[packages."WE-SLSP"]          # 744241501; T is a maximum
+L = 5.0
+W = 5.0
+T = 2.5
+windings = [["1", "4"], ["2", "3"]]
+pin1_mark = false
+pad = [1.6, 2.3]
+pads = [
+  ["2", -1.2, -1.65],
+  ["1", -1.2, 1.65],
+  ["4", 1.2, 1.65],
+  ["3", 1.2, -1.65],
+]
+source = "wurth/L_Wurth_WE-SLSP-744241xxx.step"
+model_z = 0.85
+model = "CMC_Wurth_WE-SLSP_modified.step"
+top = 1.6
+lettering = [-1.8, -0.6, 1.8, 0.6]
+code = [0, 0, 1.2, 3]

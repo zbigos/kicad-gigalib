@@ -1,10 +1,10 @@
 # Abracon oscillators
 
-662 orderable part numbers: quartz and MEMS with CMOS output, ClearClock with differential outputs.
+663 orderable part numbers: quartz and MEMS with CMOS output, ClearClock with differential outputs.
 
 | Series | What it is | Size | Frequencies in the library | Parts |
 |---|---|---|---|---|
-| ASE | CMOS, 3.3 V | 3.2 x 2.5 mm | 1.8432 to 100 MHz | 57 |
+| ASE | CMOS, 3.3 V | 3.2 x 2.5 mm | 1.8432 to 100 MHz | 58 |
 | ASD, ASD1, ASD2, ASD3 | CMOS, 3.3 / 3.0 / 2.5 / 1.8 V | 2.5 x 2.0 mm | 3.6864 to 50 MHz | 34 |
 | ASDMB | MEMS, CMOS, 1.8 to 3.3 V | 2.5 x 2.0 mm | 1.544 to 150 MHz | 95 |
 | ASEMB | MEMS, CMOS, 1.8 to 3.3 V | 3.2 x 2.5 mm | 1.8432 to 150 MHz | 185 |
@@ -65,7 +65,9 @@ python parts/oscillators/abracon/mark_models.py --mhz 12   # copies with OSCILLA
 ```
 
 `mark_models.py` also takes part numbers (`--mpn`), a board (`--pcb`) and your own text
-(`--text "PCIE CLK" 100MHz`). The library models stay blank.
+(`--text "PCIE CLK" 100MHz`). The library models stay blank, except for the parts listed in
+`data/marked.csv`: each gets a footprint of its own, named with the frequency, whose model is marked (now
+ASE-2.048MHZ-L-C-T). `make_models.py` builds it.
 
 **Footprints:** pin 1 is bottom left, as in Abracon's top view. The pin 1 triangle sits outside the courtyard. AK2 and
 AK2A share a footprint, and so do AX3 and AK3A: the drawings are the same.
@@ -88,6 +90,7 @@ the terminals are underneath.
 
 ## Check before use
 
+- **ASE-2.048MHZ-L-C-T** was added by hand on 2026-12-24: 651 pieces in stock at DigiKey (read by the maintainer).
 - **The part list is a snapshot of distributor stock,** not Abracon's full range, and some parts may be missing.
 - **AX5 and AX7 numbers ending in `C` are left out.** They are most of the distributor stock, but Abracon's ordering
   code has no `C`, and DigiKey lists AX7DBF1-156.2500C as obsolete. Ask Abracon before designing in an AX7.

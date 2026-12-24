@@ -61,6 +61,22 @@ params = [
   { name = "AEC-Q200", field = "AEC-Q200", unit = "text", rule = "info" },
 ]
 
+[common_mode_choke]                              # for power lines
+bases = ["FL_CMC_"]
+package = "Footprint"
+params = [
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Rated current", field = "Rated current", unit = "A", rule = "min", weight = 3, required = true },
+  { name = "Impedance", field = "Impedance", unit = "Ohm", rule = "min", weight = 2 },
+  { name = "Peak impedance", field = "Peak impedance", unit = "Ohm", rule = "min", weight = 1 },
+  { name = "Inductance", field = "Inductance", unit = "H", rule = "min", weight = 1 },
+  { name = "Leakage inductance", field = "Leakage inductance", unit = "H", rule = "equal", tol = 0.5, weight = 1 },
+  { name = "DCR max", field = "DCR max", unit = "Ohm", rule = "max", weight = 1.5 },
+  { name = "Voltage", field = "Voltage", unit = "V", rule = "min", weight = 1 },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+  { name = "AEC-Q200", field = "AEC-Q200", unit = "text", rule = "info" },
+]
+
 [resistor]
 bases = ["R_"]
 package = "Case"
@@ -152,6 +168,27 @@ params = [
   { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
 ]
 
+[tvs]
+bases = ["D_TVS_"]
+package = "Footprint"
+params = [
+  { name = "Direction", field = "Direction", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Vrwm", field = "Vrwm", unit = "V", rule = "equal", tol = 0.1, weight = 4, required = true },
+  { name = "Peak power", field = "Ppp 10/1000us", unit = "W", rule = "min", weight = 2 },
+  { name = "Clamping voltage", field = "Vclamp max", unit = "V", rule = "max", weight = 2 },
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4 },
+]
+
+[esd]
+bases = ["D_ESD_"]
+package = "Footprint"
+params = [
+  { name = "Direction", field = "Direction", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Vrwm", field = "Vrwm", unit = "V", rule = "equal", tol = 0.1, weight = 4, required = true },
+  { name = "Capacitance", field = "Cd typ", unit = "F", rule = "max", weight = 2 },
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4 },
+]
+
 [mosfet]
 bases = ["Q_"]
 package = "Footprint"
@@ -240,6 +277,15 @@ params = [
   { name = "Vout", field = "Vout", unit = "text", rule = "same", weight = 4, required = true },
   { name = "Accuracy", field = "Accuracy", unit = "text", rule = "info" },
   { name = "Vin max", field = "Vin max", unit = "V", rule = "min", weight = 2 },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
+
+[clock_buffer]
+bases = ["U_CLK_"]
+package = "Footprint"
+params = [
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Outputs", field = "Outputs", unit = "text", rule = "same", weight = 4, required = true },
   { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
 ]
 

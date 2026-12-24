@@ -276,6 +276,24 @@ rows = [
   ],
 ]
 
+[murata_inductors]
+gap = 1
+margin = 1.2
+rows = [
+  ["L_Murata_LQH66S_2525_T4.7", "L_Murata_LQH55D_2220_T4.7", "L_Murata_LQH5BP_2020_T4", "L_Murata_LQH44N_1515_T4.3"],
+  ["L_Murata_LQH43N_1812_T2.6", "L_Murata_LQH43P_1812_T2.6", "L_Murata_LQH5BP_2020_T2", "L_Murata_LQH44P_1515_T1.65"],
+  ["L_Murata_LQH32_1210_T2", "L_Murata_LQH32P_1210_T1.55", "L_Murata_LQH3NP_1212_T1.4", "L_Murata_LQH2HN_1008_T0.9", "L_Murata_LQH2HP_1008_T0.55", "L_Murata_LQH2MC_0806_T0.9"],
+]
+
+[common_mode_chokes]
+gap = 1.8
+margin = 1.8
+rows = [
+  ["CMC_TDK_15.0x13.0mm", "CMC_TDK_12.0x11.0mm", "CMC_Wurth_WE-SL @ 744206"],
+  ["CMC_TDK_9.0x7.0mm", "CMC_Wurth_WE-SL5 @ 744272121", "CMC_Wurth_WE-SL5HC @ 744273501", "CMC_Wurth_WE-SL2 @ 744226"],
+  ["CMC_TDK_7.0x6.0mm", "CMC_TDK_5.5x5.5mm", "CMC_TDK_4.7x4.5mm", "CMC_Wurth_WE-SLSP @ 744241501", "CMC_Wurth_WE-CNSW-1812"],
+]
+
 [ferrites]
 gap = 0.9
 margin = 1
@@ -474,6 +492,34 @@ rows = [
   ["MLPAK33_Nexperia_SOT8002-1", "MLPAK33_Nexperia_SOT8002-2", "DFN2020MD-6_Nexperia_SOT1220", "DFN2020M-6_Nexperia_SOT1220-2", "TSSOP6_Nexperia_SOT363-3"],
   ["SOT223_Nexperia_SOT223", "TSOP6_Nexperia_SOT457", "SOT23_Nexperia_SOT23", "TO-236_Nexperia_SOT23-1", "SC-70_Nexperia_SOT323"],
   ["DFN1010D-3_Nexperia_SOT1215", "DFN1006-3_Nexperia_SOT883", "DFN1006B-3_Nexperia_SOT883B", "DFN0606-3_Nexperia_SOT8001", "DFN0603-3_Nexperia_SOT8013"],
+]
+
+[nexperia-tvs]
+gap = 1.5
+margin = 1.5
+rows = [
+  ["D_SMC_Nexperia_SOD1003-1", "D_SMC_Bidirectional_Nexperia_SOD1003-1", "D_SMB_Nexperia_SOD1002-1", "D_SMB_Bidirectional_Nexperia_SOD1002-1"],
+  ["D_SMA_Nexperia_SOD1001-1", "D_SMA_Bidirectional_Nexperia_SOD1001-1", "D_SOD-128_Nexperia_SOD128", "D_SOD-128FL_Bidirectional_Nexperia_SOD128FL-1", "D_SOD-123W_Nexperia_SOD123W"],
+  ["D_HWSON6_Nexperia_SOT8044-1", "D_DFN2020-3_Nexperia_SOT1061", "D_HUSON3_Nexperia_SOT1061-3", "D_DFN1610-2_Nexperia_SOD1610-1", "D_DSN1608-2_Nexperia_SOD964"],
+  ["D_DFN1006-2_Bidirectional_Nexperia_SOD882", "D_DFN1006-2_Nexperia_SOD882P-1", "D_DSN1006-2_Bidirectional_Nexperia_SOD993B"],
+]
+
+[nexperia-esd]
+gap = 1.0
+margin = 1.0
+rows = [
+  ["D_SOD-323_Nexperia_SOD323", "D_SOD-323_Bidirectional_Nexperia_SOD323", "D_SC-90_Nexperia_SOD323F", "D_SC-79_Nexperia_SOD523", "D_SC-79_Bidirectional_Nexperia_SOD523"],
+  ["D_DSN0603-2_Nexperia_SOD962-2", "D_DSN0603-2_Bidirectional_Nexperia_SOD962-2", "D_DSN0603-2_Nexperia_SOD962", "D_DSN0603-2_Bidirectional_Nexperia_SOD962", "D_DFN1006-2_Nexperia_SOD882", "D_DFN1006-2_Bidirectional_Nexperia_SOD882"],
+  ["D_DFN1006BD-2_Nexperia_SOD882BD", "D_DFN1006BD-2_Bidirectional_Nexperia_SOD882BD", "D_DFN1006D-2_Nexperia_SOD882D", "D_DFN1006D-2_Bidirectional_Nexperia_SOD882D", "D_DFN1006-2_Nexperia_SOD882-S1", "D_DFN1006-2_Bidirectional_Nexperia_SOD882-S1"],
+  ["D_SOT23_Nexperia_SOT23", "D_SC-70_Nexperia_SOT323", "D_SOT143B_Nexperia_SOT143B", "D_TSOP6_Nexperia_SOT457", "D_TSSOP5_Nexperia_SOT353"],
+  ["D_TSSOP6_Nexperia_SOT363", "D_SOT663_Nexperia_SOT663", "D_SOT665_Nexperia_SOT665", "D_SOT666_Nexperia_SOT666"],
+]
+
+[clock_buffers]
+gap = 1.5
+margin = 1.2
+rows = [
+  ["TSSOP-16_TI_PW0016A", "TSSOP-14_TI_PW0014A"],
 ]
 
 [references]
