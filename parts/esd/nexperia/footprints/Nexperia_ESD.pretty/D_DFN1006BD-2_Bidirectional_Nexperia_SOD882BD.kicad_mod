@@ -6,7 +6,7 @@
 	(descr "Nexperia SOD882BD, DFN1006BD-2, bidirectional ESD protection diode, Nexperia's recommended reflow footprint")
 	(tags "Nexperia ESD protection diode DFN1006BD-2")
 	(attr smd)
-	(property "Reference" "REF**" (at 0 -1.45 0) (layer "F.SilkS") (uuid "7c665b99-ac81-5639-900d-4ffebf26d8c6")
+	(property "Reference" "REF**" (at 0 -1.47 0) (layer "F.SilkS") (uuid "7c665b99-ac81-5639-900d-4ffebf26d8c6")
 		(effects (font (size 1 1) (thickness 0.15))))
 	(property "Value" "D_DFN1006BD-2_Bidirectional_Nexperia_SOD882BD" (at 0 1.45 0) (layer "F.Fab") (uuid "a3bc9f2f-b503-5eaa-8eec-3e85ec4b9313")
 		(effects (font (size 1 1) (thickness 0.15))))

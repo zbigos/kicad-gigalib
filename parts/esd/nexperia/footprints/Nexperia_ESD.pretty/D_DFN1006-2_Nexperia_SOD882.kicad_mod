@@ -6,7 +6,7 @@
 	(descr "Nexperia SOD882, DFN1006-2, ESD protection diode, Nexperia's recommended reflow footprint")
 	(tags "Nexperia ESD protection diode DFN1006-2")
 	(attr smd)
-	(property "Reference" "REF**" (at 0 -1.45 0) (layer "F.SilkS") (uuid "73360acb-3f71-5045-add0-fa5b5f252112")
+	(property "Reference" "REF**" (at 0 -1.47 0) (layer "F.SilkS") (uuid "73360acb-3f71-5045-add0-fa5b5f252112")
 		(effects (font (size 1 1) (thickness 0.15))))
 	(property "Value" "D_DFN1006-2_Nexperia_SOD882" (at 0 1.45 0) (layer "F.Fab") (uuid "0d326088-cfe4-5263-9faf-2dcfef519457")
 		(effects (font (size 1 1) (thickness 0.15))))
