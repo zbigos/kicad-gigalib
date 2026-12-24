@@ -18,6 +18,7 @@ from common import kicad as g
 
 REPO = Path(__file__).resolve().parents[1]
 PORT_PITCH = 14.25
+WALLS = 0.75              # by which a cage is wider than its ports
 SILK_W = 0.12
 # half sizes of the clear area round each connector inside the cage's courtyard, and of the connector's own
 CLEAR_X, CLEAR_Y, CONN_X, CONN_Y = 5.36, 6.05, 5.35, 6.0
@@ -116,9 +117,9 @@ def _model(folder: str, name: str) -> str:
 
 def connector_footprint(name: str, c: dict, desc: str, models: str) -> str:
     g.uid_scope(name)
-    x, y, r = c["body_l"] / 2, c["body_w"] / 2, c["post_y"]
+    x0, y, r = c["body_x"], c["body_w"] / 2, c["post_y"]
     pw, ph, px = c["pad_l"], c["pad_w"], c["pad_x"]
-    out = _head(name, desc, "smd", 0, 7.2) + _box(-x, -y, x, y, "F.Fab", g.FAB_W)
+    out = _head(name, desc, "smd", 0, 7.2) + _box(x0, -y, x0 + c["body_l"], y, "F.Fab", g.FAB_W)
     out += _box(-CONN_X, -CONN_Y, CONN_X, CONN_Y, "F.CrtYd", g.CRT_W)
     edge, side = CONN_Y - 0.1, min(c["pin1_y"], c["pin20_y"]) - ph / 2 - g.SILK_CLEAR - SILK_W / 2 - 0.05
     for s in (-1, 1):                                      # past the posts, down to the pads
@@ -127,8 +128,8 @@ def connector_footprint(name: str, c: dict, desc: str, models: str) -> str:
         out += g.line(-px, s * edge, px, s * edge, "F.SilkS", SILK_W)
     out += g.line(-px, side, -px - pw / 2, side, "F.SilkS", SILK_W)               # over pin 1
     out += _text("${REFERENCE}", 0, 2, "F.Fab")
-    out += (f'\t(fp_poly (pts (xy {g.f(-x)} {g.f(c["pin1_y"] - 0.5)}) (xy {g.f(-x + 0.8)} {g.f(c["pin1_y"])}) '
-            f'(xy {g.f(-x)} {g.f(c["pin1_y"] + 0.5)}))\n\t\t(stroke (width {g.FAB_W}) (type solid)) (fill none) '
+    out += (f'\t(fp_poly (pts (xy {g.f(x0)} {g.f(c["pin1_y"] - 0.5)}) (xy {g.f(x0 + 0.8)} {g.f(c["pin1_y"])}) '
+            f'(xy {g.f(x0)} {g.f(c["pin1_y"] + 0.5)}))\n\t\t(stroke (width {g.FAB_W}) (type solid)) (fill none) '
             f'(layer "F.Fab") (uuid {g.q(g.uid())}))\n')
     for s in (-1, 1):
         out += (f'\t(pad "" np_thru_hole circle (at 0 {g.f(s * r)}) (size {c["post"]} {c["post"]}) (drill {c["post"]}) '
@@ -142,8 +143,8 @@ def connector_footprint(name: str, c: dict, desc: str, models: str) -> str:
 
 def cage_box(c: dict) -> tuple[float, float, float, float]:
     """x0, y0, x1, y1 of the body without its springs."""
-    y0 = -(PORT_PITCH + 0.25) / 2
-    return c["front"], y0, c["front"] + c["length"], y0 + PORT_PITCH * c["ports"] + 0.25
+    y0 = -(PORT_PITCH + WALLS) / 2
+    return c["front"], y0, c["front"] + c["length"], y0 + PORT_PITCH * c["ports"] + WALLS
 
 
 def cage_holes(c: dict, patterns: dict) -> list[tuple[float, float, float, float]]:
@@ -207,6 +208,7 @@ def generate(folder: Path, lib: str, maker: str) -> None:
             text = cage_footprint(name, shape, patterns, shape["descr"], models)
             record[name] = {"box": cage_box(shape), "height": shape["height"], "ports": shape["ports"],
                             "edge": shape["board_edge"], "spring": shape["spring"],
+                            "step": shape.get("step", ""),
                             "pins": [(round(x, 4), round(y, 4), d) for x, y, d, _ in cage_holes(shape, patterns)]}
         else:
             shape = {**patterns["connector"], **shape}

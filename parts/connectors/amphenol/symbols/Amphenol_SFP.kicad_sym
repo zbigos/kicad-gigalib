@@ -167,7 +167,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "SFP host connector, 20 contacts, 0.8 mm pitch, right angle, SMT, gold 0.76 um, tape and reel"
+		(property "Description" "SFP host connector, up to 6 Gb/s, 20 contacts, 0.8 mm pitch, right angle, SMT, gold 0.76 um, tape and reel"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -207,6 +207,10 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
 		(property "ki_keywords" "SFP connector Amphenol UE75A203000T"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
@@ -230,7 +234,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "SFP host connector, 20 contacts, 0.8 mm pitch, right angle, SMT, gold 0.38 um, tape and reel"
+		(property "Description" "SFP host connector, up to 6 Gb/s, 20 contacts, 0.8 mm pitch, right angle, SMT, gold 0.38 um, tape and reel"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -270,7 +274,78 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
 		(property "ki_keywords" "SFP connector Amphenol UE75A206000T"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "UE76-A20-3000T"
+		(extends "J_SFP_Connector")
+		(property "Reference" "J"
+			(at 0 24.13 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "UE76-A20-3000T"
+			(at 0 21.59 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Amphenol_SFP:SFP_Connector_Amphenol_UE76-A20"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/inputoutput/hsio_cn_expressport_sfp.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "SFP+ host connector, up to 16 Gb/s, 20 contacts, 0.8 mm pitch, right angle, SMT, gold 0.76 um, tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "SFP+ 20p 0.76 um"
+			(at 0 19.05 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Amphenol"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "UE76-A20-3000T"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "UE76"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "SFP+ host connector"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ports" "1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold 0.76 um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "0.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Termination" "SMT"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "SFP connector Amphenol UE76A203000T"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -293,7 +368,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "SFP cage, 1x1, press-fit, EMI springs"
+		(property "Description" "SFP cage, 1x1, press-fit, grounding tabs, no heat sink, no light pipes"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -325,7 +400,330 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
+		(property "PCB thickness" "1.45 mm min"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
 		(property "ki_keywords" "SFP cage Amphenol U77A1118200T"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "U77-A2114-200T"
+		(extends "J_SFP_Cage")
+		(property "Reference" "J"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "U77-A2114-200T"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Amphenol_SFP:SFP_Cage_1x2_Amphenol_U77-A2114"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/inputoutput/hsio_cn_sfp.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "SFP cage, 1x2, press-fit, grounding tabs, no heat sink, no light pipes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "SFP cage 1x2"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Amphenol"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "U77-A2114-200T"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "U77"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "SFP cage"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ports" "2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Termination" "press-fit"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "PCB thickness" "1.45 mm min"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "SFP cage Amphenol U77A2114200T"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "U77-A4114-2001"
+		(extends "J_SFP_Cage")
+		(property "Reference" "J"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "U77-A4114-2001"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Amphenol_SFP:SFP_Cage_1x4_Amphenol_U77-A4114"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/inputoutput/hsio_cn_sfp.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "SFP cage, 1x4, press-fit, grounding tabs, no heat sink, no light pipes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "SFP cage 1x4"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Amphenol"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "U77-A4114-2001"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "U77"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "SFP cage"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ports" "4"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Termination" "press-fit"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "PCB thickness" "1.45 mm min"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "SFP cage Amphenol U77A41142001"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "U77-A1618-2001"
+		(extends "J_SFP_Cage")
+		(property "Reference" "J"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "U77-A1618-2001"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Amphenol_SFP:SFP_Cage_1x1_Amphenol_U77-A1618"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/inputoutput/hsio_cn_expressport_sfp.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "SFP+ cage, 1x1, press-fit, EMI spring fingers, no heat sink, no light pipes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "SFP+ cage 1x1"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Amphenol"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "U77-A1618-2001"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "U77"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "SFP+ cage"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ports" "1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Termination" "press-fit"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "PCB thickness" "1.45 mm min"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "SFP cage Amphenol U77A16182001"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "U77-A261M-2081"
+		(extends "J_SFP_Cage")
+		(property "Reference" "J"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "U77-A261M-2081"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Amphenol_SFP:SFP_Cage_1x2_Amphenol_U77-A261M-X081"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/inputoutput/hsio_cn_expressport_sfp.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "SFP+ cage, 1x2, press-fit, EMI spring fingers, no heat sink, no light pipes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "SFP+ cage 1x2"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Amphenol"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "U77-A261M-2081"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "U77"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "SFP+ cage"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ports" "2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Termination" "press-fit"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "PCB thickness" "1.57 mm min"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "SFP cage Amphenol U77A261M2081"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "U77-A461M-2081"
+		(extends "J_SFP_Cage")
+		(property "Reference" "J"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "U77-A461M-2081"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Amphenol_SFP:SFP_Cage_1x4_Amphenol_U77-A461M-X081"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/inputoutput/hsio_cn_expressport_sfp.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "SFP+ cage, 1x4, press-fit, EMI spring fingers, no heat sink, no light pipes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "SFP+ cage 1x4"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Amphenol"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "U77-A461M-2081"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "U77"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "SFP+ cage"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ports" "4"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Termination" "press-fit"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "PCB thickness" "1.57 mm min"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "SFP cage Amphenol U77A461M2081"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)

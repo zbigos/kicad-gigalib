@@ -10,26 +10,26 @@ front = -42.4
 length = 48.7
 height = 9.7
 board_edge = -35.4
-spring = 0.9
+spring = 0.65
 
 [SFP_Cage_1x2_TE_2007263-1]
 descr = "TE 2007263-1 SFP+ cage, 1x2, press-fit. Origin: middle of the connector of port 1, port 2 is 14.25 mm further"
 ports = 2
 walls = "ACB"
-port = "ganged"
+port = "sfpplus"
 front = -42.4
 length = 48.7
 height = 9.7
 board_edge = -35.4
-spring = 0.9
+spring = 0.65
 
 [SFP_Cage_1x4_TE_2007132-1]
 descr = "TE 2007132-1 SFP+ cage, 1x4, press-fit. Origin: middle of the connector of port 1, the others are 14.25 mm apart"
 ports = 4
 walls = "BACBA"
-port = "ganged"
+port = "sfpplus"
 front = -42.4
 length = 48.7
 height = 9.7
 board_edge = -35.4
-spring = 0.9
+spring = 0.65
