@@ -89,7 +89,9 @@ def footprint(package: str, p: dict, bi: bool) -> str:
     ring = [(bx0, by0), (bx1, by0), (bx1, by1), (bx0, by1)]
     fab = "".join(g.line(*a, *b, "F.Fab", g.FAB_W) for a, b in zip(ring, ring[1:] + ring[:1]))
 
-    crt = g.draw(g.grown_outline(g.union_outline(rects), g.CRT_MARGIN, g.CRT_FILLET), "F.CrtYd", g.CRT_W)
+    lands = (0, min(r[1] for r in metal), max(r[2] for r in metal), max(r[3] for r in metal))
+    hull = [(bx0, by0, bx1, by1), (min(r[0] for r in metal),) + lands[1:]]    # between pads belongs to the part
+    crt = g.draw(g.grown_outline(g.union_outline(hull), g.CRT_MARGIN, g.CRT_FILLET), "F.CrtYd", g.CRT_W)
     if package.startswith("SOT"):                          # pin 1 is a corner pad
         one = metal[0]
         silk += g.pin1_triangle(left - g.CRT_MARGIN - g.CRT_W, (one[1] + one[3]) / 2, 0.4)
