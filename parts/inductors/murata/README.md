@@ -67,9 +67,12 @@ LQH32 (open) and LQH43 have T-shaped pads, on LQH43N and LQH43PH with cut corner
 trapezoids. LQH2HPH and LQH43PH have their own footprint because Murata gives them another land
 than their sister series.
 
-**3D models** are drawn from the datasheet dimensions, not supplied by Murata: ferrite flanges, copper
-coloured winding (open) or dark resin (shielded), tin electrodes. Flange heights are approximate, the
-notches in the flanges and the marking on LQH3NP are left out. No solder models.
+**3D models** are drawn from the datasheet dimensions; Murata supplies none. A ferrite drum core with a
+copper wire wound round its post; both ends run down notches in the lower flange into slots in the tin
+electrodes, as in Murata's drawings. On shielded parts the winding is under dark resin (LQH66S: under a
+ferrite cup) and only the wire ends show. Wire thickness and number of turns are the same for a whole
+size, not those of one inductance; flange heights are approximate; the marking on LQH3NP is left out.
+No solder models.
 
 ## What was checked
 
