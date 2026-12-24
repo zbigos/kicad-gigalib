@@ -14,8 +14,10 @@ and 3D model filled in.
 | [Common mode chokes](parts/common_mode_chokes/tdk/) | TDK | Power lines: ACM4520 to ACM1513, automotive ACM55V to ACM12V; 230 to 1700 Ohm, 1.7 to 16 A | 18 | 6 |
 | [Common mode chokes](parts/common_mode_chokes/wurth/) | Würth Elektronik | Power lines: WE-CNSW, WE-SL, WE-SL2, WE-SL5, WE-SL5 HC, WE-SLSP; 1 to 6 A | 28 | 6 |
 | [SFP connectors](parts/connectors/amphenol/) | Amphenol | SFP and SFP+: UE75 and UE76 host connectors, U77 cages 1x1, 1x2, 1x4 | 9 | 8 |
+| [USB-C receptacle](parts/connectors/samesky/) | Same Sky | UJ20-C-R-G-TH-P14, upright, through hole, USB 2.0 | 1 | 1 |
 | [SFP+ cages](parts/connectors/te/) | TE Connectivity | Press-fit with EMI springs; 1x1, 1x2, 1x4 | 3 | 3 |
 | [Crystals](parts/crystals/abracon/) | Abracon | ABM8, ABM81, ABM82 (3.2 x 2.5 mm) and ABM10 (2.5 x 2.0 mm); 12 to 114.285 MHz | 258 | 5 |
+| [EEPROM](parts/eeprom/microchip/) | Microchip | 93AA56, 93LC56 and 93C56, 2 kbit Microwire; 7 packages | 180 | 7 |
 | [Can capacitors](parts/electrolytic/panasonic/) | Panasonic | Aluminium FK, FN, TG and polymer hybrid Z series, incl. anti-vibration; 4 to 18 mm | 1,176 | 31 |
 | [ESD protection diodes](parts/esd/nexperia/) | Nexperia | Two-pin parts from DSN0402 to SOD323, leadless arrays up to DFN2510, and SOT23 to SOT666 arrays | 590 | 53 |
 | [Ferrite beads](parts/ferrites/murata/) | Murata | High-current BLM15PX, BLM18S, BLM21S, BLM31K/S, BLM41PG, BLE32P/S; 12 to 1000 Ohm, up to 20 A; 0402 to 1806 | 140 | 10 |
@@ -38,6 +40,8 @@ and 3D model filled in.
 | [Resistors](parts/resistors/panasonic/) | Panasonic | ERJ thick film: general, precision, anti-sulfur, current sense, wide terminal; 01005 to 2512 | 18,213 | 26 |
 | [Spacers](parts/spacers/wurth/) | Wurth Elektronik | WA-SMST and WA-SMSA SMT spacers, through hole and M3 / M4 | 158 | 85 |
 | [TVS diodes](parts/tvs/nexperia/) | Nexperia | SMA, SMB, SMC and CFP from 3.3 to 220 V standoff, plus small DFN and DSN parts | 935 | 17 |
+| [USB bridge](parts/usb/ftdi/) | FTDI | FT232H, USB 2.0 Hi-Speed to FIFO, UART, JTAG; LQFP-48, VQFN-48 | 4 | 2 |
+| [USB PD controller](parts/usb/ti/) | Texas Instruments | TPS25730S, sink up to 20 V 5 A set by resistors | 1 | 1 |
 <!-- end of table -->
 
 Each vendor folder has a README on what is in it, where the data came from, how
