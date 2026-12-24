@@ -48,8 +48,10 @@ python tools/render/render.py ldos all
 python tools/render/footprints.py --out footprints.png parts/ldo/ti/footprints/TI_Packages.pretty
 ```
 
-A picture takes up to a minute. Without a name, `render.py` draws all of them; only do that if
-something changed for every family.
+A picture takes seconds, `all` about a minute. The first run takes several minutes: marked models and the triangles
+of every 3D model are made once and kept in `tools/render/marked/` (not in git). Both are made again when what they
+come from changes, so deleting the folder is only needed to free space. Without a name, `render.py` draws all of
+them; only do that if something changed for every family.
 
 For a big library, give `footprints.py` a few `.kicad_mod` files instead of the whole folder.
 
