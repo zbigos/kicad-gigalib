@@ -6,11 +6,11 @@
 		(pin_names (offset 1.016))
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "J"
-			(at 0 10.16 0)
+			(at 0 8.89 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "J_SFP_Cage"
-			(at 0 7.62 0)
+			(at 0 6.35 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" ""
@@ -26,7 +26,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" ""
-			(at 0 5.08 0)
+			(at 0 3.81 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "ki_keywords" "SFP SFP+ cage shield"
@@ -38,11 +38,11 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(symbol "J_SFP_Cage_0_1"
-			(rectangle (start -7.62 3.81) (end 7.62 -3.81)
+			(rectangle (start -6.35 2.54) (end 6.35 -2.54)
 				(stroke (width 0.254) (type default)) (fill (type background)))
 		)
 		(symbol "J_SFP_Cage_1_1"
-			(pin passive line (at 10.16 0 180) (length 2.54)
+			(pin passive line (at 8.89 0 180) (length 2.54)
 				(name "SHIELD" (effects (font (size 1.27 1.27))))
 				(number "SH" (effects (font (size 1.27 1.27)))))
 		)
@@ -50,11 +50,11 @@
 	(symbol "2007198-1"
 		(extends "J_SFP_Cage")
 		(property "Reference" "J"
-			(at 0 10.16 0)
+			(at 0 8.89 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "2007198-1"
-			(at 0 7.62 0)
+			(at 0 6.35 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TE_SFP:SFP_Cage_1x1_TE_2007198-1"
@@ -70,7 +70,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "SFP+ cage 1x1"
-			(at 0 5.08 0)
+			(at 0 3.81 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "TE Connectivity"
@@ -109,11 +109,11 @@
 	(symbol "2007263-1"
 		(extends "J_SFP_Cage")
 		(property "Reference" "J"
-			(at 0 10.16 0)
+			(at 0 8.89 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "2007263-1"
-			(at 0 7.62 0)
+			(at 0 6.35 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TE_SFP:SFP_Cage_1x2_TE_2007263-1"
@@ -129,7 +129,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "SFP+ cage 1x2"
-			(at 0 5.08 0)
+			(at 0 3.81 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "TE Connectivity"
@@ -172,11 +172,11 @@
 	(symbol "2007132-1"
 		(extends "J_SFP_Cage")
 		(property "Reference" "J"
-			(at 0 10.16 0)
+			(at 0 8.89 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Value" "2007132-1"
-			(at 0 7.62 0)
+			(at 0 6.35 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Footprint" "TE_SFP:SFP_Cage_1x4_TE_2007132-1"
@@ -192,7 +192,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "SFP+ cage 1x4"
-			(at 0 5.08 0)
+			(at 0 3.81 0)
 			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "TE Connectivity"

@@ -24,14 +24,14 @@ CLEAR_X, CLEAR_Y, CONN_X, CONN_Y = 5.36, 6.05, 5.35, 6.0
 
 # ------------------------------------------------------------------ symbols --
 CONNECTOR, CAGE = "J_SFP_Connector", "J_SFP_Cage"
-TOP, ROW, HALF, PIN = 15.24, 2.54, 10.16, 2.54
+TOP, ROW, HALF, PIN = 15.24, 2.54, 8.89, 2.54
 # (row, number, name, type) on the right; names as in SFF-8431
 SIGNALS = [(0, "2", "TX_FAULT", "open_collector"), (1, "8", "RX_LOS", "open_collector"), (2, "6", "MOD_ABS", "passive"),
            (3, "5", "SCL", "input"), (4, "4", "SDA", "bidirectional"), (5, "3", "TX_DISABLE", "input"),
            (6, "7", "RS0", "input"), (7, "9", "RS1", "input"), (9, "18", "TD+", "input"), (10, "19", "TD-", "input"),
            (11, "13", "RD+", "output"), (12, "12", "RD-", "output")]
 SUPPLIES = [(0, "16", "VccT"), (6, "15", "VccR")]
-GROUNDS = [(-2.54, "VeeT", ("1", "17", "20")), (2.54, "VeeR", ("10", "11", "14"))]
+GROUNDS = [(11, "VeeT", ("1", "17", "20")), (12, "VeeR", ("10", "11", "14"))]
 
 
 def _pin(kind: str, x: float, y: float, angle: int, name: str, number: str, hidden: bool = False) -> str:
@@ -57,23 +57,23 @@ def _base(name: str, texts: tuple[float, float, float], desc: str, keywords: str
             + f"\t\t(symbol {g.q(name + '_0_1')}\n{body}\t\t)\n\t\t(symbol {g.q(name + '_1_1')}\n{pins}\t\t)\n\t)\n")
 
 
-CONNECTOR_TEXTS, CAGE_TEXTS = (24.13, 21.59, 19.05), (10.16, 7.62, 5.08)
+CONNECTOR_TEXTS, CAGE_TEXTS = (24.13, 21.59, 19.05), (8.89, 6.35, 3.81)
 
 
 def connector_base() -> str:
     end = HALF + PIN
     pins = "".join(_pin("power_in", -end, TOP - ROW * r, 0, name, num) for r, num, name in SUPPLIES)
     pins += "".join(_pin(kind, end, TOP - ROW * r, 180, name, num) for r, num, name, kind in SIGNALS)
-    for x, name, numbers in GROUNDS:                       # equal names are stacked
-        pins += "".join(_pin("passive" if i else "power_in", x, -22.86, 90, name, n, bool(i)) for i, n in enumerate(numbers))
+    for r, name, numbers in GROUNDS:                       # equal names are stacked
+        pins += "".join(_pin("passive" if i else "power_in", -end, TOP - ROW * r, 0, name, n, bool(i)) for i, n in enumerate(numbers))
     return _base(CONNECTOR, CONNECTOR_TEXTS, "SFP host connector, 20 contacts, generic", "SFP SFP+ connector transceiver",
-                 "SFP_*", _rect(HALF, 17.78, -20.32), pins)
+                 "SFP_*", _rect(HALF, 17.78, -17.78), pins)
 
 
 def cage_base() -> str:
     """One pin for the whole cage; every pad has its number."""
     return _base(CAGE, CAGE_TEXTS, "SFP cage, generic", "SFP SFP+ cage shield", "SFP_Cage_*",
-                 _rect(7.62, 3.81, -3.81), _pin("passive", 10.16, 0, 180, "SHIELD", "SH"))
+                 _rect(6.35, 2.54, -2.54), _pin("passive", 8.89, 0, 180, "SHIELD", "SH"))
 
 
 def part_symbol(row: dict, lib: str, maker: str) -> str:
