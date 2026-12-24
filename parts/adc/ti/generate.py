@@ -31,7 +31,10 @@ _s.loader.exec_module(ti)
 LIB = "TI_ADC"
 FPLIB = "TI_ADC_Packages"
 G = 2.54
-HALF_W, TOP = 15.24, 27.94       # units share width and top edge, so the shared fields fit all four
+AW, DW = 31.75, 15.24            # half widths of the analog and the digital unit
+TOP = 66.04                      # units share the top edge, so the shared fields fit both
+CH1, CH_PITCH = TOP - 15.24, 10.16                 # IN1P; INxN is two grid steps below INxP
+THIN = 0.1524
 
 
 def pads_of(p: dict) -> list:
@@ -74,29 +77,139 @@ def footprint(p: dict, model_dir: str) -> str:
 I, O, B, PW, PV, NC = "input", "output", "bidirectional", "power_in", "passive", "no_connect"
 
 
+def channel_y(ch: int) -> float:
+    return CH1 - (ch - 1) * CH_PITCH
+
+
 def units(channels: int) -> list:
-    """The four units as (label, {side: pins}); a pin is (number, name, type), None leaves a gap."""
-    inputs = []
+    """The two units as (half width, bottom, pins); a pin is (number, name, type, x, y, rotation)."""
+    a, d = [], []
+    bottom = TOP - 129.54
+
+    def left(out, hw, y, num, name, typ):
+        out.append((num, name, typ, -hw - G, y, 0))
+
+    def right(out, hw, y, num, name, typ):
+        out.append((num, name, typ, hw + G, y, 180))
+
+    def row(out, y, rot, first, pins):
+        for i, p in enumerate(pins):
+            if p:
+                out.append((*p, round(first + i * G, 4), y, rot))
+
     for ch in range(1, 9):
-        for pol, num in (("P", 18 - 2 * ch), ("N", 17 - 2 * ch)):
+        for pol, num, dy in (("P", 18 - 2 * ch, 0), ("N", 17 - 2 * ch, -2 * G)):
             used = ch <= channels
-            inputs.append((num, f"IN{ch}{pol}" if used else f"NA_IN{ch}{pol}", I if used else PV))
-    a = {"L": inputs + [None, (17, "SRB1", B), (18, "SRB2", B)]}
-    b = {"T": [(19, "AVDD", PW), (21, "AVDD", PW), (22, "AVDD", PW), (56, "AVDD", PW), (59, "AVDD", PW),
-               (54, "AVDD1", PW), None, (48, "DVDD", PW), (50, "DVDD", PW)],
-         "B": [(20, "AVSS", PW), (23, "AVSS", PW), (32, "AVSS", PW), (57, "AVSS", PW), (58, "AVSS", PW),
-               (53, "AVSS1", PW), None, (33, "DGND", PW), (49, "DGND", PW), (51, "DGND", PW)]}
-    c = {"L": [(60, "BIASREF", I), (62, "BIASIN", I), (61, "BIASINV", B), None,
-               (24, "VREFP", B), (25, "VREFN", I)],
-         "R": [(63, "BIASOUT", O), None, None, None,
-               (28, "VCAP1", PV), (30, "VCAP2", PV), (55, "VCAP3", PV), (26, "VCAP4", PV)]}
-    d = {"L": [(39, "~{CS}", I), (40, "SCLK", I), (34, "DIN", I), (41, "DAISY_IN", I), None,
-               (38, "START", I), (36, "~{RESET}", I), (35, "~{PWDN}", I), None,
-               (37, "CLK", I), (52, "CLKSEL", I), None, (31, "RESV1", PV)],
-         "R": [(43, "DOUT", O), (47, "~{DRDY}", O), None,
-               (42, "GPIO1", B), (44, "GPIO2", B), (45, "GPIO3", B), (46, "GPIO4", B), None,
-               (64, "RESERVED", NC), (27, "NC", NC), (29, "NC", NC)]}
-    return [("Analog inputs", a), ("Power", b), ("Bias and reference", c), ("Digital", d)]
+            left(a, AW, channel_y(ch) + dy, num, f"IN{ch}{pol}" if used else f"NA_IN{ch}{pol}", I if used else PV)
+    y = channel_y(8) - 2 * G
+    for dy, num, name, typ in ((-3, 17, "SRB1", B), (-4, 18, "SRB2", B), (-5, 62, "BIASIN", I),
+                               (-8, 61, "BIASINV", B), (-10, 60, "BIASREF", I)):
+        left(a, AW, y + dy * G, num, name, typ)
+    right(a, AW, y - 9 * G, 63, "BIASOUT", O)
+    for i, p in enumerate(((28, "VCAP1", PV), (30, "VCAP2", PV), (55, "VCAP3", PV), (26, "VCAP4", PV),
+                           None, (24, "VREFP", B), (25, "VREFN", I))):
+        if p:
+            right(a, AW, CH1 - i * G, *p)
+    row(a, TOP + G, 270, -3 * G, [(19, "AVDD", PW), (21, "AVDD", PW), (22, "AVDD", PW), (56, "AVDD", PW),
+                                  (59, "AVDD", PW), (54, "AVDD1", PW)])
+    row(a, bottom - G, 90, -3 * G, [(20, "AVSS", PW), (23, "AVSS", PW), (32, "AVSS", PW), (57, "AVSS", PW),
+                                    (58, "AVSS", PW), (53, "AVSS1", PW)])
+
+    sides = {left: [(39, "~{CS}", I), (40, "SCLK", I), (34, "DIN", I), (41, "DAISY_IN", I), None,
+                    (38, "START", I), (36, "~{RESET}", I), (35, "~{PWDN}", I), None,
+                    (37, "CLK", I), (52, "CLKSEL", I), None, (31, "RESV1", PV)],
+             right: [(43, "DOUT", O), (47, "~{DRDY}", O), None,
+                     (42, "GPIO1", B), (44, "GPIO2", B), (45, "GPIO3", B), (46, "GPIO4", B), None,
+                     (64, "RESERVED", NC), (27, "NC", NC), (29, "NC", NC)]}
+    for put, pins in sides.items():
+        for i, p in enumerate(pins):
+            if p:
+                put(d, DW, TOP - (4 + i) * G, *p)
+    dbot = TOP - 19 * G
+    row(d, TOP + G, 270, -G, [(48, "DVDD", PW), (50, "DVDD", PW)])
+    row(d, dbot - G, 90, -G, [(33, "DGND", PW), (49, "DGND", PW), (51, "DGND", PW)])
+    return [(AW, bottom, a), (DW, dbot, d)]
+
+
+# ------------------------------------------------- drawing inside the analog unit
+def poly(*pts, w: float = THIN, fill: str = "none") -> str:
+    xy = " ".join(f"(xy {g.f(x)} {g.f(y)})" for x, y in pts)
+    return (f"\t\t\t(polyline (pts {xy})\n\t\t\t\t(stroke (width {g.f(w)}) (type default)) "
+            f"(fill (type {fill})))\n")
+
+
+def circle(x: float, y: float, r: float, fill: str = "none") -> str:
+    return (f"\t\t\t(circle (center {g.f(x)} {g.f(y)}) (radius {g.f(r)})\n"
+            f"\t\t\t\t(stroke (width {g.f(THIN)}) (type default)) (fill (type {fill})))\n")
+
+
+def text(s: str, x: float, y: float, size: float = 1.27) -> str:
+    return (f"\t\t\t(text {g.q(s)} (at {g.f(x)} {g.f(y)} 0)\n"
+            f"\t\t\t\t(effects (font (size {g.f(size)} {g.f(size)}))))\n")
+
+
+def dot(x: float, y: float) -> str:
+    return circle(x, y, 0.3, "outline")
+
+
+def switch(a: tuple, b: tuple) -> str:
+    """An open switch from a to b, both on one horizontal or vertical line."""
+    L = abs(b[0] - a[0]) + abs(b[1] - a[1])
+    u = ((b[0] - a[0]) / L, (b[1] - a[1]) / L)
+    n = (abs(u[1]), abs(u[0]))                        # the blade opens up or to the right
+    r, gap = 0.25, 1.8
+    at = lambda s, o=0.0: (a[0] + u[0] * s + n[0] * o, a[1] + u[1] * s + n[1] * o)
+    s0, s1 = (L - gap) / 2, (L + gap) / 2
+    return (poly(a, at(s0 - r)) + circle(*at(s0), r) + poly(at(s0 + r), at(s1 - 0.1, 0.85))
+            + circle(*at(s1), r) + poly(at(s1 + r), b))
+
+
+def analog_drawing(channels: int) -> str:
+    x0 = -AW
+    mux0, mux1 = x0 + 8.89, x0 + 22.86                 # the input multiplexer
+    srb2, srb1, tap = x0 + 11.43, x0 + 13.97, x0 + 20.32
+    pga = x0 + 25.4
+    res, bus, adc = x0 + 35.56, x0 + 40.64, x0 + 43.18
+    yb = channel_y(8) - 2 * G                          # IN8N
+    srb1_y, srb2_y, biasin_y = yb - 3 * G, yb - 4 * G, yb - 5 * G
+    inv_y, ref_y = yb - 8 * G, yb - 10 * G
+    mux_top, mux_bot = CH1 + G, yb - 2 * G
+    out = [poly((mux0, mux_top), (mux1, mux_top), (mux1, mux_bot), (mux0, mux_bot), (mux0, mux_top), w=0.254),
+           text("MUX", (mux0 + mux1) / 2, mux_top + 1.27)]
+    for ch in range(1, channels + 1):
+        yp = channel_y(ch)
+        yn, ym = yp - 2 * G, yp - G
+        for y, rail in ((yp, srb2), (yn, srb1)):
+            # pin, series switch, on to the PGA; a second switch to the SRB rail
+            out += [poly((x0 + 6.35, y), (x0 + 15.24, y)), switch((x0 + 15.24, y), (x0 + 19.05, y)),
+                    poly((x0 + 19.05, y), (pga, y)), dot(tap, y),
+                    switch((tap, y), (tap, y - G)), poly((tap, y - G), (rail, y - G))]
+        out += [dot(srb2, yp - G), dot(srb1, yn - G),
+                poly((pga, ym + 3.81), (pga + 7.62, ym), (pga, ym - 3.81), (pga, ym + 3.81), w=0.254),
+                text(f"PGA{ch}", pga + 2.54, ym, 1.016)]
+        for s in (1, -1):                              # both outputs: to the ADC and to the bias sense
+            line_y, sw_y = ym + s * 1.27, ym + s * 2.54
+            r0, r1 = ym + s * 1.55, ym + s * 2.26
+            out += [poly((pga + 5.08, line_y), (adc + 0.847, line_y)), dot(res, line_y),
+                    poly((res, line_y), (res, r0)), poly((res, r1), (res, sw_y)),
+                    poly((res - 0.3, r0), (res + 0.3, r0), (res + 0.3, r1), (res - 0.3, r1), (res - 0.3, r0)),
+                    switch((res, sw_y), (bus, sw_y)), dot(bus, sw_y)]
+        out += [poly((adc, ym), (adc + 2.54, ym + 3.81), (adc + 10.16, ym + 3.81), (adc + 10.16, ym - 3.81),
+                     (adc + 2.54, ym - 3.81), (adc, ym), w=0.254),
+                text(f"ADC{ch}", adc + 5.842, ym)]
+    # SRB1, SRB2 and BIASIN enter the multiplexer from below
+    out += [poly((x0 + 6.35, srb1_y), (srb1, srb1_y), (srb1, channel_y(1) - 3 * G)),
+            poly((x0 + 6.35, srb2_y), (srb2, srb2_y), (srb2, channel_y(1) - G)),
+            poly((x0 + 8.89, biasin_y), (tap, biasin_y), (tap, mux_bot))]
+    # bias amplifier: the sense rail and BIASINV on the inverting input, BIASREF on the other
+    amp, ay = x0 + 30.48, (inv_y + ref_y) / 2
+    node, join_y = x0 + 25.4, inv_y + 2 * G
+    out += [poly((bus, channel_y(1) - G + 2.54), (bus, join_y), (node, join_y), (node, inv_y)), dot(node, inv_y),
+            poly((x0 + 10.16, inv_y), (amp, inv_y)), poly((x0 + 10.16, ref_y), (amp, ref_y)),
+            poly((amp, ay + 3.81), (amp + 7.62, ay), (amp, ay - 3.81), (amp, ay + 3.81), w=0.254),
+            poly((amp + 7.62, ay), (AW - 11.43, ay)),
+            text("-", amp + 1.27, inv_y), text("+", amp + 1.27, ref_y), text("BIAS", amp + 3.81, ay, 1.016)]
+    return "".join(out)
 
 
 def pin(num, name, typ, x, y, rot) -> str:
@@ -108,7 +221,7 @@ def pin(num, name, typ, x, y, rot) -> str:
 
 def field(key: str, value: str, y: float) -> str:
     """Visible field above the box, clear of the top pins."""
-    return (f"\t\t(property {g.q(key)} {g.q(value)}\n\t\t\t(at {g.f(-HALF_W)} {g.f(y)} 0)\n"
+    return (f"\t\t(property {g.q(key)} {g.q(value)}\n\t\t\t(at {g.f(-DW)} {g.f(y)} 0)\n"
             "\t\t\t(effects (font (size 1.27 1.27)) (justify left))\n\t\t)\n")
 
 
@@ -121,34 +234,22 @@ def base_symbol(name: str, channels: int) -> str:
            g.symbol_property("Datasheet", "~", 0, 0),
            g.symbol_property("Description", "EEG / biopotential ADC", 0, 0),
            g.symbol_property("ki_fp_filters", "TQFP*64*PAG*", 0, 0)]
-    for u, (label, col) in enumerate(units(channels), 1):
-        power = "T" in col
-        rows = 11 if power else max(len(v) for v in col.values())
-        bot = TOP - (rows + 3) * G
+    for u, (hw, bot, pins) in enumerate(units(channels), 1):
         out.append(f"\t\t(symbol {g.q(f'{name}_{u}_1')}\n"
-                   f"\t\t\t(rectangle (start {g.f(-HALF_W)} {g.f(TOP)}) (end {g.f(HALF_W)} {g.f(bot)})\n"
+                   f"\t\t\t(rectangle (start {g.f(-hw)} {g.f(TOP)}) (end {g.f(hw)} {g.f(bot)})\n"
                    "\t\t\t\t(stroke (width 0.254) (type default)) (fill (type background)))\n")
-        # the power unit has pins top and bottom, so its label sits in the middle
-        ly = (TOP + bot) / 2 if power else TOP - G
-        out.append(f"\t\t\t(text {g.q(label)} (at 0 {g.f(ly)} 0)\n"
-                   "\t\t\t\t(effects (font (size 1.27 1.27))))\n")
-        for side, x, rot in (("L", -HALF_W - G, 0), ("R", HALF_W + G, 180)):
-            for i, p in enumerate(col.get(side, [])):
-                if p:
-                    out.append(pin(*p, x, TOP - (3 + i) * G, rot))
-        for side, y, rot in (("T", TOP + G, 270), ("B", bot - G, 90)):
-            row = col.get(side, [])
-            for i, p in enumerate(row):
-                if p:
-                    out.append(pin(*p, round((i - len(row) // 2) * G, 4), y, rot))
+        if u == 1:
+            out += [text("Analog", 0, TOP - 11.43), analog_drawing(channels)]
+        else:
+            out.append(text("Digital", 0, (TOP + bot) / 2))
+        out += [pin(*p) for p in pins]
         out.append("\t\t)\n")
     return "".join(out) + "\t)\n"
 
 
 def part_symbol(mpn: str, channels: int, d: dict, fp: str) -> str:
     P = g.symbol_property
-    pins = sorted((p for _, col in units(channels) for side in col.values() for p in side if p),
-                  key=lambda p: p[0])
+    pins = sorted((p[:3] for _, _, unit in units(channels) for p in unit), key=lambda p: p[0])
     reel = "PAGR" in mpn
     fields = [("Manufacturer", "Texas Instruments"), ("MPN", mpn), ("Function", "EEG / biopotential ADC"),
               ("Pinout", " ".join(f"{n}:{nm.strip('~{}')}" for n, nm, _ in pins)),

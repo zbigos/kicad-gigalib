@@ -17,12 +17,11 @@ python parts/adc/ti/make_models.py
 
 | Unit | Contents |
 |---|---|
-| A | analog inputs, SRB1, SRB2 |
-| B | power and ground |
-| C | bias amplifier, reference, VCAP decoupling |
-| D | SPI, control, clock, GPIO; NC pins (hidden) |
+| A | analog: inputs, SRB, bias, reference, VCAP, AVDD/AVSS; drawing of the MUX, PGAs, ADCs and bias amplifier |
+| B | digital: SPI, control, clock, GPIO, DVDD/DGND; NC pins (hidden) |
 
-Power pins are not stacked: the datasheet asks for decoupling at them.
+Power pins are not stacked: the datasheet asks for decoupling at them. The drawing is simplified from
+the block diagram (datasheet 9.2) and the input multiplexer (figure 18).
 
 ## Check before use
 
@@ -30,5 +29,5 @@ Power pins are not stacked: the datasheet asks for decoupling at them.
   PM0064A (LQFP-64), which has the same body size, pitch, lead span, width and foot.
 - **4 and 6 channel symbols:** pins for the missing channels are named `NA_IN..`.
   Connect unused analog inputs to AVDD (datasheet 10.1.1).
-- **Pins to leave open:** 27, 29 and 64 (hidden on unit D). **RESV1 (31)** goes to DGND.
+- **Pins to leave open:** 27, 29 and 64 (hidden on unit B). **RESV1 (31)** goes to DGND.
 - **3D model** is drawn from the outline drawing, not a TI file. No solder model.
