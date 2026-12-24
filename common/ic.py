@@ -19,6 +19,12 @@ GRID = 2.54
 
 
 # ------------------------------------------------------------------ symbols --
+def text(s: str, x: float, row: float, size: float = 1.1, turn: int = 0) -> str:
+    """Text inside a symbol: x in mm, y in pin rows from the top, turn in degrees."""
+    return (f"\t\t\t(text {g.q(s)} (at {g.f(x)} {g.f(-2.54 * row)} {10 * turn})\n"
+            f"\t\t\t\t(effects (font (size {size} {size}))))\n")
+
+
 def base_symbol(name: str, pins: list, half: float, keywords: str, filters: str = "", text_x: float | None = None,
                 art: str = "") -> tuple[str, tuple]:
     """The symbol and the places of its reference, value and spec. text_x: where they start, if pins on top are in the way.

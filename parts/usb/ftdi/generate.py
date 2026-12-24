@@ -7,6 +7,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[2]))
 from common import ic  # noqa: E402
+from common.ic import text  # noqa: E402
 from common import kicad as g  # noqa: E402
 from common.flash import land  # noqa: E402  (IPC-7351B)
 
@@ -24,11 +25,6 @@ def shape(points: list, fill: str = "none") -> str:
 
 def frame(x1: float, row1: float, x2: float, row2: float) -> str:
     return shape([(x1, row1), (x2, row1), (x2, row2), (x1, row2), (x1, row1)])
-
-
-def text(s: str, x: float, row: float, size: float = 1.1, turn: int = 0) -> str:
-    return (f"\t\t\t(text {g.q(s)} (at {g.f(x)} {g.f(-2.54 * row)} {10 * turn})\n"
-            f"\t\t\t\t(effects (font (size {size} {size}))))\n")
 
 
 def arrow(*points: tuple) -> str:

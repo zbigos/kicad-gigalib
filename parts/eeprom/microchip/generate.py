@@ -10,6 +10,7 @@ sys.path.insert(0, str(HERE.parents[2]))
 from common import ic  # noqa: E402
 
 LIB, FPLIB = "Microchip_EEPROM", "Microchip_EEPROM_Packages"
+HALF = 10.16                            # of the body
 SIDES = [("CS", "input", "L", 0), ("CLK", "input", "L", 1), ("DI", "input", "L", 2), ("DO", "tri_state", "L", 3),
          ("VCC", "power_in", "R", 0), ("ORG", "input", "R", 1), ("NC", "no_connect", "R", 2), ("VSS", "power_in", "R", 3)]
 
@@ -53,14 +54,15 @@ def main() -> None:
     ic.write_footprints(HERE, FPLIB, d["packages"], "Microchip")
     bases, bodies, parts = {}, "", ""
     rows = list(part_numbers(d))
+    art = "".join(ic.text(s, 0, 0.5 + i, 1) for i, s in enumerate(("EEPROM", d["manufacturer"], "2 kbit")))
     for mpn, series, version, key, temp, pinout in rows:
         p, v, s = d["packages"][key], d["versions"][version], d["series"][series]
         shown, free = pins(d, pinout, version, "ep" in p)
         base = f"U_EEPROM_93xx{'AB' if v['fixed'] else 'C'}_{pinout}" + ("_EP" if "ep" in p else "")
         if base not in bases:
-            symbol, bases[base] = ic.base_symbol(base, shown, 7.62, "EEPROM Microwire serial")
+            symbol, bases[base] = ic.base_symbol(base, shown, HALF, "EEPROM Microwire serial", art=art)
             # the free pins stay on the symbol, hidden, so that no pad is unknown to it
-            hidden = "".join(ic._pin("no_connect", 7.62, -2.54 * (4 + 0 * i), 180, "NC", n, True) for i, n in enumerate(free))
+            hidden = "".join(ic._pin("no_connect", HALF, -2.54 * (4 + 0 * i), 180, "NC", n, True) for i, n in enumerate(free))
             bodies += symbol.replace("\t\t)\n\t)\n", hidden + "\t\t)\n\t)\n") if hidden else symbol
         full = shown + [[free, "NC", "", "R", 0]] if free else shown
         vmax = "5.5 V"
