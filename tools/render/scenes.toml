@@ -513,6 +513,11 @@ rows = [
   ["D_DFN1006BD-2_Nexperia_SOD882BD", "D_DFN1006BD-2_Bidirectional_Nexperia_SOD882BD", "D_DFN1006D-2_Nexperia_SOD882D", "D_DFN1006D-2_Bidirectional_Nexperia_SOD882D", "D_DFN1006-2_Nexperia_SOD882-S1", "D_DFN1006-2_Bidirectional_Nexperia_SOD882-S1"],
   ["D_SOT23_Nexperia_SOT23", "D_SC-70_Nexperia_SOT323", "D_SOT143B_Nexperia_SOT143B", "D_TSOP6_Nexperia_SOT457", "D_TSSOP5_Nexperia_SOT353"],
   ["D_TSSOP6_Nexperia_SOT363", "D_SOT663_Nexperia_SOT663", "D_SOT665_Nexperia_SOT665", "D_SOT666_Nexperia_SOT666"],
+  ["D_DFN1006-2_Bidirectional_Nexperia_SOD882-2", "D_DFN1006-2_Nexperia_SOD882-2", "D_DFN1006L-2_Bidirectional_Nexperia_SOD882L-1", "D_DFN1006LD-2_Bidirectional_Nexperia_SOD882LD-1", "D_DSN0603C-2_Bidirectional_Nexperia_SOD962C", "D_DSN0603D-2_Bidirectional_Nexperia_SOD962D"],
+  ["D_DFN0603-2_Bidirectional_Nexperia_SOD972-S1", "D_DSN0402B-2_Bidirectional_Nexperia_SOD992B", "D_DFN2020-3_Nexperia_SOT1061-3", "D_DFN2510-10_Nexperia_SOT1165-1", "D_DFN2510-10_Nexperia_SOT1165-3", "D_DFN2510A-10_Nexperia_SOT1176-1"],
+  ["D_DFN2510A-10_Nexperia_SOT1176-2", "D_DFN1010D-3_Nexperia_SOT1215", "D_XSON7_Nexperia_SOT1358-1", "D_TSSOP6_Nexperia_SOT363-3", "D_DFN1308-6_Nexperia_SOT8006", "D_DFN1308-6_Nexperia_SOT8006B"],
+  ["D_DFN1412D-3_Nexperia_SOT8009", "D_DFN0603-3_Nexperia_SOT8013", "D_DFN1110D-3_Nexperia_SOT8015", "D_DFN1006LD-3_Nexperia_SOT8079LD-1", "D_DFN1006-3_Nexperia_SOT883", "D_DFN1006-3_Nexperia_SOT883-2"],
+  ["D_DFN1006-3_Nexperia_SOT883-3", "D_DFN1006B-3_Nexperia_SOT883B", "D_XSON6_Nexperia_SOT886"],
 ]
 
 [references]

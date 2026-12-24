@@ -12271,6 +12271,77 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 	)
+	(symbol "PESD3V3L5UY"
+		(extends "D_ESD_Uni_K1-3-4-5-6_A2")
+		(property "Reference" "D"
+			(at 12.954 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PESD3V3L5UY"
+			(at 12.954 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Nexperia_ESD:D_TSSOP6_Nexperia_SOT363-3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL5UF_V_Y.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "ESD protection diode, unidirectional, 3.3 V standoff, 22 pF typ, 20 kV ESD, TSSOP6 (SOT363-3)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "3.3V 22pF Uni"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PESD3V3L5UY"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Direction" "unidirectional"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vrwm" "3.3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Cd typ" "22 pF"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ipp max" "2.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD" "20 kV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A 3:K 4:K 5:K 6:K"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "TSSOP6 (SOT363-3)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Status" "Production"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "ESD protection diode unidirectional Nexperia TSSOP6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
 	(symbol "BZA408B"
 		(extends "D_ESD_Bi_IO-1-3-4-6_COM2-5")
 		(property "Reference" "D"
