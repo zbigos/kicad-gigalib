@@ -4,8 +4,9 @@
     python parts/esd/nexperia/generate.py
 
 data/packages.json is in footprint coordinates (mm, x right, y down, origin at the package centre).
-Two-pad packages have pad 1 on the left; on a unidirectional part that is the cathode. Leaded packages
-have pad 1 top left and one footprint each, whatever the direction of the parts in them.
+Two-pad packages have pad 1 on the left; on a unidirectional part that is the cathode, and on an asymmetric
+one the side with the higher voltage. Packages with more pads have pad 1 top or bottom left and one footprint
+each, whatever the direction of the parts in them.
 """
 from __future__ import annotations
 
@@ -28,9 +29,13 @@ def footprint_name(package: str, p: dict, bi: bool) -> str:
     return f"D_{p['name']}{'_Bidirectional' if bi else ''}_Nexperia_{package}"
 
 
+def multi(p: dict) -> bool:
+    return len(p["pads"]) > 2
+
+
 def variants(packages: dict, parts: list) -> list[tuple[str, bool]]:
     """(package, bidirectional) pairs that have parts."""
-    used = {(r["package"], r["direction"] == "bi" and not packages[r["package"]].get("leaded")) for r in parts}
+    used = {(r["package"], r["direction"] == "bi" and not multi(packages[r["package"]])) for r in parts}
     return [(k, bi) for k in packages for bi in (False, True) if (k, bi) in used]
 
 
@@ -52,7 +57,7 @@ def pad(q: dict, mask: float) -> str:
     if "rect" in q:
         return (f"\t(pad {g.q(q['pin'])} smd rect (at {g.f((x0 + x1) / 2)} {g.f((y0 + y1) / 2)}) "
                 f"(size {g.f(x1 - x0)} {g.f(y1 - y0)})\n\t\t(layers \"F.Cu\" \"F.Mask\"){margin} (uuid {g.q(g.uid())}))\n")
-    ax, ay = 0.0, round((y0 + y1) / 2, 3)                  # anchor: inside the big pad
+    ax, ay = q.get("anchor", (0.0, round((y0 + y1) / 2, 3)))        # anchor: inside the copper
     xy = " ".join(f"(xy {g.f(x - ax)} {g.f(y - ay)})" for x, y in q["poly"])
     return (f"\t(pad {g.q(q['pin'])} smd custom (at {g.f(ax)} {g.f(ay)}) (size 0.2 0.2)\n"
             f"\t\t(layers \"F.Cu\" \"F.Mask\"){margin}\n"
@@ -98,7 +103,7 @@ def footprint(package: str, p: dict, bi: bool) -> str:
     # silk: four corners at the body, or around the pads where those are in the way
     d = sw / 2 + 0.05
     x1, y1 = bx1 + d, by1 + d
-    polar = not bi and not package.startswith("SOT")
+    polar = not bi and not multi(p)
     # outermost copper either side of the centre; on leaded parts the corner leads set it, so a longer
     # middle land (SOT665, SOT666) sticks out past the corners instead of pushing them off the part
     mx = max(max(-r[0], r[2]) for r in metal if not p.get("leaded") or abs(r[1] + r[3]) > 0.01)
@@ -137,7 +142,7 @@ def footprint(package: str, p: dict, bi: bool) -> str:
     lands = (0, min(r[1] for r in metal), max(r[2] for r in metal), max(r[3] for r in metal))
     hull = [(bx0, by0, bx1, by1), (min(r[0] for r in metal),) + lands[1:]]    # between pads belongs to the part
     crt = g.draw(g.grown_outline(g.union_outline(hull), g.CRT_MARGIN, g.CRT_FILLET), "F.CrtYd", g.CRT_W)
-    if package.startswith("SOT"):                          # pin 1 is a corner pad
+    if multi(p):                                           # pin 1 is a corner pad, or the end one
         one = metal[0]
         tip = min(x0 - sw / 2 - 0.06, -mx - g.SILK_CLEAR - 0.06)   # outside the corner and the pads
         silk += g.pin1_triangle(tip, (one[1] + one[3]) / 2, 0.4)
@@ -166,7 +171,7 @@ def pin_map(pinout: str) -> dict[str, str]:
     return dict(t.split(":", 1) for t in pinout.split())
 
 
-WORDS = {"uni": ("Uni", "unidirectional"), "bi": ("Bi", "bidirectional"),
+WORDS = {"uni": ("Uni", "unidirectional"), "bi": ("Bi", "bidirectional"), "asym": ("Asym", "asymmetric bidirectional"),
          "rail": ("Rail", "rail-to-rail"), "filter": ("Filter", "pi filter")}
 
 
@@ -213,10 +218,11 @@ def two_sided(x: float) -> str:
 
 def array_art(pins: dict) -> tuple:
     """Lines side by side on top, the common pin(s) underneath: graphics, pins, right edge."""
-    funcs = list(pins.values())
+    spare = [n for n, f in pins.items() if f == "NC"]
+    funcs = [f for f in pins.values() if f != "NC"]
     line_f = "IO" if "IO" in funcs else ("K" if funcs.count("K") > funcs.count("A") else "A")
     lines = [n for n, f in pins.items() if f == line_f]
-    commons = [n for n, f in pins.items() if f != line_f]
+    commons = [n for n, f in pins.items() if f not in (line_f, "NC")]
     xs = [(i - (len(lines) - 1) / 2) * 5.08 for i in range(len(lines))]
     art, pin_text = "", ""
     for n, x in zip(lines, xs):
@@ -228,6 +234,8 @@ def array_art(pins: dict) -> tuple:
     art += "".join(dot(x, -2.54) for x in xs[1:-1]) + (dot(cx, -2.54) if xs[0] < cx < xs[-1] else "")
     for i, n in enumerate(commons):
         pin_text += pin(n, pins[n], cx, -7.62, 90, 5.08, hide=i > 0)
+    for n in spare:
+        pin_text += pin(n, "NC", cx, -2.54, 90, 1.27, hide=True, kind="no_connect")
     return art, pin_text, xs[-1] + 1.524
 
 
@@ -322,7 +330,7 @@ def box_art(pins: dict, direction: str) -> tuple:
 
 def multi_symbol(name: str, direction: str, pins: dict) -> str:
     """Symbol of a part in a leaded package."""
-    funcs = sorted(pins.values())
+    funcs = sorted(f for f in pins.values() if f != "NC")
     box = any(f.startswith("IO") and f != "IO" for f in funcs)
     if box:
         art, pin_text, right = box_art(pins, direction)
@@ -348,12 +356,18 @@ def beside(key: str, value: str, x: float, y: float) -> str:
             f"\t\t\t(effects (font (size 1.27 1.27)) (justify left))\n\t\t)\n")
 
 
-def base_symbol(name: str, bi: bool, pins: dict) -> str:
+def base_symbol(name: str, direction: str, pins: dict) -> str:
     """ESD protection diode, cathode on the left. Pads with the same function share one place, only the first shows."""
+    bi, asym = direction == "bi", direction == "asym"
+
     def line(*pts, width=0.254):
         return ("\t\t\t(polyline (pts " + " ".join(f"(xy {g.f(x)} {g.f(y)})" for x, y in pts)
                 + f")\n\t\t\t\t(stroke (width {width}) (type default)) (fill (type none)))\n")
-    if bi:
+    if asym:                                                # two zeners back to back, pin 1 on the left
+        art = (line((-2.54, 1.27), (-2.54, -1.27), (0, 0), (-2.54, 1.27))
+               + line((2.54, 1.27), (2.54, -1.27), (0, 0), (2.54, 1.27))
+               + line((0.508, 1.27), (0, 1.27), (0, -1.27), (-0.508, -1.27)))
+    elif bi:
         art = (line((-2.54, 1.27), (-2.54, -1.27), (0, 0), (-2.54, 1.27))
                + line((2.54, 1.27), (2.54, -1.27), (0, 0), (2.54, 1.27))
                + line((0.508, 1.27), (0, 1.27), (0, -1.27), (-0.508, -1.27)))
@@ -361,7 +375,7 @@ def base_symbol(name: str, bi: bool, pins: dict) -> str:
         art = (line((1.27, 1.27), (1.27, -1.27), (-1.27, 0), (1.27, 1.27))
                + line((-0.762, 1.27), (-1.27, 1.27), (-1.27, -1.27), (-1.778, -1.27))
                + line((1.27, 0), (-1.27, 0), width=0))
-    left = "A1" if bi else "K"
+    left = "K1" if asym else "A1" if bi else "K"
     seen, pin_text = set(), ""
     for num, does in pins.items():
         if does == "NC":
@@ -370,11 +384,12 @@ def base_symbol(name: str, bi: bool, pins: dict) -> str:
         x, turn = (-3.81, 0) if does == left else (3.81, 180)
         hide = " hide" if does in seen else ""
         seen.add(does)
-        pin_text += (f"\t\t\t(pin passive line (at {g.f(x)} 0 {turn}) (length {g.f(1.27 if bi else 2.54)}){hide}\n"
+        pin_text += (f"\t\t\t(pin passive line (at {g.f(x)} 0 {turn}) (length {g.f(1.27 if bi or asym else 2.54)}){hide}\n"
                      f"\t\t\t\t(name {g.q(does)} (effects (font (size 1.27 1.27))))\n"
                      f"\t\t\t\t(number {g.q(num)} (effects (font (size 1.27 1.27))))\n\t\t\t)\n")
-    what = f"{'Bidirectional' if bi else 'Unidirectional'} ESD protection diode"
-    return (f"\t(symbol {g.q(name)}\n\t\t(pin_numbers hide)\n\t\t(pin_names (offset 1.016) hide)\n"
+    what = f"{WORDS[direction][1].capitalize()} ESD protection diode"
+    numbers = "" if asym else "\t\t(pin_numbers hide)\n"       # which side is which matters on those
+    return (f"\t(symbol {g.q(name)}\n{numbers}\t\t(pin_names (offset 1.016) hide)\n"
             f"\t\t(exclude_from_sim no) (in_bom yes) (on_board yes)\n"
             + shown("Reference", "D", 2.54) + shown("Value", name, -2.54)
             + g.symbol_property("Footprint", "", 0, 0) + g.symbol_property("Datasheet", "~", 0, 0)
@@ -389,20 +404,23 @@ def shown(key: str, value: str, y: float) -> str:
 
 
 def unit(value: str, suffix: str) -> str:
-    return f"{value} {suffix}" if value else ""
+    number, _, note = value.partition(" ")                  # "0.25 max.", "24 A average"
+    note = note.removeprefix(suffix).strip()
+    return " ".join(t for t in (number, suffix, note) if t) if value else ""
 
 
 def part_symbol(r: dict, base: str, drawn: str, p: dict) -> str:
     bi = r["direction"] == "bi"
+    cd, ipp = unit(r["cd_pF"], "pF"), unit(r["ipp_A"], "A")
     short, kind = WORDS[r["direction"]]
-    spec = " ".join(t for t in (f"{r['vrwm_V']}V" if r["vrwm_V"] else "", f"{r['cd_pF']}pF" if r["cd_pF"] else "",
+    spec = " ".join(t for t in (f"{r['vrwm_V']}V" if r["vrwm_V"] else "", f"{r['cd_pF'].split()[0]}pF" if r["cd_pF"] else "",
                                 short) if t)
     descr = ", ".join(t for t in (
         f"ESD protection diode, {kind}", f"{r['vrwm_V']} V standoff" if r["vrwm_V"] else "",
-        f"{r['cd_pF']} pF typ" if r["cd_pF"] else "", f"{r['vesd_kV']} kV ESD" if r["vesd_kV"] else "",
+        (cd if "max" in cd else f"{cd} typ") if cd else "", f"{r['vesd_kV']} kV ESD" if r["vesd_kV"] else "",
         f"{p['name']} ({r['package']})") if t)
     fields = [("Manufacturer", "Nexperia"), ("MPN", r["mpn"]), ("Direction", kind), ("Vrwm", unit(r["vrwm_V"], "V")),
-              ("Cd typ", unit(r["cd_pF"], "pF")), ("Ipp max", unit(r["ipp_A"], "A")),
+              ("Cd typ", cd), ("Ipp max", ipp),
               ("ESD", unit(r["vesd_kV"], "kV")), ("Pinout", r["pinout"]),
               ("Package", f"{p['name']} ({r['package']})"), ("Qualification", r["qualification"]),
               ("Status", r["status"])]
@@ -411,17 +429,17 @@ def part_symbol(r: dict, base: str, drawn: str, p: dict) -> str:
             # reference and value where the base symbol has them, clear of its drawing
             + drawn[drawn.index('\t\t(property "Reference"'):drawn.index('\t\t(property "Footprint"')].replace(
                 f'"Value" {g.q(base)}', f'"Value" {g.q(r["mpn"])}')
-            + prop("Footprint", f"{LIB}:{footprint_name(r['package'], p, bi and not p.get('leaded'))}", 0, 0)
+            + prop("Footprint", f"{LIB}:{footprint_name(r['package'], p, bi and not multi(p))}", 0, 0)
             + prop("Datasheet", r["datasheet"], 0, 0) + prop("Description", descr, 0, 0) + prop("Spec", spec, 0, 0)
             + "".join(prop(k, v, 0, 0) for k, v in fields if v)
             + prop("ki_keywords", f"ESD protection diode {kind} Nexperia {p['name']}", 0, 0)
             + "\t)\n")
 
 
-def library(r: dict) -> str:
+def library(r: dict, p: dict) -> str:
     """Symbol library of a part: by package family."""
     family = "SOD" if r["package"] in ("SOD323", "SOD323F", "SOD523") else "DFN"
-    return f"{LIB}_{'SOT' if r['package'].startswith('SOT') else family}"
+    return f"{LIB}_{'SOT' if p.get('leaded') else family}"
 
 
 def read_parts() -> list:
@@ -434,16 +452,18 @@ def symbols(packages: dict, parts: list) -> None:
     folder.mkdir(exist_ok=True)
     for old in folder.glob("*.kicad_sym"):
         old.unlink()
-    for lib in sorted({library(r) for r in parts}):
+    for lib in sorted({library(r, packages[r["package"]]) for r in parts}):
         bases, derived = {}, []
         for r in parts:
-            if library(r) != lib:
+            if library(r, packages[r["package"]]) != lib:
                 continue
             pins = pin_map(r["pinout"])
             base = symbol_name(r["direction"], pins)
+            one = r["package"] == "SOT1061-3"                # one diode, two pads on its cathode
+            base += "_Single" if one else ""
             if base not in bases:
-                single = len(pins) == 2 or "NC" in pins.values()
-                bases[base] = (base_symbol(base, r["direction"] == "bi", pins) if single
+                single = one or len([f for f in pins.values() if f != "NC"]) == 2
+                bases[base] = (base_symbol(base, r["direction"], pins) if single
                                else multi_symbol(base, r["direction"], pins))
             derived.append(part_symbol(r, base, bases[base], packages[r["package"]]))
         (folder / f"{lib}.kicad_sym").write_text(

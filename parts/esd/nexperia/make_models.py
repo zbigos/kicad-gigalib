@@ -43,6 +43,17 @@ def drawn(p: dict) -> list:
             out.append((box(x0, -y1, 0, x1, -y0, 0.008), TIN))
         return out
     tip, half = d["overall"] / 2, d["b"] / 2
+    if kind == "gull":                                              # three leads a side
+        low, t, top = d["standoff"], d["t"], d["height"]
+        mid = (low + top) / 2
+        out = [(box(-bx, -by, low, bx, by, top), BODY)]
+        for s in (-1, 1):
+            for y in (-d["pitch"], 0, d["pitch"]):
+                for x0, x1, z0, z1 in ((tip - d["foot"], tip, 0, t), (tip - d["foot"], tip - d["foot"] + t, 0, mid),
+                                       (bx, tip - d["foot"] + t, mid - t, mid)):
+                    a, b = sorted((s * x0, s * x1))
+                    out.append((box(a, y - half, z0, b, y + half, z1), TIN))
+        return out
     if kind == "flat":                                              # flat leads out of the bottom of the body
         out = [(box(-bx, -by, 0.02, bx, by, d["height"]), BODY)]
         for s in (-1, 1):
@@ -114,7 +125,8 @@ def leaded(package: str, p: dict) -> list:
     """Nexperia's file turned so that its leads stand on the footprint's pads; the body first."""
     solids = read_coloured(HERE / "vendor" / f"{package}.step")
     size = [max(b[3] - b[0], b[4] - b[1], b[5] - b[2]) for b in (bbox([s]) for s, _ in solids)]
-    lead = [n < 0.6 * max(size) for n in size]               # leads: the small solids
+    part = 0.6 if p.get("leaded") else 0.99                  # a leadless package's middle pad is nearly as big
+    lead = [n < part * max(size) for n in size]              # leads and pads: all but the body
     pts = [points(s) for s, _ in solids]
     pads = [gen.bounds(gen.corners(q)) for q in p["pads"]]
     best = None
@@ -148,8 +160,10 @@ def leaded(package: str, p: dict) -> list:
 
 
 def build(package: str, p: dict, bi: bool, mpn: str = "") -> list:
-    if p.get("leaded"):
-        out, bi = leaded(package, p), True                   # no cathode band
+    if gen.multi(p):
+        bi = True                                            # no cathode band
+    if gen.multi(p) and p["model"].get("vendor"):
+        out = leaded(package, p)
     else:
         out = vendor(package, p["model"]["up"], p["model"].get("spin", 0)) if p["model"].get("vendor") else drawn(p)
     bodies = [s for s, c in out if c == BODY]
