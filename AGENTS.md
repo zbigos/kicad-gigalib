@@ -25,6 +25,8 @@ python parts/polymer/panasonic/generate.py
 python parts/inductors/vishay/generate.py
 python parts/inductors/murata/generate.py
 python parts/ferrites/murata/generate.py
+python parts/common_mode_chokes/wurth/generate.py
+python parts/common_mode_chokes/tdk/generate.py
 python parts/ldo/ti/generate.py
 python parts/adc/ti/generate.py
 python parts/opamp/ti/generate.py

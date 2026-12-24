@@ -285,6 +285,15 @@ rows = [
   ["L_Murata_LQH32_1210_T2", "L_Murata_LQH32P_1210_T1.55", "L_Murata_LQH3NP_1212_T1.4", "L_Murata_LQH2HN_1008_T0.9", "L_Murata_LQH2HP_1008_T0.55", "L_Murata_LQH2MC_0806_T0.9"],
 ]
 
+[common_mode_chokes]
+gap = 1.8
+margin = 1.8
+rows = [
+  ["CMC_TDK_15.0x13.0mm", "CMC_TDK_12.0x11.0mm", "CMC_Wurth_WE-SL @ 744206"],
+  ["CMC_TDK_9.0x7.0mm", "CMC_Wurth_WE-SL5 @ 744272121", "CMC_Wurth_WE-SL5HC @ 744273501", "CMC_Wurth_WE-SL2 @ 744226"],
+  ["CMC_TDK_7.0x6.0mm", "CMC_TDK_5.5x5.5mm", "CMC_TDK_4.7x4.5mm", "CMC_Wurth_WE-SLSP @ 744241501", "CMC_Wurth_WE-CNSW-1812"],
+]
+
 [ferrites]
 gap = 0.9
 margin = 1

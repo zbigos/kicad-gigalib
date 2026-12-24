@@ -38,6 +38,10 @@
 
 ![Murata LQH inductors](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/murata_inductors.png)
 
+## Common mode chokes
+
+![Common mode chokes](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/common_mode_chokes.png)
+
 ## Ferrite beads
 
 ![Ferrite beads](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/ferrites.png)
