@@ -12,7 +12,7 @@ FTDI draws.
 
 ## What a part looks like
 
-`FT232HL-REEL` from `FTDI_USB`: supplies, USB and EEPROM on the left, VPHY and VPLL on top for their filters, ADBUS and ACBUS on the right. All VCCIO and all GND
+`FT232HL-REEL` from `FTDI_USB`: supplies, USB and EEPROM on the left, VPHY and VPLL on top for their filters, ADBUS and ACBUS on the right. The block diagram inside follows figure 2.1 of the datasheet. All VCCIO and all GND
 pins are stacked. The names are those of the datasheet's tables; its figures call pins 1, 2 and 38 XCSI, XCSO and VCCCORE.
 
 ## Where the data comes from
@@ -37,3 +37,4 @@ python parts/usb/ftdi/make_models.py    # needs cadquery-ocp
 - **VBUS of more than 5.5 V:** the chip can't run from it, and FTDI's 39 kOhm from VBUS to ACBUS7 isn't enough protection either.
 - **3.3 V at VREGIN** needs revision C of the chip (table 5.2, note 1).
 - **Packages:** the overall sizes have no tolerance in the datasheet; +-0.2 mm (LQFP) and +-0.1 mm (QFN) were assumed.
+- **Thermal vias:** the FT232HQ footprint has none. Place your own under the pad.

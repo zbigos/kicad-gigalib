@@ -19,8 +19,10 @@ GRID = 2.54
 
 
 # ------------------------------------------------------------------ symbols --
-def base_symbol(name: str, pins: list, half: float, keywords: str, filters: str = "", text_x: float | None = None) -> tuple[str, tuple]:
-    """The symbol and the places of its reference, value and spec. text_x: where they start, if pins on top are in the way."""
+def base_symbol(name: str, pins: list, half: float, keywords: str, filters: str = "", text_x: float | None = None,
+                art: str = "") -> tuple[str, tuple]:
+    """The symbol and the places of its reference, value and spec. text_x: where they start, if pins on top are in the way.
+    art: graphics inside the body."""
     P = g.symbol_property
     rows = max(at for *_, side, at in pins if side in "LR")
     top, bottom = GRID, -GRID * (rows + (3 if any(p[3] == "B" for p in pins) else 1))
@@ -37,7 +39,7 @@ def base_symbol(name: str, pins: list, half: float, keywords: str, filters: str 
             + P("Footprint", "", 0, 0) + P("Datasheet", "~", 0, 0) + P("Description", "", 0, 0)
             + P("Spec", "", x, texts[2], hidden=False) + P("ki_keywords", keywords, 0, 0) + P("ki_fp_filters", filters, 0, 0)
             + f"\t\t(symbol {g.q(name + '_0_1')}\n\t\t\t(rectangle (start {g.f(-half)} {g.f(top)}) (end {g.f(half)} {g.f(bottom)})\n"
-            "\t\t\t\t(stroke (width 0.254) (type default)) (fill (type background)))\n\t\t)\n"
+            f"\t\t\t\t(stroke (width 0.254) (type default)) (fill (type background)))\n{art}\t\t)\n"
             f"\t\t(symbol {g.q(name + '_1_1')}\n{out}\t\t)\n\t)\n"), (x, *texts)
 
 

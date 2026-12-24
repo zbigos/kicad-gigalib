@@ -17,7 +17,7 @@ stacked, pin 33 (the thermal pad) is in the GND stack.
 | What | Source |
 |---|---|
 | Pins, limits | `datasheets/tps25730.pdf`, SLVSGP9, October 2023: table 5-2, p. 7 and 9 |
-| Land pattern, stencil, vias | drawing RSM0032B 4219108/B in the same file, p. 68 to 70 |
+| Land pattern, stencil | drawing RSM0032B 4219108/B in the same file, p. 68 to 70 |
 | Status | the file's package addendum of 6 February 2026: active. DigiKey, 2026-12-24: active, 6,349 in stock |
 
 ## How it is generated
@@ -33,3 +33,4 @@ Shared with FTDI and the EEPROMs: `common/ic.py`.
 
 - **The TPS25730D** has the switch inside and other pins. It is not in this library.
 - **3D model drawn from the outline**, not TI's own.
+- **Thermal vias:** the footprint has none. Place your own under the pad; TI draws five of 0.2 mm.
