@@ -18,7 +18,7 @@ and 3D model filled in.
 | [Ferrite beads](parts/ferrites/murata/) | Murata | High-current BLM15PX, BLM18S, BLM21S, BLM31K/S, BLM41PG, BLE32P/S; 12 to 1000 Ohm, up to 20 A; 0402 to 1806 | 140 | 10 |
 | [LDOs](parts/ldo/ti/) | Texas Instruments | TPS7A20, TLV767, TLV1117, LM1117, LM3480; negative: TPS7A30, TPS7A33, TPS723, LM2991 | 225 | 17 |
 | [MOSFETs](parts/mosfets/infineon/) | Infineon | OptiMOS, SIPMOS and small signal; P-channel 20 to 250 V, N-channel 15 to 75 V, industrial and automotive; SOT-323 to D2PAK | 442 | 42 |
-| [MOSFETs](parts/mosfets/nexperia/) | Nexperia | Single transistors, DFN0603 to LFPAK88; N-channel 12 to 200 V, P-channel 12 to 100 V | 322 | 15 |
+| [MOSFETs](parts/mosfets/nexperia/) | Nexperia | Single transistors, DFN0603 to CCPAK1212; N-channel 12 to 200 V, P-channel 12 to 150 V | 435 | 23 |
 | [Crystals](parts/crystals/abracon/) | Abracon | ABM8, ABM81, ABM82 (3.2 x 2.5 mm) and ABM10 (2.5 x 2.0 mm); 12 to 114.285 MHz | 258 | 5 |
 | [Oscillators](parts/oscillators/abracon/) | Abracon | CMOS: ASE, ASD, MEMS ASDMB, ASEMB, ASFLMB; ClearClock LVPECL / LVDS / HCSL: AK1B to AX7; 1.544 to 712.52 MHz | 662 | 12 |
 | [SPI NOR flash](parts/flash/winbond/) | Winbond | W25Q..JV (3.3 V) and W25Q..JW (1.8 V); 16 to 128 Mbit, 8-pin | 61 | 9 |
