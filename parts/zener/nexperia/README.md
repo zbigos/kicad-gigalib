@@ -12,8 +12,9 @@ which is a forward-voltage stabistor rather than a Zener.
 | `Nexperia_Zener_SOD80` | 74, MiniMelf |
 | `Nexperia_Zener_SOT` | 973, leaded SOT packages |
 
-Ratings are from Nexperia's Zener product table, which has no status column, so nothing was filtered by status. Every
-minimum and maximum voltage was looked up in the part's own datasheet. Where they differ, the datasheet's figure is used:
+Ratings are from Nexperia's Zener product table, which has no status column, so nothing was filtered by status. A script
+searched each part's datasheet (often shared by a family) for its minimum and maximum voltage as a pair; it did not match
+them row by row. Where they differ, the datasheet's figure is used:
 
 | Part (and its `-Q` twin where it has one) | Table | Datasheet |
 |---|---|---|
