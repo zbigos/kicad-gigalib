@@ -276,6 +276,15 @@ rows = [
   ],
 ]
 
+[murata_inductors]
+gap = 1
+margin = 1.2
+rows = [
+  ["L_Murata_LQH66S_2525_T4.7", "L_Murata_LQH55D_2220_T4.7", "L_Murata_LQH5BP_2020_T4", "L_Murata_LQH44N_1515_T4.3"],
+  ["L_Murata_LQH43N_1812_T2.6", "L_Murata_LQH43P_1812_T2.6", "L_Murata_LQH5BP_2020_T2", "L_Murata_LQH44P_1515_T1.65"],
+  ["L_Murata_LQH32_1210_T2", "L_Murata_LQH32P_1210_T1.55", "L_Murata_LQH3NP_1212_T1.4", "L_Murata_LQH2HN_1008_T0.9", "L_Murata_LQH2HP_1008_T0.55", "L_Murata_LQH2MC_0806_T0.9"],
+]
+
 [ferrites]
 gap = 0.9
 margin = 1
