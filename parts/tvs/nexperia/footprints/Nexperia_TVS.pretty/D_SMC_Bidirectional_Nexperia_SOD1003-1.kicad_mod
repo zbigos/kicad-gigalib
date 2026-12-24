@@ -6,7 +6,7 @@
 	(descr "Nexperia SOD1003-1, SMC, bidirectional TVS diode, Nexperia's recommended reflow footprint")
 	(tags "Nexperia TVS diode SMC")
 	(attr smd)
-	(property "Reference" "REF**" (at 0 -4.045 0) (layer "F.SilkS") (uuid "4d3cc514-65db-51c5-87a4-8b08ec904bcd")
+	(property "Reference" "REF**" (at 0 -4.525 0) (layer "F.SilkS") (uuid "4d3cc514-65db-51c5-87a4-8b08ec904bcd")
 		(effects (font (size 1 1) (thickness 0.15))))
 	(property "Value" "D_SMC_Bidirectional_Nexperia_SOD1003-1" (at 0 4.045 0) (layer "F.Fab") (uuid "623904dc-b340-57fa-813a-29e98b7aeba0")
 		(effects (font (size 1 1) (thickness 0.15))))

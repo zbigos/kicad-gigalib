@@ -6,7 +6,7 @@
 	(descr "Nexperia SOD1610-1, DFN1610-2, TVS diode, Nexperia's recommended reflow footprint")
 	(tags "Nexperia TVS diode DFN1610-2")
 	(attr smd)
-	(property "Reference" "REF**" (at 0 -1.65 0) (layer "F.SilkS") (uuid "cd7622f5-53dd-5e0f-a768-577f0f1b64a3")
+	(property "Reference" "REF**" (at 0 -1.68 0) (layer "F.SilkS") (uuid "cd7622f5-53dd-5e0f-a768-577f0f1b64a3")
 		(effects (font (size 1 1) (thickness 0.15))))
 	(property "Value" "D_DFN1610-2_Nexperia_SOD1610-1" (at 0 1.65 0) (layer "F.Fab") (uuid "37b441b9-7ed6-5836-bdb6-c1dcebefc200")
 		(effects (font (size 1 1) (thickness 0.15))))
