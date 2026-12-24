@@ -32,6 +32,7 @@ LIB = "TI_ADC"
 FPLIB = "TI_ADC_Packages"
 G = 2.54
 AW, DW = 31.75, 31.75            # half widths of the analog and the digital unit
+AX1 = 48.26                        # right edge of the analog unit, wider for the digital bus
 TOP = 66.04                      # units share the top edge, so the shared fields fit both
 CH1, CH_PITCH = TOP - 15.24, 10.16                 # IN1P; INxN is two grid steps below INxP
 THIN = 0.1524
@@ -87,7 +88,7 @@ def row_y(r: float) -> float:
 
 
 def units(channels: int) -> list:
-    """The two units as (half width, bottom, pins); a pin is (number, name, type, x, y, rotation)."""
+    """The two units as (left edge, right edge, bottom, pins); a pin is (number, name, type, x, y, rotation)."""
     a, d = [], []
     bottom = TOP - 129.54
 
@@ -110,11 +111,10 @@ def units(channels: int) -> list:
     for dy, num, name, typ in ((-3, 17, "SRB1", B), (-4, 18, "SRB2", B), (-5, 62, "BIASIN", I),
                                (-8, 61, "BIASINV", B), (-10, 60, "BIASREF", I)):
         left(a, AW, y + dy * G, num, name, typ)
-    right(a, AW, y - 9 * G, 63, "BIASOUT", O)
-    for i, p in enumerate(((28, "VCAP1", PV), (30, "VCAP2", PV), (55, "VCAP3", PV), (26, "VCAP4", PV),
-                           None, (24, "VREFP", B), (25, "VREFN", I))):
-        if p:
-            right(a, AW, CH1 - i * G, *p)
+    right(a, AX1, y - 9 * G, 63, "BIASOUT", O)
+    for i, (num, name) in enumerate(((28, "VCAP1"), (30, "VCAP2"), (55, "VCAP3"), (26, "VCAP4"))):
+        right(a, AX1, CH1 - i * 10 * G, num, name, PV)
+    row(a, TOP + G, 270, 6 * G, [(24, "VREFP", B), (25, "VREFN", I)])
     row(a, TOP + G, 270, -3 * G, [(19, "AVDD", PW), (21, "AVDD", PW), (22, "AVDD", PW), (56, "AVDD", PW),
                                   (59, "AVDD", PW), (54, "AVDD1", PW)])
     row(a, bottom - G, 90, -3 * G, [(20, "AVSS", PW), (23, "AVSS", PW), (32, "AVSS", PW), (57, "AVSS", PW),
@@ -131,7 +131,7 @@ def units(channels: int) -> list:
     dbot = row_y(18) - 3 * G
     row(d, TOP + G, 270, -G, [(48, "DVDD", PW), (50, "DVDD", PW)])
     row(d, dbot - G, 90, -G, [(33, "DGND", PW), (49, "DGND", PW), (51, "DGND", PW)])
-    return [(AW, bottom, a), (DW, dbot, d)]
+    return [(-AW, AX1, bottom, a), (-DW, DW, dbot, d)]
 
 
 # ------------------------------------------------- drawing inside the analog unit
@@ -204,6 +204,22 @@ def analog_drawing(channels: int) -> str:
         out += [poly((adc, ym), (adc + 2.54, ym + 3.81), (adc + 10.16, ym + 3.81), (adc + 10.16, ym - 3.81),
                      (adc + 2.54, ym - 3.81), (adc, ym), w=0.254),
                 text(f"ADC{ch}", adc + 5.842, ym)]
+    # every ADC puts its 24-bit result on a bus to the digital unit
+    mids = [channel_y(ch) - G for ch in range(1, channels + 1)]
+    out_x, bus_x, box_x = adc + 10.16, adc + 13.97, adc + 17.78
+    mid = round((mids[0] + mids[-1]) / 2, 4)
+    for ym in mids:
+        out += [poly((out_x, ym), (bus_x, ym), w=0.508), dot(bus_x, ym),
+                poly((out_x + 1.4, ym - 0.6), (out_x + 2.4, ym + 0.6)), text("24", out_x + 1.9, ym + 1.4, 0.9)]
+    out += [poly((bus_x, mids[0]), (bus_x, mids[-1]), w=0.508),
+            poly((bus_x, mid), (box_x, mid), w=0.508), arrow((box_x, mid), "r"),
+            block(box_x, mid - 12.7, box_x + 8.89, mid + 12.7, "Digital")]
+    # VREFP and VREFN come in from the top and run down through the ADC stack
+    for x in (6 * G, 7 * G):
+        above = TOP - 8.89                             # just below the pin names
+        for ym in mids:
+            out += [poly((x, above), (x, ym + 3.81)), arrow((x, ym + 3.81), "d")]
+            above = ym - 3.81
     # SRB1, SRB2 and BIASIN enter the multiplexer from below
     out += [poly((x0 + 6.35, srb1_y), (srb1, srb1_y), (srb1, channel_y(1) - 3 * G)),
             poly((x0 + 6.35, srb2_y), (srb2, srb2_y), (srb2, channel_y(1) - G)),
@@ -214,7 +230,7 @@ def analog_drawing(channels: int) -> str:
     out += [poly((bus, channel_y(1) - G + 2.54), (bus, join_y), (node, join_y), (node, inv_y)), dot(node, inv_y),
             poly((x0 + 10.16, inv_y), (amp, inv_y)), poly((x0 + 10.16, ref_y), (amp, ref_y)),
             poly((amp, ay + 3.81), (amp + 7.62, ay), (amp, ay - 3.81), (amp, ay + 3.81), w=0.254),
-            poly((amp + 7.62, ay), (AW - 11.43, ay)),
+            poly((amp + 7.62, ay), (AX1 - 11.43, ay)),
             text("-", amp + 1.27, inv_y), text("+", amp + 1.27, ref_y), text("BIAS", amp + 3.81, ay, 1.016)]
     return "".join(out)
 
@@ -283,9 +299,9 @@ def base_symbol(name: str, channels: int) -> str:
            g.symbol_property("Datasheet", "~", 0, 0),
            g.symbol_property("Description", "EEG / biopotential ADC", 0, 0),
            g.symbol_property("ki_fp_filters", "TQFP*64*PAG*", 0, 0)]
-    for u, (hw, bot, pins) in enumerate(units(channels), 1):
+    for u, (x0, x1, bot, pins) in enumerate(units(channels), 1):
         out.append(f"\t\t(symbol {g.q(f'{name}_{u}_1')}\n"
-                   f"\t\t\t(rectangle (start {g.f(-hw)} {g.f(TOP)}) (end {g.f(hw)} {g.f(bot)})\n"
+                   f"\t\t\t(rectangle (start {g.f(x0)} {g.f(TOP)}) (end {g.f(x1)} {g.f(bot)})\n"
                    "\t\t\t\t(stroke (width 0.254) (type default)) (fill (type background)))\n")
         if u == 1:
             out += [text("Analog", 0, TOP - 11.43), analog_drawing(channels)]
@@ -298,7 +314,7 @@ def base_symbol(name: str, channels: int) -> str:
 
 def part_symbol(mpn: str, channels: int, d: dict, fp: str) -> str:
     P = g.symbol_property
-    pins = sorted((p[:3] for _, _, unit in units(channels) for p in unit), key=lambda p: p[0])
+    pins = sorted((p[:3] for *_, unit in units(channels) for p in unit), key=lambda p: p[0])
     reel = "PAGR" in mpn
     fields = [("Manufacturer", "Texas Instruments"), ("MPN", mpn), ("Function", "EEG / biopotential ADC"),
               ("Pinout", " ".join(f"{n}:{nm.strip('~{}')}" for n, nm, _ in pins)),
