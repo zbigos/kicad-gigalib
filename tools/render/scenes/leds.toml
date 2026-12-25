@@ -1,0 +1,40 @@
+gap = 0.8
+margin = 0.8
+rows = [
+  [
+    "D_Wurth_1206_Red",
+    "D_Wurth_1206_SuperRed",
+    "D_Wurth_1206_Amber",
+    "D_Wurth_1206_Yellow",
+    "D_Wurth_1206_BrightGreen",
+    "D_Wurth_1206_Green",
+    "D_Wurth_1206_Blue",
+  ],
+  [
+    "D_Wurth_0805_Red",
+    "D_Wurth_0805_SuperRed",
+    "D_Wurth_0805_Amber",
+    "D_Wurth_0805_Yellow",
+    "D_Wurth_0805_BrightGreen",
+    "D_Wurth_0805_Green",
+    "D_Wurth_0805_Blue",
+  ],
+  [
+    "D_Wurth_0603_Red",
+    "D_Wurth_0603_SuperRed",
+    "D_Wurth_0603_Amber",
+    "D_Wurth_0603_Yellow",
+    "D_Wurth_0603_BrightGreen",
+    "D_Wurth_0603_Green",
+    "D_Wurth_0603_Blue",
+  ],
+  [
+    "D_Wurth_0402_Red",
+    "D_Wurth_0402_SuperRed",
+    "D_Wurth_0402_Amber",
+    "D_Wurth_0402_Yellow",
+    "D_Wurth_0402_BrightGreen",
+    "D_Wurth_0402_Green",
+    "D_Wurth_0402_Blue",
+  ],
+]

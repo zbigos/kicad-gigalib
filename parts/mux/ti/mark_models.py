@@ -15,4 +15,4 @@ sys.path.insert(0, str(HERE.parents[2]))
 from common import ic_mark  # noqa: E402
 
 if __name__ == "__main__":
-    ic_mark.main(HERE)
+    ic_mark.main(HERE, "MUX")

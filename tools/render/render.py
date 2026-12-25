@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Draw the pictures in docs/renders: parts in rows on a board, transparent background.
 
-What each picture shows is in scenes.toml next to this file. See docs/rendering.md.
+What each picture shows is in scenes/<name>.toml next to this file. See docs/rendering.md.
 
     pip install cadquery-ocp shapely numpy pillow numba
     python tools/render/render.py ldos all        # these pictures
@@ -566,7 +566,7 @@ def render(scene: dict, dst: Path) -> None:
 
 
 def main() -> None:
-    scenes = tomllib.loads((HERE / "scenes.toml").read_text(encoding="utf-8"))
+    scenes = {p.stem: tomllib.loads(p.read_text(encoding="utf-8")) for p in sorted((HERE / "scenes").glob("*.toml"))}
     ap = argparse.ArgumentParser(description="Draw the pictures in docs/renders.")
     ap.add_argument("names", nargs="*", help="pictures to draw (default: all of them)")
     ap.add_argument("--out", type=Path, default=REPO / "docs" / "renders")
@@ -577,7 +577,7 @@ def main() -> None:
         return
     for name in args.names:
         if name not in scenes:
-            ap.error(f"no [{name}] in scenes.toml; there are: {', '.join(scenes)}")
+            ap.error(f"no scenes/{name}.toml; there are: {', '.join(scenes)}")
     WORK.mkdir(exist_ok=True)
     args.out.mkdir(parents=True, exist_ok=True)
     quiet()

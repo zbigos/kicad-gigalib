@@ -1,0 +1,8 @@
+gap = 1.0
+margin = 1.0
+rows = [
+  ["D_CFP3_Nexperia_SOD123W", "D_MiniMelf_Nexperia_SOD80C", "D_SC-73_Nexperia_SOT223", "D_SOD123F_Nexperia_SOD123F", "D_SOD123_Nexperia_SOD123", "D_SOT89_Nexperia_SOT89"],
+  ["D_SC-79_Nexperia_SOD523", "D_SC-90_Nexperia_SOD323F", "D_SOD323_Nexperia_SOD323", "D_SOD323_Nexperia_SOD323_Bidirectional"],
+  ["D_SC-70_Nexperia_SOT323", "D_SOT23_Nexperia_SOT23", "D_SOT663_Nexperia_SOT663"],
+  ["D_DFN1006-2_Nexperia_SOD882", "D_DFN1006BD-2_Nexperia_SOD882BD", "D_DFN1006D-2_Nexperia_SOD882D"],
+]

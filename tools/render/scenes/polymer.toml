@@ -1,0 +1,27 @@
+gap = 1.6
+margin = 1.6
+rows = [
+  [
+    "CP_Panasonic_SPCap_7343-1.9-3T @ EEFLX0D471R4",
+    "CP_Panasonic_SPCap_7343-1.0-3T @ EEFLR0E181R4",
+    "CP_Panasonic_SPCap_7343-2.8 @ EEFGY0E681R",
+    "CP_Panasonic_SPCap_7343-1.9 @ EEFSX0D331E4",
+  ],
+  [
+    "CP_Panasonic_SPCap_7343-1.9 @ EEFKX0E331RE",
+    "CP_Panasonic_SPCap_7343-1.0 @ EEFSR0E181R4",
+    "CP_Panasonic_POSCAP_D4 @ 2R5TPE1500MF",
+    "CP_Panasonic_POSCAP_D2 @ 10TPC100MT",
+  ],
+  [
+    "CP_Panasonic_POSCAP_D15 @ 20TQC47MYFT",
+    "CP_Panasonic_POSCAP_D3L @ 4TPE470MCL",
+    "CP_Panasonic_POSCAP_D2E @ 6TPE150MI",
+    "CP_Panasonic_POSCAP_D2S @ 35TQS68ME2",
+  ],
+  [
+    "CP_Panasonic_POSCAP_D15S @ 35TQT56M",
+    "CP_Panasonic_POSCAP_B2 @ ETCE330M9GB",
+    "CP_Panasonic_POSCAP_B1S @ 4TPS220MUD",
+  ],
+]
