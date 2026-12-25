@@ -1,0 +1,30 @@
+gap = 2.2
+margin = 2
+rows = [
+  [
+    "CP_Panasonic_D18x16.5 @ EEVTG1A332M",
+    "CP_Panasonic_D16x16.5 @ EEVFK1C332M",
+  ],
+  [
+    "CP_Panasonic_D16x16.5_AntiVibration @ EEEFK1H561AV",
+    "CP_Panasonic_D12.5x13.5_AntiVibration @ EEEFK1J221AV",
+    "CP_Panasonic_Hybrid_D10x12.5 @ EEHZU1E471P",
+  ],
+  [
+    "CP_Panasonic_D10x10.2 @ EEEFK1C681P",
+    "CP_Panasonic_Hybrid_D10x16.5_AntiVibration @ EEHZS1H271UV",
+    "CP_Panasonic_D8x10.2 @ EEEFK1V101P",
+    "CP_Panasonic_D8x10.2_AntiVibration @ EEEFN0J681V",
+  ],
+  [
+    "CP_Panasonic_D8x6.2 @ EEEFK1E101AP",
+    "CP_Panasonic_D6.3x5.8_AntiVibration @ EEEFK1C680AV",
+    "CP_Panasonic_Hybrid_D6.3x7.7 @ EEHZA1E101XP",
+    "CP_Panasonic_D6.3x7.7 @ EEEFKV680XAP",
+    "CP_Panasonic_Hybrid_D5x5.8 @ EEHZC1V220R",
+    "CP_Panasonic_D4x5.8 @ EEEFK0J220R",
+  ],
+  [
+    "CP_Panasonic_D4x5.8 @ EEEFK0J220R",
+  ],
+]

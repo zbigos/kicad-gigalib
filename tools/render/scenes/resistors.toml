@@ -1,0 +1,43 @@
+gap = 0.9
+margin = 1
+rows = [
+  [
+    "R_Panasonic_ERJ-1225-WT @ ERJA1BJ1R6U",
+    "R_Panasonic_ERJ-2512 @ ERJU1TD45R3U",
+    "R_Panasonic_ERJ-2512 @ ERJU1TF7501U",
+  ],
+  [
+    "R_Panasonic_ERJ-1020-WT @ ERJB1AJ101U",
+    "R_Panasonic_ERJ-1812 @ ERJU12D42R2U",
+    "R_Panasonic_ERJ-2010 @ ERJU1DD7321U",
+  ],
+  [
+    "R_Panasonic_ERJ-1210 @ ERJU14D4701U",
+    "R_Panasonic_ERJ-1206-BW",
+    "R_Panasonic_ERJ-0612-WT @ ERJB2BF4R3V",
+    "R_Panasonic_ERJ-1206-CW-B",
+  ],
+  [
+    "R_Panasonic_ERJ-1206 @ ERJU08D4751V",
+    "R_Panasonic_ERJ-1206 @ ERJU08F18R7V",
+    "R_Panasonic_ERJ-0805-CW-A",
+    "R_Panasonic_ERJ-0805-LW",
+  ],
+  [
+    "R_Panasonic_ERJ-0508-WT @ ERJB3BF1R3V",
+    "R_Panasonic_ERJ-0805 @ ERJ6ENF2701V",
+    "R_Panasonic_ERJ-0805 @ ERJ6RQG3R3V",
+    "R_Panasonic_ERJ-0603-BW",
+    "R_Panasonic_ERJ-0603",
+    "R_Panasonic_ERJ-0603",
+  ],
+  [
+    "R_Panasonic_ERJ-0402",
+    "R_Panasonic_ERJ-0402",
+    "R_Panasonic_ERJ-0402-LW",
+    "R_Panasonic_ERJ-0201",
+    "R_Panasonic_ERJ-0201",
+    "R_Panasonic_ERJ-01005",
+    "R_Panasonic_ERJ-01005",
+  ],
+]

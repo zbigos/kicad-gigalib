@@ -20,13 +20,12 @@ INK = (0.86, 0.86, 0.84)                # as on the flash
 DOT = (0.32, 0.32, 0.32)                # the pin 1 dot of our IC models
 LENGTH, HEIGHT = 0.86, 0.72             # share of the top that the lettering may take
 SMALL = 0.62                            # second line, of the first one's letter height at most
-WHAT = {"TI_ADC": "EEG ADC", "TI_Mux": "MUX", "TI_Clock": "CLK BUF", "TI_Logic": "BUFFER", "TI_VTT": "DDR VTT", "Diodes_Buck": "BUCK",
-        "Micron_DDR3": "DDR3L"}
 FULL = re.compile(r"OPA\d+|TLV900\d|LMK1C\d{4}|REF\d{4}")      # the series alone doesn't say which one it is
 
 
-def lines_of(lib: str, part: dict[str, str]) -> list[str]:
-    """The two lines for one part of a symbol library, from its fields."""
+def lines_of(what: str, lib: str, part: dict[str, str]) -> list[str]:
+    """The two lines for one part of a symbol library, from its fields. what: the family's second line, unless
+    it depends on the part (LDOs, op amps, references)."""
     name, spec = part["Series"], part["Spec"].split()
     if m := FULL.match(part["MPN"]):
         name = m[0]
@@ -36,8 +35,8 @@ def lines_of(lib: str, part: dict[str, str]) -> list[str]:
         what = "OP AMP" if spec[0] == "Single" else f"{spec[0].upper()} OP AMP"
     elif lib == "TI_Reference":
         what = f"{spec[0]} REF"
-    else:
-        what = WHAT[lib]
+    elif not what:
+        raise ValueError(f"{lib}: its mark_models.py must pass what the chip is to ic_mark.main")
     return [name, what]
 
 
@@ -71,8 +70,8 @@ def lettering(solids: list[tuple], lines: list[str]) -> list[tuple]:
     return out
 
 
-def main(here: Path) -> None:
-    """The command line of a family's mark_models.py."""
+def main(here: Path, what: str = "") -> None:
+    """The command line of a family's mark_models.py. what: the second line, such as "MUX"."""
     parts, models = {}, {p.stem: p for p in here.glob("3dmodels/*/*.step") if not p.stem.endswith("_solder")}
     for lib in sorted(here.glob("symbols/*.kicad_sym")):
         for part in read_symbols(lib)[1]:
@@ -81,6 +80,6 @@ def main(here: Path) -> None:
 
     def mark(mpn: str, dst: Path) -> None:
         solids = read(models[footprints[mpn]])
-        write(solids + lettering(solids, lines_of(*parts[mpn])), dst, mpn)
+        write(solids + lettering(solids, lines_of(what, *parts[mpn])), dst, mpn)
 
     run("IC", footprints, mark)

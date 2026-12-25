@@ -1,0 +1,6 @@
+gap = 1.5
+margin = 1.2
+rows = [
+  ["PDIP-8-300mil_Microchip_P", "SOIC-8-150mil_Microchip_SN", "TSSOP-8-4.4x3_Microchip_ST"],
+  ["MSOP-8-3x3_Microchip_MS", "SOT-23-6_Microchip_OT", "DFN-8-2x3x0.9_Microchip_MC", "TDFN-8-2x3x0.75_Microchip_MNY"],
+]
