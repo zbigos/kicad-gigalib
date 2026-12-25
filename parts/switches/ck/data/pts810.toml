@@ -1,0 +1,56 @@
+# Everything here is from datasheets/pts810.pdf (revised VL 02/02/26).
+datasheet = "https://ckswitches.com/media/1476/pts810.pdf"   # the publisher's copy of the series datasheet
+
+[common]                          # page 1
+length = 4.2
+width = 3.2
+height = 2.5                      # +0.2 / -0.1
+voltage = 16                      # V DC
+current = 0.05                    # A DC
+contact_resistance = 0.5          # Ohm max
+bounce = 10                       # ms max
+temperature = "-40 to 85 C"
+
+[land]                            # page 1, recommended PCB layout
+span_outer = 5.2                  # across the pads in X
+gap_x = 3.1
+span_y = 2.8                      # across the pads in Y
+gap_y = 1.5
+
+# Page 3, mechanical characteristics. All four are "available for ordering".
+# force (N) and tolerance, life (operations), travel (mm), actuator colour, Littelfuse number
+[[part]]
+code = "M"
+force = 1.6
+force_tol = 0.5
+life = 150000
+travel = 0.15
+colour = "Gray"
+littelfuse = "Y97LT25B2DBFP"
+
+[[part]]
+code = "K"
+force = 2.6
+force_tol = 0.7
+life = 50000
+travel = 0.15
+colour = "White"
+littelfuse = "Y97LT25B5DBFP"
+
+[[part]]
+code = "G"
+force = 4.0
+force_tol = 1.0
+life = 100000
+travel = 0.2
+colour = "Blue"
+littelfuse = "Y97LT25B8DBFP"
+
+[[part]]
+code = "S"
+force = 6.0
+force_tol = 1.5
+life = 150000
+travel = 0.2
+colour = "Gray"
+littelfuse = "Y97LT25BADBFP"

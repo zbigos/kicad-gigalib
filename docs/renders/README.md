@@ -105,3 +105,7 @@
 ## Every family on one board
 
 ![Parts from every family on one board](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/all.png)
+
+## Tactile switches
+
+![Tactile switches](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/switches.png)
