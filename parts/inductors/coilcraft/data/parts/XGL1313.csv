@@ -1,0 +1,13 @@
+# XGL1313 - Coilcraft https://www.coilcraft.com/pdfs/xgl1313.pdf, Document 1730-1 rev 02/19/26 (11 values); isat_A = Isat at 20 % inductance drop
+mpn,inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+XGL1313-152MED,1.5,1.0,1.2,48.7,39.0,30
+XGL1313-222MED,2.2,1.4,1.6,45.1,33.5,25
+XGL1313-332MED,3.3,2.0,2.3,39.7,29.0,20
+XGL1313-472MED,4.7,2.5,2.8,36.7,25.0,16
+XGL1313-682MED,6.8,3.8,4.3,31.0,19.5,13
+XGL1313-822MED,8.2,4.4,5.2,28.7,18.2,12
+XGL1313-103MED,10,5.5,6.3,26.0,17.0,10
+XGL1313-153MED,15,8.0,9.2,21.3,13.0,8.1
+XGL1313-223MED,22,11.6,13.3,17.2,11.5,7.1
+XGL1313-333MED,33,18.3,20.7,12.6,8.5,5.8
+XGL1313-473MED,47,26.5,30.0,9.1,7.3,5.0

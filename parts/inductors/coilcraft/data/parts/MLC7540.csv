@@ -1,0 +1,5 @@
+# MLC7540 - Coilcraft https://www.coilcraft.com/en-us/files/datasheet/MLC75xx, Doc 920-1 rev 04/11/23 (3 values)
+mpn,inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+MLC7540-102MEC,1,4.42,5,18.2,11.3,81
+MLC7540-142MEC,1.4,7.1,8,14.1,11,76
+MLC7540-222MEC,2.17,11.7,13,11.3,8.3,65

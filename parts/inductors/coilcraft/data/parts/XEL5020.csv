@@ -1,0 +1,8 @@
+# XEL5020 - Coilcraft https://www.coilcraft.com/pdfs/xel5020.pdf, Document 1402-1 rev 02/23/26 (6 values); isat_A = Isat at 30 % inductance drop
+mpn,inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+XEL5020-101MEC,0.1,1.90,2.20,25.0,39.0,209
+XEL5020-221MEC,0.22,3.50,4.05,21.0,28.0,129
+XEL5020-381MEC,0.38,4.80,5.50,15.0,22.0,89
+XEL5020-681MEC,0.68,8.90,10.25,12.0,16.3,65
+XEL5020-901MEC,0.9,10.90,12.53,10.0,13.9,57
+XEL5020-102MEC,1,12.60,14.50,9.6,12.4,53

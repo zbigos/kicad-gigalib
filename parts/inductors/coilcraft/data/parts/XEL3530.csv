@@ -1,0 +1,9 @@
+# XEL3530 - Coilcraft https://www.coilcraft.com/pdfs/xel3530.pdf, Document 1341-1 rev 06/25/26 (7 values); isat_A = Isat at 20 % inductance drop
+mpn,inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+XEL3530-231MEC,0.23,4.20,4.85,17.2,7.8,211
+XEL3530-301MEC,0.3,5.20,6.00,15.3,7.0,173
+XEL3530-401MEC,0.4,6.10,7.10,12.7,6.2,149
+XEL3530-501MEC,0.5,7.20,8.35,11.4,5.8,129
+XEL3530-681MEC,0.68,10.3,11.85,9.2,4.4,110
+XEL3530-901MEC,0.9,12.7,14.6,8.4,4.2,95
+XEL3530-122MEC,1.2,17.8,20.5,6.0,3.8,79

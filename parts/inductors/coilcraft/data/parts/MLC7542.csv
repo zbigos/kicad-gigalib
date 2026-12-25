@@ -1,0 +1,4 @@
+# MLC7542 - Coilcraft https://www.coilcraft.com/en-us/files/datasheet/MLC75xx, Doc 920-1 rev 04/11/23 (2 values)
+mpn,inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+MLC7542-311MEC,0.31,2.3,2.7,23.8,21.9,114
+MLC7542-601MEC,0.6,2.95,3.8,21.9,15.7,96

@@ -1,0 +1,6 @@
+# XEL4014V - Coilcraft https://www.coilcraft.com/pdfs/xel4012v.pdf, Document 1523-1 rev 05/04/26 (4 values); isat_A = Isat at 30 % inductance drop
+mpn,inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+XEL4014V-221MEC,0.22,7.5,9.5,12.0,18.2,150
+XEL4014V-331MEC,0.33,9.9,12.0,9.0,14.6,110
+XEL4014V-561MEC,0.56,16.5,18.4,7.5,11.6,80
+XEL4014V-781MEC,0.78,20.3,22.8,6.5,9.8,70
