@@ -1,0 +1,161 @@
+(kicad_symbol_lib
+	(version 20231120)
+	(generator "gigalib")
+	(generator_version "1.0")
+	(symbol "U_BUCK_AP63356"
+		(pin_names (offset 1.016))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "U_BUCK_AP63356"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "buck step-down regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "U_BUCK_AP63356_0_1"
+			(rectangle (start -10.16 2.54) (end 10.16 -27.94)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "U_BUCK_AP63356_1_1"
+			(pin power_in line (at -12.7 0 0) (length 2.54)
+				(name "VIN" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(pin input line (at -12.7 -7.62 0) (length 2.54)
+				(name "EN" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -12.7 -15.24 0) (length 2.54)
+				(name "COMP" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 12.7 0 180) (length 2.54)
+				(name "BST" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 12.7 -7.62 180) (length 2.54)
+				(name "SW" (effects (font (size 1.27 1.27))))
+				(number "9" (effects (font (size 1.27 1.27)))))
+			(pin input line (at 12.7 -15.24 180) (length 2.54)
+				(name "FB" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+			(pin open_collector line (at 12.7 -20.32 180) (length 2.54)
+				(name "PG" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -30.48 90) (length 2.54)
+				(name "GND" (effects (font (size 1.27 1.27))))
+				(number "8" (effects (font (size 1.27 1.27)))))
+			(pin no_connect line (at -12.7 -20.32 0) (length 2.54) hide
+				(name "NC" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "AP63356DV-7"
+		(extends "U_BUCK_AP63356")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "AP63356DV-7"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Diodes_Buck_Packages:V-DFN3020-13_Diodes_TypeA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP63356-AP63357.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck converter, 3.8 to 32 V in, 0.8 to 31 V out, 3.5 A, 450 kHz, PWM at any load, V-DFN3020-13"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 3.8-32V 3.5A PWM"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "AP63356DV-7"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck converter"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VIN 2:EN 3:FB 4:COMP 5:PG 6:BST 7:NC 8:GND 9:SW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "3.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "32 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "3.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "450 kHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "V-DFN3020-13 (Type A) 2x3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "J4"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "Tape and reel, 3000"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "AP63356"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator Diodes AP63356"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+)

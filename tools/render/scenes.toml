@@ -596,3 +596,8 @@ rows = [
   ["D_SC-70_Nexperia_SOT323", "D_SC-70_Nexperia_SOT323-1", "D_SOT143B_Nexperia_SOT143B", "D_SOT23_Nexperia_SOT23", "D_SOT666_Nexperia_SOT666", "D_TSOP6_Nexperia_SOT457", "D_TSSOP5_Nexperia_SOT353", "D_TSSOP6_Nexperia_SOT363", "D_TSSOP6_Nexperia_SOT363-3"],
   ["D_DFN1006-2_Nexperia_SOD882", "D_DFN1006-3_Nexperia_SOT883", "D_DFN1006BD-2_Nexperia_SOD882BD", "D_DFN1006D-2_Nexperia_SOD882D", "D_DFN1010D-3_Nexperia_SOT1215", "D_DFN1110D-3_Nexperia_SOT8015", "D_DFN1412-6_Nexperia_SOT1268", "D_DFN1412D-3_Nexperia_SOT8009"],
 ]
+
+[buck_converters]
+gap = 1.5
+margin = 1.2
+rows = [["V-DFN3020-13_Diodes_TypeA"]]

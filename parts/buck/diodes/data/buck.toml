@@ -1,0 +1,56 @@
+# Diodes AP63356, datasheet DS41949 Rev. 3-2 (August 2019), datasheets/ap63356.pdf.
+
+manufacturer = "Diodes Incorporated"
+datasheet_url = "https://www.diodes.com/assets/Datasheets/AP63356-AP63357.pdf"
+
+[[parts]]
+mpn = "AP63356DV-7"
+package = "V-DFN3020-13_A"
+series = "AP63356"
+spec = "Buck 3.8-32V 3.5A PWM"
+description = "Synchronous buck converter, 3.8 to 32 V in, 0.8 to 31 V out, 3.5 A, 450 kHz, PWM at any load, V-DFN3020-13"
+function = "Synchronous buck converter"
+vin_min = "3.8 V"                       # recommended conditions, p. 5
+vin_max = "32 V"
+iout = "3.5 A"
+frequency = "450 kHz"
+vref = "0.8 V"
+temperature = "-40 to 125 C (junction)"
+marking = "J4"                          # p. 27
+packing = "Tape and reel, 3000"
+# Pin descriptions, p. 3
+pins = [
+  [["1"], "VIN", "power_in", "L", 0],
+  [["2"], "EN", "input", "L", 3],
+  [["4"], "COMP", "passive", "L", 6],
+  [["6"], "BST", "passive", "R", 0],
+  [["9"], "SW", "power_out", "R", 3],
+  [["3"], "FB", "input", "R", 6],
+  [["5"], "PG", "open_collector", "R", 8],
+  [["8"], "GND", "power_in", "B", 0],
+  [["7"], "NC", "no_connect", "L", 8],
+]
+
+# Package outline and suggested pad layout, p. 28. Seen from the top with pin 1 at the upper left:
+# 1 (VIN), 9 (SW) and 8 (GND) are long pads at the top, 2 to 4 go down the left, 5 to 7 up the right.
+[packages."V-DFN3020-13_A"]
+name = "V-DFN3020-13_Diodes_TypeA"
+title = "V-DFN3020-13 (Type A) 2x3 mm"
+drawing = "V-DFN3020-13 (Type A)"
+land = "Diodes suggested pad layout"
+style = "nolead"
+body = [2.0, 3.0]
+pins = 9
+# [pin, x, y, width, height]: C 0.45, G 0.15, X 0.30, Y 0.60, X1 1.50, Y1 0.80, X2 1.73, Y2 0.40, X3 2.85, Y3 2.30
+lands = [
+  [1, -0.75, -0.675, 0.8, 1.5],
+  [2, -0.85, 0.375, 0.6, 0.3],
+  [3, -0.85, 0.825, 0.6, 0.3],
+  [4, -0.85, 1.275, 0.6, 0.3],
+  [5, 0.85, 1.275, 0.6, 0.3],
+  [6, 0.85, 0.825, 0.6, 0.3],
+  [7, 0.85, 0.375, 0.6, 0.3],
+  [8, 0.75, -0.675, 0.8, 1.5],
+  [9, 0.0, -0.79, 0.4, 1.73],
+]
+z = [0.02, 0.8]                         # A1 typ, A typ

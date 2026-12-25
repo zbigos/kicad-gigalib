@@ -41,6 +41,7 @@ python parts/connectors/te/generate.py
 python parts/connectors/samesky/generate.py
 python parts/usb/ti/generate.py
 python parts/usb/ftdi/generate.py
+python parts/buck/diodes/generate.py
 python parts/eeprom/microchip/generate.py
 python parts/<type>/<vendor>/make_models.py [--force]
 python tools/check_footprints.py [path/to/lib.pretty]

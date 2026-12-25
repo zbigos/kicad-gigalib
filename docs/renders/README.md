@@ -77,3 +77,5 @@
 ## EEPROM
 
 ![EEPROM](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/eeprom.png)
+
+![Buck converters](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/buck_converters.png)
