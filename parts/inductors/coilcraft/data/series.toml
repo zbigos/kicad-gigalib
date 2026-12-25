@@ -8,7 +8,7 @@
 #             else the only one it has. Missing: the datasheet gives one Isat and doesn't say.
 # temp        lowest ambient to highest part temperature, including self-heating
 # Every datasheet claims AEC-Q200. iheat_A is Irms for a 40 C rise. Tolerance is in the part number:
-# K = 10 %, M = 20 %, N = 30 %.
+# J = 5 %, K = 10 %, M = 20 %, N = 30 %.
 #
 # CHECK: XGL4012-330 (0.033 uH): its row has three numbers and no Irms, and they don't fit the Isat columns;
 #        Isat and Iheat are left empty.
@@ -617,5 +617,35 @@ temp = "-40 to +125 C"
 
 [series.MLC7542]
 datasheet = "https://www.coilcraft.com/en-us/files/datasheet/MLC75xx"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.0805PS]
+datasheet = "https://www.coilcraft.com/pdfs/0805ps.pdf"
+isat_drop = 10
+temp = "-40 to +125 C"
+
+[series.1008PS]
+datasheet = "https://www.coilcraft.com/pdfs/1008ps.pdf"
+isat_drop = 20
+temp = "-40 to +145 C"
+
+[series.1812PS]
+datasheet = "https://www.coilcraft.com/pdfs/1812ps.pdf"
+isat_drop = 10
+temp = "-40 to +145 C"
+
+[series.LPS3015]
+datasheet = "https://www.coilcraft.com/pdfs/lps3015.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.LPS4018]
+datasheet = "https://www.coilcraft.com/pdfs/lps4018.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.LPS5030]
+datasheet = "https://www.coilcraft.com/pdfs/lps5030.pdf"
 isat_drop = 20
 temp = "-40 to +125 C"

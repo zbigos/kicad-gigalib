@@ -258,3 +258,24 @@ file = "XFL4012.STEP"
 
 [models.XFL4015]
 file = "XFL4015.STEP"
+
+[models.0805PS]
+file = "0805PS.STEP"
+turn = 90
+
+[models.1008PS]
+file = "1008PS.STEP"
+turn = 90
+
+[models.1812PS]
+file = "1812PS.STEP"
+turn = 90
+
+[models.LPS3015]
+file = "LPS3015.STEP"
+
+[models.LPS4018]
+file = "LPS4018.STEP"
+
+[models.LPS5030]
+file = "LPS5030.STEP"

@@ -30,7 +30,9 @@ from common.inductor import amps, base_name, base_symbol, field_rows, inductance
 MAKER = "Coilcraft"
 LIB = "Coilcraft_Inductors"
 MODELS = f"${{GIGALIB_DIR}}/{HERE.relative_to(REPO).as_posix()}/3dmodels/{LIB}.3dshapes"
-TOLERANCE = {"K": "10%", "M": "20%", "N": "30%"}
+TOLERANCE = {"J": "5%", "K": "10%", "M": "20%", "N": "30%"}
+
+POLY: dict[str, list] = {}      # package: outline of the right pad, where it isn't a rectangle
 
 
 @dataclass(frozen=True)
@@ -50,11 +52,16 @@ class Part:
 
     @property
     def tolerance(self) -> str:
-        return TOLERANCE[re.search(r"-\d{3}([KMN])", self.mpn)[1]]
+        return TOLERANCE[re.search(r"-\d{3}([JKMN])", self.mpn)[1]]
 
 
 def make_package(name: str, p: dict) -> g.Package:
+    p = dict(p)
     pads = tuple(tuple(sorted(d.items())) for d in p.get("pads", []))
+    if "pad_poly" in p:
+        half = p.pop("pad_poly")
+        POLY[name] = [tuple(q) for q in half] + [(x, -y) for x, y in reversed(half)]
+        p["pad_radius"] = 1e-3                          # its corners are sharp
     scale = tuple(p.get("model_scale", (1, 1, 1)))
     pkg = g.Package(name=name, manufacturer=MAKER, **{**p, "pads": pads, "model_scale": scale})
     return replace(pkg, model=f"{pkg.footprint}.step")
@@ -107,7 +114,21 @@ def part_symbol(p: Part) -> str:
     )
 
 
+def poly_pads(poly: list) -> str:
+    """Two pads of this outline, the left one mirrored."""
+    outer, inner, out = poly[0][0], poly[len(poly) // 2 - 1][0], ""
+    mid = (outer + inner) / 2
+    for num, side in (("1", -1), ("2", 1)):
+        pts = " ".join(f"(xy {g.f(side * (x - mid))} {g.f(y)})" for x, y in poly)
+        out += (f"\t(pad \"{num}\" smd custom (at {g.f(side * mid)} 0) (size 0.5 0.5)\n"
+                f"\t\t(layers \"F.Cu\" \"F.Paste\" \"F.Mask\")\n\t\t(options (clearance outline) (anchor rect))\n"
+                f"\t\t(primitives (gr_poly (pts {pts}) (width 0) (fill yes))) (uuid {g.q(g.uid())}))\n")
+    return out
+
+
 def pad_text(pkg: g.Package) -> str:
+    if pkg.name in POLY:
+        return poly_pads(POLY[pkg.name])
     out = ""
     for p in g.pad_list(pkg):
         head = f"\t(pad {g.q(p['num'])} "
@@ -150,7 +171,10 @@ def footprint(pkg: g.Package, series: list[str]) -> str:
           f"\t\t(offset (xyz 0 0 0)) (scale (xyz {' '.join(map(g.f, pkg.model_scale))})) (rotate (xyz 0 0 0)))\n"
         + ")\n"
     )
-    return text if pkg.tht else g.split_paste(g.with_solder(text, MODELS, min(0.2 * pkg.height, 0.5)))
+    # no solder model for the C-shaped pads: it is made from rectangles
+    if pkg.tht or pkg.name in POLY:
+        return text
+    return g.split_paste(g.with_solder(text, MODELS, min(0.2 * pkg.height, 0.5)))
 
 
 def main() -> None:

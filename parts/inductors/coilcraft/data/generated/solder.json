@@ -1,4 +1,76 @@
 {
+ "L_Coilcraft_0805PS": {
+  "lib": "Coilcraft_Inductors.3dshapes",
+  "pads": [
+   [
+    -0.89,
+    0.0,
+    1.02,
+    1.78
+   ],
+   [
+    0.89,
+    0.0,
+    1.02,
+    1.78
+   ]
+  ],
+  "body": [
+   -1.69,
+   -1.5,
+   1.69,
+   1.5
+  ],
+  "h": 0.4
+ },
+ "L_Coilcraft_1008PS": {
+  "lib": "Coilcraft_Inductors.3dshapes",
+  "pads": [
+   [
+    -1.145,
+    0.0,
+    1.02,
+    2.54
+   ],
+   [
+    1.145,
+    0.0,
+    1.02,
+    2.54
+   ]
+  ],
+  "body": [
+   -1.905,
+   -1.89,
+   1.905,
+   1.89
+  ],
+  "h": 0.5
+ },
+ "L_Coilcraft_1812PS": {
+  "lib": "Coilcraft_Inductors.3dshapes",
+  "pads": [
+   [
+    -2.07,
+    0.0,
+    1.14,
+    3.05
+   ],
+   [
+    2.07,
+    0.0,
+    1.14,
+    3.05
+   ]
+  ],
+  "body": [
+   -2.935,
+   -2.49,
+   2.935,
+   2.49
+  ],
+  "h": 0.5
+ },
  "L_Coilcraft_MLC1240": {
   "lib": "Coilcraft_Inductors.3dshapes",
   "pads": [

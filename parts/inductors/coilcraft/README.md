@@ -1,12 +1,14 @@
 # Coilcraft power inductors
 
-1,047 shielded power inductors from 0.033 to 470 uH, all in `Coilcraft_Inductors`.
+1,226 shielded inductors from 0.033 to 4,700 uH, all in `Coilcraft_Inductors`.
 
 | Family | What it is | Footprints |
 |---|---|---|
 | XAL, XEL, XGL, XFL | moulded, SMD, 2 to 17 mm | 77 |
 | XAR | moulded, raised 1.5 mm so that parts fit underneath | 1 |
 | MLC | flat wire in a moulded block, SMD | 15 |
+| PS | wire wound ferrite with a high self-resonance, for filters, SMD, 0805 to 1812 | 3 |
+| LPS | low profile, ferrite, up to 4.7 mH, SMD, 3 to 5 mm | 3 |
 | SER | flat wire on a ferrite core, SMD | 21 |
 | AGP, VER | flat wire, through hole | 5 |
 
@@ -16,9 +18,10 @@ Left out: XFL2010, whose land pattern is in a document we don't have.
 
 `XAL4030-472MEC`: the visible Spec is `4.7uH` and the lower of Isat and Iheat, as for the Vishay parts.
 
-- **Isat at** says what drop in inductance Isat stands for: 20 % where the datasheet has it, else 30 %.
+- **Isat at** says what drop in inductance Isat stands for: 20 % where the datasheet has it, else 30 %,
+  and 10 % for 0805PS and 1812PS.
   SER20xx datasheets don't say, so the field is missing there. Compare parts with care.
-- **Tolerance** is the letter after the value: K = 10 %, M = 20 %, N = 30 %.
+- **Tolerance** is the letter after the value: J = 5 %, K = 10 %, M = 20 %, N = 30 %. 1812PS comes in J and K.
 - Every datasheet claims AEC-Q200.
 - Part numbers are for the 7-inch reel (`C`) where there is one, else 13-inch (`D`).
 
@@ -43,7 +46,9 @@ python parts/inductors/coilcraft/make_models.py <folder>     # missing 3D models
 python parts/inductors/coilcraft/mark_models.py --pcb board.kicad_pcb
 ```
 
-**3D models.** 61 packages use Coilcraft's own models, with these changes:
+**Land patterns.** LPS pads are C-shaped, as drawn in the datasheets. They have no solder model.
+
+**3D models.** 67 packages use Coilcraft's own models, with these changes:
 
 - Their lettering is replaced. The library models say the series; `mark_models.py` prints part number, inductance and
   current.
