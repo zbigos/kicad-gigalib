@@ -79,14 +79,14 @@ def mark(mpn: str, dst: Path) -> None:
     big = 0.11 * width
     small = min(0.055 * width, 0.8 * width * 7 / max(pixels(t)[1] for t in specs))
     heights, gap = [big] + [small] * len(specs), 0.5 * small
-    code = 0.3 * width
-    at = y + (sum(heights) + gap * len(heights) + code) / 2
+    code, inset = 0.24 * width, 0.06 * width          # the inset clears the cap's chamfers
+    at = y1 - 0.17 * width                             # below the pin 1 mark, above the code
     lid = PARTS[mpn].endswith("FFG1156")
     ink = LID_INK if lid else INK
     for line, height in zip([name, *specs], heights):
         solids.append((text_solid(line, x, at - height / 2, top, height, 0.8 * width), ink, {}))
         at -= height + gap
-    solids.append((qr_solid(x, at - code / 2, top, code, not lid), ink, {}))
+    solids.append((qr_solid(x0 + inset + code / 2, y0 + inset + code / 2, top, code, not lid), ink, {}))   # lower left
     write(solids, dst, mpn)
 
 

@@ -40,7 +40,7 @@ supply) have no pin.
   keep the files light, and sit under the footprint's pads.
 
 The library models are blank. `mark_models.py` makes copies with the die name, logic cells, DSP slices, block RAM, GTPs,
-I/O and a QR code (`data/qr.txt`, a link to https://youtu.be/dQw4w9WgXcQ) on top. It is our own marking, not AMD's.
+I/O and a QR code (`data/qr.txt`, a link to https://youtu.be/dQw4w9WgXcQ) on top, the code in the lower left corner. It is our own marking, not AMD's.
 Logic cells, DSP and block RAM are in `data/dies.toml`; GTPs and I/O are counted from the symbol.
 
 ## Check before use
