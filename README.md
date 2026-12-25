@@ -29,6 +29,7 @@ and 3D model filled in.
 | [SPI NOR flash](parts/flash/winbond/) | Winbond | W25Q..JV (3.3 V) and W25Q..JW (1.8 V); 16 to 128 Mbit, 8-pin | 61 | 9 |
 | [Resettable fuses](parts/fuses/littelfuse/) | Littelfuse | 0603L to 2920L PTC: 0.01 to 7 A hold, 6 to 90 V | 136 | 117 |
 | [Power inductors](parts/inductors/abracon/) | Abracon | AOTA-B201610S3R3-101-T, polarized, 3.3 uH; 0806 | 1 | 1 |
+| [Power inductors](parts/inductors/coilcraft/) | Coilcraft | Moulded XAL, XEL, XGL, XFL, XAR; flat wire SER, MLC; through hole AGP, VER; 0.033 to 470 uH | 1,047 | 119 |
 | [Signal and power inductors](parts/inductors/murata/) | Murata | LQH wire wound, shielded and unshielded; 0.12 uH to 10 mH, up to 6 A; 0806 to 2525 | 1,038 | 23 |
 | [Power inductors](parts/inductors/vishay/) | Vishay | IHLP, IHLE (shielded) and IHTH (through hole); 0.047 to 100 uH | 1,480 | 81 |
 | [LDOs](parts/ldo/ti/) | Texas Instruments | TPS7A20, TLV767, TLV1117, LM1117, LM3480; negative: TPS7A30, TPS7A33, TPS723, LM2991 | 225 | 17 |
