@@ -319,6 +319,17 @@ params = [
   { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
 ]
 
+[sdram]
+bases = ["U_SDRAM_"]
+package = "Footprint"
+params = [
+  { name = "Function", field = "Function", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Organization", field = "Organization", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Speed", field = "Speed", unit = "text", rule = "info" },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
+
 [ic]
 bases = ["U_"]
 package = "Footprint"
