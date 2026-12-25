@@ -289,6 +289,16 @@ params = [
   { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
 ]
 
+[logic]
+bases = ["U_LOGIC_"]
+package = "Footprint"
+params = [
+  { name = "Function", field = "Function", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Vin max", field = "Vin max", unit = "V", rule = "min", weight = 2 },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
+
 [analog_mux]
 bases = ["U_MUX_"]
 package = "Footprint"

@@ -1,0 +1,203 @@
+# TI SN74LVC244A, datasheet SCAS414AG (November 1992, revised June 2026), package addendum of 21 October 2026.
+
+manufacturer = "Texas Instruments"
+datasheet_url = "https://www.ti.com/lit/ds/symlink/sn74lvc244a.pdf"
+series = "SN74LVC244A"
+function = "Octal buffer"
+channels = "2x 4"
+output = "3-state"
+vin_min = "1.65 V"                      # VCC, section 5.3
+vin_max = "3.6 V"
+input_max = "5.5 V"                     # at any VCC, section 5.3
+temperature = "-40 to 125 C"
+
+# Table 4-1. The numbers of the DB, DGS, DW, PW and RKS packages, then those of the RWP.
+[pins]
+"~{1OE}" = [1, 20]
+"1A1" = [2, 1]
+"1A2" = [4, 3]
+"1A3" = [6, 5]
+"1A4" = [8, 7]
+"~{2OE}" = [19, 18]
+"2A1" = [11, 10]
+"2A2" = [13, 12]
+"2A3" = [15, 14]
+"2A4" = [17, 16]
+"1Y1" = [18, 17]
+"1Y2" = [16, 15]
+"1Y3" = [14, 13]
+"1Y4" = [12, 11]
+"2Y1" = [9, 8]
+"2Y2" = [7, 6]
+"2Y3" = [5, 4]
+"2Y4" = [3, 2]
+"VCC" = [20, 19]
+"GND" = [10, 9]
+
+[[parts]]
+mpn = "SN74LVC244ARWPR"
+package = "RWP0020A"
+marking = "LC244A"
+packing = "LARGE T&R 2000"
+
+[[parts]]
+mpn = "SN74LVC244ARKSR"
+package = "RKS0020C"
+marking = "LC244A"
+packing = "LARGE T&R 3000"
+
+[[parts]]
+mpn = "SN74LVC244ADGSR"
+package = "DGS0020A"
+marking = "C244A"
+packing = "LARGE T&R 5000"
+
+[[parts]]
+mpn = "SN74LVC244APW"
+package = "PW0020A"
+marking = "LC244A"
+packing = "TUBE 70"
+
+[[parts]]
+mpn = "SN74LVC244APWR"
+package = "PW0020A"
+marking = "LC244A"
+packing = "LARGE T&R 2000"
+
+[[parts]]
+mpn = "SN74LVC244APWT"
+package = "PW0020A"
+marking = "LC244A"
+packing = "SMALL T&R 250"
+
+[[parts]]
+mpn = "SN74LVC244ADBR"
+package = "DB0020A"
+marking = "LC244A"
+packing = "LARGE T&R 2000"
+
+[[parts]]
+mpn = "SN74LVC244ADW"
+package = "DW0020A"
+marking = "LVC244A"
+packing = "TUBE 25"
+
+[[parts]]
+mpn = "SN74LVC244ADWR"
+package = "DW0020A"
+marking = "LVC244A"
+packing = "LARGE T&R 2000"
+
+# Outline, land pattern and stencil: the drawings at the end of the datasheet. Model sizes are the middle of min and max.
+[packages.RWP0020A]
+name = "X1QFN-20-2.5x3.3_TI_RWP0020A"
+title = "X1QFN-20 (RWP) 2.5x3.3 mm"
+drawing = "RWP0020A 4221912/A"
+land = "TI example board layout"
+style = "nolead"
+body = [2.5, 3.3]
+pins = 20
+sides = [6, 4]
+pitch = 0.4
+pad = [0.6, 0.2]
+row = [1.15, 1.55]
+ep = [1.14, 1.9]
+vias = [[0, -0.7], [0, 0.7]]
+paste = [[0, -0.525, 1.07, 0.85], [0, 0.525, 1.07, 0.85]]
+z = [0.02, 0.48]                        # 0.5 max
+foot = 0.4
+lead_w = 0.2
+side = 0.15
+
+[packages.RKS0020C]
+name = "VQFN-20-2.5x4.5_TI_RKS0020C"
+title = "VQFN-20 (RKS) 2.5x4.5 mm"
+drawing = "RKS0020C 4231497/B"
+land = "TI example board layout"
+style = "nolead"
+body = [2.5, 4.5]
+pins = 20
+sides = [8, 2]
+top_first = 1                           # pin 1 is on top, left of pin 20
+pitch = 0.5
+pad = [0.6, 0.24]
+row = [1.15, 2.15]
+ep = [1.0, 3.0]
+vias = [[0, -1.25], [0, 0], [0, 1.25]]
+paste = [[0, -0.76, 0.95, 1.31], [0, 0.76, 0.95, 1.31]]
+z = [0.02, 0.9]
+foot = 0.4
+lead_w = 0.24
+side = 0.1
+
+[packages.DGS0020A]
+name = "VSSOP-20-3.0x5.1_TI_DGS0020A"
+title = "VSSOP-20 (DGS) 3.0x5.1 mm"
+drawing = "DGS0020A 4226367/A"
+land = "TI example board layout"
+style = "gullwing"
+body = [3.0, 5.1]
+pins = 20
+pitch = 0.5
+pad = [1.45, 0.3]
+row = [2.2]
+z = [0.1, 1.0]                          # 1.1 max
+span = 4.9
+foot = 0.55
+t = 0.15
+lead_w = 0.22
+lead_z = 0.5
+
+[packages.PW0020A]
+name = "TSSOP-20-4.4x6.5_TI_PW0020A"
+title = "TSSOP-20 (PW) 4.4x6.5 mm"
+drawing = "PW0020A 4220206/A"
+land = "TI example board layout"
+style = "gullwing"
+body = [4.4, 6.5]
+pins = 20
+pitch = 0.65
+pad = [1.5, 0.45]
+row = [2.9]
+z = [0.1, 1.1]                          # 1.2 max
+span = 6.4
+foot = 0.62
+t = 0.15
+lead_w = 0.245
+lead_z = 0.55
+
+[packages.DB0020A]
+name = "SSOP-20-5.3x7.2_TI_DB0020A"
+title = "SSOP-20 (DB) 5.3x7.2 mm"
+drawing = "DB0020A 4214851/B"
+land = "TI example board layout"
+style = "gullwing"
+body = [5.3, 7.2]
+pins = 20
+pitch = 0.65
+pad = [1.85, 0.45]
+row = [3.5]
+z = [0.1, 1.9]                          # 2 max
+span = 7.8
+foot = 0.75
+t = 0.15
+lead_w = 0.3
+lead_z = 0.95
+
+[packages.DW0020A]
+name = "SOIC-20-7.5x12.8_TI_DW0020A"
+title = "SOIC-20 (DW) 7.5x12.8 mm"
+drawing = "DW0020A 4220724/A"
+land = "TI example board layout"
+style = "gullwing"
+body = [7.5, 12.8]
+pins = 20
+pitch = 1.27
+pad = [2.0, 0.6]
+row = [4.65]
+z = [0.2, 2.5]                          # 2.65 max
+span = 10.3
+foot = 0.84
+t = 0.22
+lead_w = 0.41
+lead_z = 1.2
