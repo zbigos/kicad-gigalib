@@ -39,6 +39,7 @@ python parts/mosfets/infineon/generate.py
 python parts/connectors/amphenol/generate.py
 python parts/connectors/te/generate.py
 python parts/connectors/samesky/generate.py
+python parts/connectors/hirose/generate.py
 python parts/usb/ti/generate.py
 python parts/usb/ftdi/generate.py
 python parts/buck/diodes/generate.py

@@ -331,6 +331,20 @@ params = [
   { name = "Contact plating", field = "Contact plating", unit = "text", rule = "info" },
 ]
 
+[board_to_board]
+# Receptacle and plug of one series and count: a replacement needs the same pads.
+bases = ["J_Hirose_"]
+package = "Footprint"
+params = [
+  { name = "Series", field = "Series", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Type", field = "Type", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Contacts", field = "Contacts", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Mated height", field = "Mated height", unit = "text", rule = "same", weight = 2 },
+  { name = "Voltage", field = "Voltage", unit = "V", rule = "min", weight = 2 },
+  { name = "Packing", field = "Packing", unit = "text", rule = "info" },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
+
 [usb_connector]
 # Current and voltage are shown only: the current is given per group of contacts.
 bases = ["J_USB_"]

@@ -1,0 +1,48 @@
+# Dimensions in mm, from the drawings and catalogs in ../datasheets. y is away from the connector's long axis,
+# as (outer span, inner span) of the two pad rows.
+#
+# The BM28 drawings are of 10 contacts. On other counts the pads keep their offsets from the signal span, as in Hirose's
+# per-count table (in the older datasheet, https://www.farnell.com/datasheets/3115793.pdf): power_c was checked against
+# its column H. # CHECK: no_trace on other counts, which the table doesn't give.
+
+[BM28.DS]                       # drawing EDC-365298-53-00 (10 contacts), sheet 1
+pitch = 0.35
+pad_w = 0.18
+pad_y = [1.8, 1.18]
+body_w = 1.7                    # catalog, "Connector Width"
+height = 0.6
+power_w = 0.53
+power_y = [1.9, 1.24]
+power_c = 1.41                  # between the power pad centres: signal span + this (2.81 on 10 contacts)
+no_trace = [2.28, 1.18]         # "NO CONDUCTIVE TRACE", between the pads (10 contacts)
+
+[BM28.DP]                       # drawing EDC-365297-53-00 (10 contacts), sheet 1
+pitch = 0.35
+pad_w = 0.18
+pad_y = [1.8, 0.57]
+body_w = 0.85
+height = 0.465
+power_w = 0.52
+power_y = [1.05, 0.25]
+power_paste_y = [0.97, 0.33]    # its own metal mask drawing
+power_c = 1.18                  # signal span + this: 2.06 between the pads + 0.52, on 10 contacts
+
+[DF40C.DS]                      # drawing EDC3-311352-00
+pitch = 0.4
+pad_w = 0.2
+pad_y = [3.78, 2.38]
+body_w = 2.88
+height = 1.45
+body_l = 3.0                    # length B = signal span C + this, table on the drawing
+paste = 0.8                     # metal mask opening ratio
+
+[DF40C.DP]                      # drawing EDC3-311351-00
+pitch = 0.4
+pad_w = 0.23
+pad_y = [3.37, 2.05]
+body_w = 1.85
+height = 1.14
+body_l = 1.92
+corner_w = 0.35                 # the four hold-down pads, not connected inside
+corner_x = 0.475                # beyond the first and last signal pad
+paste = 0.8

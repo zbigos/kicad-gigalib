@@ -614,3 +614,11 @@ rows = [
   ["F_Littelfuse_2016L_T1_0.6A", "F_Littelfuse_2016L_T0.625_2.2A", "F_Littelfuse_2016L_T1.2_3A", "F_Littelfuse_2016L_T1.2_10A"],
   ["F_Littelfuse_2920L_T1_0.6A", "F_Littelfuse_2920L_T1.6_2.2A", "F_Littelfuse_2920L_T1.3_5A", "F_Littelfuse_2920L_T1.2_14A"],
 ]
+
+[hirose-b2b]
+gap = 1.5
+margin = 1
+rows = [
+  ["BM28_Hirose_BM28B0.6-10DS-2-0.35V", "BM28_Hirose_BM28B0.6-10DP-2-0.35V"],
+  ["DF40C_Hirose_DF40C-40DS-0.4V", "DF40C_Hirose_DF40C-40DP-0.4V"],
+]
