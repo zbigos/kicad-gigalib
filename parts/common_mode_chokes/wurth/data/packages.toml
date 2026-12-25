@@ -8,6 +8,7 @@
 # source     Wuerth's own model, see fetch_models.py
 # model      blank copy of it, see make_models.py; model_z lifts it
 # top, lettering   height of the model's top and the area (x0, y0, x1, y1) with sample lettering to remove
+# silver_terminals   the source paints the terminals in the body colour; make_models.py paints them silver
 # dot        x, y, diameter of the pin 1 dot printed on every part
 # code       x, y, height, width of the marking, see mark_models.py
 # WE-SLSP marking (chokes.csv): the datasheet only says "Z-Code". That is the impedance code, the last
@@ -69,6 +70,7 @@ pads = [
   ["4", 3.75, -1.27],
 ]
 source = "wurth/L_Wurth_WE-SL2-74422x.step"
+silver_terminals = true
 model = "CMC_Wurth_WE-SL2_modified.step"
 top = 5.0
 lettering = [-4.1, -2.0, 3.5, 2.6]
@@ -108,6 +110,7 @@ pads = [
   ["4", 3.8, -3.1],
 ]
 source = "wurth/L_Wurth_WE-SL5HC-744273x.step"
+silver_terminals = true
 model = "CMC_Wurth_WE-SL5HC_modified.step"
 top = 5.3
 lettering = [0, 0, 1, 1]

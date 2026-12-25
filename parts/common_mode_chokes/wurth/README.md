@@ -46,8 +46,9 @@ python parts/common_mode_chokes/wurth/make_models.py    # missing 3D models (nee
 ```
 
 **3D models** are Würth's own, from [their KiCad library](https://github.com/WurthElektronik/KiCad-Library),
-**modified**: `fetch_models.py` downloads them, `make_models.py` removes the sample lettering ("Marking", "Z-Code")
-and adds a pin 1 dot to WE-SL5 HC. Würth's licence allows modified models if they are marked as such and
+**modified**: `fetch_models.py` downloads them, `make_models.py` removes the sample lettering ("Marking", "Z-Code"),
+adds a pin 1 dot to WE-SL5 HC and paints the terminals of WE-SL2 and WE-SL5 HC silver (the originals have
+them in the body colour). Würth's licence allows modified models if they are marked as such and
 credit Würth Elektronik eiSos; hence `_modified` in the file names and the
 [notice](3dmodels/Wurth_Chokes.3dshapes/NOTICE.md) next to them. The untouched originals are not committed.
 
