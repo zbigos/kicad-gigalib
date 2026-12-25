@@ -164,7 +164,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(symbol "U_BUCK_SiC46x_0_1"
-			(rectangle (start -12.7 2.54) (end 12.7 -38.1)
+			(rectangle (start -12.7 2.54) (end 12.7 -48.26)
 				(stroke (width 0.254) (type default)) (fill (type background)))
 		)
 		(symbol "U_BUCK_SiC46x_1_1"
@@ -222,40 +222,40 @@
 			(pin passive line (at 15.24 -7.62 180) (length 2.54) hide
 				(name "SW" (effects (font (size 1.27 1.27))))
 				(number "14" (effects (font (size 1.27 1.27)))))
-			(pin input line (at 15.24 -12.7 180) (length 2.54)
+			(pin input line (at 15.24 -25.4 180) (length 2.54)
 				(name "VSNS" (effects (font (size 1.27 1.27))))
 				(number "20" (effects (font (size 1.27 1.27)))))
-			(pin input line (at 15.24 -15.24 180) (length 2.54)
+			(pin input line (at 15.24 -27.94 180) (length 2.54)
 				(name "VFB" (effects (font (size 1.27 1.27))))
 				(number "22" (effects (font (size 1.27 1.27)))))
-			(pin passive line (at 15.24 -17.78 180) (length 2.54)
+			(pin passive line (at 15.24 -30.48 180) (length 2.54)
 				(name "COMP" (effects (font (size 1.27 1.27))))
 				(number "21" (effects (font (size 1.27 1.27)))))
-			(pin open_collector line (at 15.24 -22.86 180) (length 2.54)
+			(pin open_collector line (at 15.24 -40.64 180) (length 2.54)
 				(name "PGOOD" (effects (font (size 1.27 1.27))))
 				(number "2" (effects (font (size 1.27 1.27)))))
-			(pin passive line (at 15.24 -27.94 180) (length 2.54)
+			(pin passive line (at 15.24 -35.56 180) (length 2.54)
 				(name "GL" (effects (font (size 1.27 1.27))))
 				(number "15" (effects (font (size 1.27 1.27)))))
-			(pin power_in line (at -5.08 -40.64 90) (length 2.54)
+			(pin power_in line (at -5.08 -50.8 90) (length 2.54)
 				(name "AGND" (effects (font (size 1.27 1.27))))
 				(number "23" (effects (font (size 1.27 1.27)))))
-			(pin passive line (at -5.08 -40.64 90) (length 2.54) hide
+			(pin passive line (at -5.08 -50.8 90) (length 2.54) hide
 				(name "AGND" (effects (font (size 1.27 1.27))))
 				(number "28" (effects (font (size 1.27 1.27)))))
-			(pin power_in line (at 5.08 -40.64 90) (length 2.54)
+			(pin power_in line (at 5.08 -50.8 90) (length 2.54)
 				(name "PGND" (effects (font (size 1.27 1.27))))
 				(number "9" (effects (font (size 1.27 1.27)))))
-			(pin passive line (at 5.08 -40.64 90) (length 2.54) hide
+			(pin passive line (at 5.08 -50.8 90) (length 2.54) hide
 				(name "PGND" (effects (font (size 1.27 1.27))))
 				(number "10" (effects (font (size 1.27 1.27)))))
-			(pin passive line (at 5.08 -40.64 90) (length 2.54) hide
+			(pin passive line (at 5.08 -50.8 90) (length 2.54) hide
 				(name "PGND" (effects (font (size 1.27 1.27))))
 				(number "11" (effects (font (size 1.27 1.27)))))
-			(pin passive line (at 5.08 -40.64 90) (length 2.54) hide
+			(pin passive line (at 5.08 -50.8 90) (length 2.54) hide
 				(name "PGND" (effects (font (size 1.27 1.27))))
 				(number "17" (effects (font (size 1.27 1.27)))))
-			(pin passive line (at 5.08 -40.64 90) (length 2.54) hide
+			(pin passive line (at 5.08 -50.8 90) (length 2.54) hide
 				(name "PGND" (effects (font (size 1.27 1.27))))
 				(number "30" (effects (font (size 1.27 1.27)))))
 		)
