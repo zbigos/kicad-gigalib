@@ -25,15 +25,17 @@ from common.kicad import num  # noqa: E402
 from common.marking import run, text_solid  # noqa: E402
 from common.vendor_step import bbox  # noqa: E402
 
+DARK = (0.12, 0.12, 0.12)                # on the bare metal shield of IHLE
 ROWS = ((0.29, 0.13), (0.0, 0.26), (-0.31, 0.17))         # middle and letter height, of the top's height
 
 
 def top_of(solids: list[tuple]) -> tuple[float, float, float, float, float]:
-    """The largest flat face on top, as (x0, y0, x1, y1, z)."""
+    """The largest flat face on top, over the middle: on some sizes the terminals reach up beside it."""
     faces = [bbox([f]) for s in solids for f in explore(s[0], TopAbs_FACE)]
     z = max(b[5] for b in faces)
-    b = max((b for b in faces if b[2] > z - 0.02), key=lambda b: (b[3] - b[0]) * (b[4] - b[1]))
-    return b[0], b[1], b[3], b[4], z
+    x, y = (min(b[0] for b in faces) + max(b[3] for b in faces)) / 2, (min(b[1] for b in faces) + max(b[4] for b in faces)) / 2
+    b = max((b for b in faces if b[2] > z - 0.05 and b[0] < x < b[3] and b[1] < y < b[4]), key=lambda b: (b[3] - b[0]) * (b[4] - b[1]))
+    return b[0], b[1], b[3], b[4], b[5]
 
 
 def main() -> None:
@@ -47,9 +49,11 @@ def main() -> None:
         x0, y0, x1, y1, z = top_of(solids)
         rated = [float(p.row[k]) for k in ("isat_A", "iheat_A") if p.row.get(k)]
         texts = [p.package.footprint.split("_")[2], inductance_text(p.uh), f"{num(min(rated))}A" if rated else ""]
-        side = min(y1 - y0, x1 - x0)
-        ink = [(text_solid(t, (x0 + x1) / 2, (y0 + y1) / 2 + at * side, z, h * side, 0.84 * (x1 - x0)), INK, {})
-               for t, (at, h) in zip(texts, ROWS) if t]
+        turned = y1 - y0 > 1.2 * (x1 - x0)
+        long, side = (y1 - y0, x1 - x0) if turned else (x1 - x0, y1 - y0)
+        x, y = (x0 + x1) / 2, (y0 + y1) / 2
+        ink = [(text_solid(t, x + (at * side if turned else 0), y + (0 if turned else at * side), z, h * side, 0.84 * long,
+                           rot90=-1 if turned else 0), DARK if p.shield else INK, {}) for t, (at, h) in zip(texts, ROWS) if t]
         write(solids + ink, dst, mpn)
 
     run("Vishay inductor", {m: p.package.footprint for m, p in parts.items()}, mark)
