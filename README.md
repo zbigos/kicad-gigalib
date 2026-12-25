@@ -47,6 +47,7 @@ and 3D model filled in.
 | [Voltage references](parts/reference/ti/) | Texas Instruments | REF30, REF34, REF50 | 100 | 4 |
 | [Resistors](parts/resistors/panasonic/) | Panasonic | ERJ thick film: general, precision, anti-sulfur, current sense, wide terminal; 01005 to 2512 | 18,213 | 26 |
 | [Schottky diodes](parts/schottky/nexperia/) | Nexperia | Single, dual and quad Schottky diodes and rectifiers from DSN0603 to CFP15B | 796 | 31 |
+| [DDR3 SDRAM](parts/sdram/micron/) | Micron | MT41K512M8DA-107:P, 4 Gbit DDR3L x8; FBGA-78 | 1 | 1 |
 | [Spacers](parts/spacers/wurth/) | Wurth Elektronik | WA-SMST and WA-SMSA SMT spacers, through hole and M3 / M4 | 158 | 85 |
 | [Switching diodes](parts/switching/nexperia/) | Nexperia | Single, dual, triple and quad switching diodes, from DFN1006 to SOT457 | 187 | 23 |
 | [TVS diodes](parts/tvs/nexperia/) | Nexperia | SMA, SMB, SMC and CFP from 3.3 to 220 V standoff, plus small DFN and DSN parts | 935 | 17 |
