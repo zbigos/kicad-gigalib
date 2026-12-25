@@ -1,7 +1,7 @@
-# 3D model dimensions, mm. AMD's drawings (UG475, PK081) give them in figures that could not be read
+# 3D model dimensions, mm. AMD's drawings (UG475, UG385, PK081) give them in figures that could not be read
 # while this was made: body and pitch are the footprint's, every other number is an assumption.
 # kind: mould = wire bond with a moulded cap, die = bare die flip chip, lid = flip chip with a lid,
-# copy = the model in data/ as it is. ball = diameter, standoff = A1, substrate and top = thickness.
+# copy = the model in data/ as it is, qfp = leaded (tip = width over the leads). ball = diameter, standoff = A1, substrate and top = thickness.
 
 [CPG236]
 kind = "mould"
@@ -73,3 +73,74 @@ ball = 0.60
 standoff = 0.50
 substrate = 1.20
 top = 1.60
+
+[CPG196]
+kind = "mould"
+body = 8.0
+ball = 0.3
+standoff = 0.22
+substrate = 0.26
+top = 0.62
+
+[CSG225]
+kind = "mould"
+body = 13.0
+ball = 0.45
+standoff = 0.36
+substrate = 0.36
+top = 0.8
+
+[CSG484]
+kind = "mould"
+body = 19.0
+ball = 0.45
+standoff = 0.36
+substrate = 0.36
+top = 0.9
+
+[FGG900]
+kind = "mould"
+body = 31.0
+ball = 0.6
+standoff = 0.5
+substrate = 0.56
+top = 1.17
+
+[FBG900]
+kind = "die"
+body = 31.0
+ball = 0.60
+standoff = 0.50
+
+[FFG676]
+kind = "lid"
+body = 27.0
+ball = 0.60
+standoff = 0.50
+substrate = 1.20
+top = 1.60
+
+[FFG900]
+kind = "lid"
+body = 31.0
+ball = 0.60
+standoff = 0.50
+substrate = 1.20
+top = 1.60
+
+[FFG901]
+kind = "lid"
+body = 31.0
+ball = 0.60
+standoff = 0.50
+substrate = 1.20
+top = 1.60
+
+[TQG144]
+kind = "qfp"
+body = 20.0
+tip = 22.0
+standoff = 0.10
+top = 1.40
+lead = 0.15
+width = 0.22

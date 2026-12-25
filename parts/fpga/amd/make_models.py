@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""3D models of the Artix-7 packages, from data/packages.toml. Balls sit where the footprint's pads are.
+"""3D models of the Spartan-6, Artix-7 and Kintex-7 packages, from data/packages.toml. Balls sit where the footprint's pads are.
 
 FBG484 is the model in data/ (XC7A200T bare die, taken from the klein-star-ein board). SBG484 and
 FBG676 are its die, underfill and capacitors on another substrate. The wire bond packages have a
-moulded cap with chamfered corners, FFG1156 has a metal lid.
+moulded cap with chamfered corners, the FFG packages have a metal lid, TQG144 has gull wing leads.
 
     pip install cadquery-ocp
     python parts/fpga/amd/make_models.py [--force]
@@ -155,10 +155,32 @@ def bare_die(name: str, p: dict, dst: Path) -> None:
     write(shapes, dst, compact=True, places={len(shapes) - 1: places})
 
 
+def quad(name: str, p: dict, dst: Path) -> None:
+    """Moulded body with a gull wing lead on every pad of the footprint."""
+    half, z0, z1 = p["body"] / 2, p["standoff"], p["standoff"] + p["top"]
+    body = BRepAlgoAPI_Cut(prism(square(half, 0.5), z0, z1), disc(-half + 1.8, half - 1.8, z1 - 0.1, z1 + 0.1, 0.7)).Shape()
+    mid, t, w, tip = (z0 + z1) / 2, p["lead"], p["width"] / 2, p["tip"] / 2
+    steps = [(half, half + 0.35, mid - t / 2, mid + t / 2),           # out of the body, down, along the board
+             (half + 0.35 - t, half + 0.35, 0, mid + t / 2),
+             (half + 0.35, tip, 0, t)]
+    shapes = [(body, MOULD), (disc(-half + 1.8, half - 1.8, z1 - 0.1, z1 - 0.09, 0.7), DOT)]
+    text = (HERE / "data" / "kicad" / f"Xilinx_{name}.kicad_mod").read_text(encoding="utf-8")
+    for x, y in re.findall(r'\(pad "\d+" smd \w+\s*\(at ([-\d.]+) ([-\d.]+)', text):
+        x, y = float(x), -float(y)
+        for near, far, low, high in steps:
+            if abs(x) > abs(y):
+                a, b = sorted((math.copysign(near, x), math.copysign(far, x)))
+                shapes.append((box(a, y - w, low, b, y + w, high), SOLDER))
+            else:
+                a, b = sorted((math.copysign(near, y), math.copysign(far, y)))
+                shapes.append((box(x - w, a, low, x + w, b, high), SOLDER))
+    write(shapes, dst, compact=True)
+
+
 def main() -> None:
     """Write the models that are missing, or all of them with --force."""
     packages = tomllib.loads((HERE / "data" / "packages.toml").read_text(encoding="utf-8"))
-    out = HERE / "3dmodels" / "AMD_Artix7_Packages.3dshapes"
+    out = HERE / "3dmodels" / "AMD_Packages.3dshapes"
     out.mkdir(parents=True, exist_ok=True)
     written = 0
     for name, p in packages.items():
@@ -168,7 +190,7 @@ def main() -> None:
         if p["kind"] == "copy":
             shutil.copyfile(FBG, dst)
         else:
-            (bare_die if p["kind"] == "die" else capped)(name, p, dst)
+            {"die": bare_die, "qfp": quad}.get(p["kind"], capped)(name, p, dst)
         written += 1
     print(f"{written} models written")
 

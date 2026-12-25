@@ -6,3 +6,24 @@ XC7A50T  = { cells = 52160,  dsp = 120, bram = 2700 }
 XC7A75T  = { cells = 75520,  dsp = 180, bram = 3780 }
 XC7A100T = { cells = 101440, dsp = 240, bram = 4860 }
 XC7A200T = { cells = 215360, dsp = 740, bram = 13140 }
+# AMD Kintex-7 and Spartan 6 product tables, from amd.com.
+XC7K70T = { cells = 65600, dsp = 240, bram = 4860 }
+XC7K160T = { cells = 162240, dsp = 600, bram = 11700 }
+XC7K325T = { cells = 326080, dsp = 840, bram = 16020 }
+XC7K355T = { cells = 356160, dsp = 1440, bram = 25740 }
+XC7K410T = { cells = 406720, dsp = 1540, bram = 28620 }
+XC7K420T = { cells = 416960, dsp = 1680, bram = 30060 }
+XC7K480T = { cells = 477760, dsp = 1920, bram = 34380 }
+XC6SLX4 = { cells = 3840, dsp = 8, bram = 216 }
+XC6SLX9 = { cells = 9152, dsp = 16, bram = 576 }
+XC6SLX16 = { cells = 14579, dsp = 32, bram = 576 }
+XC6SLX25 = { cells = 24051, dsp = 38, bram = 936 }
+XC6SLX25T = { cells = 24051, dsp = 38, bram = 936 }
+XC6SLX45 = { cells = 43661, dsp = 58, bram = 2088 }
+XC6SLX45T = { cells = 43661, dsp = 58, bram = 2088 }
+XC6SLX75 = { cells = 74637, dsp = 132, bram = 3096 }
+XC6SLX75T = { cells = 74637, dsp = 132, bram = 3096 }
+XC6SLX100 = { cells = 101261, dsp = 180, bram = 4824 }
+XC6SLX100T = { cells = 101261, dsp = 180, bram = 4824 }
+XC6SLX150 = { cells = 147443, dsp = 180, bram = 4824 }
+XC6SLX150T = { cells = 147443, dsp = 180, bram = 4824 }
