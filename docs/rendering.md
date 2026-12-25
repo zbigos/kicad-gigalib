@@ -12,7 +12,7 @@ That branch only keeps the latest pictures.
 | The board with every family | `tools/render/render.py all` | drawn after the merge |
 | The footprints, flat | `tools/render/footprints.py` | attached to the pull request |
 
-In a pull request, choose the parts (1), draw your family's picture to check it (2 and 3), and commit `scenes.toml` (4).
+In a pull request, choose the parts (1), draw your family's picture to check it (2 and 3), and commit your scene file (4).
 
 KiCad isn't needed. Install once:
 
@@ -22,17 +22,18 @@ pip install -r tools/render/requirements.txt
 
 ## 1. Choose the parts
 
-[`tools/render/scenes.toml`](../tools/render/scenes.toml) lists what is in each picture, as rows from
-back to front.
+Each picture has its own file in [`tools/render/scenes/`](../tools/render/scenes/), named after it, which lists its parts
+as rows from back to front. One file per picture keeps pull requests from clashing.
 
-`[all]` needs no list: it shows every footprint in the repository, biggest at the back. If a new library would take over
+`all.toml` needs no list: it shows every footprint in the repository, biggest at the back. If a new library would take over
 the picture, leave some of it out with `skip`.
 
-- **New family:** add a section named after it.
-- **Existing family:** add the new sizes to its section.
+- **New family:** add a file named after it.
+- **Existing family:** add the new sizes to its file.
+
+`scenes/ldos.toml`:
 
 ```toml
-[ldos]
 gap = 1.5
 margin = 1.2
 rows = [
@@ -72,7 +73,7 @@ The renders show mistakes that the checks don't:
 ## 4. Commit
 
 1. New family: add its picture to [`docs/renders/README.md`](renders/README.md), with the same kind of link as the others.
-2. Commit `scenes.toml`, not the pictures.
+2. Commit the scene file, not the pictures.
 3. Attach the family's picture and the footprint picture to the pull request.
 
 Keep the look as it is: aligned rows, transparent background, no captions, no solder fillets.

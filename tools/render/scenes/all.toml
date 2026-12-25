@@ -1,0 +1,14 @@
+# One file per picture in docs/renders; this is all.png. See docs/rendering.md.
+#
+# rows   = rows of parts from back to front, big parts at the back
+#          "footprint", or "footprint @ part number" to print the part's marking on it
+# every  = instead of rows: every footprint in the repository, in this many rows, biggest at the back
+# skip   = with every: share of a library to leave out
+# size   = pixels before the empty border is cut off
+# gap    = mm between parts and rows
+# margin = mm of board around them
+gap = 1.5
+margin = 2
+every = 18
+size = [2600, 2000]
+skip = { Vishay_Inductors = 0.8, Coilcraft_Inductors = 0.8, Amphenol_CAMM2 = 0.67, Amphenol_SOCAMM2 = 0.67, AMD_Packages = 0.8 }

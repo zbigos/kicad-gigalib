@@ -1,0 +1,27 @@
+gap = 2
+margin = 2
+rows = [
+  [
+    "Spacer_Wurth_M4_L9",
+    "Spacer_Wurth_M4_L3",
+    "Spacer_Wurth_D4.5_L8",
+  ],
+  [
+    "Spacer_Wurth_D4.5_L2",
+    "Spacer_Wurth_M3_L12",
+    "Spacer_Wurth_M3_L6",
+    "Spacer_Wurth_M3_L3",
+  ],
+  [
+    "Spacer_Wurth_D3.3_L11",
+    "Spacer_Wurth_D3.3_L5",
+    "Spacer_Wurth_D3.3_L2",
+    "Spacer_Wurth_D2.7_L7",
+  ],
+  [
+    "Spacer_Wurth_D2.7_L3",
+    "Spacer_Wurth_D2.7_L1.5",
+    "Spacer_Wurth_D2.25_L4.5",
+    "Spacer_Wurth_D2.25_L1.5",
+  ],
+]

@@ -1,0 +1,41 @@
+gap = 3
+margin = 3
+rows = [
+  [
+    "L_Vishay_IHTH-1500TZ_100uH",
+    "L_Vishay_IHTH-1500MZ_0.47uH",
+    "L_Vishay_IHTH-1125KZ_10uH",
+  ],
+  [
+    "L_Vishay_IHLP-8787MZ",
+    "L_Vishay_IHLP-7575GZ",
+    "L_Vishay_IHTH-0750IZ_4.7uH",
+    "L_Vishay_IHLP-6767DZ",
+    "L_Vishay_IHLP-6767GZ",
+  ],
+  [
+    "L_Vishay_IHLE-5050FH",
+    "L_Vishay_IHLP-5050FD",
+    "L_Vishay_IHLP-5050CE",
+    "L_Vishay_IHLE-4040DD",
+    "L_Vishay_IHLP-4040DZ_W4.7",
+    "L_Vishay_IHLP-4040ED",
+    "L_Vishay_IHLP-4040DZ",
+    "L_Vishay_IHLE-3232DD",
+  ],
+  [
+    "L_Vishay_IHLP-3232DZ",
+    "L_Vishay_IHLE-2525CD",
+    "L_Vishay_IHLP-2525EZ",
+    "L_Vishay_IHLP-2525CZ",
+    "L_Vishay_IHLE-2020CD",
+    "L_Vishay_IHLP-2020BZ",
+    "L_Vishay_IHLP-1616BZ",
+    "L_Vishay_IHLP-1212BZ",
+    "L_Vishay_IHLP-1212ABEZ",
+    "L_Vishay_IHLP-1210BZEZ",
+    "L_Vishay_IHLP-1008ABEZ",
+    "L_Vishay_IHLP-0806AB",
+    "L_Abracon_AOTA-B201610S3R3-101-T",
+  ],
+]

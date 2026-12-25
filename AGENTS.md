@@ -31,6 +31,7 @@ python parts/common_mode_chokes/tdk/generate.py
 python parts/ldo/ti/generate.py
 python parts/adc/ti/generate.py
 python parts/fpga/amd/generate.py
+python parts/sdram/micron/generate.py
 python parts/clock/ti/generate.py
 python parts/mux/ti/generate.py
 python parts/logic/ti/generate.py

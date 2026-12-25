@@ -1,0 +1,28 @@
+gap = 1.5
+margin = 1.2
+rows = [
+  [
+    "TO-263-5_TI_KTT0005B",
+    "HVSSOP-8-PowerPAD_TI_DGN0008D",
+    "VSON-8-3x3_TI_DRB0008A",
+    "SOT-23-THIN-5_TI_DDC0005A",
+  ],
+  [
+    "TO-263-3_TI_KTT0003B",
+    "TO-252-3_TI_NDP0003B",
+    "TO-252-3_TI_KVU0003A",
+  ],
+  [
+    "SOT-223-4_TI_DCY0004A",
+    "VQFN-20-5x5_TI_RGW0020A",
+    "HVSSOP-8-PowerPAD_TI_DGN0008G",
+    "SOT-23-5_TI_DBV0005A",
+    "SOT-23-3_TI_DBZ0003A",
+  ],
+  [
+    "WSON-6-2x2_TI_DRV0006A",
+    "X2SON-4_TI_DQN0004A",
+    "DSBGA-4_TI_YCJ0004-C02",
+    "DSBGA-4_TI_YCK0004-C01",
+  ],
+]

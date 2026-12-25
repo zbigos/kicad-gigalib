@@ -1,0 +1,7 @@
+gap = 1.8
+margin = 1.8
+rows = [
+  ["CMC_TDK_15.0x13.0mm", "CMC_TDK_12.0x11.0mm", "CMC_Wurth_WE-SL @ 744206"],
+  ["CMC_TDK_9.0x7.0mm", "CMC_Wurth_WE-SL5 @ 744272121", "CMC_Wurth_WE-SL5HC @ 744273501", "CMC_Wurth_WE-SL2 @ 744226"],
+  ["CMC_TDK_7.0x6.0mm", "CMC_TDK_5.5x5.5mm", "CMC_TDK_4.7x4.5mm", "CMC_Wurth_WE-SLSP @ 744241501", "CMC_Wurth_WE-CNSW-1812"],
+]
