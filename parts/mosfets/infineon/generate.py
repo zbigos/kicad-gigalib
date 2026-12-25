@@ -155,7 +155,7 @@ def pin_map(pinout: str, p: dict) -> dict[str, str]:
         out[pad_number(q["pins"])] = does.pop()
     if len(tabs) > 1:
         raise SystemExit(f"{p['name']}: pads {sorted(tabs)} have no pin in {pinout}")
-    if not {"G", "D", "S"} <= set(out.values()):
+    if not {"D", "S"} <= set(out.values()) or not {"G"} <= set(out.values()) and not {"G_ON", "G_LIN"} <= set(out.values()):
         raise SystemExit(f"{p['name']}: no complete transistor in {out}")
     return out
 
@@ -178,6 +178,8 @@ def symbol_name(channel: str, pins: dict[str, str], normally_on: bool = False) -
 
 def base_symbol(name: str, channel: str, pins: dict[str, str], normally_on: bool = False) -> str:
     """MOSFET with body diode. Pads with the same function share one place, only the first shows."""
+    if two_gates(pins):
+        return two_gate_symbol(name, pins)
     kelvin = "KS" in pins.values()
     foot = -7.62 if kelvin else -5.08                       # room for the driver source's branch
     line = lambda *pts, fill="none": (                      # noqa: E731
@@ -227,9 +229,56 @@ def base_symbol(name: str, channel: str, pins: dict[str, str], normally_on: bool
             + f"\t\t(symbol {g.q(name + '_0_1')}\n{art}\t\t)\n\t\t(symbol {g.q(name + '_1_1')}\n{pin_text}\t\t)\n\t)\n")
 
 
-def shown(key: str, value: str, y: float) -> str:
-    """Visible property to the right of the transistor."""
-    return (f"\t\t(property {g.q(key)} {g.q(value)}\n\t\t\t(at 5.715 {g.f(y)} 0)\n"
+def two_gates(pins: dict[str, str]) -> bool:
+    """A low-resistance FET and a linear FET in parallel, each with its own gate."""
+    return "G_LIN" in pins.values()
+
+
+def two_gate_symbol(name: str, pins: dict[str, str]) -> str:
+    """Two N-channel transistors that share drain, source and body diode, like the drawing in the datasheet."""
+    line = lambda pts, fill="none": (                       # noqa: E731
+        "\t\t\t(polyline (pts " + " ".join(f"(xy {g.f(x)} {g.f(y)})" for x, y in pts)
+        + f")\n\t\t\t\t(stroke (width 0.254) (type default)) (fill (type {fill})))\n")
+    dot = lambda x, y: (f"\t\t\t(circle (center {g.f(x)} {g.f(y)}) (radius 0.254)\n"           # noqa: E731
+                        "\t\t\t\t(stroke (width 0) (type default)) (fill (type outline)))\n")
+    art = ""
+    for side in (-1, 1):                                    # left: G_ON, right: G_LIN
+        for pts, fill in ((((3.302, 1.905), (3.302, -1.905)), "none"), (((3.302, 0), (5.08, 0)), "none"),
+                          (((2.794, 2.286), (2.794, 1.27)), "none"), (((2.794, 0.508), (2.794, -0.508)), "none"),
+                          (((2.794, -1.27), (2.794, -2.286)), "none"), (((2.794, 1.778), (0, 1.778)), "none"),
+                          (((2.794, -1.778), (0, -1.778)), "none"), (((2.794, 0), (1.27, 0), (1.27, -1.778)), "none"),
+                          (((2.54, 0), (1.524, 0.381), (1.524, -0.381), (2.54, 0)), "outline")):
+            art += line([(side * x, y) for x, y in pts], fill)
+        art += dot(side * 1.27, -1.778)
+    art += (line(((0, 5.08), (0, -5.08))) + line(((-0.381, 0.381), (0.381, 0.381)))
+            + line(((0, 0.381), (-0.381, -0.508), (0.381, -0.508), (0, 0.381))) + dot(0, 1.778) + dot(0, -1.778)
+            + "\t\t\t(circle (center 0 0) (radius 4.064)\n"
+              "\t\t\t\t(stroke (width 0.254) (type default)) (fill (type none)))\n")
+    for label, x in (("ON", -6.35), ("LIN", 6.35)):
+        art += f"\t\t\t(text {g.q(label)} (at {g.f(x)} 1.27 0)\n\t\t\t\t(effects (font (size 1.27 1.27))))\n"
+    where = {"G_ON": (-7.62, 0, 0, "input"), "G_LIN": (7.62, 0, 180, "input"),
+             "D": (0, 7.62, 270, "passive"), "S": (0, -7.62, 90, "passive")}
+    seen, pin_text = set(), ""
+    for num in sorted(pins, key=by_number):
+        x, y, turn, kind = where[pins[num]]
+        hide = " hide" if pins[num] in seen else ""
+        seen.add(pins[num])
+        pin_text += (f"\t\t\t(pin {kind} line (at {g.f(x)} {g.f(y)} {turn}) (length 2.54){hide}\n"
+                     f"\t\t\t\t(name {g.q(pins[num])} (effects (font (size 1.27 1.27))))\n"
+                     f"\t\t\t\t(number {g.q(num)} (effects (font (size 1.27 1.27))))\n\t\t\t)\n")
+    return (f"\t(symbol {g.q(name)}\n\t\t(pin_names (offset 0) hide)\n"
+            f"\t\t(exclude_from_sim no) (in_bom yes) (on_board yes)\n"
+            + shown("Reference", "Q", 2.54, True) + shown("Value", name, 0, True)
+            + g.symbol_property("Footprint", "", 0, 0) + g.symbol_property("Datasheet", "~", 0, 0)
+            + g.symbol_property("Description", "N-channel MOSFET with two gates, low-resistance FET and linear FET", 0, 0)
+            + g.symbol_property("ki_keywords", "MOSFET transistor N-channel dual gate linear FET", 0, 0)
+            + f"\t\t(symbol {g.q(name + '_0_1')}\n{art}\t\t)\n\t\t(symbol {g.q(name + '_1_1')}\n{pin_text}\t\t)\n\t)\n")
+
+
+def shown(key: str, value: str, y: float, two: bool = False) -> str:
+    """Visible property to the right of the transistor, or above the second gate."""
+    x, y = (2.54, y + 6.35) if two else (5.715, y)
+    return (f"\t\t(property {g.q(key)} {g.q(value)}\n\t\t\t(at {g.f(x)} {g.f(y)} 0)\n"
             f"\t\t\t(effects (font (size 1.27 1.27)) (justify left))\n\t\t)\n")
 
 
@@ -247,11 +296,13 @@ def ohms(milli: str, gap: str = " ") -> str:
 def part_symbol(r: dict, base: str, p: dict) -> str:
     minus = "-" if r["channel"] == "P" else ""
     on = depletion(r)
+    two = "G_LIN" in r["pinout"]
     volts = lambda v: v if on else v.lstrip("-")            # noqa: E731  (a depletion-mode threshold keeps its sign)
     spec = " ".join(t for t in (f"{r['vds_V']}V", f"{r['id_A']}A" if r["id_A"] else "", ohms(r["rds_on_mOhm"], ""),
-                                  "depletion" if on else "") if t)
+                                  "depletion" if on else "", "dual gate" if two else "") if t)
     descr = ", ".join(t for t in (
-        f"{r['channel']}-channel MOSFET", f"{minus}{r['vds_V']} V", f"{minus}{r['id_A']} A" if r["id_A"] else "",
+        f"{r['channel']}-channel MOSFET", "low-resistance FET and linear FET with a gate each" if two else "",
+        f"{minus}{r['vds_V']} V", f"{minus}{r['id_A']} A" if r["id_A"] else "",
         f"{ohms(r['rds_on_mOhm'])} max at {minus}10 V" if r["rds_on_mOhm"] else "", r["technology"], r["features"],
         f"{p['name']} ({r['package']})") if t)
     vgs = ""
@@ -268,9 +319,9 @@ def part_symbol(r: dict, base: str, p: dict) -> str:
               ("Features", r["features"]), ("Qualification", r["qualification"])]
     prop = g.symbol_property
     return (f"\t(symbol {g.q(r['mpn'])}\n\t\t(extends {g.q(base)})\n"
-            + shown("Reference", "Q", 2.54) + shown("Value", r["mpn"], 0)
+            + shown("Reference", "Q", 2.54, two) + shown("Value", r["mpn"], 0, two)
             + prop("Footprint", f"{LIB}:{pk.footprint_name(p)}", 0, 0)
-            + prop("Datasheet", r["datasheet"], 0, 0) + prop("Description", descr, 0, 0) + shown("Spec", spec, -2.54)
+            + prop("Datasheet", r["datasheet"], 0, 0) + prop("Description", descr, 0, 0) + shown("Spec", spec, -2.54, two)
             + "".join(prop(k, v, 0, 0) for k, v in fields if v)
             + prop("ki_keywords", f"MOSFET transistor {r['channel']}-channel Infineon {r['technology']} {p['name']}", 0, 0)
             + "\t)\n")

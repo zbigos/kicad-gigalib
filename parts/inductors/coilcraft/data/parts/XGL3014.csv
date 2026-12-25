@@ -1,0 +1,12 @@
+# XGL3014 - Coilcraft https://www.coilcraft.com/pdfs/xgl3014.pdf, Document 1703-1 rev 02/19/26 (10 values); isat_A = Isat at 20 % inductance drop
+mpn,inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+XGL3014-820MEC,0.082,2.2,2.6,23.5,11.4,430
+XGL3014-101MEC,0.1,2.6,3.1,21.5,10.1,380
+XGL3014-201MEC,0.2,5.0,5.9,15.0,6.7,220
+XGL3014-331MEC,0.33,7.3,8.7,12.3,5.1,150
+XGL3014-471MEC,0.47,9.8,11.7,9.3,4.2,120
+XGL3014-651MEC,0.65,13.7,16.4,8.3,3.5,110
+XGL3014-801MEC,0.8,16.1,19.3,7.9,3.3,90
+XGL3014-102MEC,1,19.0,22.7,7.1,3.0,75
+XGL3014-142MEC,1.4,30.6,36.7,5.6,2.4,60
+XGL3014-182MEC,1.8,38.1,45.7,5.6,2.1,55

@@ -1,0 +1,4 @@
+# MLC1250 - Coilcraft https://www.coilcraft.com/en-us/files/datasheet/MLC12xx, Doc 327-1 rev 06/22/21 (2 values)
+mpn,inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+MLC1250-801MLC,0.8,2.35,2.59,17.3,21.7,89
+MLC1250-132MLC,1.3,2.38,2.62,16.5,17.7,61

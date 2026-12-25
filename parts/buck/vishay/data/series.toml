@@ -1,0 +1,106 @@
+# Vishay microBUCK regulators, the 30 rows of vishay.com/en/power-ics/integrated-microbuck (read 2026-12-25).
+# The order codes are each datasheet's "Ordering information". SiC431 has four, so 30 rows give 33 parts.
+# Ratings are the datasheets' recommended conditions; junction temperature is -40 to 125 C.
+
+manufacturer = "Vishay Siliconix"
+
+# base: the symbol (data/pins.toml), package: the footprint (data/land.toml), doc: vishay.com/doc?<doc>
+# parts: [part number without its ED-T1-GE3 / <x>ED-T1-GE3 ending, output current in A, Vin min in V, what is special]
+
+[[series]]                                  # SiC431 datasheet 74589, p. 2
+base = "SiC43x"
+package = "MLP44-24L"
+doc = 74589
+vin_max = 24
+vout = "0.6 V up"
+vref = "0.6 V"
+frequency = "300 kHz to 1 MHz"
+parts = [["SiC431A", 24, 4.5, "ultrasonic, internal bias"], ["SiC431B", 24, 4.5, "power save, internal bias"],
+         ["SiC431C", 24, 3, "ultrasonic, external bias"], ["SiC431D", 24, 3, "power save, external bias"]]
+
+[[series]]                                  # datasheet 75921, p. 2 and 3
+base = "SiC43x"
+package = "MLP44-24L"
+doc = 75921
+vin_max = 28
+vout = "0.6 V up"
+vref = "0.6 V"
+frequency = "300 kHz to 1 MHz"
+parts = [["SiC437A", 12, 4.5, "ultrasonic, internal bias"], ["SiC437B", 12, 4.5, "power save, internal bias"],
+         ["SiC437C", 12, 3, "ultrasonic, external bias"], ["SiC437D", 12, 3, "power save, external bias"],
+         ["SiC438A", 8, 4.5, "ultrasonic, internal bias"], ["SiC438B", 8, 4.5, "power save, internal bias"],
+         ["SiC438C", 8, 3, "ultrasonic, external bias"], ["SiC438D", 8, 3, "power save, external bias"]]
+
+[[series]]                                  # datasheet 77185
+base = "SiC46x"
+package = "MLP55-27L"
+doc = 77185
+vin_max = 45
+vout = "0.8 V to 0.92 x Vin"
+vref = "0.8 V"
+frequency = "100 kHz to 2 MHz"
+parts = [["SiC448", 6, 4.5, "selectable mode"]]
+
+[[series]]                                  # datasheet 65124
+base = "SiC46x"
+package = "MLP55-27L"
+doc = 65124
+vin_max = 60
+vout = "0.8 V to 0.92 x Vin"
+vref = "0.8 V"
+frequency = "100 kHz to 2 MHz"
+parts = [["SiC461", 10, 4.5, "selectable mode"], ["SiC462", 6, 4.5, "selectable mode"],
+         ["SiC463", 4, 4.5, "selectable mode"], ["SiC464", 2, 4.5, "selectable mode"]]
+
+[[series]]                                  # datasheet 76044
+base = "SiC466"
+package = "MLP55-27L_BWL"
+doc = 76044
+vin_max = 60
+vout = "0.8 to 15 V"
+vref = "0.8 V"
+frequency = "100 kHz to 2 MHz"
+parts = [["SiC466", 10, 4.5, "internal ripple injection"], ["SiC467", 6, 4.5, "internal ripple injection"],
+         ["SiC468", 4, 4.5, "internal ripple injection"], ["SiC469", 2, 4.5, "internal ripple injection"]]
+
+[[series]]                                  # datasheet 75786
+base = "SiC46x"
+package = "MLP55-27L_BWL"
+doc = 75786
+vin_max = 55
+vout = "0.8 V to 0.92 x Vin"
+vref = "0.8 V"
+frequency = "100 kHz to 2 MHz"
+parts = [["SiC471", 12, 4.5, "selectable mode"], ["SiC472", 8, 4.5, "selectable mode"],
+         ["SiC473", 5, 4.5, "selectable mode"], ["SiC474", 3, 4.5, "selectable mode"]]
+
+[[series]]                                  # datasheet 77113
+base = "SiC466"
+package = "MLP55-27L_BWL"
+doc = 77113
+vin_max = 55
+vout = "0.8 to 15 V"
+vref = "0.8 V"
+frequency = "100 kHz to 2 MHz"
+parts = [["SiC476", 12, 4.5, "internal ripple injection"], ["SiC477", 8, 4.5, "internal ripple injection"],
+         ["SiC478", 5, 4.5, "internal ripple injection"], ["SiC479", 3, 4.5, "internal ripple injection"]]
+
+[[series]]                                  # datasheet 77863
+base = "SiC45x"
+package = "MLP34-57"
+doc = 77863
+vin_max = 20
+vout = "0.3 to 12 V"
+vref = ""
+frequency = "300 kHz to 1.5 MHz"
+parts = [["SiC450", 40, 4.5, "PMBus"], ["SiC451", 25, 4.5, "PMBus"], ["SiC453", 15, 4.5, "PMBus"]]
+
+[[series]]                                  # datasheet 63042
+base = "SiC454"
+package = "MLP29-55"
+doc = 63042
+vin_max = 20
+vout = "0.3 to 12 V"
+vref = ""
+frequency = "300 kHz to 1.5 MHz"
+parts = [["SiC454", 12, 4.5, "PMBus"]]

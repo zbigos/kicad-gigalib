@@ -37,7 +37,9 @@ jobs:
       # marked models and meshes; whatever a merge didn't change is used again
       - uses: actions/cache@v4
         with:
-          path: tools/render/marked
+          path: |
+            tools/render/marked
+            !tools/render/marked/pile
           key: marked-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: marked-
 
@@ -45,6 +47,11 @@ jobs:
         run: |
           touch /tmp/start
           python tools/render/render.py --out pictures
+          # the README's picture must not go missing: if the pile fails, keep the last one
+          python tools/render/pile.py --restart --out pictures/pile.png || {
+            echo "::warning::The pile could not be drawn, the last picture is used again"
+            curl -fsS -o pictures/pile.png "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/renders/pile.png"
+          }
           find tools/render/marked/mesh -type f ! -newer /tmp/start -delete   # meshes no picture used
 
       - name: Publish

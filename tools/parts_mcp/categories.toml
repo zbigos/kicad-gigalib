@@ -341,6 +341,20 @@ params = [
   { name = "Contact plating", field = "Contact plating", unit = "text", rule = "info" },
 ]
 
+[board_to_board]
+# Receptacle and plug of one series and count: a replacement needs the same pads.
+bases = ["J_Hirose_"]
+package = "Footprint"
+params = [
+  { name = "Series", field = "Series", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Type", field = "Type", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Contacts", field = "Contacts", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Mated height", field = "Mated height", unit = "text", rule = "same", weight = 2 },
+  { name = "Voltage", field = "Voltage", unit = "V", rule = "min", weight = 2 },
+  { name = "Packing", field = "Packing", unit = "text", rule = "info" },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
+
 [usb_connector]
 # Current and voltage are shown only: the current is given per group of contacts.
 bases = ["J_USB_"]
@@ -363,4 +377,37 @@ params = [
   { name = "Current", field = "If(AV) max", unit = "A", rule = "min", weight = 3 },
   { name = "Vf", field = "Vf max", unit = "V", rule = "max", weight = 2 },
   { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4 },
+]
+
+[zener]
+bases = ["D_Zener_"]
+package = "Footprint"
+params = [
+  { name = "Configuration", field = "Configuration", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Vz", field = "Vz", unit = "V", rule = "near", weight = 4, required = true },
+  { name = "Power", field = "Ptot max", unit = "W", rule = "min", weight = 3 },
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4 },
+]
+
+[switching]
+bases = ["D_Switching_"]
+package = "Footprint"
+params = [
+  { name = "Configuration", field = "Configuration", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Vr", field = "Vr max", unit = "V", rule = "min", weight = 4, required = true },
+  { name = "Current", field = "If max", unit = "A", rule = "min", weight = 3 },
+  { name = "trr", field = "trr max", unit = "s", rule = "max", weight = 2 },
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4 },
+]
+
+[fuse]                                           # resettable PTC
+bases = ["F_"]
+package = "Size"
+params = [
+  { name = "Hold current", field = "Hold current", unit = "A", rule = "equal", tol = 0.1, weight = 4, required = true },
+  { name = "Trip current", field = "Trip current", unit = "A", rule = "max", weight = 2 },
+  { name = "Voltage", field = "Voltage", unit = "V", rule = "min", weight = 3, required = true },
+  { name = "Fault current", field = "Fault current max", unit = "A", rule = "min", weight = 1 },
+  { name = "Resistance max", field = "Resistance max", unit = "Ohm", rule = "max", weight = 1 },
+  { name = "AEC-Q200", field = "AEC-Q200", unit = "text", rule = "info" },
 ]

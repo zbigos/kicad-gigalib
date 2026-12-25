@@ -1,0 +1,130 @@
+# Pin descriptions, p. 2 of each datasheet. A pin: [numbers, name, type, side L/R/B, place].
+# The first number is shown, the others are stacked behind it. Place: row on L and R, 2.54 mm steps from the middle on B.
+
+[SiC43x]                                    # datasheets/sic431.pdf, sic43x.pdf
+half = 12.7
+pins = [
+  [["1", "2", "22", "26"], "VIN", "power_in", "L", 0],
+  [["19"], "EN", "input", "L", 3],
+  [["21"], "MODE1", "passive", "L", 5],
+  [["20"], "MODE2", "passive", "L", 6],
+  [["15"], "VDD", "passive", "L", 8],
+  [["12"], "VDRV", "passive", "L", 9],
+  [["23"], "BOOT", "passive", "R", 0],
+  [["24"], "PHASE", "passive", "R", 1],
+  [["5", "6", "7", "8", "9"], "SW", "power_out", "R", 3],
+  [["18"], "VOUT", "input", "R", 5],
+  [["17"], "FB", "input", "R", 6],
+  [["14"], "PGOOD", "open_collector", "R", 8],
+  [["10", "11", "28"], "GL", "passive", "R", 9],
+  [["16", "25"], "AGND", "power_in", "B", -2],
+  [["3", "4", "13", "27"], "PGND", "power_in", "B", 2],
+]
+
+[SiC46x]                                    # sic448.pdf, sic46x.pdf, sic47x.pdf
+half = 12.7
+pins = [
+  [["7", "8", "29"], "VIN", "power_in", "L", 0],
+  [["1"], "VCIN", "power_in", "L", 1],
+  [["3"], "EN", "input", "L", 3],
+  [["27"], "MODE", "passive", "L", 5],
+  [["18"], "ULTRASONIC", "input", "L", 6],
+  [["24"], "FSW", "passive", "L", 7],
+  [["25"], "ILIMIT", "passive", "L", 8],
+  [["19"], "SS", "passive", "L", 9],
+  [["26"], "VDD", "passive", "L", 11],
+  [["16"], "VDRV", "passive", "L", 12],
+  [["4"], "BOOT", "passive", "R", 0],
+  [["5", "6"], "PHASE", "passive", "R", 1],
+  [["12", "13", "14"], "SW", "power_out", "R", 3],
+  [["20"], "VSNS", "input", "R", 10],
+  [["22"], "VFB", "input", "R", 11],
+  [["21"], "COMP", "passive", "R", 12],
+  [["2"], "PGOOD", "open_collector", "R", 16],
+  [["15"], "GL", "passive", "R", 14],
+  [["23", "28"], "AGND", "power_in", "B", -2],
+  [["9", "10", "11", "17", "30"], "PGND", "power_in", "B", 2],
+]
+
+[SiC466]                                    # sic466.pdf, sic476.pdf: no ULTRASONIC or COMP, VOUT instead of VSNS
+half = 12.7
+pins = [
+  [["7", "8", "29"], "VIN", "power_in", "L", 0],
+  [["1"], "VCIN", "power_in", "L", 1],
+  [["3"], "EN", "input", "L", 3],
+  [["27"], "MODE", "passive", "L", 5],
+  [["24"], "FSW", "passive", "L", 6],
+  [["25"], "ILIMIT", "passive", "L", 7],
+  [["19"], "SS", "passive", "L", 8],
+  [["26"], "VDD", "passive", "L", 10],
+  [["16"], "VDRV", "passive", "L", 11],
+  [["4"], "BOOT", "passive", "R", 0],
+  [["5", "6"], "PHASE", "passive", "R", 1],
+  [["12", "13", "14"], "SW", "power_out", "R", 3],
+  [["20"], "VOUT", "input", "R", 5],
+  [["22"], "VFB", "input", "R", 6],
+  [["2"], "PGOOD", "open_collector", "R", 8],
+  [["15"], "GL", "passive", "R", 10],
+  [["18"], "NC", "no_connect", "R", 11],
+  [["21"], "NC", "no_connect", "R", 11],
+  [["23", "28"], "AGND", "power_in", "B", -2],
+  [["9", "10", "11", "17", "30"], "PGND", "power_in", "B", 2],
+]
+
+[SiC45x]                                    # sic45x.pdf
+half = 12.7
+pins = [
+  [["1", "2", "3", "34"], "PVIN", "power_in", "L", 0],
+  [["23"], "VIN", "power_in", "L", 1],
+  [["21"], "EN", "input", "L", 3],
+  [["20"], "SCL", "input", "L", 5],
+  [["19"], "SDA", "bidirectional", "L", 6],
+  [["18"], "SALRT", "open_collector", "L", 7],
+  [["14"], "ADDR", "passive", "L", 8],
+  [["15"], "VSET", "passive", "L", 9],
+  [["17"], "RT/SYNC", "bidirectional", "L", 10],
+  [["22"], "VDD", "passive", "L", 12],
+  [["24"], "PVCC", "passive", "L", 13],
+  [["6"], "BOOT", "passive", "R", 0],
+  [["4"], "PHASE", "passive", "R", 1],
+  [["26", "27", "28", "29", "30", "31"], "SW", "power_out", "R", 3],
+  [["12"], "VSEN+", "input", "R", 5],
+  [["11"], "VSEN-", "input", "R", 6],
+  [["13"], "PGOOD", "open_collector", "R", 8],
+  [["5"], "GH", "passive", "R", 10],
+  [["25"], "GL", "passive", "R", 11],
+  [["8"], "NC", "no_connect", "R", 13],
+  [["9"], "NC", "no_connect", "R", 13],
+  [["10"], "NC", "no_connect", "R", 13],
+  [["7", "16"], "AGND", "power_in", "B", -2],
+  [["32", "33"], "PGND", "power_in", "B", 2],
+]
+
+[SiC454]                                    # sic454.pdf
+half = 12.7
+pins = [
+  [["12", "13", "14"], "PVIN", "power_in", "L", 0],
+  [["5"], "VIN", "power_in", "L", 1],
+  [["3"], "EN", "input", "L", 3],
+  [["2"], "SCL", "input", "L", 5],
+  [["1"], "SDA", "bidirectional", "L", 6],
+  [["29"], "SALRT", "open_collector", "L", 7],
+  [["25"], "ADDR", "passive", "L", 8],
+  [["26"], "VSET", "passive", "L", 9],
+  [["28"], "RT/SYNC", "bidirectional", "L", 10],
+  [["4"], "VDD", "passive", "L", 12],
+  [["6"], "PVCC", "passive", "L", 13],
+  [["17"], "BOOT", "passive", "R", 0],
+  [["15"], "PHASE", "passive", "R", 1],
+  [["8", "9"], "SW", "power_out", "R", 3],
+  [["23"], "VSEN+", "input", "R", 5],
+  [["22"], "VSEN-", "input", "R", 6],
+  [["24"], "PGOOD", "open_collector", "R", 8],
+  [["16"], "GH", "passive", "R", 10],
+  [["7"], "GL", "passive", "R", 11],
+  [["19"], "NC", "no_connect", "R", 13],
+  [["20"], "NC", "no_connect", "R", 13],
+  [["21"], "NC", "no_connect", "R", 13],
+  [["18", "27"], "AGND", "power_in", "B", -2],
+  [["10", "11"], "PGND", "power_in", "B", 2],
+]

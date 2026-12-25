@@ -1,4 +1,4 @@
-"""Symbols, footprints and 3D models of ICs in standard packages, used by parts/usb/* and parts/eeprom/*.
+"""Symbols, footprints and 3D models of ICs in standard packages, used by parts/usb/*, parts/eeprom/* and parts/buck/*.
 
 A package is a table of data/*.toml: name, drawing, land (where its land pattern is from), body [x, y], pins, pitch, style
 ("gullwing", "nolead" or "dip"), pad [length, width], row [x, y] (pad centres of the left/right and the top/bottom row, from the
@@ -28,9 +28,9 @@ def text(s: str, x: float, row: float, size: float = 1.1, turn: int = 0) -> str:
 
 
 def base_symbol(name: str, pins: list, half: float, keywords: str, filters: str = "", text_x: float | None = None,
-                art: str = "") -> tuple[str, tuple]:
+                art: str = "", hide_nc: bool = False) -> tuple[str, tuple]:
     """The symbol and the places of its reference, value and spec. text_x: where they start, if pins on top are in the way.
-    art: graphics inside the body."""
+    art: graphics inside the body. hide_nc: don't show the no-connect pins."""
     P = g.symbol_property
     rows = max(at for *_, side, at in pins if side in "LR")
     top, bottom = GRID, -GRID * (rows + (3 if any(p[3] == "B" for p in pins) else 1))
@@ -40,7 +40,7 @@ def base_symbol(name: str, pins: list, half: float, keywords: str, filters: str 
     for numbers, pin, kind, side, at in pins:
         px, py, angle = {"L": (-half - GRID, -GRID * at, 0), "R": (half + GRID, -GRID * at, 180),
                          "T": (GRID * at, top + GRID, 270), "B": (GRID * at, bottom - GRID, 90)}[side]
-        out += "".join(_pin("passive" if i and kind != "no_connect" else kind, px, py, angle, pin, n, i > 0)
+        out += "".join(_pin("passive" if i and kind != "no_connect" else kind, px, py, angle, pin, n, i > 0 or (hide_nc and kind == "no_connect"))
                        for i, n in enumerate(numbers))
     return (f"\t(symbol {g.q(name)}\n\t\t(pin_names (offset 1.016))\n\t\t(exclude_from_sim no) (in_bom yes) (on_board yes)\n"
             + P("Reference", "U", x, texts[0], hidden=False) + P("Value", name, x, texts[1], hidden=False)
@@ -74,7 +74,10 @@ def write_library(path: Path, symbols: str) -> None:
 
 # --------------------------------------------------------------- footprints --
 def pads_of(p: dict) -> list[dict]:
-    """Pins counter-clockwise from the top left. Packages with two rows have them on the left and right."""
+    """Pins counter-clockwise from the top left. Packages with two rows have them on the left and right.
+    Irregular packages list their pads instead: land = [[number, x, y, w, h], ...], pin 1 first."""
+    if "lands" in p:
+        return [{"num": str(n), "x": x, "y": y, "w": w, "h": h} for n, x, y, w, h in p["lands"]]
     n, e, (length, width) = p["pins"], p["pitch"], p["pad"]
     x, y = p["row"] if len(p["row"]) > 1 else (p["row"][0], None)
     side, end = p.get("sides", (n // (2 if y is None else 4),) * 2)

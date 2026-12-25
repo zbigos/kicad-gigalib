@@ -13,7 +13,7 @@ gap = 1.5
 margin = 2
 every = 18
 size = [2600, 2000]
-skip = { Vishay_Inductors = 0.8 }
+skip = { Vishay_Inductors = 0.8, Coilcraft_Inductors = 0.8 }
 
 [leds]
 gap = 0.8
@@ -276,6 +276,62 @@ rows = [
   ],
 ]
 
+[coilcraft_inductors]
+gap = 2.5
+margin = 2.5
+rows = [
+  [
+    "L_Coilcraft_AGP4233_6.8-150uH @ AGP4233-223ME",
+    "L_Coilcraft_SER3018H @ SER3018H-103KE",
+    "L_Coilcraft_SER2918H @ SER2918H-103KL",
+    "L_Coilcraft_AGP2923 @ AGP2923-103KL",
+    "L_Coilcraft_VER2923 @ VER2923-332KL",
+  ],
+  [
+    "L_Coilcraft_SER2211 @ SER2211-123MED",
+    "L_Coilcraft_SER2013 @ SER2013-472MLD",
+    "L_Coilcraft_XGL1712 @ XGL1712-103MED",
+    "L_Coilcraft_SER1590 @ SER1590-801MLD",
+    "L_Coilcraft_XAL1580 @ XAL1580-202MED",
+    "L_Coilcraft_SER1512 @ SER1512-223MED",
+    "L_Coilcraft_MLC1770 @ MLC1770-202MED",
+  ],
+  [
+    "L_Coilcraft_SER1412 @ SER1412-102MED",
+    "L_Coilcraft_SER1390 @ SER1390-223MLD",
+    "L_Coilcraft_XAL1010 @ XAL1010-332MED",
+    "L_Coilcraft_SER1052 @ SER1052-202MLC",
+    "L_Coilcraft_MLC1265 @ MLC1265-701MLC",
+    "L_Coilcraft_SER8052 @ SER8052-402MEC",
+    "L_Coilcraft_XAR7030 @ XAR7030-472MEC",
+    "L_Coilcraft_XAL8080 @ XAL8080-103MED",
+    "L_Coilcraft_XGL7030 @ XGL7030-472MEC",
+  ],
+  [
+    "L_Coilcraft_1812PS @ 1812PS-105KRC",
+    "L_Coilcraft_1008PS @ 1008PS-104KRC",
+    "L_Coilcraft_0805PS @ 0805PS-103KRC",
+    "L_Coilcraft_LPS5030 @ LPS5030-475MRC",
+    "L_Coilcraft_LPS4018 @ LPS4018-104MRC",
+    "L_Coilcraft_LPS3015 @ LPS3015-223MRC",
+  ],
+  [
+    "L_Coilcraft_XGL6060 @ XGL6060-562MEC",
+    "L_Coilcraft_XAL6030 @ XAL6030-122MEC",
+    "L_Coilcraft_XGL5030 @ XGL5030-182MEC",
+    "L_Coilcraft_XEL5020 @ XEL5020-681MEC",
+    "L_Coilcraft_XGL4040 @ XGL4040-332MEC",
+    "L_Coilcraft_XGL4020 @ XGL4020-222MEC",
+    "L_Coilcraft_XAL4030 @ XAL4030-472MEC",
+    "L_Coilcraft_XFL4012 @ XFL4012-471MEC",
+    "L_Coilcraft_XGL3530 @ XGL3530-102MEC",
+    "L_Coilcraft_XEL3515 @ XEL3515-221MEC",
+    "L_Coilcraft_XGL3014 @ XGL3014-651MEC",
+    "L_Coilcraft_XFL3010 @ XFL3010-223MEC",
+    "L_Coilcraft_XFL2005 @ XFL2005-222MEC",
+  ],
+]
+
 [murata_inductors]
 gap = 1
 margin = 1.2
@@ -361,6 +417,9 @@ rows = [
     "D2PAK_Infineon_PG-TO263-3-2 @ IPB720P15LM",
     "D2PAK-7_Infineon_PG-TO263-7-3 @ IPB180P04P4L-02",
     "TOLL_Infineon_PG-HSOF-8-1 @ IPT004N03L",
+    "D2PAK-7_Infineon_PG-TO263-7-17 @ IPF009N10NM8",
+    "TOLL_Infineon_PG-HSOF-8-10 @ IPT015N10NF2S",
+    "TOLL_Infineon_PG-HSOF-8-2 @ IAUTN08S5N012L",
     "TOLT_Infineon_PG-HDSOP-16-2 @ IPTC007N06NM5",
     "TOLG_Infineon_PG-HSOG-8-1 @ IAUTN06S5N008G",
     "mTOLG_Infineon_PG-HSOG-4-1 @ IAUMN04S7N005G",
@@ -584,4 +643,50 @@ rows = [
   ["D_SOD323_Nexperia_SOD323", "D_SC-90_Nexperia_SOD323F", "D_SC-79_Nexperia_SOD523", "D_DFN2020-3_Nexperia_SOT1061", "D_DFN2020D-3_Nexperia_SOT1061D", "D_DFN1608D-2_Nexperia_SOD1608"],
   ["D_DFN1006-2_Nexperia_SOD882", "D_DFN1006BD-2_Nexperia_SOD882BD", "D_DFN1006D-2_Nexperia_SOD882D", "D_DSN1006-2_Nexperia_SOD993", "D_DSN1006U-2_Nexperia_SOD995", "D_DSN0603-2_Nexperia_SOD962-2", "D_DFN0603-2_Nexperia_SOD972E", "D_DFN1006-3_Nexperia_SOT883"],
   ["D_SOT23_Nexperia_SOT23", "D_SOT143B_Nexperia_SOT143B", "D_TSOP6_Nexperia_SOT457", "D_TSSOP6_Nexperia_SOT363-3", "D_SC-70_Nexperia_SOT323", "D_SC-70_Nexperia_SOT323-1", "D_SOT666_Nexperia_SOT666"],
+]
+
+[nexperia-zener]
+gap = 1.0
+margin = 1.0
+rows = [
+  ["D_CFP3_Nexperia_SOD123W", "D_MiniMelf_Nexperia_SOD80C", "D_SC-73_Nexperia_SOT223", "D_SOD123F_Nexperia_SOD123F", "D_SOD123_Nexperia_SOD123", "D_SOT89_Nexperia_SOT89"],
+  ["D_SC-79_Nexperia_SOD523", "D_SC-90_Nexperia_SOD323F", "D_SOD323_Nexperia_SOD323", "D_SOD323_Nexperia_SOD323_Bidirectional"],
+  ["D_SC-70_Nexperia_SOT323", "D_SOT23_Nexperia_SOT23", "D_SOT663_Nexperia_SOT663"],
+  ["D_DFN1006-2_Nexperia_SOD882", "D_DFN1006BD-2_Nexperia_SOD882BD", "D_DFN1006D-2_Nexperia_SOD882D"],
+]
+
+[nexperia-switching]
+gap = 1.0
+margin = 1.0
+rows = [
+  ["D_MiniMelf_Nexperia_SOD80C", "D_SC-79_Nexperia_SOD523", "D_SC-90_Nexperia_SOD323F", "D_SOD123F_Nexperia_SOD123F", "D_SOD123_Nexperia_SOD123", "D_SOD323_Nexperia_SOD323"],
+  ["D_SC-70_Nexperia_SOT323", "D_SC-70_Nexperia_SOT323-1", "D_SOT143B_Nexperia_SOT143B", "D_SOT23_Nexperia_SOT23", "D_SOT666_Nexperia_SOT666", "D_TSOP6_Nexperia_SOT457", "D_TSSOP5_Nexperia_SOT353", "D_TSSOP6_Nexperia_SOT363", "D_TSSOP6_Nexperia_SOT363-3"],
+  ["D_DFN1006-2_Nexperia_SOD882", "D_DFN1006-3_Nexperia_SOT883", "D_DFN1006BD-2_Nexperia_SOD882BD", "D_DFN1006D-2_Nexperia_SOD882D", "D_DFN1010D-3_Nexperia_SOT1215", "D_DFN1110D-3_Nexperia_SOT8015", "D_DFN1412-6_Nexperia_SOT1268", "D_DFN1412D-3_Nexperia_SOT8009"],
+]
+
+[buck_converters]
+gap = 1.5
+margin = 1.2
+rows = [["V-DFN3020-13_Diodes_TypeA"],
+  ["PowerPAK_MLP44-24L_Vishay", "PowerPAK_MLP55-27L_Vishay", "PowerPAK_MLP55-27L-BWL_Vishay", "PowerPAK_MLP29-55_Vishay", "PowerPAK_MLP34-57_Vishay"]]
+
+[fuses]
+gap = 1.2
+margin = 1
+rows = [
+  ["F_Littelfuse_0603L_T0.7_0.05A", "F_Littelfuse_0603L_T0.575_0.12A", "F_Littelfuse_0603L_T0.575_0.5A", "F_Littelfuse_0603L_T1.15_1A"],
+  ["F_Littelfuse_0805L_T1_0.06A", "F_Littelfuse_0805L_T0.6_0.5A", "F_Littelfuse_0805L_T1_1A", "F_Littelfuse_0805L_T1.1_2A"],
+  ["F_Littelfuse_1206L_T0.875_0.15A", "F_Littelfuse_1206L_T0.75_0.42A", "F_Littelfuse_1206L_T1_1A", "F_Littelfuse_1206L_T1.3_3.5A"],
+  ["F_Littelfuse_1210L_T1_0.15A", "F_Littelfuse_1210L_T1.125_0.7A", "F_Littelfuse_1210L_T0.505_2.2A", "F_Littelfuse_1210L_T1.2_4A"],
+  ["F_Littelfuse_1812L_T1_0.3A", "F_Littelfuse_1812L_T0.625_1.5A", "F_Littelfuse_1812L_4.72x3.33_T1.6_5A", "F_Littelfuse_1812L_T0.75_5.2A"],
+  ["F_Littelfuse_2016L_T1_0.6A", "F_Littelfuse_2016L_T0.625_2.2A", "F_Littelfuse_2016L_T1.2_3A", "F_Littelfuse_2016L_T1.2_10A"],
+  ["F_Littelfuse_2920L_T1_0.6A", "F_Littelfuse_2920L_T1.6_2.2A", "F_Littelfuse_2920L_T1.3_5A", "F_Littelfuse_2920L_T1.2_14A"],
+]
+
+[hirose-b2b]
+gap = 1.5
+margin = 1
+rows = [
+  ["BM28_Hirose_BM28B0.6-10DS-2-0.35V", "BM28_Hirose_BM28B0.6-10DP-2-0.35V"],
+  ["DF40C_Hirose_DF40C-40DS-0.4V", "DF40C_Hirose_DF40C-40DP-0.4V"],
 ]

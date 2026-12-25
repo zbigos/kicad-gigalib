@@ -1,0 +1,9 @@
+# XGL7015 - Coilcraft https://www.coilcraft.com/pdfs/xgl7015.pdf, Document 1743-1 rev 02/19/26 (7 values); isat_A = Isat at 20 % inductance drop
+mpn,inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+XGL7015-201MEC,0.2,3.0,3.5,24.8,23.0,100
+XGL7015-381MEC,0.38,4.3,5.1,20.4,15.4,65
+XGL7015-561MEC,0.56,6.3,7.5,17.6,11.5,52
+XGL7015-821MEC,0.82,9.4,11.2,14.7,9.4,41
+XGL7015-102MEC,1,10.3,12.3,14.1,8.5,36
+XGL7015-152MEC,1.5,16.4,19.6,11.2,7.3,29
+XGL7015-222MEC,2.2,25.6,30.7,8.4,5.4,25

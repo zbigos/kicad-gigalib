@@ -1,0 +1,9 @@
+# SER2918H - Coilcraft https://www.coilcraft.com/pdfs/ser2900.pdf, Doc 644-1 rev 09/04/26 (7 values)
+mpn,inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+SER2918H-332KL,3.3,2.6,2.86,28,92.5,40
+SER2918H-472KL,4.7,2.6,2.86,28,61.2,30
+SER2918H-682KL,6.8,2.6,2.86,28,45,25
+SER2918H-103KL,10,2.6,2.86,28,31.2,20
+SER2918H-153KL,15,2.6,2.86,28,21.2,16
+SER2918H-223KL,22,2.6,2.86,28,14,15
+SER2918H-333KL,33,2.6,2.86,28,8.7,10

@@ -1,0 +1,5 @@
+# SER1512 - Coilcraft https://www.coilcraft.com/en-us/files/datasheet/SER1512, Doc 1465-1 rev 06/12/26 (3 values)
+mpn,inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+SER1512-472MED,4.7,2.8,3.1,18.1,19.6,32.4
+SER1512-103MED,10,3.3,3.7,15.7,10.6,22.3
+SER1512-223MED,22,7.6,8.4,11.8,7.6,14

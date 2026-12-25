@@ -25,7 +25,7 @@ except ImportError:
 
 THICK = 0.006                # lettering height, mm
 
-# Minecraft's default font, so no font file is needed: capitals, "z", digits, ".", "-" and space, from
+# Minecraft's default font, so no font file is needed: capitals, some small letters, digits, ".", "-" and space, from
 # fonts/ascii.png in https://github.com/zbigos/mc2kicad. Seven pixel rows, top first. The
 # resistors' mark_models.py has the same glyphs for its characters.
 GLYPHS = {
@@ -65,6 +65,14 @@ GLYPHS = {
     "X": "#...# .#.#. ..#.. .#.#. #...# #...# #...#",
     "Y": "#...# .#.#. ..#.. ..#.. ..#.. ..#.. ..#..",
     "Z": "##### ....# ...#. ..#.. .#... #.... #####",
+    "a": "..... ..... .###. ....# .#### #...# .####",
+    "f": "..## .#.. #### .#.. .#.. .#.. .#..",
+    "i": "# . # # # # #",
+    "l": "#. #. #. #. #. #. .#",
+    "o": "..... ..... .###. #...# #...# #...# .###.",
+    "r": "..... ..... #.##. ##..# #.... #.... #....",
+    "t": ".#. .#. ### .#. .#. .#. ..#",
+    "u": "..... ..... #...# #...# #...# #...# .####",
     "z": "..... ..... ##### ...#. ..#.. .#... #####",
     " ": "... ... ... ... ... ... ...",
     ".": ". . . . . . #",

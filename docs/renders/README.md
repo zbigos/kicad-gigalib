@@ -34,6 +34,10 @@
 
 ![Power inductors](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/inductors.png)
 
+## Coilcraft inductors
+
+![Coilcraft inductors](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/coilcraft_inductors.png)
+
 ## Murata LQH inductors
 
 ![Murata LQH inductors](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/murata_inductors.png)
@@ -45,6 +49,10 @@
 ## Ferrite beads
 
 ![Ferrite beads](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/ferrites.png)
+
+## Fuses
+
+![Fuses](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/fuses.png)
 
 ## Spacers
 
@@ -77,3 +85,9 @@
 ## EEPROM
 
 ![EEPROM](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/eeprom.png)
+
+![Buck converters](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/buck_converters.png)
+
+## Every family on one board
+
+![Parts from every family on one board](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/all.png)
