@@ -220,6 +220,10 @@ def models(d: dict) -> dict:
     where, out = f"{lib_name(d)}.3dshapes/", {}
     drawn = {} if "step" in con["model"] else {"holes": d["land"]["holes"]}
     out[f"{where}{con['mpn']}{suffix(d)}"] = {"kind": "connector", **con["model"], **drawn}
+    if "contact" in con["model"]:                           # where the tips are, and the side they point to
+        tip = {int(k): x for k, x in con["model"]["tip"].items()}
+        at = [(tip.get(int(s[1:]), x), y) for s, x, y in sites(d)]
+        out[f"{where}{con['mpn']}{suffix(d)}"]["contacts"] = [[x, y, 1 if x > 0 else -1] for x, y in at]
     for mpn, h in bp["nut_height"].items():
         out[f"{where}{mpn}{suffix(d)}"] = {"kind": "backplate", **bp["model"], "H": h, **drawn}
     for b in d["boards"]:
