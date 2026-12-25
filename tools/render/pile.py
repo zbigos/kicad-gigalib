@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""A big pile of the library's parts, for the top of a README: docs/renders/pile.png.
+"""A big pile of the library's parts on a board, for the top of the README: docs/renders/pile.png.
 
 Parts are drawn at random (many small ones, few big ones), stacked into a tower, dropped with pybullet
-and drawn with their shadows on a transparent background. The same seed picks the same parts.
+and drawn on a board that is sized to the heap. The same seed picks the same parts.
 
-    pip install cadquery-ocp shapely numpy pillow numba scipy pybullet
-    python tools/render/pile.py                       # 2000 parts: simulate until settled, then draw
+    pip install -r tools/render/requirements.txt
+    python tools/render/pile.py                       # 4000 parts: simulate until settled, then draw
     python tools/render/pile.py -n 1000 --seed 3 --out /tmp/pile.png
     python tools/render/pile.py --simulate            # at most 120 s of physics; run again to go on
     python tools/render/pile.py --draw --size 800     # picture (small and quick) of the saved poses
@@ -18,6 +18,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import math
+import re
 import time
 from pathlib import Path
 
@@ -26,6 +27,8 @@ import pybullet as pb
 from numba import njit
 from PIL import Image
 from scipy.spatial import ConvexHull
+from shapely.geometry import Point, box
+from shapely.ops import unary_union
 
 import render as R
 
@@ -44,8 +47,22 @@ PLANK = 60.0                # mm: longer parts start flat on the ground, under t
 MIN_VOLUME = 2.0            # mm3: smaller parts count as this big, or the pile is all 01005
 TINY, TINY_SHARE = 1.1, .06  # parts no longer than this (mm) are at most this share of their family
 
-WIDTH, HEIGHT, AZIMUTH, ELEVATION = 2400, 1200, -66, 36
+WIDTH, HEIGHT, AZIMUTH, ELEVATION = 2400, 1488, -66, 36
 SUN = (-0.55, -0.35, 0.85)
+
+BOARD_TURN = -12            # degrees between the board's front edge and the picture's
+TEXT_SHARE = 0.10           # height of the text, as a share of the board's width
+# "GigaLib" in Minecraft's font, like the parts' markings (common/marking.py). The last row is below the baseline.
+TEXT = (
+    ".####.#.............#.....#.#....",
+    "#...................#.......#....",
+    "#..##.#..####..###..#.....#.#.##.",
+    "#...#.#.#...#.....#.#.....#.##..#",
+    "#...#.#.#...#..####.#.....#.#...#",
+    "#...#.#..####.#...#.#.....#.#...#",
+    ".###..#.....#..####.#####.#.####.",
+    "........####.....................",
+)
 
 # the simulation is in mm, so Bullet's 0.04 collision margin does not show
 GRAVITY, STEP = 500.0, 1 / 360
@@ -154,6 +171,12 @@ def choose(entries: list, sizes: list, n: int, rng) -> list[str]:
 
 
 # --------------------------------------------------------------- physics --
+def axes() -> np.ndarray:
+    """The board's directions: along its front edge, and away from the viewer."""
+    a = math.radians(AZIMUTH + 90 + BOARD_TURN)
+    return np.array([[math.cos(a), math.sin(a)], [-math.sin(a), math.cos(a)]])
+
+
 def random_turn(rng):
     q = rng.normal(size=4)
     return q / np.linalg.norm(q)
@@ -184,8 +207,7 @@ def build(names: list, meshes: dict, seed: int) -> list[int]:
     ground = pb.createMultiBody(0, pb.createCollisionShape(pb.GEOM_PLANE))
     pb.changeDynamics(ground, -1, lateralFriction=1.0, rollingFriction=0.005, spinningFriction=0.005)
 
-    a = math.radians(AZIMUTH)
-    across, deep = np.array([-math.sin(a), math.cos(a)]), np.array([math.cos(a), math.sin(a)])
+    across, deep = axes()
     scale = sum(float(np.prod(meshes[e]["size"])) for e in names) ** (1 / 3)
     tower = (TOWER[0] * scale, TOWER[1] * scale)
 
@@ -213,7 +235,7 @@ def build(names: list, meshes: dict, seed: int) -> list[int]:
         z, xy, iy, ix = best
         turn = random_turn(rng)
         if size.max() > PLANK:                      # laid flat at the bottom, or it sticks out of the heap
-            z, xy, yaw = 0.0, 0.25 * tower[1] * deep, a + math.pi / 2
+            z, xy, yaw = 0.0, -0.25 * tower[1] * deep, math.atan2(across[1], across[0])
             turn = np.array([0, 0, math.sin(yaw / 2), math.cos(yaw / 2)])
             i, j = (xy / cell).astype(int) + half
             iy, ix = np.clip(j + dy - 30, 0, 2 * half - 1), np.clip(i + dx - 30, 0, 2 * half - 1)
@@ -296,7 +318,7 @@ def check(args) -> None:
     names, meshes, pos, turns, s = saved_poses(args)
     low = np.array([(meshes[e]["Vo"].reshape(-1, 3) @ T[2].astype(np.float32)).min() + p[2]
                     for e, p, T in zip(names, pos, turns)])
-    keep = near(pos)
+    keep, _ = lay_board(names, meshes, pos)
     ids = build(names, meshes, args.seed)
     for i, body in enumerate(ids):
         pb.resetBasePositionAndOrientation(body, s["pos"][i], s["quat"][i])
@@ -310,8 +332,7 @@ def check(args) -> None:
     pb.disconnect()
     deep = np.maximum(0, -np.array([c[8] for c in contacts]))
     P = np.array(pos)[keep]
-    a = math.radians(AZIMUTH)
-    u, v = P[:, :2] @ [-math.sin(a), math.cos(a)], P[:, :2] @ [math.cos(a), math.sin(a)]
+    u, v = (P[:, :2] @ axes().T).T
     print(f"below the floor by > 0.1 mm: {np.mean(low < -0.1):.2%} (lowest {low.min():.2f} mm)")
     print(f"strays left out: {(~keep).sum()}   floating: {sum(b not in held for b in ids)}")
     print(f"penetration over {len(deep)} contacts: worst {deep.max():.2f}, 99% {np.percentile(deep, 99):.2f} mm")
@@ -319,14 +340,41 @@ def check(args) -> None:
           f"{np.percentile(P[:, 2], 99):.0f} high (mm)")
 
 
-def near(pos: list) -> np.ndarray:
-    """Which parts belong to the pile: strays outside its ellipse are left out."""
-    a = math.radians(AZIMUTH)
-    axes = np.array([[-math.sin(a), math.cos(a)], [math.cos(a), math.sin(a)]])
-    q = np.array(pos)[:, :2] @ axes.T
-    q -= np.median(q, 0)
-    r = np.hypot(*(q / np.percentile(np.abs(q), 90, axis=0)).T)
-    return r < 1.9
+def lay_board(names: list, meshes: dict, pos: list) -> tuple[np.ndarray, dict]:
+    """Which parts are in the picture, and the board under them. Parts that rolled off it or onto the text are left out."""
+    q = np.array(pos)[:, :2] @ axes().T
+    r = np.array([0.4 * float(np.linalg.norm(meshes[e]["size"])) for e in names])
+    (x0, y0), (x1, y1) = np.percentile(q, [1.5, 98.5], axis=0)
+    width = (x1 - x0) * 1.12
+    high = TEXT_SHARE * width
+    unit, mid = high / 7, (x0 + x1) / 2
+    x0, x1, y1 = mid - width / 2, mid + width / 2, y1 + 0.03 * width
+    text_y = y0 - 1.25 * high                               # baseline
+    y0 = text_y - 0.75 * high
+    edge = r + 0.6
+    on = (q[:, 0] > x0 + edge) & (q[:, 0] < x1 - edge) & (q[:, 1] > y0 + edge) & (q[:, 1] < y1 - edge)
+    half = len(TEXT[0]) * unit / 2 + 1
+    on &= ~((abs(q[:, 0] - mid) < half + r) & (q[:, 1] - r < text_y + 1.1 * high))
+
+    outline = box(x0, y0, x1, y1).buffer(-3).buffer(3)
+    corners = [Point(x, y) for x in (x0 + 5, x1 - 5) for y in (y0 + 5, y1 - 5)]
+    drill, ring = (unary_union([c.buffer(d) for c in corners]) for d in (1.6, 2.8))
+    left = mid - len(TEXT[0]) * unit / 2
+    letters = unary_union([box(left + m.start() * unit, text_y + (6 - row) * unit,
+                               left + m.end() * unit, text_y + (7 - row) * unit)
+                           for row, line in enumerate(TEXT) for m in re.finditer("#+", line)])
+    sets = [R.flat(outline, 0.0, R.MASK), R.flat(ring.difference(drill), 0.03, R.COPPER),
+            R.flat(drill, 0.03, R.HOLE), R.flat(letters, 0.03, R.SILK)]
+    rim = np.array(outline.exterior.coords)[::1 if outline.exterior.is_ccw else -1]
+    for (ax, ay), (bx, by) in zip(rim, rim[1:]):
+        n = np.array([by - ay, ax - bx, 0]) / math.hypot(bx - ax, by - ay)
+        lo, hi = -R.BOARD_T, 0
+        V = np.array([[(ax, ay, lo), (bx, by, lo), (bx, by, hi)], [(ax, ay, lo), (bx, by, hi), (ax, ay, hi)]])
+        sets.append((V, np.broadcast_to(n, V.shape), np.tile(R.EDGE, (2, 1))))
+    M = np.eye(3)
+    M[:2, :2] = axes()
+    V, N, K = (np.concatenate([t[i] for t in sets]) for i in range(3))
+    return on, {"Vo": (V @ M).astype(np.float32), "No": (N @ M).astype(np.float32), "Ko": K.astype(np.float32)}
 
 
 # --------------------------------------------------------------- picture --
@@ -383,7 +431,7 @@ def occlusion(Z, W, H, radius, s):
 
 
 def picture(meshes: list, pos: list, turns: list, ss: int = 2) -> np.ndarray:
-    """RGBA picture (uint8) of the placed meshes; the ground shows only their shadow."""
+    """RGBA picture (uint8) of the placed meshes; under the board only its shadow shows."""
     a, e = math.radians(AZIMUTH), math.radians(ELEVATION)
     look = np.array([-math.cos(e) * math.cos(a), -math.cos(e) * math.sin(a), -math.sin(e)])
     right = np.cross(look, [0, 0, 1])
@@ -465,7 +513,6 @@ def picture(meshes: list, pos: list, turns: list, ss: int = 2) -> np.ndarray:
             img[hit, 3] = 255
         # the ground: black, as opaque as it is shaded
         look32 = look.astype(np.float32)
-        floor = llo_floor
         for start in range(0, W * H, 600_000):
             miss = start + np.where(Z[start:start + 600_000] <= -1e8)[0]
             if not len(miss):
@@ -473,13 +520,11 @@ def picture(meshes: list, pos: list, turns: list, ss: int = 2) -> np.ndarray:
             px, py = (miss % W + 0.5).astype(np.float32), (miss // W + 0.5).astype(np.float32)
             at = np.stack([(px - W / 2) / s + cen[0], (H / 2 - py) / s + cen[1],
                            np.zeros_like(px)], -1).astype(np.float32) @ M
-            at += look32 * ((floor - at[:, 2]) / look32[2])[:, None]
+            at += look32 * ((-R.BOARD_T - at[:, 2]) / look32[2])[:, None]
             dark = 1 - shadow(at @ LM.T, 2.5, 24)
             img[miss, 3] = (dark * 0.34 * 255 + 0.5).astype(np.uint8)
         return Image.fromarray(img.reshape(H, W, 4), "RGBA")
 
-    llo_floor = min(float(V[..., 2].min()) for V, _, _ in world("o"))
-    llo_floor = max(llo_floor, -0.3)
     add("o")
     img = shade()
     if any("Vc" in m for m in meshes):
@@ -490,11 +535,12 @@ def picture(meshes: list, pos: list, turns: list, ss: int = 2) -> np.ndarray:
 
 def draw_pile(args) -> None:
     global WIDTH, HEIGHT
-    WIDTH, HEIGHT = args.size, args.size // 2
+    WIDTH, HEIGHT = args.size, round(args.size * 0.62)
     names, meshes, pos, turns, s = saved_poses(args)
     if not s["done"]:
         print("the pile has not settled yet")
-    keep = np.where(near(pos))[0]
+    on, board = lay_board(names, meshes, pos)
+    keep = np.where(on)[0]
     counts, infineon = {}, 0
     for i in keep:
         f, vendor = where(names[i])
@@ -503,7 +549,8 @@ def draw_pile(args) -> None:
     print(f"{len(keep)} of {len(names)} parts in the picture, {infineon} Infineon MOSFETs: "
           + ", ".join(f"{f} {c}" for f, c in sorted(counts.items(), key=lambda x: -x[1])))
     t = time.time()
-    img = picture([meshes[names[i]] for i in keep], [pos[i] for i in keep], [turns[i] for i in keep])
+    img = picture([board] + [meshes[names[i]] for i in keep], [np.zeros(3)] + [pos[i] for i in keep],
+                  [np.eye(3)] + [turns[i] for i in keep])
     im = Image.fromarray(img, "RGBA")
     x0, y0, x1, y1 = im.getchannel("A").point(lambda v: 255 if v > 8 else 0).getbbox()
     im = im.crop((max(0, x0 - 8), max(0, y0 - 8), min(im.width, x1 + 8), min(im.height, y1 + 8)))
@@ -515,7 +562,7 @@ def draw_pile(args) -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Draw a pile of the library's parts.")
-    ap.add_argument("-n", type=int, default=2000, help="number of parts")
+    ap.add_argument("-n", type=int, default=4000, help="number of parts")
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--out", type=Path, default=R.REPO / "docs" / "renders" / "pile.png")
     ap.add_argument("--size", type=int, default=WIDTH, help="picture width")

@@ -8,7 +8,8 @@ That branch only keeps the latest pictures.
 | Picture | Made by | Where it goes |
 |---|---|---|
 | Each family's parts on their footprints | `tools/render/render.py <family>` | drawn after the merge |
-| The board with every family, shown in the main README | `tools/render/render.py all` | drawn after the merge |
+| The pile at the top of the main README: 4000 random parts dropped on a board | `tools/render/pile.py` | drawn after the merge |
+| The board with every family | `tools/render/render.py all` | drawn after the merge |
 | The footprints, flat | `tools/render/footprints.py` | attached to the pull request |
 
 In a pull request, choose the parts (1), draw your family's picture to check it (2 and 3), and commit `scenes.toml` (4).
