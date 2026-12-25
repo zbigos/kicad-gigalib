@@ -1,4 +1,5 @@
 *               text=auto eol=lf
+archives/**/*.zip filter=lfs diff=lfs -merge -text
 *.pdf           binary
 *.stp           -text -diff
 *.step          text eol=lf linguist-generated -diff

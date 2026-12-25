@@ -3,6 +3,12 @@ database/
 parts_index.sqlite
 parts_index.tmp
 
+# 3D models and datasheets: in archives/*.zip, see tools/archive.py
+/parts/**/*.[sS][tT][eE][pP]
+/parts/**/*.[sS][tT][pP]
+/parts/*/*/datasheets/
+/archives/.unpacked.json
+
 # KiCad
 *-backups/
 fp-info-cache

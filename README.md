@@ -67,12 +67,13 @@ parts/<type>/<vendor>/
     make_models.py      3D models
     data/               everything read off the vendor's documents
     data/generated/     lists written by generate.py for make_models.py
-    datasheets/         the documents themselves
-    vendor_step/        the vendor's own 3D models, where there are any
+    datasheets/         the documents themselves (unpacked)
+    vendor_step/        the vendor's own 3D models, where there are any (unpacked)
     mark_models.py      marked copies of the 3D models, on demand (not for MLCCs)
     symbols/            *.kicad_sym   (generated)
     footprints/         *.pretty      (generated)
-    3dmodels/           *.3dshapes    (generated)
+    3dmodels/           *.3dshapes    (generated, unpacked)
+archives/               3D models and datasheets, one zip per part type (Git LFS)
 common/                 code shared by the vendor scripts
 tools/                  footprint checks, renders, database library, parts search (MCP)
 docs/                   renders and how to make them
@@ -82,7 +83,15 @@ docs/                   renders and how to make them
 
 KiCad 8 or newer.
 
-1. Clone this repository.
+1. Install [Git LFS](https://git-lfs.com), clone this repository and unpack the 3D models. Repeat the last
+   command after every `git pull`:
+
+   ```sh
+   git lfs install
+   git clone https://github.com/zbigos/kicad-gigalib
+   cd kicad-gigalib
+   python tools/archive.py unpack      # add --datasheets for the PDFs, 270 MB more
+   ```
 2. **Preferences → Configure Paths**: add `GIGALIB_DIR`, pointing at the
    repository root. The footprints find their 3D models through it.
 3. **Preferences → Manage Footprint Libraries**: add the `.pretty` folders. Keep
@@ -122,6 +131,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). AI agents: [AGENTS.md](AGENTS.md).
 
 ## Vendor documents
 
-The files in `datasheets/` and `vendor_step/` are the vendors' own and stay under their terms. They
+The files in `datasheets/` and `vendor_step/`, packed in `archives/`, are the vendors' own and stay under their terms. They
 are here so that every value can be traced to the revision it was read from.
 This project is not affiliated with or endorsed by the vendors.

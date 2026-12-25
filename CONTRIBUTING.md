@@ -4,6 +4,8 @@
 
 The symbols, footprints and 3D models are generated, so don't edit them by hand.
 
+Unpack the 3D models and datasheets first: `python tools/archive.py unpack --datasheets`.
+
 1. Find the value in `parts/<type>/<vendor>/data/`, or the rule in that
    folder's `generate.py`.
 2. Fix it there. Name the document and page you took it from in a comment.
@@ -13,12 +15,26 @@ The symbols, footprints and 3D models are generated, so don't edit them by hand.
    python parts/<type>/<vendor>/generate.py
    python parts/<type>/<vendor>/make_models.py    # builds missing models only
    python tools/check_footprints.py               # must report 0 problems
+   python tools/archive.py pack                   # if a 3D model or datasheet changed
    git diff --stat
    ```
 
 4. Look at the diff. Symbols and footprints regenerate byte for byte, so
    anything you didn't mean to change is a bug.
 5. Commit the data change together with the regenerated files.
+
+## 3D models and datasheets
+
+STEP files and everything in `datasheets/` are not in git one by one. They are in `archives/models/<type>.zip` and
+`archives/datasheets/<type>.zip`, in Git LFS.
+
+- **After a pull:** `python tools/archive.py unpack`. It keeps files you changed yourself.
+- **After adding, changing or deleting one:** `python tools/archive.py pack`, and commit the zips.
+- **Two branches changed the same zip:** merge master locally, then `python tools/archive.py merge`. It merges the zips
+  file by file and stages them.
+- **A branch from before the zips** that brings loose files: merge master, run `unpack --datasheets`, then `pack`.
+  It takes loose files out of git.
+- Models we may not pass on go in the vendor folder's `.gitignore`. They are never packed.
 
 ## Setup
 

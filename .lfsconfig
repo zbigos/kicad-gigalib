@@ -1,0 +1,3 @@
+# The datasheets are 270 MB. tools/archive.py unpack --datasheets downloads them.
+[lfs]
+	fetchexclude = archives/datasheets

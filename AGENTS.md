@@ -49,6 +49,8 @@ python parts/eeprom/microchip/generate.py
 python parts/<type>/<vendor>/make_models.py [--force]
 python tools/check_footprints.py [path/to/lib.pretty]
 python tools/make_db.py
+python tools/archive.py unpack [--datasheets] [category ...]
+python tools/archive.py pack
 python tools/render/render.py <family>
 ```
 
@@ -67,6 +69,8 @@ python tools/render/render.py <family>
 
 ## Things to know
 
+- **3D models and datasheets are zipped.** Run `tools/archive.py unpack` before you start and `pack` before you commit:
+  git ignores the loose files, so `git status` won't show a new model. See [CONTRIBUTING.md](CONTRIBUTING.md#3d-models-and-datasheets).
 - **Big files.** Symbol libraries run to several MB. Use the parts search or
   `grep`, don't read them whole.
 - **UUIDs** come from `uid_scope(name)` / `uid()` in `common/kicad.py`. Renaming a
