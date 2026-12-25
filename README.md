@@ -50,6 +50,7 @@ and 3D model filled in.
 | [Schottky diodes](parts/schottky/nexperia/) | Nexperia | Single, dual and quad Schottky diodes and rectifiers from DSN0603 to CFP15B | 796 | 31 |
 | [DDR3 SDRAM](parts/sdram/micron/) | Micron | MT41K512M8DA-107:P, 4 Gbit DDR3L x8; FBGA-78 | 1 | 1 |
 | [Spacers](parts/spacers/wurth/) | Wurth Elektronik | WA-SMST and WA-SMSA SMT spacers, through hole and M3 / M4 | 158 | 85 |
+| [Tactile switches](parts/switches/ck/) | C&K | PTS810: SPST-NO, 4.2 x 3.2 x 2.5 mm, J-lead SMT; 1.6 to 6 N | 4 | 1 |
 | [Switching diodes](parts/switching/nexperia/) | Nexperia | Single, dual, triple and quad switching diodes, from DFN1006 to SOT457 | 187 | 23 |
 | [TVS diodes](parts/tvs/nexperia/) | Nexperia | SMA, SMB, SMC and CFP from 3.3 to 220 V standoff, plus small DFN and DSN parts | 935 | 17 |
 | [USB bridge](parts/usb/ftdi/) | FTDI | FT232H, USB 2.0 Hi-Speed to FIFO, UART, JTAG; LQFP-48, VQFN-48 | 4 | 2 |
