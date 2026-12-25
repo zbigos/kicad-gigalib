@@ -26,6 +26,7 @@ and 3D model filled in.
 | [SPI NOR flash](parts/flash/issi/) | ISSI | IS25LP (3 V) and IS25WP (1.8 V); 16 to 128 Mbit, 8-pin | 80 | 9 |
 | [SPI NOR flash](parts/flash/macronix/) | Macronix | MX25L (3 V) and MX25U (1.8 V); 16 to 128 Mbit, 8-pin | 40 | 10 |
 | [SPI NOR flash](parts/flash/winbond/) | Winbond | W25Q..JV (3.3 V) and W25Q..JW (1.8 V); 16 to 128 Mbit, 8-pin | 61 | 9 |
+| [Resettable fuses](parts/fuses/littelfuse/) | Littelfuse | 0603L to 2920L PTC: 0.01 to 7 A hold, 6 to 90 V | 136 | 117 |
 | [Power inductors](parts/inductors/abracon/) | Abracon | AOTA-B201610S3R3-101-T, polarized, 3.3 uH; 0806 | 1 | 1 |
 | [Signal and power inductors](parts/inductors/murata/) | Murata | LQH wire wound, shielded and unshielded; 0.12 uH to 10 mH, up to 6 A; 0806 to 2525 | 1,038 | 23 |
 | [Power inductors](parts/inductors/vishay/) | Vishay | IHLP, IHLE (shielded) and IHTH (through hole); 0.047 to 100 uH | 1,480 | 81 |
