@@ -97,6 +97,9 @@ TABLES = {
                  ["Ports", "Type", "Termination", "PCB thickness", "Operating temperature", "Series"]),
     "SfpConnectors": ("J_SFP_Connector", ["Type", "Contact plating", "Contact current", "Manufacturer"],
                       ["Type", "Contact plating", "Contact current", "Termination", "Series"]),
+    "BoardConnectors": ("J_Hirose_", ["Series", "Type", "Contacts", "Mated height"],
+                        ["Series", "Type", "Contacts", "Pitch", "Mated height", "Contact current", "Voltage",
+                         "Mating cycles", "Mates with", "Packing", "Operating temperature"]),
     "Crystals": ("Y_", ["Frequency", "Load capacitance", "ESR max", "Size"],
                  ["Frequency", "Load capacitance", "ESR max", "Tolerance", "Stability", "Operating temperature", "Mode",
                   "Shunt capacitance", "Drive level", "Aging", "Size", "Pinout", "Packing", "Series"]),
@@ -215,7 +218,7 @@ def main() -> None:
             con.execute(f'INSERT INTO "{table}" ({", ".join(chr(34) + k + chr(34) for k in keys)}) '
                         f'VALUES ({", ".join("?" * len(keys))})', [rec[k] for k in keys])
         order = {"Inductors": "L_uH", "Resistors": "R_ohm", "Regulators": "MPN", "ADCs": "MPN", "Spacers": "MPN",
-                 "SfpCages": "MPN", "SfpConnectors": "MPN",
+                 "SfpCages": "MPN", "SfpConnectors": "MPN", "BoardConnectors": "MPN",
                  "LEDs": "MPN", "OpAmps": "MPN", "References": "MPN", "FerriteBeads": "MPN", "Crystals": "F_Hz", "Oscillators": "F_Hz"}.get(table, "C_F")
         con.execute(f'CREATE INDEX "{table}_order" ON "{table}" ("{order}")')
 
