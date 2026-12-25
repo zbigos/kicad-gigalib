@@ -1,0 +1,18 @@
+# 3D model dimensions, mm. AMD's drawings (PK081, UG475) give these in figures that could not be
+# read while this was made, so every height here is an assumption.
+
+[FGG484]                        # wire bond, moulded
+body = 23.0
+pitch = 1.0
+ball = 0.60                     # ball diameter
+standoff = 0.50                 # CHECK: A1
+substrate = 0.56                # CHECK
+mould = 1.17                    # CHECK: total is then 2.23
+mould_side = 20.0               # CHECK: mould cap, square
+chamfer = 2.1                   # CHECK: PK081 has a dimension "a" of 2.00 to 2.20, taken as this
+
+[SBG484]                        # bare die flip chip
+body = 19.0
+pitch = 0.8
+ball = 0.45                     # CHECK
+standoff = 0.40                 # CHECK: A1

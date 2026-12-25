@@ -19,7 +19,8 @@ START, END = "<!-- table: written by tools/readme_table.py -->\n", "<!-- end of 
 
 def row(folder: Path) -> str:
     text = tomllib.loads((folder / "row.toml").read_text())
-    parts = sum(len(read_symbols(f)[1]) for f in (folder / "symbols").glob("*.kicad_sym"))
+    libs = [read_symbols(f) for f in (folder / "symbols").glob("*.kicad_sym")]
+    parts = sum(len(p) or len(bases) for bases, p in libs)           # KiCad's own symbols have no derived parts
     footprints = len(list(folder.glob("footprints/*.pretty/*.kicad_mod")))
     path = folder.relative_to(ROOT).as_posix()
     return f"| [{text['type']}]({path}/) | {text['vendor']} | {text['contents']} | {parts:,} | {footprints:,} |\n"

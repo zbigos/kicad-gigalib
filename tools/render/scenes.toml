@@ -711,3 +711,10 @@ rows = [
 gap = 1
 margin = 1
 rows = [["VSON-10-3x3_TI_DRC0010J @ TPS51200DRCR"]]
+
+[fpgas]
+gap = 3
+margin = 2
+rows = [
+  ["Xilinx_FGG484 @ XC7A100T-FGG484", "Xilinx_FBG484 @ XC7A200T-FBG484", "Xilinx_SBG484 @ XC7A200T-SBG484"],
+]
