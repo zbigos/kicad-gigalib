@@ -15,6 +15,7 @@ and 3D model filled in.
 | [Common mode chokes](parts/common_mode_chokes/tdk/) | TDK | Power lines: ACM4520 to ACM1513, automotive ACM55V to ACM12V; 230 to 1700 Ohm, 1.7 to 16 A | 18 | 6 |
 | [Common mode chokes](parts/common_mode_chokes/wurth/) | Würth Elektronik | Power lines: WE-CNSW, WE-SL, WE-SL2, WE-SL5, WE-SL5 HC, WE-SLSP; 1 to 6 A | 28 | 6 |
 | [SFP connectors](parts/connectors/amphenol/) | Amphenol | SFP and SFP+: UE75 and UE76 host connectors, U77 cages 1x1, 1x2, 1x4 | 9 | 8 |
+| [Board-to-board connectors](parts/connectors/hirose/) | Hirose | BM28 (0.35 mm, 0.6 mm high, 6 to 60 contacts) and DF40C (0.4 mm, 1.5 mm high, 10 to 120), receptacles and plugs | 112 | 57 |
 | [USB-C receptacle](parts/connectors/samesky/) | Same Sky | UJ20-C-R-G-TH-P14, upright, through hole, USB 2.0 | 1 | 1 |
 | [SFP+ cages](parts/connectors/te/) | TE Connectivity | Press-fit with EMI springs; 1x1, 1x2, 1x4 | 3 | 3 |
 | [Crystals](parts/crystals/abracon/) | Abracon | ABM8, ABM81, ABM82 (3.2 x 2.5 mm) and ABM10 (2.5 x 2.0 mm); 12 to 114.285 MHz | 258 | 5 |
