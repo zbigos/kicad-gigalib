@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Generate the symbols and footprints of Micron's DDR3L SDRAM from data/ddr3.toml."""
+import re
 import sys
 import tomllib
 from pathlib import Path
@@ -51,6 +52,14 @@ def base_symbol(s: dict) -> tuple[str, tuple]:
     return f"{head}{body}\t\t(symbol {g.q(BASE + '_1_1')}\n{pins}\t\t)\n\t)\n", places
 
 
+def pin1_above(x: float, tip: float, h: float) -> str:
+    """gigalib's pin-1 triangle, turned to point down: on a short side, as parts sit long side to long side."""
+    def turn(m: re.Match) -> str:
+        a, b = float(m[1]), float(m[2])
+        return f"(xy {g.f(x - b)} {g.f(tip + a)})"
+    return re.sub(r"\(xy (\S+) (\S+?)\)", turn, g.pin1_triangle(0, 0, h))
+
+
 def footprint(p: dict) -> str:
     """Round NSMD pads, body outline on F.Fab and silk, courtyard 0.25 mm around the body."""
     name, (bx, by) = p["name"], p["body"]
@@ -63,7 +72,7 @@ def footprint(p: dict) -> str:
     body = (x0, y0, x1, y1)
     crt = g.draw(g.grown_outline(g.union_outline([body]), g.CRT_MARGIN, g.CRT_FILLET), "F.CrtYd", g.CRT_W)
     all_balls = balls(p)
-    silk += g.pin1_triangle(x0 - g.CRT_MARGIN - g.CRT_W, all_balls[0][2], 1.0)
+    silk += pin1_above(all_balls[0][1], y0 - g.CRT_MARGIN - g.CRT_W, 1.0)
     pads = "".join(f"\t(pad {g.q(n)} smd circle (at {g.f(x)} {g.f(y)}) (size {g.f(p['pad'])} {g.f(p['pad'])})\n"
                    f"\t\t(property pad_prop_bga) (layers \"F.Cu\" \"F.Mask\" \"F.Paste\")\n"
                    f"\t\t(solder_mask_margin {g.f(p['mask_margin'])}) (uuid {g.q(g.uid())}))\n" for n, x, y in all_balls)
