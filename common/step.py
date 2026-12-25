@@ -39,28 +39,30 @@ def rounded(shape, r):
         return shape
 
 
-def write(shapes, dst: Path, compact: bool = False) -> None:
+def write(shapes, dst: Path, compact: bool = False, places: dict | None = None) -> None:
     """Write [(shape, (r, g, b)), ...] as one coloured STEP assembly.
 
     compact leaves out the curves repeated in surface coordinates: same shape, half the size.
 
     A fourth value is an opacity (alpha), for see-through parts.
+    places: {index of a shape: [TopLoc_Location, ...]} repeats that shape without storing it again.
     """
     doc = TDocStd_Document(TCollection_ExtendedString("XmlOcaf"))
     st = XCAFDoc_DocumentTool.ShapeTool_s(doc.Main())
     ct = XCAFDoc_DocumentTool.ColorTool_s(doc.Main())
     asm = st.NewShape()
-    for shp, rgb in shapes:
+    for i, (shp, rgb) in enumerate(shapes):
         lab = st.AddShape(shp, False)
         col = Quantity_Color(*rgb[:3], Quantity_TOC_RGB)
         if len(rgb) == 4:
             col = Quantity_ColorRGBA(col, rgb[3])
         ct.SetColor(lab, col, XCAFDoc_ColorSurf)
-        st.AddComponent(asm, lab, TopLoc_Location())
+        for place in (places or {}).get(i, [TopLoc_Location()]):
+            st.AddComponent(asm, lab, place)
     st.UpdateAssemblies()
+    w = STEPCAFControl_Writer()                             # the first one resets the settings below
     Interface_Static.SetCVal_s("write.step.schema", "AP214IS")
     Interface_Static.SetIVal_s("write.surfacecurve.mode", 0 if compact else 1)
-    w = STEPCAFControl_Writer()
     w.SetColorMode(True)
     w.Transfer(doc, STEPControl_AsIs)
     dst.parent.mkdir(parents=True, exist_ok=True)

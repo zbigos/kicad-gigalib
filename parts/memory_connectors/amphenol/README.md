@@ -90,8 +90,13 @@ variants as for CAMM2, with backplate builds for 2.4 and 1.6 mm boards. One symb
 | `data/socamm2.toml` | Drawing C CMM5SXXXXXXXXX rev X9, 2025-09-24: connector on sheet 1, land on 2, module on 3, part numbers on 5, backplate on 6 |
 | `datasheets/ccmm5sxxxxxxxxx.pdf` | That drawing as 300 dpi black and white. The original is heavy vector art and can crash a browser; its SHA-256 is `4bd6f5a2ca2c9878c89138aa621a35d3591f6423028242fe7da595e1b7ebb447` |
 
-The pads were compared with the vector data of sheet 2: all 694, and the three holes, are where it draws them. The 3D
-models are plain blocks with the pegs, nuts and holes, not Amphenol's.
+The pads were compared with the vector data of sheet 2: all 694, and the three holes, are where it draws them.
+
+The 3D models are drawn from the drawing, not Amphenol's: no STEP file was found. `contacts.py` makes the connector with its
+694 spring contacts. Sheet 1 gives the housing, pegs, contact positions and the 0.30 mm that the tips stand out. What it draws
+without a dimension is measured from it, and marked so in the data file: contact profile and width, pockets, bevels, notches.
+The upper contacts stand free, as without a module; the lower ones are pressed flat, as on the board. Left out are the wider pocket
+ends on the underside and the lettering. The backplate and shim are plain plates.
 
 **Check before use:** the drawing's release level is "PROPOSAL", revision X9. There are no signal names: the pinout is
 JEDEC's and has not been read. The status is from a web search excerpt.

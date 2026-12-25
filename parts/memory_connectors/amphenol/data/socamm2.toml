@@ -13,7 +13,17 @@ height = 1.0
 plating = "30 uin gold"
 datasheet = "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/ssio/ssio-lp-ddr5-socamm2.pdf"
 positions = 694
-model = { size = [86.7, 14.0, 1.0], peg = [3.5, 2.4, 1.0] }  # a plain block; pegs: diameter, hole, length above and below
+
+[connector.model]     # sheet 1; "measured" is scaled off the drawing, which gives no dimension
+size = [86.7, 14.0, 1.0]
+chamfer = 1.0         # at A1; measured
+radius = 0.5          # the other corners; measured
+side_notch = [0.27, 10.0]                            # depth, length; measured
+pegs = [3.5, 3.4, 3.5]                               # diameter, in the order of the holes
+peg = { hole = 2.4, long = 1.0, bevel = [0.2, 0.42] }  # length above and below; bevel measured
+pocket = [-0.25, 0.97, 0.52]                         # from the contact's tip to both ends, and width; measured
+contact = { width = 0.38, thick = 0.07, high = 0.30 }  # height is dimensioned, the others measured
+tip = { 27 = 0.40 }   # x of the tips in column 27: 41.60 from column 53; elsewhere they are over the middle of the pad
 
 [land]                # sheet 2, recommended system board layout
 rows = "ABCDEFGHJKLMNP"
