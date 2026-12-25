@@ -383,20 +383,18 @@ def width(text: str) -> int:
     return pixels(text)[1]
 
 
-def label_face(solids: list, side: bool) -> tuple:
-    """(outline, height) of the flat face on top, or on the front (-Y) as seen from outside."""
-    axis, sign = (1, -1) if side else (2, 1)
-    flat = [(sign * at, f) for _, fs in solids for f, c in fs
-            if c in (BODY, COVER) and (at := level(f, axis)) is not None]
-    top = max(at for at, _ in flat)
-    face = max((f for at, f in flat if at > top - 0.02), key=area)
-    BRepMesh_IncrementalMesh(face, 0.02, False, 0.2, False)
-    loc = TopLoc_Location()
-    mesh = BRep_Tool.Triangulation_s(TopoDS.Face(face) if hasattr(TopoDS, "Face") else TopoDS.Face_s(face), loc)
-    pts = [mesh.Node(i).Transformed(loc.Transformation()) for i in range(1, mesh.NbNodes() + 1)]
-    pts = [(p.X(), p.Z() if side else p.Y()) for p in pts]
-    tris = [mesh.Triangle(i).Get() for i in range(1, mesh.NbTriangles() + 1)]
-    return unary_union([Polygon([pts[a - 1], pts[b - 1], pts[c - 1]]) for a, b, c in tris]).buffer(1e-4), top
+def label_face(solids: list) -> tuple:
+    """(outline, height) of everything flat on top."""
+    flat = [(at, f) for _, fs in solids for f, c in fs if c in (BODY, COVER) and (at := level(f, 2)) is not None]
+    top, shapes = max(at for at, _ in flat), []
+    for face in (f for at, f in flat if at > top - 0.02):
+        BRepMesh_IncrementalMesh(face, 0.02, False, 0.2, False)
+        loc = TopLoc_Location()
+        mesh = BRep_Tool.Triangulation_s(TopoDS.Face(face) if hasattr(TopoDS, "Face") else TopoDS.Face_s(face), loc)
+        pts = [mesh.Node(i).Transformed(loc.Transformation()) for i in range(1, mesh.NbNodes() + 1)]
+        pts = [(p.X(), p.Y()) for p in pts]
+        shapes += [Polygon([pts[i - 1] for i in mesh.Triangle(t).Get()]) for t in range(1, mesh.NbTriangles() + 1)]
+    return unary_union(shapes).buffer(1e-4), top
 
 
 def fit(face, aspect: float) -> tuple:
@@ -416,31 +414,49 @@ def fit(face, aspect: float) -> tuple:
     return best
 
 
-def printing(solids: list, small: list[str], big: list[str], side: bool = False) -> list:
-    """The lines of text, `small` ones above the `big` ones, as large as the label face takes them. They read along +X,
-    or along +Y (+Z on the front) where they come out much larger that way."""
-    face, z = label_face(solids, side)
+def block(rows: list) -> tuple:
+    """Rows of (text, pixel size) with their gaps, and the height of them all."""
+    rows = [(t, p, (3.5 if p < rows[-1][1] else 2.1) * p) for t, p in rows]
+    return rows, sum(7 * p + gap for _, p, gap in rows) - rows[-1][2]
+
+
+def printing(solids: list, small: list[str], big: list[str]) -> list:
+    """The lines of text, `small` ones and `big` ones, as large as the flat top takes them. They stand together, or on
+    either side of the middle where the winding takes that up. They read along +X, or along +Y where that is larger."""
+    face, z = label_face(solids)
+    x0, y0, x1, y1 = face.bounds
+    if y1 - y0 > x1 - x0:
+        first, second = shapely_box(x0, (y0 + y1) / 2, x1, y1), shapely_box(x0, y0, x1, (y0 + y1) / 2)
+    else:
+        first, second = shapely_box(x0, y0, (x0 + x1) / 2, y1), shapely_box((x0 + x1) / 2, y0, x1, y1)
+    plain = face.area > 0.95 * (x1 - x0) * (y1 - y0)            # a plain rectangle keeps its label together
+    apart = 0.85 if plain else 1.05
     options = []
-    for lines in ([" ".join(big)], big):                        # the values on one line, or on two
-        k = 1 / max(width(t) for t in lines)                    # pixel size for a block one wide
-        s = min(0.5 * k, 1 / max(width(t) for t in small))
-        rows = [(t, s, 3.5 * s) for t in small] + [(t, k, 2.1 * k) for t in lines]
-        high = sum(7 * p + gap for _, p, gap in rows) - rows[-1][2]
-        for turned in (False, True):
-            w, x, y = fit(affinity.rotate(face, -90, origin=(0, 0)) if turned else face, 1 / high)
-            options.append((w * k * (0.75 if turned else 1), w, x, y, turned, rows, high))
-    _, w, x, y, turned, rows, high = max(options, key=lambda o: o[0])
-    w *= 0.86
-    out, top = [], high * w / 2
-    for t, p, gap in rows:
-        at = x, y + top - 3.5 * p * w
-        if turned:
-            at = -at[1], at[0]
-        shape = text_solid(t, *at, z, 7 * p * w, width(t) * p * w * 1.001, int(turned))
-        if side:                                                # from facing up to facing the front
-            tip = gp_Trsf()
-            tip.SetRotation(gp_Ax1(gp_Pnt(0, 0, 0), gp_Dir(1, 0, 0)), math.pi / 2)
-            shape = BRepBuilderAPI_Transform(shape, tip, True).Shape()
-        out.append((shape, [(f, INK) for f in explore(shape, TopAbs_FACE)]))
-        top -= (7 * p + gap) * w
+    for turned in (False, True):
+        def place(part, rows):                                  # -> pixel size of the last row, and all it takes to draw
+            rows, high = block(rows)
+            w, x, y = fit(affinity.rotate(part, -90, origin=(0, 0)) if turned else part, 1 / high)
+            return 0.86 * w * rows[-1][1], (0.86 * w, x, y, rows, high)
+        for lines in ([" ".join(big)], big):                    # the values on one line, or on two
+            k = 1 / max(width(t) for t in lines)                # pixel size for a block one wide
+            s = min(0.5 * k, 1 / max(width(t) for t in small))
+            size, one = place(face, [(t, s) for t in small] + [(t, k) for t in lines])
+            options.append((size * (0.75 if turned else 1), turned, [one]))
+            size, values = place(face.intersection(second), [(t, k) for t in lines])
+            each, names = place(face.intersection(first), [(t, 1 / max(width(t) for t in small)) for t in small])
+            shrink = min(1, 0.7 * size / each) if each else 0
+            if shrink:
+                names = (names[0] * shrink, *names[1:])
+                options.append((size * (0.75 if turned else 1) * apart, turned, [names, values]))
+    _, turned, blocks = max(options, key=lambda o: o[0])
+    out = []
+    for w, x, y, rows, high in blocks:
+        top = high * w / 2
+        for t, p, gap in rows:
+            at = x, y + top - 3.5 * p * w
+            if turned:
+                at = -at[1], at[0]
+            shape = text_solid(t, *at, z, 7 * p * w, width(t) * p * w * 1.001, int(turned))
+            out.append((shape, [(f, INK) for f in explore(shape, TopAbs_FACE)]))
+            top -= (7 * p + gap) * w
     return out

@@ -8,13 +8,11 @@
 # coil  the winding is a plain cylinder in Coilcraft's model: replace it with turns of flat wire
 # paint the file has no colours: take them from this one, which has the same body
 # leads the file paints the leads like the body: whatever lies over a pad is one
-# side  the label goes on the front, there is no room on top
 
 [models.AGP2923]
 file = "Coilcraft-AGP2923.STEP"
 board = -2.6
 coil = true
-side = true
 
 [models.AGP4233_220-470uH]
 file = "Coilcraft-AGP4233_220-680uH.STEP"
@@ -200,7 +198,6 @@ coil = true
 [models.VER2923]
 file = "Coilcraft-VER2923-XXX.STEP"
 coil = true
-side = true
 
 [models.XAL1010]
 file = "XAL1010-103.STEP"

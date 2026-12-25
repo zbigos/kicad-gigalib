@@ -78,7 +78,7 @@ def build(job: tuple) -> str:
         if m.get("coil"):
             coil = cs.find_coil(solids)
             solids = cs.make_room(solids, coil) + [cs.winding(coil, cs.turns(coil, resistance))]
-    cs.write(solids + cs.printing(solids, ["CoilCraft"], [series], bool(m and m.get("side"))), MODELS / pkg.model)
+    cs.write(solids + cs.printing(solids, ["CoilCraft"], [series]), MODELS / pkg.model)
     return pkg.name
 
 

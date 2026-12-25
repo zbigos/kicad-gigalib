@@ -10,7 +10,6 @@ of Isat and Iheat, as in the symbol. Windings get the number of turns that fits 
 """
 from __future__ import annotations
 
-import tomllib
 from pathlib import Path
 
 import coilcraft_step as cs
@@ -21,7 +20,6 @@ from common.kicad import num
 
 HERE = Path(__file__).resolve().parent
 MODELS = HERE / "3dmodels" / f"{generate.LIB}.3dshapes"
-TABLE = tomllib.loads((HERE / "data" / "models.toml").read_text())["models"]
 
 
 def main() -> None:
@@ -36,8 +34,7 @@ def main() -> None:
             solids = [s for s in solids if s[1][0][1] != cs.COIL] + [cs.winding(coil, cs.turns(coil, dcr))]
         rated = [float(p.row[k]) for k in ("isat_A", "iheat_A") if p.row[k]]
         values = [inductance_text(p.uh)] + ([f"{num(min(rated))}A"] if rated else [])
-        side = TABLE.get(p.package.name, {}).get("side", False)
-        cs.write(solids + cs.printing(solids, ["CoilCraft", mpn[:mpn.index("-") + 4]], values, side), dst)
+        cs.write(solids + cs.printing(solids, ["CoilCraft", mpn[:mpn.index("-") + 4]], values), dst)
 
     marking.run("Coilcraft inductor", {m: p.package.footprint for m, p in parts.items()}, mark)
 
