@@ -706,3 +706,10 @@ rows = [
   ["BM28_Hirose_BM28B0.6-10DS-2-0.35V", "BM28_Hirose_BM28B0.6-10DP-2-0.35V"],
   ["DF40C_Hirose_DF40C-40DS-0.4V", "DF40C_Hirose_DF40C-40DP-0.4V"],
 ]
+
+[sdram]
+gap = 1.5
+margin = 1.2
+rows = [
+  ["FBGA-78-8.0x10.5_Micron_DA_NSMD0.33"],
+]

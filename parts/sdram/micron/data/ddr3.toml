@@ -1,0 +1,119 @@
+# Micron 4 Gbit DDR3L, x8, 78-ball FBGA.
+# CHECK: no Micron document is in datasheets/ yet. Ball map, pad size and mask opening are those of the klein-star-ein
+# board (github.com/zbigos/klein-star-ein); the values below that are marked "web" are from distributor listings.
+
+manufacturer = "Micron"
+
+[[parts]]
+mpn = "MT41K512M8DA-107:P"
+package = "DA78"
+series = "MT41K512M8"
+spec = "DDR3L 512Mx8 1866MT/s"
+description = "4 Gbit DDR3L SDRAM, 512M x 8, DDR3-1866 CL13, 1.35 V, FBGA-78 8x10.5 mm"
+function = "DDR3L SDRAM"
+capacity = "4 Gbit"
+organization = "512M x 8"
+speed = "DDR3-1866, CL13"
+vin_min = "1.283 V"                     # web (Arrow); also runs at 1.5 V
+vin_max = "1.45 V"                      # web (Arrow)
+temperature = "0 to 95 C"               # web (LCSC), case temperature, commercial grade
+
+[packages.DA78]
+name = "FBGA-78-8.0x10.5_Micron_DA_NSMD0.33"
+title = "FBGA-78 (DA) 8x10.5 mm, 0.8 mm pitch"
+body = [8.0, 10.5]                      # web (Arrow, LCSC)
+height = 1.2                            # CHECK: maximum, web
+standoff = 0.35                         # CHECK: guess, for the model only
+ball = 0.45                             # CHECK: guess, for the model only
+pitch = 0.8
+columns = [1, 2, 3, 7, 8, 9]            # columns 4 to 6 have no balls
+rows = "ABCDEFGHJKLMN"
+pad = 0.33                              # NSMD, sized for two 0.09 mm traces between balls
+mask_margin = 0.05
+
+# The symbol. Left and right of a 25.4 mm wide body; y in 2.54 mm steps, up from the origin.
+# [ball, name, type, side, y]. Balls that share a name and a place are stacked behind the first, which is shown.
+[symbol]
+top = 16
+bottom = -15
+title_y = 39.04
+pins = [
+  ["F7", "CK", "input", "L", 15],
+  ["G7", "CK#", "input", "L", 14],
+  ["G9", "CKE", "input", "L", 13],
+  ["H2", "CS#", "input", "L", 12],
+  ["G1", "ODT", "input", "L", 11],
+  ["F3", "RAS#", "input", "L", 10],
+  ["G3", "CAS#", "input", "L", 9],
+  ["H3", "WE#", "input", "L", 8],
+  ["N2", "RESET#", "input", "L", 7],
+  ["K3", "A0", "input", "L", 5],
+  ["L7", "A1", "input", "L", 4],
+  ["L3", "A2", "input", "L", 3],
+  ["K2", "A3", "input", "L", 2],
+  ["L8", "A4", "input", "L", 1],
+  ["L2", "A5", "input", "L", 0],
+  ["M8", "A6", "input", "L", -1],
+  ["M2", "A7", "input", "L", -2],
+  ["N8", "A8", "input", "L", -3],
+  ["M3", "A9", "input", "L", -4],
+  ["H7", "A10/AP", "input", "L", -5],
+  ["M7", "A11", "input", "L", -6],
+  ["K7", "A12/BC#", "input", "L", -7],
+  ["N3", "A13", "input", "L", -8],
+  ["N7", "A14", "input", "L", -9],
+  ["J7", "A15", "input", "L", -10],
+  ["J2", "BA0", "input", "L", -12],
+  ["K8", "BA1", "input", "L", -13],
+  ["J3", "BA2", "input", "L", -14],
+  ["B3", "DQ0", "bidirectional", "R", 15],
+  ["C7", "DQ1", "bidirectional", "R", 14],
+  ["C2", "DQ2", "bidirectional", "R", 13],
+  ["C8", "DQ3", "bidirectional", "R", 12],
+  ["E3", "DQ4", "bidirectional", "R", 11],
+  ["E8", "DQ5", "bidirectional", "R", 10],
+  ["D2", "DQ6", "bidirectional", "R", 9],
+  ["E7", "DQ7", "bidirectional", "R", 8],
+  ["C3", "DQS", "bidirectional", "R", 7],
+  ["D3", "DQS#", "bidirectional", "R", 6],
+  ["B7", "DM/TDQS", "bidirectional", "R", 5],
+  ["A7", "NF/TDQS#", "no_connect", "R", 4],
+  ["A2", "VDD", "power_in", "R", 2],
+  ["A9", "VDD", "passive", "R", 2],
+  ["D7", "VDD", "passive", "R", 2],
+  ["G2", "VDD", "passive", "R", 2],
+  ["G8", "VDD", "passive", "R", 2],
+  ["K1", "VDD", "passive", "R", 2],
+  ["K9", "VDD", "passive", "R", 2],
+  ["M1", "VDD", "passive", "R", 2],
+  ["M9", "VDD", "passive", "R", 2],
+  ["B9", "VDDQ", "power_in", "R", 1],
+  ["C1", "VDDQ", "passive", "R", 1],
+  ["E2", "VDDQ", "passive", "R", 1],
+  ["E9", "VDDQ", "passive", "R", 1],
+  ["A1", "VSS", "power_in", "R", -1],
+  ["A8", "VSS", "passive", "R", -1],
+  ["B1", "VSS", "passive", "R", -1],
+  ["D8", "VSS", "passive", "R", -1],
+  ["F2", "VSS", "passive", "R", -1],
+  ["F8", "VSS", "passive", "R", -1],
+  ["J1", "VSS", "passive", "R", -1],
+  ["J9", "VSS", "passive", "R", -1],
+  ["L1", "VSS", "passive", "R", -1],
+  ["L9", "VSS", "passive", "R", -1],
+  ["N1", "VSS", "passive", "R", -1],
+  ["N9", "VSS", "passive", "R", -1],
+  ["B2", "VSSQ", "power_in", "R", -2],
+  ["B8", "VSSQ", "passive", "R", -2],
+  ["C9", "VSSQ", "passive", "R", -2],
+  ["D1", "VSSQ", "passive", "R", -2],
+  ["D9", "VSSQ", "passive", "R", -2],
+  ["H8", "ZQ", "passive", "R", -4],
+  ["J8", "VREFCA", "passive", "R", -5],
+  ["E1", "VREFDQ", "passive", "R", -6],
+  ["A3", "NC", "no_connect", "R", -8],
+  ["F1", "NC", "no_connect", "R", -8],
+  ["F9", "NC", "no_connect", "R", -8],
+  ["H1", "NC", "no_connect", "R", -8],
+  ["H9", "NC", "no_connect", "R", -8],
+]
