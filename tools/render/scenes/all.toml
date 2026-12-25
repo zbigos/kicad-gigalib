@@ -11,4 +11,4 @@ gap = 1.5
 margin = 2
 every = 18
 size = [2600, 2000]
-skip = { Vishay_Inductors = 0.8, Coilcraft_Inductors = 0.8, Amphenol_CAMM2 = 0.67, Amphenol_SOCAMM2 = 0.67 }
+skip = { Vishay_Inductors = 0.8, Coilcraft_Inductors = 0.8, Amphenol_CAMM2 = 0.67, Amphenol_SOCAMM2 = 0.67, AMD_Packages = 0.8 }

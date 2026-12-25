@@ -98,6 +98,10 @@
 
 ![Micron DDR3L](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/sdram.png)
 
+## FPGAs
+
+![AMD Artix-7 and Kintex-7](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/fpgas.png)
+
 ## Every family on one board
 
 ![Parts from every family on one board](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/all.png)
