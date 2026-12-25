@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the KiCad libraries for the AMD Artix-7 FPGAs in 484-ball packages.
+"""Generate the KiCad libraries for the AMD Artix-7 FPGAs in every package KiCad has.
 
 The symbols and footprints are KiCad's own (data/kicad/, from KiCad 10.0.9), copied as they are.
 Only two things change: each symbol gets its Footprint field filled in, and each footprint's 3D
@@ -40,14 +40,15 @@ def footprint(name: str) -> str:
 
 
 def main() -> None:
-    """Write the symbol library and the three footprints."""
+    """Write the symbol library and a footprint per package."""
     (HERE / "symbols").mkdir(exist_ok=True)
     (HERE / "symbols" / f"{LIB}.kicad_sym").write_text(symbols(), encoding="utf-8")
     out = HERE / "footprints" / f"{FPLIB}.pretty"
     out.mkdir(parents=True, exist_ok=True)
-    for package in ("FGG484", "FBG484", "SBG484"):
-        (out / f"Xilinx_{package}.kicad_mod").write_text(footprint(f"Xilinx_{package}"), encoding="utf-8")
-    print("7 symbols, 3 footprints")
+    sources = sorted((HERE / "data" / "kicad").glob("*.kicad_mod"))
+    for source in sources:
+        (out / source.name).write_text(footprint(source.stem), encoding="utf-8")
+    print(f"{len(SYMBOL.findall(symbols()))} symbols, {len(sources)} footprints")
 
 
 if __name__ == "__main__":

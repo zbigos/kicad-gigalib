@@ -1,0 +1,8 @@
+# AMD 7 series product selection guide: logic cells, DSP slices, block RAM in Kb.
+# GTPs and I/O depend on the package and are counted from the symbol.
+XC7A15T  = { cells = 16640,  dsp = 45,  bram = 900 }
+XC7A35T  = { cells = 33280,  dsp = 90,  bram = 1800 }
+XC7A50T  = { cells = 52160,  dsp = 120, bram = 2700 }
+XC7A75T  = { cells = 75520,  dsp = 180, bram = 3780 }
+XC7A100T = { cells = 101440, dsp = 240, bram = 4860 }
+XC7A200T = { cells = 215360, dsp = 740, bram = 13140 }

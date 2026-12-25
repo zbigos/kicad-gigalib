@@ -1,18 +1,75 @@
-# 3D model dimensions, mm. AMD's drawings (PK081, UG475) give these in figures that could not be
-# read while this was made, so every height here is an assumption.
+# 3D model dimensions, mm. AMD's drawings (UG475, PK081) give them in figures that could not be read
+# while this was made: body and pitch are the footprint's, every other number is an assumption.
+# kind: mould = wire bond with a moulded cap, die = bare die flip chip, lid = flip chip with a lid,
+# copy = the model in data/ as it is. ball = diameter, standoff = A1, substrate and top = thickness.
 
-[FGG484]                        # wire bond, moulded
+[CPG236]
+kind = "mould"
+body = 10.0
+ball = 0.30
+standoff = 0.22
+substrate = 0.30
+top = 0.70
+
+[CSG324]
+kind = "mould"
+body = 15.0
+ball = 0.45
+standoff = 0.36
+substrate = 0.36
+top = 0.80
+
+[CSG325]
+kind = "mould"
+body = 15.0
+ball = 0.45
+standoff = 0.36
+substrate = 0.36
+top = 0.80
+
+[FTG256]
+kind = "mould"
+body = 17.0
+ball = 0.50
+standoff = 0.40
+substrate = 0.40
+top = 0.75
+
+[FGG484]
+kind = "mould"
 body = 23.0
-pitch = 1.0
-ball = 0.60                     # ball diameter
-standoff = 0.50                 # CHECK: A1
-substrate = 0.56                # CHECK
-mould = 1.17                    # CHECK: total is then 2.23
-mould_side = 20.0               # CHECK: mould cap, square
-chamfer = 2.1                   # CHECK: PK081 has a dimension "a" of 2.00 to 2.20, taken as this
+ball = 0.60
+standoff = 0.50
+substrate = 0.56
+top = 1.17
 
-[SBG484]                        # bare die flip chip
+[FGG676]
+kind = "mould"
+body = 27.0
+ball = 0.60
+standoff = 0.50
+substrate = 0.56
+top = 1.17
+
+[FBG484]
+kind = "copy"
+
+[SBG484]
+kind = "die"
 body = 19.0
-pitch = 0.8
-ball = 0.45                     # CHECK
-standoff = 0.40                 # CHECK: A1
+ball = 0.45
+standoff = 0.40
+
+[FBG676]
+kind = "die"
+body = 27.0
+ball = 0.60
+standoff = 0.50
+
+[FFG1156]
+kind = "lid"
+body = 35.0
+ball = 0.60
+standoff = 0.50
+substrate = 1.20
+top = 1.60
