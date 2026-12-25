@@ -149,7 +149,7 @@ def _sources(repo: Path) -> list[Path]:
 
 def _stamp(repo: Path) -> str:
     h = hashlib.sha1()
-    for p in _sources(repo) + [Path(__file__).with_name("categories.toml")]:
+    for p in _sources(repo) + [Path(__file__), Path(__file__).with_name("categories.toml")]:
         st = p.stat()
         h.update(f"{p.name}{st.st_mtime_ns}{st.st_size}".encode())
         if p.is_dir():
@@ -176,6 +176,7 @@ def build_index(repo: Path = REPO, db: Path | None = None) -> Path:
         CREATE INDEX params_idx ON params (name, num);
         CREATE INDEX params_mpn ON params (mpn);
         CREATE INDEX parts_cat ON parts (category, land);
+        CREATE INDEX parts_mpn ON parts (mpn COLLATE NOCASE);
     """)
     for sym in sorted(repo.glob("parts/*/*/symbols/*.kicad_sym")):
         lib = sym.stem
@@ -267,7 +268,7 @@ class PartsDB:
     def get(self, mpn: str) -> dict | None:
         row = self.con.execute("SELECT * FROM parts WHERE mpn=? COLLATE NOCASE", (mpn,)).fetchone()
         if not row:
-            row = self.con.execute("SELECT * FROM parts WHERE mpn LIKE ? ORDER BY length(mpn) LIMIT 1",
+            row = self.con.execute("SELECT * FROM parts WHERE mpn LIKE ? ORDER BY length(mpn), rowid LIMIT 1",
                                    (mpn.rstrip("#*") + "%",)).fetchone()
         if not row:
             return None
@@ -289,6 +290,20 @@ class PartsDB:
         for tok in query.split():
             sql += " AND (mpn LIKE ? OR description LIKE ? OR keywords LIKE ? OR footprint LIKE ?)"
             args += [f"%{tok}%"] * 4
+        # numeric filters: let the index find the candidates. The loop below still decides
+        if category:
+            numeric = {p.name.lower(): p for p in self.cats.params(category)}
+            for key, expr in filters.items():
+                p = numeric.get(key.lower())
+                op, want = parse_filter_value(str(expr), p.unit) if p else ("", None)
+                if want is None or isinstance(want, str):
+                    continue
+                slack = {"=": 2e-6, "~": 0.11}.get(op, 1e-6) * abs(want) + 1e-29
+                low = want - slack if op in ("=", "~", ">=", ">") else -math.inf
+                high = want + slack if op in ("=", "~", "<=", "<") else math.inf
+                sql += " AND mpn IN (SELECT mpn FROM params WHERE name=? AND (num BETWEEN ? AND ? OR num IS NULL))"
+                args += [p.name, low, high]
+        sql += " ORDER BY land, rowid" if category else " ORDER BY rowid"
         rows = self.con.execute(sql, args).fetchall()
         # parametric filters, evaluated per category's parameter units
         out = []
