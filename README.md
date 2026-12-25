@@ -11,6 +11,7 @@ and 3D model filled in.
 |---|---|---|---|---|
 | [ADCs](parts/adc/ti/) | Texas Instruments | ADS1299, ADS1299-4, ADS1299-6 EEG front ends; TQFP-64 | 7 | 1 |
 | [Buck converters](parts/buck/diodes/) | Diodes Incorporated | AP63356, AP63357, 3.8 to 32 V, 3.5 A, 450 kHz | 2 | 1 |
+| [Buck converters](parts/buck/vishay/) | Vishay | microBUCK SiC431 to SiC479, 3 to 60 V in, 2 to 40 A, incl. PMBus SiC45x; PowerPAK | 33 | 5 |
 | [Clock buffers](parts/clock/ti/) | Texas Instruments | LMK1C1106 (1:6) and LMK1C1108 (1:8) LVCMOS fan-out, 1.8 to 3.3 V | 2 | 2 |
 | [Common mode chokes](parts/common_mode_chokes/tdk/) | TDK | Power lines: ACM4520 to ACM1513, automotive ACM55V to ACM12V; 230 to 1700 Ohm, 1.7 to 16 A | 18 | 6 |
 | [Common mode chokes](parts/common_mode_chokes/wurth/) | Würth Elektronik | Power lines: WE-CNSW, WE-SL, WE-SL2, WE-SL5, WE-SL5 HC, WE-SLSP; 1 to 6 A | 28 | 6 |
