@@ -431,6 +431,18 @@ params = [
   { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4 },
 ]
 
+[switch]                                         # tactile
+bases = ["SW_"]
+package = "Footprint"
+params = [
+  { name = "Contacts", field = "Contacts", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Operating force", field = "Operating force", unit = "N", rule = "equal", tol = 0.15, weight = 4 },
+  { name = "Height", field = "Height", unit = "m", rule = "equal", tol = 0.0, weight = 3 },
+  { name = "Life", field = "Operating life", unit = "", pattern = '^(\d+)', rule = "min", weight = 1 },
+  { name = "Voltage", field = "Voltage", unit = "V", rule = "min", weight = 1 },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
+
 [fuse]                                           # resettable PTC
 bases = ["F_"]
 package = "Size"
