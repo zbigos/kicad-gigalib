@@ -43,7 +43,7 @@ drawings: body size, overall and ball height, ball diameter, die size, mould cap
 capacitor positions on the Kintex-7 bare die packages (read off the figures into `data/capacitors.toml`).
 
 **Not from a drawing**, so don't rely on them: how the height splits between substrate and cap or lid on the wire bond
-and lidded packages, the mould chamfer size, lid rim and step shapes, pin 1 and dimple positions, underfill, capacitor
+and lidded packages, the mould chamfer size, lid rim and step shapes, pin 1 and dimple positions, underfill (shape and colours copied from the klein-star-ein model), capacitor
 sizes, and the capacitors on the Artix-7 bare die packages (taken from `data/XC7A200T-2FBG484.step`, the klein-star-ein
 model). The flat lids are drawn solid; the drawing shows a recess under them.
 

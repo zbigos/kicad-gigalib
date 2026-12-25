@@ -32,14 +32,15 @@ from common.vendor_step import bbox  # noqa: E402
 
 FBG = HERE / "data" / "XC7A200T-2FBG484.step"      # only its capacitors are used
 CAPS = tomllib.loads((HERE / "data" / "capacitors.toml").read_text(encoding="utf-8"))
-SUBSTRATE = (0.03, 0.13, 0.03)
+SUBSTRATE = (0.025, 0.127, 0.034)     # these four are the colours of the model in data/
+MASK = (0.009, 0.030, 0.013)          # its solder mask, on both faces of the substrate
 MOULD = (0.016, 0.016, 0.018)
 SOLDER = (0.55, 0.56, 0.58)
 GOLD = (0.59, 0.35, 0.06)
 DOT = (0.12, 0.12, 0.12)
 LID = (0.62, 0.63, 0.65)
-DIE = (0.035, 0.032, 0.030)
-UNDERFILL = (0.010, 0.010, 0.010)
+DIE = (0.195, 0.178, 0.168)
+UNDERFILL = (0.008, 0.006, 0.0056)
 CERAMIC = (0.26, 0.15, 0.08)
 PAD = re.compile(r'\(pad "?[A-Z]+\d+"? smd \w+\s*\(at ([-\d.]+) ([-\d.]+)\)')
 
@@ -180,13 +181,28 @@ def capacitors(name: str, z1: float, body: float) -> list:
     return out
 
 
+def octagon(w: float, h: float, c: float) -> list:
+    """Corners of a w by h rectangle on the centre with chamfers c."""
+    x, y = w / 2, h / 2
+    return [(-x + c, -y), (x - c, -y), (x, -y + c), (x, y - c), (x - c, y), (-x + c, y), (-x, y - c), (-x, -y + c)]
+
+
 def bare_die(name: str, p: dict, z1: float) -> list:
-    """The die to the drawing's size and height, a fillet of underfill and the capacitors."""
+    """The die to the drawing's size and height, underfill shaped as on the model in data/, and capacitors."""
     (w, h), top, body = p["die"], p["a"], p["body"]
-    fill = loft(rectangle(w + 2.4, h + 2.4), z1, rectangle(w, h), z1 + 0.6 * (top - z1))
-    fill = BRepAlgoAPI_Cut(fill, box(-w / 2, -h / 2, z1, w / 2, h / 2, top)).Shape()
-    die = box(-w / 2, -h / 2, z1, w / 2, h / 2, top)
+    die = box(-w / 2, -h / 2, z1 + 0.08, w / 2, h / 2, top)
+    fill = loft(octagon(w + 1.5, h + 1.5, 0.8), z1, octagon(w + 0.7, h + 0.7, 0.4), z1 + 0.42)
+    fill = BRepAlgoAPI_Cut(fill, die).Shape()
     return [(die, DIE), (fill, UNDERFILL), triangle(body / 2 - 0.4, 0.8, z1), *capacitors(name, z1, body)]
+
+
+def substrate(half: float, z0: float, z1: float) -> list:
+    """The laminate with a solder mask skin on both faces."""
+    skin = 0.03
+    inner = half - 0.05
+    return [(box(-half, -half, z0 + skin, half, half, z1 - skin), SUBSTRATE),
+            (box(-inner, -inner, z0, inner, inner, z0 + skin), MASK),
+            (box(-inner, -inner, z1 - skin, inner, inner, z1), MASK)]
 
 
 def lid(p: dict, z1: float) -> list:
@@ -208,7 +224,7 @@ def model(name: str, p: dict, dst: Path) -> None:
     z1 = z0 + p["substrate"]
     top = {"mould": lambda: mould(p, z1), "die": lambda: bare_die(name, p, z1), "lid": lambda: lid(p, z1)}[p["kind"]]()
     ball, places = balls(name, p)
-    shapes = [(box(-half, -half, z0, half, half, z1), SUBSTRATE), *top, (ball, SOLDER)]
+    shapes = [*substrate(half, z0, z1), *top, (ball, SOLDER)]
     write(shapes, dst, compact=True, places={len(shapes) - 1: places})
 
 
