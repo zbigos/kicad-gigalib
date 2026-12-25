@@ -248,6 +248,16 @@ params = [
   { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
 ]
 
+[vtt_regulator]
+# TI TPS51200 (U_VTT_ base symbols). Before [ic]. Replacements keep the pin-out.
+bases = ["U_VTT_"]
+package = "Footprint"
+params = [
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Vin max", field = "Vin max", unit = "V", rule = "min", weight = 2 },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
+
 [adc]
 # TI ADS1299 (U_ADC_ base symbols). Replacements keep the pin-out.
 bases = ["U_ADC_"]
