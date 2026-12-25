@@ -1,0 +1,8 @@
+# XAL1080 - Coilcraft https://www.coilcraft.com/pdfs/xal1080.pdf, Document 1766-1 rev 03/06/26 (6 values); isat_A = Isat at 20 % inductance drop
+mpn,inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+XAL1080-103MED,10,10.7,12.3,14.8,9.5,11.5
+XAL1080-123MED,12,12.0,13.8,13.9,9.0,10.6
+XAL1080-153MED,15,15.6,17.9,11.7,8.2,9.2
+XAL1080-183MED,18,18.5,21.3,10.8,7.4,8.5
+XAL1080-223MED,22,21.3,24.5,10.0,6.6,7.4
+XAL1080-333MED,33,33.4,38.4,7.5,5.7,6.5

@@ -34,6 +34,10 @@
 
 ![Power inductors](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/inductors.png)
 
+## Coilcraft inductors
+
+![Coilcraft inductors](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/coilcraft_inductors.png)
+
 ## Murata LQH inductors
 
 ![Murata LQH inductors](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/murata_inductors.png)

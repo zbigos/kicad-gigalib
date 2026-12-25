@@ -1,0 +1,260 @@
+# Which of Coilcraft's models each package uses. A package that isn't here is a plain moulded block, and is drawn.
+#
+# file  a model inside CoilcraftPCB.PcbLib (Coilcraft's Altium library, November 2013), or one of the files
+#       downloaded one by one ("Coilcraft-..."). Where the library has one per part number they differ only in the lettering.
+# turn  degrees about Z that put its terminals on our pads
+# board height of the board in a through-hole part's file, where it isn't 0
+# drop  how far to lower it: terminal 3 hangs lower than the two that matter
+# coil  the winding is a plain cylinder in Coilcraft's model: replace it with turns of flat wire
+# paint the file has no colours: take them from this one, which has the same body
+# leads the file paints the leads like the body: whatever lies over a pad is one
+
+[models.AGP2923]
+file = "Coilcraft-AGP2923.STEP"
+board = -2.6
+coil = true
+
+[models.AGP4233_220-470uH]
+file = "Coilcraft-AGP4233_220-680uH.STEP"
+paint = "Coilcraft-AGP4233_6_8-150uH.STEP"
+turn = 90
+
+[models."AGP4233_3.3-5.6uH"]
+file = "Coilcraft-AGP4233_3_3-5_6uH.STEP"
+turn = 90
+
+[models."AGP4233_6.8-150uH"]
+file = "Coilcraft-AGP4233_6_8-150uH.STEP"
+turn = 90
+
+[models.MLC1240]
+file = "MLC1240.STEP"
+turn = 90
+
+[models.MLC1245]
+file = "MLC1245.STEP"
+turn = 90
+
+[models.MLC1250]
+file = "MLC1250.STEP"
+turn = 90
+
+[models.MLC1255]
+file = "MLC1255.STEP"
+turn = 90
+
+[models.MLC1260]
+file = "MLC1260.STEP"
+turn = 90
+
+[models.MLC1265]
+file = "MLC1265.STEP"
+turn = 90
+
+[models.MLC1538]
+file = "MLC1538.STEP"
+turn = 90
+
+[models.MLC1550]
+file = "MLC1550.STEP"
+turn = 90
+
+[models.MLC1555]
+file = "MLC1555.STEP"
+turn = 90
+
+[models.MLC1560]
+file = "MLC1560.STEP"
+turn = 90
+
+[models.MLC1565]
+file = "MLC1565.STEP"
+turn = 90
+
+[models.MLC1770]
+file = "MLC1770.STEP"
+turn = 90
+
+[models.MLC7532]
+file = "MLC1240.STEP"
+turn = 90
+
+[models.MLC7540]
+file = "MLC1240.STEP"
+turn = 90
+
+[models.MLC7542]
+file = "MLC1240.STEP"
+turn = 90
+
+[models.SER1052]
+file = "SER1052.STEP"
+turn = 180
+coil = true
+
+[models.SER1360]
+file = "SER1360.STEP"
+turn = 180
+coil = true
+
+[models.SER1390]
+file = "SER1360.STEP"
+turn = 180
+coil = true
+
+[models.SER1408]
+file = "SER1408-XXX.STEP"
+turn = 90
+coil = true
+
+[models.SER1410]
+file = "SER1410-XXX.STEP"
+turn = 90
+coil = true
+
+[models.SER1412]
+file = "SER1412-XXX.STEP"
+turn = 90
+coil = true
+
+[models.SER1512]
+file = "Coilcraft-SER1512.step"
+turn = 180
+coil = true
+
+[models.SER1590]
+file = "SER1590-XXX.STEP"
+turn = 180
+coil = true
+
+[models.SER2009]
+file = "SER2010-XXX.STEP"
+turn = 180
+coil = true
+
+[models.SER2010]
+file = "SER2010-XXX.STEP"
+turn = 180
+coil = true
+
+[models.SER2011]
+file = "SER2011-XXX.STEP"
+drop = 0.14
+turn = 180
+coil = true
+
+[models.SER2012]
+file = "SER2012-XXX.STEP"
+turn = 180
+coil = true
+
+[models.SER2013]
+file = "SER2013-XXX.STEP"
+drop = 0.52
+turn = 180
+coil = true
+
+[models.SER2014]
+file = "SER2014-XXX.STEP"
+turn = 180
+coil = true
+
+[models.SER2211]
+file = "Coilcraft-SER2211.step"
+leads = true
+turn = 180
+coil = true
+
+[models.SER2915H]
+file = "SER2915L-XXXKL.STEP"
+turn = 180
+coil = true
+
+[models.SER2915L]
+file = "SER2915L-XXXKL.STEP"
+turn = 180
+coil = true
+
+[models.SER2918H]
+file = "SER2918H-XXXKL.STEP"
+turn = 180
+coil = true
+
+[models.SER3018H]
+file = "Coilcraft-SER3018H.STEP"
+turn = 180
+coil = true
+
+[models.SER8050]
+file = "SER8050.STEP"
+turn = 90
+coil = true
+
+[models.SER8052]
+file = "SER8052.STEP"
+turn = 90
+coil = true
+
+[models.VER2923]
+file = "Coilcraft-VER2923-XXX.STEP"
+coil = true
+
+[models.XAL1010]
+file = "XAL1010-103.STEP"
+
+[models.XAL1030]
+file = "XAL1030-102.STEP"
+
+[models.XAL1060]
+file = "XAL1060-122.STEP"
+
+[models.XAL1580]
+file = "XAL1580-401.STEP"
+
+[models.XAL4030]
+file = "XAL4030.STEP"
+
+[models.XAL4040]
+file = "XAL4040.STEP"
+
+[models.XAL5030]
+file = "XAL5030-331.STEP"
+
+[models.XAL5050]
+file = "XAL5050-223.STEP"
+
+[models.XAL6030]
+file = "XAL6030-182.STEP"
+
+[models.XAL7020]
+file = "XAL7020-331.STEP"
+
+[models.XAL7030]
+file = "XAL7030-222.STEP"
+
+[models.XAL7070]
+file = "XAL7070-102.STEP"
+
+[models.XAL8080]
+file = "XAL8080-102.STEP"
+
+[models.XAR7030]
+file = "Coilcraft-XAR7030.step"
+
+[models.XFL2005]
+file = "XFL2005.STEP"
+
+[models.XFL2006]
+file = "XFL2006.STEP"
+
+[models.XFL3010]
+file = "XFL3010.STEP"
+
+[models.XFL3012]
+file = "XFL3012.STEP"
+
+[models.XFL4012]
+file = "XFL4012.STEP"
+
+[models.XFL4015]
+file = "XFL4015.STEP"

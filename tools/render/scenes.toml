@@ -13,7 +13,7 @@ gap = 1.5
 margin = 2
 every = 18
 size = [2600, 2000]
-skip = { Vishay_Inductors = 0.8 }
+skip = { Vishay_Inductors = 0.8, Coilcraft_Inductors = 0.8 }
 
 [leds]
 gap = 0.8
@@ -273,6 +273,54 @@ rows = [
     "L_Vishay_IHLP-1008ABEZ",
     "L_Vishay_IHLP-0806AB",
     "L_Abracon_AOTA-B201610S3R3-101-T",
+  ],
+]
+
+[coilcraft_inductors]
+gap = 2.5
+margin = 2.5
+rows = [
+  [
+    "L_Coilcraft_AGP4233_6.8-150uH @ AGP4233-223ME",
+    "L_Coilcraft_SER3018H @ SER3018H-103KE",
+    "L_Coilcraft_SER2918H @ SER2918H-103KL",
+    "L_Coilcraft_AGP2923 @ AGP2923-103KL",
+    "L_Coilcraft_VER2923 @ VER2923-332KL",
+  ],
+  [
+    "L_Coilcraft_SER2211 @ SER2211-123MED",
+    "L_Coilcraft_SER2013 @ SER2013-472MLD",
+    "L_Coilcraft_XGL1712 @ XGL1712-103MED",
+    "L_Coilcraft_SER1590 @ SER1590-801MLD",
+    "L_Coilcraft_XAL1580 @ XAL1580-202MED",
+    "L_Coilcraft_SER1512 @ SER1512-223MED",
+    "L_Coilcraft_MLC1770 @ MLC1770-202MED",
+  ],
+  [
+    "L_Coilcraft_SER1412 @ SER1412-102MED",
+    "L_Coilcraft_SER1390 @ SER1390-223MLD",
+    "L_Coilcraft_XAL1010 @ XAL1010-332MED",
+    "L_Coilcraft_SER1052 @ SER1052-202MLC",
+    "L_Coilcraft_MLC1265 @ MLC1265-701MLC",
+    "L_Coilcraft_SER8052 @ SER8052-402MEC",
+    "L_Coilcraft_XAR7030 @ XAR7030-472MEC",
+    "L_Coilcraft_XAL8080 @ XAL8080-103MED",
+    "L_Coilcraft_XGL7030 @ XGL7030-472MEC",
+  ],
+  [
+    "L_Coilcraft_XGL6060 @ XGL6060-562MEC",
+    "L_Coilcraft_XAL6030 @ XAL6030-122MEC",
+    "L_Coilcraft_XGL5030 @ XGL5030-182MEC",
+    "L_Coilcraft_XEL5020 @ XEL5020-681MEC",
+    "L_Coilcraft_XGL4040 @ XGL4040-332MEC",
+    "L_Coilcraft_XGL4020 @ XGL4020-222MEC",
+    "L_Coilcraft_XAL4030 @ XAL4030-472MEC",
+    "L_Coilcraft_XFL4012 @ XFL4012-471MEC",
+    "L_Coilcraft_XGL3530 @ XGL3530-102MEC",
+    "L_Coilcraft_XEL3515 @ XEL3515-221MEC",
+    "L_Coilcraft_XGL3014 @ XGL3014-651MEC",
+    "L_Coilcraft_XFL3010 @ XFL3010-223MEC",
+    "L_Coilcraft_XFL2005 @ XFL2005-222MEC",
   ],
 ]
 

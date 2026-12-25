@@ -1,0 +1,8 @@
+# SER2014 - Coilcraft https://www.coilcraft.com/pdfs/ser2000.pdf, Doc 349-1 rev 09/15/26 (single Isat column, drop % unstated) (6 values)
+mpn,inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+SER2014-801MLD,0.8,1.94,2.15,27,98,104
+SER2014-901MLD,0.9,1.94,2.15,27,87,102
+SER2014-102MLD,1,1.94,2.15,27,70,88
+SER2014-122MLD,1.2,1.94,2.15,27,63,78
+SER2014-202MLD,2,1.94,2.15,27,45,62
+SER2014-402MLD,4,1.94,2.15,27,25,36

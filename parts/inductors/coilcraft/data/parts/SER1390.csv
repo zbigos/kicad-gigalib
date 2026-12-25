@@ -1,0 +1,7 @@
+# SER1390 - Coilcraft https://www.coilcraft.com/pdfs/ser1390.pdf, Doc 1096-1 rev 06/19/26 (5 values)
+mpn,inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+SER1390-103MLD,10,13.7,15,9.2,12.56,26.9
+SER1390-153MLD,15,13.7,15,9.2,8.04,24.3
+SER1390-223MLD,22,21,23.1,7.7,6.8,20.3
+SER1390-333MLD,33,21,23.1,7.7,4.4,15.7
+SER1390-473MLD,47,21,23.1,7.7,3,13.2

@@ -1,0 +1,10 @@
+# XAL1060 - Coilcraft https://www.coilcraft.com/pdfs/xal1060.pdf, Document 812-1 rev 02/25/26 (8 values); isat_A = Isat at 30 % inductance drop
+mpn,inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+XAL1060-181MEC,0.18,0.50,0.55,46.0,120,68
+XAL1060-401MEC,0.4,0.80,0.88,36.8,82,60
+XAL1060-681MEC,0.68,1.35,1.50,33.9,52,51
+XAL1060-122MEC,1.2,2.50,2.75,26.3,43,44
+XAL1060-152MEC,1.5,3.00,3.30,24.4,36,36
+XAL1060-222MEC,2.2,4.50,4.95,20.0,32,25
+XAL1060-332MEC,3.3,7.20,7.92,16.8,26,19
+XAL1060-472MEC,4.7,9.75,10.72,14.0,25,16

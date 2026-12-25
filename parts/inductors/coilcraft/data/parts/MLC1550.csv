@@ -1,0 +1,5 @@
+# MLC1550 - Coilcraft https://www.coilcraft.com/en-us/files/datasheet/MLC15xx, Doc 327-2 rev 06/22/21 (3 values)
+mpn,inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+MLC1550-102MLC,1,1.72,1.9,19.7,27.3,73
+MLC1550-252MLC,2.5,3.43,3.74,15.8,17.7,45
+MLC1550-452MLC,4.5,7.13,7.85,11.7,11.8,34

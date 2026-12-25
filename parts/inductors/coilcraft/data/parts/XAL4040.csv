@@ -1,0 +1,5 @@
+# XAL4040 - Coilcraft https://www.coilcraft.com/pdfs/xal4000.pdf, Document 806-1 rev 02/25/26 (3 values); isat_A = Isat at 30 % inductance drop
+mpn,inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+XAL4040-822MEC,8.2,60.8,66.9,3.4,4.0,27
+XAL4040-103MEC,10,84.0,92.4,3.1,3.0,24
+XAL4040-153MEC,15,109,120,2.8,2.9,20

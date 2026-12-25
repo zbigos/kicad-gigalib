@@ -1,0 +1,8 @@
+# XAL7050 - Coilcraft https://www.coilcraft.com/pdfs/xal7050.pdf, Document 1492-1 rev 03/05/26 (6 values); isat_A = Isat at 30 % inductance drop
+mpn,inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+XAL7050-103MEC,10,25,29,8.5,7.1,12.1
+XAL7050-153MEC,15,35,41,7.0,6.4,10.3
+XAL7050-183MEC,18,43,50,6.2,6.2,9.3
+XAL7050-223MEC,22,60,70,5.0,5.5,8.6
+XAL7050-333MEC,33,75,85,4.6,4.1,6.7
+XAL7050-473MEC,47,105,120,3.5,3.5,6.0

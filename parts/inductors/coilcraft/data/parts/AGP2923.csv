@@ -1,0 +1,9 @@
+# AGP2923 - Coilcraft https://www.coilcraft.com/pdfs/agp2923.pdf, Doc 932-1 rev 09/30/24 (7 values)
+mpn,inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+AGP2923-332KL,3.3,2.3,2.6,26,104,40
+AGP2923-472KL,4.7,2.3,2.6,26,69,30
+AGP2923-682KL,6.8,2.3,2.6,26,53,25
+AGP2923-103KL,10,2.3,2.6,26,34,20
+AGP2923-153KL,15,2.3,2.6,26,23,16
+AGP2923-223KL,22,2.3,2.6,26,14.7,13
+AGP2923-333KL,33,2.3,2.6,26,9.2,10
