@@ -1,4 +1,4 @@
-# Diodes AP63356, datasheet DS41949 Rev. 3-2 (August 2019), datasheets/ap63356.pdf.
+# Diodes AP63356 and AP63357, datasheet DS41949 Rev. 3-2 (August 2019), datasheets/ap63356.pdf.
 
 manufacturer = "Diodes Incorporated"
 datasheet_url = "https://www.diodes.com/assets/Datasheets/AP63356-AP63357.pdf"
@@ -17,6 +17,34 @@ frequency = "450 kHz"
 vref = "0.8 V"
 temperature = "-40 to 125 C (junction)"
 marking = "J4"                          # p. 27
+packing = "Tape and reel, 3000"
+# Pin descriptions, p. 3
+pins = [
+  [["1"], "VIN", "power_in", "L", 0],
+  [["2"], "EN", "input", "L", 3],
+  [["4"], "COMP", "passive", "L", 6],
+  [["6"], "BST", "passive", "R", 0],
+  [["9"], "SW", "power_out", "R", 3],
+  [["3"], "FB", "input", "R", 6],
+  [["5"], "PG", "open_collector", "R", 8],
+  [["8"], "GND", "power_in", "B", 0],
+  [["7"], "NC", "no_connect", "L", 8],
+]
+
+[[parts]]
+mpn = "AP63357DV-7"
+package = "V-DFN3020-13_A"
+series = "AP63357"
+spec = "Buck 3.8-32V 3.5A PFM"
+description = "Synchronous buck converter, 3.8 to 32 V in, 0.8 to 31 V out, 3.5 A, 450 kHz, PFM at light load, V-DFN3020-13"
+function = "Synchronous buck converter"
+vin_min = "3.8 V"                       # recommended conditions, p. 5
+vin_max = "32 V"
+iout = "3.5 A"
+frequency = "450 kHz"
+vref = "0.8 V"
+temperature = "-40 to 125 C (junction)"
+marking = "J5"                          # p. 27
 packing = "Tape and reel, 3000"
 # Pin descriptions, p. 3
 pins = [
