@@ -1,0 +1,46 @@
+# Amphenol CAMM2 (LPDDR5) compression connector, backplate and board.
+# All dimensions: drawing C CMM5XXXXXXXXXX rev A, 2024-10-29 (datasheets/), sheet number per section.
+# Coordinates: mm from the middle of the housing, seen from above, y down, row A at the top.
+name = "CAMM2"
+memory = "LPDDR5 CAMM2"
+standard = "JEDEC SO-032"
+
+[connector]           # sheets 1 and 5
+mpn = "CMM5C1001001A" # C type, 1.00 mm housing, 30 u" gold, sequence 001, soft tray
+status = "Active"     # Amphenol's CAMM connector page and DigiKey, web search excerpts of 2026-12-24
+body = [77.9, 17.0]   # 77.90 MAX
+height = 1.0
+plating = "30 uin gold"
+datasheet = "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/mezzanine/mezz-camm2-connector.pdf"
+positions = 644
+model = { step = "CMM5XXXXXXXXXX_Amphenol_2024.09.25.stp", below = 1.8 }  # pegs reach 1.80 below the housing
+
+[land]                # sheet 2, recommended PCB footprint
+rows = "ABCDEFGHJKLMNP"
+columns = 46
+pitch = [1.38, 1.00]
+gap = [5.52, 3.00]    # between columns 23 and 24, and rows G and H
+pad = 0.56
+# x, y, diameter; none of them plated
+holes = [
+  [-36.36, -5.80, 3.60], [-36.36, 0.00, 3.60], [0.00, 0.00, 3.60],
+  [0.00, 5.80, 3.60], [36.36, -5.80, 3.60], [36.36, 0.00, 3.60],
+  [-36.36, 7.20, 2.00], [36.36, 7.20, 2.40], [-0.50, -7.20, 2.00],
+]
+
+[module]              # sheet 3; sits 1.00 mm above the board
+outline = [[-39, -11.5], [39, -11.5], [39, 11.5], [24.1, 11.5], [13.1, 22.5], [-13.1, 22.5], [-24.1, 11.5], [-39, 11.5]]
+
+[backplate]           # sheet 6
+size = [78.0, 17.0]
+nut_height = { CMM5BP005 = 2.00 }   # H, from the face against the board to the top of the nuts
+made_for = { CMM5BP005 = 1.2 }      # system board thickness
+model = { step = "CMM5BP001.stp", below = 1.1, nut_height = 1.60, nut = [3.3, 2.0] }  # 1.00 plate + 0.10 adhesive
+
+[[boards]]
+thickness = 1.2
+plate = "CMM5BP005"
+
+[[boards]]            # not an Amphenol combination, see README
+thickness = 1.6
+plate = "CMM5BP005"

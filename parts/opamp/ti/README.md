@@ -22,6 +22,11 @@ are TI's; `common/ti_ic.py` has them with their drawing numbers.
 - **Last Time Buy:** OPA350EA/250, /250G4, /2K5G4, OPA350UA, UAG4, OPA4350EA/250, /250G4, OPA4350UA, UAG4.
 - **Packages not drawn:** DSBGA, X2SON, WSON, X2QFN, WQFN, and SOT-23-14 (DYY).
 
+## Lettering
+
+The library models are blank. `mark_models.py` makes copies with the chip's name and what it is on top, in Minecraft's font,
+for the parts on a board (`--pcb board.kicad_pcb`) or the ones you name (`--mpn`). It is our own lettering, not the real marking.
+
 ## Check before use
 
 - **TLV9001 has two pin-outs in the same package** (the U and T suffixes). Each part points at its own base symbol.

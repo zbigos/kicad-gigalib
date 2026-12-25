@@ -67,6 +67,9 @@ TABLES = {
     "ClockBuffers": ("U_CLK_", ["Outputs", "Supply voltage", "Frequency max", "Package"],
                      ["Function", "Outputs", "Output type", "Supply voltage", "Input max", "Frequency max",
                       "Output impedance", "Package", "Pinout", "Operating temperature", "Series"]),
+    "Logic": ("U_LOGIC_", ["Function", "Vin min", "Vin max", "Package"],
+              ["Function", "Channels", "Output type", "Vin min", "Vin max", "Input max", "Package", "Pinout", "Packing",
+               "Operating temperature", "Series"]),
     "AnalogMuxes": ("U_MUX_", ["Configuration", "Supply voltage", "On-resistance", "Package"],
                     ["Function", "Configuration", "Supply voltage", "VSS min", "On-resistance", "Leakage max", "On capacitance",
                      "Charge injection", "Package", "Pinout", "Operating temperature", "Series"]),
@@ -93,6 +96,8 @@ TABLES = {
     "MOSFETs": ("Q_", ["Channel", "Vds", "Id", "Rds(on)", "Package"],
                 ["Channel", "Vds", "Id", "Rds(on)", "Vgs max", "Vgs(th)", "Qg", "Package", "Pinout",
                  "Technology", "Features", "Qualification", "Operating temperature"]),
+    "MemoryConnectors": (("J_CAMM", "J_SOCAMM"), ["Type", "Contacts", "Height", "PCB thickness"],
+                         ["Type", "Contacts", "Pitch", "Height", "Contact plating", "PCB thickness", "Status"]),
     "SfpCages": ("J_SFP_Cage", ["Ports", "Type", "Termination", "Manufacturer"],
                  ["Ports", "Type", "Termination", "PCB thickness", "Operating temperature", "Series"]),
     "SfpConnectors": ("J_SFP_Connector", ["Type", "Contact plating", "Contact current", "Manufacturer"],
@@ -218,7 +223,7 @@ def main() -> None:
             con.execute(f'INSERT INTO "{table}" ({", ".join(chr(34) + k + chr(34) for k in keys)}) '
                         f'VALUES ({", ".join("?" * len(keys))})', [rec[k] for k in keys])
         order = {"Inductors": "L_uH", "Resistors": "R_ohm", "Regulators": "MPN", "ADCs": "MPN", "Spacers": "MPN",
-                 "SfpCages": "MPN", "SfpConnectors": "MPN", "BoardConnectors": "MPN",
+                 "SfpCages": "MPN", "SfpConnectors": "MPN", "BoardConnectors": "MPN", "MemoryConnectors": "MPN",
                  "LEDs": "MPN", "OpAmps": "MPN", "References": "MPN", "FerriteBeads": "MPN", "Crystals": "F_Hz", "Oscillators": "F_Hz"}.get(table, "C_F")
         con.execute(f'CREATE INDEX "{table}_order" ON "{table}" ("{order}")')
 

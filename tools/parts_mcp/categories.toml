@@ -289,6 +289,16 @@ params = [
   { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
 ]
 
+[logic]
+bases = ["U_LOGIC_"]
+package = "Footprint"
+params = [
+  { name = "Function", field = "Function", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Pinout", field = "Pinout", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Vin max", field = "Vin max", unit = "V", rule = "min", weight = 2 },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
+
 [analog_mux]
 bases = ["U_MUX_"]
 package = "Footprint"
@@ -329,6 +339,16 @@ params = [
   { name = "Type", field = "Type", unit = "text", rule = "same", weight = 4, required = true },
   { name = "Contact current", field = "Contact current", unit = "A", rule = "min", weight = 2 },
   { name = "Contact plating", field = "Contact plating", unit = "text", rule = "info" },
+]
+
+[memory_connector]
+bases = ["J_CAMM", "J_SOCAMM"]
+package = "Footprint"
+params = [
+  { name = "Type", field = "Type", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Contacts", field = "Contacts", unit = "", rule = "equal", tol = 0.0, weight = 4 },
+  { name = "Height", field = "Height", unit = "m", rule = "equal", tol = 0.0, weight = 4 },
+  { name = "PCB thickness", field = "PCB thickness", unit = "m", rule = "equal", tol = 0.0, weight = 4 },
 ]
 
 [board_to_board]

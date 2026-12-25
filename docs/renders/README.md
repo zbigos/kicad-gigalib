@@ -88,6 +88,12 @@
 
 ![Buck converters](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/buck_converters.png)
 
+## Memory connectors
+
+![CAMM2](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/camm.png)
+
+![SOCAMM2](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/socamm.png)
+
 ## Every family on one board
 
 ![Parts from every family on one board](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/all.png)

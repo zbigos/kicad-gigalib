@@ -320,10 +320,14 @@ DRILL = re.compile(r"\(at ([-\d.]+) ([-\d.]+)\) \(size [^)]+\) \(drill ([\d.]+)\
 
 
 @functools.cache
-def find(name: str) -> str:
+def find(name: str, mpn: str = "") -> str:
+    """A footprint's text. Several folders can have the same package: with a part number, the one that has the part."""
     hits = sorted(REPO.glob(f"parts/*/*/footprints/*/{name}.kicad_mod"))
     if not hits:
         raise SystemExit(f"no footprint called {name}")
+    if mpn and len(hits) > 1:
+        has = f'"MPN" "{mpn}"'
+        hits = [h for h in hits if any(has in s.read_text(encoding="utf-8") for s in h.parents[2].glob("symbols/*.kicad_sym"))] or hits
     return hits[0].read_text(encoding="utf-8")
 
 
@@ -352,7 +356,7 @@ def outline(text: str):
 def models(entry: str):
     """(STEP file, offset, scale, rotate) of an entry's part. Makes the marked copy or stand-in if needed."""
     name, _, mpn = (s.strip() for s in entry.partition("@"))
-    for file, offset, size, turn in MODEL.findall(find(name)):
+    for file, offset, size, turn in MODEL.findall(find(name, mpn)):
         if file.endswith("_solder.step"):
             continue
         path = REPO / file
@@ -368,7 +372,7 @@ def prepare(entries: list[str]) -> None:
     todo: dict[Path, list[str]] = {}
     for entry in entries:
         name, _, mpn = (s.strip() for s in entry.partition("@"))
-        for file, *_ in MODEL.findall(find(name)):
+        for file, *_ in MODEL.findall(find(name, mpn)):
             if mpn and not file.endswith("_solder.step"):
                 script = mark_script(REPO / file)
                 if not (made_dir(script.parent) / f"{mpn}.step").exists():

@@ -1,0 +1,103 @@
+{
+ "Amphenol_CAMM2.3dshapes/CMM5C1001001A": {
+  "kind": "connector",
+  "step": "CMM5XXXXXXXXXX_Amphenol_2024.09.25.stp",
+  "below": 1.8
+ },
+ "Amphenol_CAMM2.3dshapes/CMM5BP005": {
+  "kind": "backplate",
+  "step": "CMM5BP001.stp",
+  "below": 1.1,
+  "nut_height": 1.6,
+  "nut": [
+   3.3,
+   2.0
+  ],
+  "H": 2.0
+ },
+ "Amphenol_SOCAMM2.3dshapes/CMM5S1001001A": {
+  "kind": "connector",
+  "size": [
+   86.7,
+   14.0,
+   1.0
+  ],
+  "peg": [
+   3.5,
+   2.4,
+   1.0
+  ],
+  "holes": [
+   [
+    -40.35,
+    4.0,
+    3.6
+   ],
+   [
+    0.0,
+    -3.7,
+    3.6
+   ],
+   [
+    40.35,
+    4.0,
+    3.6
+   ]
+  ]
+ },
+ "Amphenol_SOCAMM2.3dshapes/CMM5BP021": {
+  "kind": "backplate",
+  "size": [
+   86.7,
+   14.0,
+   1.0
+  ],
+  "nut": [
+   3.3,
+   2.0
+  ],
+  "H": 1.0,
+  "holes": [
+   [
+    -40.35,
+    4.0,
+    3.6
+   ],
+   [
+    0.0,
+    -3.7,
+    3.6
+   ],
+   [
+    40.35,
+    4.0,
+    3.6
+   ]
+  ]
+ },
+ "Amphenol_SOCAMM2.3dshapes/Shim_0.8mm": {
+  "kind": "shim",
+  "size": [
+   86.7,
+   14.0,
+   0.8
+  ],
+  "holes": [
+   [
+    -40.35,
+    4.0,
+    3.6
+   ],
+   [
+    0.0,
+    -3.7,
+    3.6
+   ],
+   [
+    40.35,
+    4.0,
+    3.6
+   ]
+  ]
+ }
+}

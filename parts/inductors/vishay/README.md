@@ -84,6 +84,12 @@ Vishay's own colours differ from file to file. On IHTH-1125KZ 68 and 100 uH the 
 - All footprints pass `tools/check_footprints.py`.
 - Nothing has been opened in KiCad itself yet.
 
+## Lettering
+
+The library models are blank. `mark_models.py` makes copies with the series, inductance and current on top, in Minecraft's
+font, for the parts on a board (`--pcb board.kicad_pcb`) or the ones you name (`--mpn`). It takes the ER reels too. It is our
+own lettering, not Vishay's.
+
 ## Check before use
 
 - **IHLP-5050CE-A1 up to 0.6 uH:** its datasheet draws 3.0 mm terminals for all values; the sister

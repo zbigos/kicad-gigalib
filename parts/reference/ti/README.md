@@ -17,6 +17,11 @@ python parts/reference/ti/make_models.py
 `data/parts.csv` holds the Active orderables from each datasheet's addendum. Land patterns and
 outlines are TI's; `common/ti_ic.py` has them with their drawing numbers.
 
+## Lettering
+
+The library models are blank. `mark_models.py` makes copies with the chip's name and what it is on top, in Minecraft's font,
+for the parts on a board (`--pcb board.kicad_pcb`) or the ones you name (`--mpn`). It is our own lettering, not the real marking.
+
 ## Check before use
 
 - **REF34 and REF34xxT, REF50 and REF50E have different pin-outs.** Each has its own base symbol.

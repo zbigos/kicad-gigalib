@@ -24,6 +24,11 @@ The three VDD pins are stacked on one pin, and so are the three GND pins. The dr
 
 - **LMK1C1102, 1103, 1104** (1:2 to 1:4, another datasheet), the **A** and **-Q1** variants.
 
+## Lettering
+
+The library models are blank. `mark_models.py` makes copies with the chip's name and what it is on top, in Minecraft's font,
+for the parts on a board (`--pcb board.kicad_pcb`) or the ones you name (`--mpn`). It is our own lettering, not the real marking.
+
 ## Check before use
 
 - **1G has an internal pulldown.** Left open, the outputs stay low.

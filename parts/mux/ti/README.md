@@ -23,6 +23,11 @@ all switches open, as with EN low.
 
 - **TMUX1109PWR**, the same chip in a TSSOP-16.
 
+## Lettering
+
+The library models are blank. `mark_models.py` makes copies with the chip's name and what it is on top, in Minecraft's font,
+for the parts on a board (`--pcb board.kicad_pcb`) or the ones you name (`--mpn`). It is our own lettering, not the real marking.
+
 ## Check before use
 
 - **Logic levels on a bipolar supply.** At ±2.5 V, VIH is specified from 1.2 to 2.75 V. Section 6.3.4 allows up to 5.5 V

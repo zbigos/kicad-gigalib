@@ -1,0 +1,51 @@
+# Amphenol SOCAMM2 (LPDDR5) compression connector, backplate and board.
+# All dimensions: drawing C CMM5SXXXXXXXXX rev X9, 2025-09-24, release level PROPOSAL (datasheets/), sheet number per section.
+# Coordinates: mm from the middle of the housing, seen from above, y down, row A at the top.
+name = "SOCAMM2"
+memory = "LPDDR5 SOCAMM2"
+standard = "JEDEC SO-033"
+
+[connector]           # sheets 1 and 5
+mpn = "CMM5S1001001A" # S type, 1.00 mm housing, 30 u" gold, sequence 001, soft tray
+status = "Active"     # www.amphenol-cs.com/product/cmm5s1001001a.html, web search excerpt of 2026-12-24
+body = [86.7, 14.0]
+height = 1.0
+plating = "30 uin gold"
+datasheet = "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/ssio/ssio-lp-ddr5-socamm2.pdf"
+positions = 694
+model = { size = [86.7, 14.0, 1.0], peg = [3.5, 2.4, 1.0] }  # a plain block; pegs: diameter, hole, length above and below
+
+[land]                # sheet 2, recommended system board layout
+rows = "ABCDEFGHJKLMNP"
+columns = 53
+pitch = [1.60, 0.93]
+gap = [2.00, 0.93]    # from column 27, in the middle, to 26 and 28
+pad = 0.56
+long = { column = 27, size = [1.36, 0.56] }
+open_mask = [86.7, 14.0]                             # "no soldermask zone"
+empty = [             # around the three holes
+  "A26", "A27", "A28", "B26", "B27", "B28", "C26", "C27", "C28", "D26", "D27", "D28", "E26", "E27", "E28",
+  "F27", "J2", "J52",
+  "K1", "K2", "K3", "K51", "K52", "K53", "L1", "L2", "L3", "L51", "L52", "L53", "M1", "M2", "M3",
+  "M51", "M52", "M53", "N1", "N2", "N3", "N51", "N52", "N53", "P1", "P2", "P3", "P51", "P52", "P53",
+]
+# x, y, diameter; none of them plated
+holes = [[-40.35, 4.00, 3.60], [0.00, -3.70, 3.60], [40.35, 4.00, 3.60]]
+
+[module]              # sheet 3; sits 1.00 mm above the board
+outline = [[-45, -7], [45, -7], [45, 7], [-45, 7]]
+
+[backplate]           # sheet 6
+size = [86.7, 14.0]
+made_for = { CMM5BP021 = 2.4 }                       # sheet 2, system board thickness
+nut_height = { CMM5BP021 = 1.0 }                     # from the face against the board to the top of the nuts
+model = { size = [86.7, 14.0, 1.0], nut = [3.3, 2.0] }  # 1.00 plate; the adhesive has no thickness in the drawing
+
+[[boards]]
+thickness = 2.4
+plate = "CMM5BP021"
+
+[[boards]]            # not an Amphenol combination, see README
+thickness = 1.6
+plate = "CMM5BP021"
+shim = 0.8

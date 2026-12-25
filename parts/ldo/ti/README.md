@@ -72,6 +72,11 @@ and HVSSOP, and the thermal vias. Large thermal pads and tabs get their paste in
 - All footprints pass `tools/check_footprints.py`.
 - Nothing has been opened in KiCad itself yet.
 
+## Lettering
+
+The library models are blank. `mark_models.py` makes copies with the chip's name and what it is on top, in Minecraft's font,
+for the parts on a board (`--pcb board.kicad_pcb`) or the ones you name (`--mpn`). It is our own lettering, not the real marking.
+
 ## Check before use
 
 - **TPS723 in WSON-6 (DRV):** TI doesn't say what the thermal pad connects to. It is its own pin, `EP`;
