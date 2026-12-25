@@ -106,19 +106,19 @@ def stamped_lid(half: float, z0: float, height: float):
         upright = lambda b: b[5] - b[2] > (high - low) / 2
         return rounded_edges(box(-side, -side, low, side, side, high), corner, upright)
 
-    brim = plate(half, z0, z0 + 0.3 * height, 2.5)
-    raised = plate(half - 1.5, z0, z0 + height, 2.5)
+    brim = plate(half, z0, z0 + 0.3 * height, 1.0)
+    raised = plate(half - 1.5, z0, z0 + height, 1.5)
     lid = BRepAlgoAPI_Fuse(brim, raised).Shape()
     return rounded_edges(lid, 0.4, lambda b: b[5] - b[2] < 0.01 and b[2] > z0 + 0.1)
 
 
 def capped(name: str, p: dict, dst: Path) -> None:
-    """Substrate with a moulded cap (chamfered corners, pin 1 dimple) or a lid, and the gold corner triangle."""
+    """Substrate with a moulded cap (chamfered corners, pin 1 dimple) or a lid out to the edges, and the gold corner triangle."""
     body, lid = p["body"], p["kind"] == "lid"
     half, z0 = body / 2, p["standoff"]
     z1 = z0 + p["substrate"]
     z2 = z1 + p["top"]
-    side = half - 1.0 if lid else round(body * 10 / 23, 2)
+    side = half - 0.1 if lid else round(body * 10 / 23, 2)
     k = body / 23                                                 # the marks grow with the package
     inset = 2.4 * k
     dimple = (-side + inset, side - inset)                        # pin 1 is at -X, +Y
@@ -131,6 +131,9 @@ def capped(name: str, p: dict, dst: Path) -> None:
         cap = BRepAlgoAPI_Cut(prism(square(side, body * 2.1 / 23), z1, z2),
                               disc(*dimple, z2 - 0.08, z2 + 0.1, 0.6 * k)).Shape()
         top = [(cap, MOULD), (disc(*dimple, z2 - 0.08, z2 - 0.07, 0.6 * k), DOT)]
+    if lid:                                                       # the lid covers the substrate's corner
+        flat, c = z1 + 0.3 * p["top"], side - 0.35
+        triangle = prism([(-c, c), (-c, c - 1.3), (-c + 1.3, c)], flat, flat + 0.01)
     shapes = [(box(-half, -half, z0, half, half, z1), SUBSTRATE), *top, (triangle, GOLD), (ball, SOLDER)]
     write(shapes, dst, compact=True, places={len(shapes) - 1: places})
 
