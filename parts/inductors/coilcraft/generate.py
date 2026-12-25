@@ -55,7 +55,8 @@ class Part:
 
 def make_package(name: str, p: dict) -> g.Package:
     pads = tuple(tuple(sorted(d.items())) for d in p.get("pads", []))
-    pkg = g.Package(name=name, manufacturer=MAKER, **{**p, "pads": pads})
+    scale = tuple(p.get("model_scale", (1, 1, 1)))
+    pkg = g.Package(name=name, manufacturer=MAKER, **{**p, "pads": pads, "model_scale": scale})
     return replace(pkg, model=f"{pkg.footprint}.step")
 
 
@@ -67,7 +68,10 @@ def load() -> list[Part]:
     for series, s in tomllib.loads((data / "series.toml").read_text())["series"].items():
         rows = (data / "parts" / f"{series}.csv").read_text().splitlines()
         for row in csv.DictReader(r for r in rows if not r.startswith("#")):
-            parts.append(Part(series, packages[s.get("package", series)], s, row))
+            name = s.get("package", series)
+            if "packages" in s:
+                name = next(p for top, p in s["packages"].items() if float(row["inductance_uH"]) <= float(top))
+            parts.append(Part(series, packages[name], s, row))
     return parts
 
 
@@ -143,7 +147,7 @@ def footprint(pkg: g.Package, series: list[str]) -> str:
         + g.fp_text("user", "${REFERENCE}", 0, "F.Fab")
         + graphics + pad_text(pkg)
         + f"\t(model {g.q(f'{MODELS}/{pkg.model}')}\n"
-          "\t\t(offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))\n"
+          f"\t\t(offset (xyz 0 0 0)) (scale (xyz {' '.join(map(g.f, pkg.model_scale))})) (rotate (xyz 0 0 0)))\n"
         + ")\n"
     )
     return text if pkg.tht else g.split_paste(g.with_solder(text, MODELS, min(0.2 * pkg.height, 0.5)))

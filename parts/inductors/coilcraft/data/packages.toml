@@ -9,6 +9,7 @@
 # pad_span  outer edge to outer edge of the two pads. The drawings give the pitch between the pads' centre lines.
 # pad_l     pad size along X
 # pad_w     pad size along Y
+# model_scale  stretches the 3D model
 # pads      explicit pad list instead (SER, AGP, VER). MP = terminal for mounting only, not connected inside.
 #           Through hole: drill = hole or slot width, slot_w / slot_h = size of a slot
 
@@ -138,6 +139,7 @@ pad_w = 5.5   # land pattern length across the terminals
 body_l = 6.36
 body_w = 6.56
 height = 3.1
+model_scale = [1, 1, 1.4762]   # Coilcraft's model is 2.1 mm high
 pad_span = 5.47   # pitch 4.04 (centre-to-centre, dashed centrelines) + pad width 1.43
 pad_l = 1.43
 pad_w = 5.5   # land pattern length across the terminals
@@ -708,21 +710,45 @@ pads = [
     {num = "2", x = 8.255, y = 2.615, w = 5.43, h = 2.14, drill = 1.54, slot_w = 4.83, slot_h = 1.54},   # terminal tab, slot 4.83 x 1.54
 ]
 
-[packages.AGP4233]
-body_l = 43.2
+[packages."AGP4233_3.3-5.6uH"]
+body_l = 40.3
 body_w = 36.8
 height = 28.0
-# agp4233.pdf Doc 917-3 rev 07/28/26 (Coilcraft copy; the series datasheet URL is an older Mouser copy); body 39.3+-1.0 x 35.8+-1.0, height 28.0 max; 43.2 includes the slanted cover tabs
-# Recommended PCB slot layout is drawn rotated 90 deg from the body drawing: the layout's vertical axis is the 39.3 mm body axis -> footprint X. Mapping (x, y) = (v, -u) of the drawing, pure rotation.
-# terminal slots (4.3 x 4.0 for 3.3-5.6 uH; 4.05 x 2.00 for 6.8-150 uH; the larger 4.0 (X) x 4.3 (Y) is used) at footprint (-11.25, +9.25) and (+11.25, -9.25); in the drawing's own layout (u right, v down) terminal 1 is at (-9.25, -11.25) and terminal 2 at (+9.25, +11.25)
-# cover-tab slots 6.75 x 1.00 (drawing) -> 1.00 (X) x 6.75 (Y) at x = +-17.78 ('for mounting stability only') -> num MP
-# CHECK: terminal slots are rectangular 4.0 x 4.3, represented as round drill 4.0 + slot_w/slot_h keys
+# agp4233.pdf Doc 917-3 and -4, rev 07/28/26: body 39.3 +-1.0 x 35.8 +-1.0. The terminals and their slots depend on the
+# inductance. Its slot layout is drawn with the 39.3 mm axis upright: (x, y) here = (up-down, minus left-right) there.
+# MP = tabs of the cover, for mounting only.
 tht = true
 pads = [
-    {num = "1", x = -11.25, y = 9.25, w = 4.6, h = 4.9, drill = 4.0, slot_w = 4.0, slot_h = 4.3},   # terminal 1 slot
-    {num = "2", x = 11.25, y = -9.25, w = 4.6, h = 4.9, drill = 4.0, slot_w = 4.0, slot_h = 4.3},   # terminal 2 slot
-    {num = "MP", x = -17.78, y = 0.0, w = 1.6, h = 7.35, drill = 1.0, slot_w = 1.0, slot_h = 6.75},   # cover tab slot 1.0 x 6.75
-    {num = "MP", x = 17.78, y = 0.0, w = 1.6, h = 7.35, drill = 1.0, slot_w = 1.0, slot_h = 6.75},   # cover tab slot 1.0 x 6.75
+    {num = "1", x = -11.25, y = 9.25, w = 4.6, h = 4.9, drill = 4.0, slot_w = 4.0, slot_h = 4.3},
+    {num = "2", x = 11.25, y = -9.25, w = 4.6, h = 4.9, drill = 4.0, slot_w = 4.0, slot_h = 4.3},
+    {num = "MP", x = -17.78, y = 0.0, w = 1.6, h = 7.35, drill = 1.0, slot_w = 1.0, slot_h = 6.75},
+    {num = "MP", x = 17.78, y = 0.0, w = 1.6, h = 7.35, drill = 1.0, slot_w = 1.0, slot_h = 6.75},
+]
+
+[packages."AGP4233_6.8-150uH"]
+body_l = 40.3
+body_w = 36.8
+height = 28.0
+# as above, 6.8 to 150 uH
+tht = true
+pads = [
+    {num = "1", x = -11.25, y = 9.25, w = 2.6, h = 4.65, drill = 2.0, slot_w = 2.0, slot_h = 4.05},
+    {num = "2", x = 11.25, y = -9.25, w = 2.6, h = 4.65, drill = 2.0, slot_w = 2.0, slot_h = 4.05},
+    {num = "MP", x = -17.78, y = 0.0, w = 1.6, h = 7.35, drill = 1.0, slot_w = 1.0, slot_h = 6.75},
+    {num = "MP", x = 17.78, y = 0.0, w = 1.6, h = 7.35, drill = 1.0, slot_w = 1.0, slot_h = 6.75},
+]
+
+[packages."AGP4233_220-470uH"]
+body_l = 40.3
+body_w = 36.8
+height = 28.0
+# as above, 220 to 470 uH
+tht = true
+pads = [
+    {num = "1", x = -10.75, y = 9.25, w = 2.14, h = 4.65, drill = 1.54, slot_w = 1.54, slot_h = 4.05},
+    {num = "2", x = 10.75, y = -9.25, w = 2.14, h = 4.65, drill = 1.54, slot_w = 1.54, slot_h = 4.05},
+    {num = "MP", x = -17.78, y = 0.0, w = 1.6, h = 7.35, drill = 1.0, slot_w = 1.0, slot_h = 6.75},
+    {num = "MP", x = 17.78, y = 0.0, w = 1.6, h = 7.35, drill = 1.0, slot_w = 1.0, slot_h = 6.75},
 ]
 
 [packages.SER1052]
@@ -754,6 +780,7 @@ pads = [
 body_l = 13.0
 body_w = 12.9
 height = 9.0
+model_scale = [1, 1, 1.552]   # the SER1360's model, which has the same drawing but is 5.8 mm high
 # ser1390.pdf Doc 1096-2 (same drawing); body 12.7+-0.3 (X) x 12.6+-0.3 (Y); terminal 3 (right) is for mounting stability only -> num MP
 # land: pads 1/2 2.26 (X) x 3.07 (Y), gap between them 4.14 -> y = +-(4.14/2 + 3.07/2) = +-3.605; X gap 1/2->3 8.38 -> x = +-(8.38/2 + 2.26/2) = +-5.32; pad 3 2.26 x 2.77 centred in Y
 pads = [
@@ -767,33 +794,39 @@ body_l = 15.24
 body_w = 12.0
 height = 8.26
 # ser1400.pdf Doc 609-2; body 15.24 max (X) x 12.00 max (Y) (10.09 for the main body, 12.0 incl. winding turns)
-# land: 2 pads, 3.30 (X) x 9.02 (Y), pitch 8.83 (c-c); span 8.83+3.30 = 12.13. Drawing puts the pad Y-range at -3.42..+5.60 about its centreline; pads are centred on Y = 0 here
-# CHECK: Y offset of the land vs the 12.0 envelope (+1.09 mm in the drawing's reference) not applied
-pad_span = 12.13
-pad_l = 3.3
-pad_w = 9.02
+# land: 2 pads, 3.30 (X) x 9.02 (Y), pitch 8.83. It reaches 5.60 to the terminal side of the core's centre line and 3.42
+# to the other, so its centre is 1.09 off the core. The core is 0.83 off the centre of the whole part, windings included
+# (Coilcraft's 3D model), which leaves 0.26 here. The terminals come out at the top (-Y).
+pads = [
+    {num = "1", x = -4.415, y = -0.26, w = 3.3, h = 9.02},
+    {num = "2", x = 4.415, y = -0.26, w = 3.3, h = 9.02},
+]
 
 [packages.SER1410]
 body_l = 15.24
 body_w = 12.0
 height = 10.56
 # ser1400.pdf Doc 609-2; body 15.24 max (X) x 12.00 max (Y) (10.09 for the main body, 12.0 incl. winding turns)
-# land: 2 pads, 3.30 (X) x 9.02 (Y), pitch 8.83 (c-c); span 8.83+3.30 = 12.13. Drawing puts the pad Y-range at -3.42..+5.60 about its centreline; pads are centred on Y = 0 here
-# CHECK: Y offset of the land vs the 12.0 envelope (+1.09 mm in the drawing's reference) not applied
-pad_span = 12.13
-pad_l = 3.3
-pad_w = 9.02
+# land: 2 pads, 3.30 (X) x 9.02 (Y), pitch 8.83. It reaches 5.60 to the terminal side of the core's centre line and 3.42
+# to the other, so its centre is 1.09 off the core. The core is 0.83 off the centre of the whole part, windings included
+# (Coilcraft's 3D model), which leaves 0.26 here. The terminals come out at the top (-Y).
+pads = [
+    {num = "1", x = -4.415, y = -0.26, w = 3.3, h = 9.02},
+    {num = "2", x = 4.415, y = -0.26, w = 3.3, h = 9.02},
+]
 
 [packages.SER1412]
 body_l = 15.24
 body_w = 12.0
 height = 12.66
 # ser1400.pdf Doc 609-2; body 15.24 max (X) x 12.00 max (Y) (10.09 for the main body, 12.0 incl. winding turns)
-# land: 2 pads, 3.30 (X) x 9.02 (Y), pitch 8.83 (c-c); span 8.83+3.30 = 12.13. Drawing puts the pad Y-range at -3.42..+5.60 about its centreline; pads are centred on Y = 0 here
-# CHECK: Y offset of the land vs the 12.0 envelope (+1.09 mm in the drawing's reference) not applied
-pad_span = 12.13
-pad_l = 3.3
-pad_w = 9.02
+# land: 2 pads, 3.30 (X) x 9.02 (Y), pitch 8.83. It reaches 5.60 to the terminal side of the core's centre line and 3.42
+# to the other, so its centre is 1.09 off the core. The core is 0.83 off the centre of the whole part, windings included
+# (Coilcraft's 3D model), which leaves 0.26 here. The terminals come out at the top (-Y).
+pads = [
+    {num = "1", x = -4.415, y = -0.26, w = 3.3, h = 9.02},
+    {num = "2", x = 4.415, y = -0.26, w = 3.3, h = 9.02},
+]
 
 [packages.SER1512]
 body_l = 15.4
@@ -825,6 +858,7 @@ pads = [
 body_l = 19.56
 body_w = 19.69
 height = 8.64
+model_scale = [1, 1, 0.8862]   # the SER2010's model
 # ser2000.pdf Doc 349-1; A 19.18+-0.51 x B 18.70+-0.86 -> max 19.69 x 19.56; drawing has pads 1/2 at the bottom, 3 at the top -> rotated 90 deg (x, y) = (-v, u); body_l = B 19.56, body_w = A 19.69 (earlier body_l/body_w were swapped)
 # land: pads 1/2 3.81 wide x 4.70 long, gap 6.60 -> |u| = 6.60/2 + 3.81/2 = 5.205; pad 3 7.37 wide x 4.06 long; 5.33 = centreline to pad 3 edge, 11.94 = gap pad 3 -> pads 1/2 along the terminal axis
 # origin = centre of the land bounding box (drawing v from -9.39 to +11.31)
@@ -1081,6 +1115,7 @@ pad_w = 3.4
 body_l = 13.8
 body_w = 13.2
 height = 6.0
+model_scale = [1, 1, 0.8683]   # Coilcraft's model is 6.91 mm high
 # mlc.pdf Doc 327-2 table: A (terminal axis) 13.8/14.0 max, B 13.2 max; E 5.0 pad length, F 5.4 gap, G 3.4 pad width -> span 2*5.0 + 5.4 = 15.4 (terminals C 2.4 x D 3.0)
 pad_span = 15.4
 pad_l = 5.0
@@ -1090,6 +1125,7 @@ pad_w = 3.4
 body_l = 14.0
 body_w = 13.2
 height = 6.5
+model_scale = [1, 1, 1.1797]   # Coilcraft's model is 5.51 mm high
 # mlc.pdf Doc 327-2 table: A (terminal axis) 13.8/14.0 max, B 13.2 max; E 5.0 pad length, F 5.4 gap, G 3.4 pad width -> span 2*5.0 + 5.4 = 15.4 (terminals C 2.4 x D 3.0)
 pad_span = 15.4
 pad_l = 5.0
@@ -1109,6 +1145,7 @@ pad_w = 4.2
 body_l = 7.5
 body_w = 7.0
 height = 3.2
+model_scale = [0.6696, 0.6667, 0.798]   # the MLC1240's model
 # mlc75xx.pdf Doc 920-2; body 7.5 max (terminal axis, drawing vertical) x 7.0 max; drawing has terminals top/bottom -> rotated 90 deg
 # land: pads 3.0 long (along terminal axis) x 2.0 wide, gap 2.5 -> span 2*3.0 + 2.5 = 8.5
 pad_span = 8.5
@@ -1119,6 +1156,7 @@ pad_w = 2.0
 body_l = 7.5
 body_w = 7.0
 height = 4.0
+model_scale = [0.6696, 0.6667, 0.9975]   # the MLC1240's model
 # mlc75xx.pdf Doc 920-2; body 7.5 max (terminal axis, drawing vertical) x 7.0 max; drawing has terminals top/bottom -> rotated 90 deg
 # land: pads 3.0 long (along terminal axis) x 2.0 wide, gap 2.5 -> span 2*3.0 + 2.5 = 8.5
 pad_span = 8.5
@@ -1129,6 +1167,7 @@ pad_w = 2.0
 body_l = 7.5
 body_w = 7.0
 height = 4.2
+model_scale = [0.6696, 0.6667, 1.047]   # the MLC1240's model
 # mlc75xx.pdf Doc 920-2; body 7.5 max (terminal axis, drawing vertical) x 7.0 max; drawing has terminals top/bottom -> rotated 90 deg
 # land: pads 3.0 long (along terminal axis) x 2.0 wide, gap 2.5 -> span 2*3.0 + 2.5 = 8.5
 pad_span = 8.5

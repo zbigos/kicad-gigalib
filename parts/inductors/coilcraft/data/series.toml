@@ -2,6 +2,7 @@
 # datasheet named here; the document number and revision are in each csv's first line.
 #
 # package     key into packages.toml, where the name differs from the series
+# packages    several of them, each with the highest inductance (uH) it is for
 # datasheet   what the symbols link to
 # isat_drop   % drop in inductance that isat_A stands for. 20 where the datasheet has that column,
 #             else the only one it has. Missing: the datasheet gives one Isat and doesn't say.
@@ -436,6 +437,7 @@ isat_drop = 20
 temp = "-40 to +180 C"
 
 [series.AGP4233]
+packages = {"5.6" = "AGP4233_3.3-5.6uH", "150" = "AGP4233_6.8-150uH", "470" = "AGP4233_220-470uH"}
 datasheet = "https://www.mouser.com/datasheet/2/597/agp4233-774569.pdf"
 isat_drop = 20
 temp = "-40 to +165 C"

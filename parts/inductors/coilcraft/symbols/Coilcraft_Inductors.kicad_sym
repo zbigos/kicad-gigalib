@@ -71256,7 +71256,7 @@
 			(at 0 1.905 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233"
+		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233_3.3-5.6uH"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71264,7 +71264,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "3.3uH 20% AGP4233, Isat 95.0 A (20% drop), Iheat 44.0 A, DCR 0.67 mOhm typ, 36.8x43.2x28.0 mm"
+		(property "Description" "3.3uH 20% AGP4233, Isat 95.0 A (20% drop), Iheat 44.0 A, DCR 0.67 mOhm typ, 36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71312,7 +71312,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Size" "36.8x43.2x28.0 mm"
+		(property "Size" "36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71343,7 +71343,7 @@
 			(at 0 1.905 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233"
+		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233_3.3-5.6uH"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71351,7 +71351,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "5.6uH 20% AGP4233, Isat 65.0 A (20% drop), Iheat 44.0 A, DCR 0.67 mOhm typ, 36.8x43.2x28.0 mm"
+		(property "Description" "5.6uH 20% AGP4233, Isat 65.0 A (20% drop), Iheat 44.0 A, DCR 0.67 mOhm typ, 36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71399,7 +71399,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Size" "36.8x43.2x28.0 mm"
+		(property "Size" "36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71430,7 +71430,7 @@
 			(at 0 1.905 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233"
+		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233_6.8-150uH"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71438,7 +71438,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "6.8uH 20% AGP4233, Isat 97.8 A (20% drop), Iheat 34.0 A, DCR 2.8 mOhm typ, 36.8x43.2x28.0 mm"
+		(property "Description" "6.8uH 20% AGP4233, Isat 97.8 A (20% drop), Iheat 34.0 A, DCR 2.8 mOhm typ, 36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71486,7 +71486,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Size" "36.8x43.2x28.0 mm"
+		(property "Size" "36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71517,7 +71517,7 @@
 			(at 0 1.905 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233"
+		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233_6.8-150uH"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71525,7 +71525,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "10uH 20% AGP4233, Isat 60.0 A (20% drop), Iheat 34.0 A, DCR 2.8 mOhm typ, 36.8x43.2x28.0 mm"
+		(property "Description" "10uH 20% AGP4233, Isat 60.0 A (20% drop), Iheat 34.0 A, DCR 2.8 mOhm typ, 36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71573,7 +71573,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Size" "36.8x43.2x28.0 mm"
+		(property "Size" "36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71604,7 +71604,7 @@
 			(at 0 1.905 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233"
+		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233_6.8-150uH"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71612,7 +71612,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "15uH 20% AGP4233, Isat 47.0 A (20% drop), Iheat 34.0 A, DCR 2.8 mOhm typ, 36.8x43.2x28.0 mm"
+		(property "Description" "15uH 20% AGP4233, Isat 47.0 A (20% drop), Iheat 34.0 A, DCR 2.8 mOhm typ, 36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71660,7 +71660,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Size" "36.8x43.2x28.0 mm"
+		(property "Size" "36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71691,7 +71691,7 @@
 			(at 0 1.905 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233"
+		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233_6.8-150uH"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71699,7 +71699,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "22uH 20% AGP4233, Isat 35.4 A (20% drop), Iheat 34.0 A, DCR 2.8 mOhm typ, 36.8x43.2x28.0 mm"
+		(property "Description" "22uH 20% AGP4233, Isat 35.4 A (20% drop), Iheat 34.0 A, DCR 2.8 mOhm typ, 36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71747,7 +71747,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Size" "36.8x43.2x28.0 mm"
+		(property "Size" "36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71778,7 +71778,7 @@
 			(at 0 1.905 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233"
+		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233_6.8-150uH"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71786,7 +71786,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "33uH 20% AGP4233, Isat 24.7 A (20% drop), Iheat 34.0 A, DCR 2.8 mOhm typ, 36.8x43.2x28.0 mm"
+		(property "Description" "33uH 20% AGP4233, Isat 24.7 A (20% drop), Iheat 34.0 A, DCR 2.8 mOhm typ, 36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71834,7 +71834,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Size" "36.8x43.2x28.0 mm"
+		(property "Size" "36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71865,7 +71865,7 @@
 			(at 0 1.905 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233"
+		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233_6.8-150uH"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71873,7 +71873,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "47uH 20% AGP4233, Isat 17.6 A (20% drop), Iheat 34.0 A, DCR 2.8 mOhm typ, 36.8x43.2x28.0 mm"
+		(property "Description" "47uH 20% AGP4233, Isat 17.6 A (20% drop), Iheat 34.0 A, DCR 2.8 mOhm typ, 36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71921,7 +71921,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Size" "36.8x43.2x28.0 mm"
+		(property "Size" "36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71952,7 +71952,7 @@
 			(at 0 1.905 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233"
+		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233_6.8-150uH"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -71960,7 +71960,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "68uH 20% AGP4233, Isat 12.2 A (20% drop), Iheat 34.0 A, DCR 2.8 mOhm typ, 36.8x43.2x28.0 mm"
+		(property "Description" "68uH 20% AGP4233, Isat 12.2 A (20% drop), Iheat 34.0 A, DCR 2.8 mOhm typ, 36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -72008,7 +72008,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Size" "36.8x43.2x28.0 mm"
+		(property "Size" "36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -72039,7 +72039,7 @@
 			(at 0 1.905 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233"
+		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233_6.8-150uH"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -72047,7 +72047,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "100uH 20% AGP4233, Isat 7.8 A (20% drop), Iheat 34.0 A, DCR 2.8 mOhm typ, 36.8x43.2x28.0 mm"
+		(property "Description" "100uH 20% AGP4233, Isat 7.8 A (20% drop), Iheat 34.0 A, DCR 2.8 mOhm typ, 36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -72095,7 +72095,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Size" "36.8x43.2x28.0 mm"
+		(property "Size" "36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -72126,7 +72126,7 @@
 			(at 0 1.905 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233"
+		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233_6.8-150uH"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -72134,7 +72134,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "150uH 20% AGP4233, Isat 4.96 A (20% drop), Iheat 34.0 A, DCR 2.8 mOhm typ, 36.8x43.2x28.0 mm"
+		(property "Description" "150uH 20% AGP4233, Isat 4.96 A (20% drop), Iheat 34.0 A, DCR 2.8 mOhm typ, 36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -72182,7 +72182,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Size" "36.8x43.2x28.0 mm"
+		(property "Size" "36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -72213,7 +72213,7 @@
 			(at 0 1.905 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233"
+		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233_220-470uH"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -72221,7 +72221,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "220uH 20% AGP4233, Isat 7.2 A (20% drop), Iheat 17.5 A, DCR 10.9 mOhm typ, 36.8x43.2x28.0 mm"
+		(property "Description" "220uH 20% AGP4233, Isat 7.2 A (20% drop), Iheat 17.5 A, DCR 10.9 mOhm typ, 36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -72269,7 +72269,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Size" "36.8x43.2x28.0 mm"
+		(property "Size" "36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -72300,7 +72300,7 @@
 			(at 0 1.905 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233"
+		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233_220-470uH"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -72308,7 +72308,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "330uH 20% AGP4233, Isat 5.2 A (20% drop), Iheat 17.5 A, DCR 10.9 mOhm typ, 36.8x43.2x28.0 mm"
+		(property "Description" "330uH 20% AGP4233, Isat 5.2 A (20% drop), Iheat 17.5 A, DCR 10.9 mOhm typ, 36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -72356,7 +72356,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Size" "36.8x43.2x28.0 mm"
+		(property "Size" "36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -72387,7 +72387,7 @@
 			(at 0 1.905 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233"
+		(property "Footprint" "Coilcraft_Inductors:L_Coilcraft_AGP4233_220-470uH"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -72395,7 +72395,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Description" "470uH 20% AGP4233, Isat 3.6 A (20% drop), Iheat 17.5 A, DCR 10.9 mOhm typ, 36.8x43.2x28.0 mm"
+		(property "Description" "470uH 20% AGP4233, Isat 3.6 A (20% drop), Iheat 17.5 A, DCR 10.9 mOhm typ, 36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
@@ -72443,7 +72443,7 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
-		(property "Size" "36.8x43.2x28.0 mm"
+		(property "Size" "36.8x40.3x28.0 mm"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)

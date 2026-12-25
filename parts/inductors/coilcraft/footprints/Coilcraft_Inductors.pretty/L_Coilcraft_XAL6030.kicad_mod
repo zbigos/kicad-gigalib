@@ -73,7 +73,7 @@
 	(pad "" smd roundrect (at 2.02 1.562) (size 1.43 2.375)
 		(layers "F.Paste") (roundrect_rratio 0.125874) (uuid "eca84a3e-343f-5361-a376-d661f0e4c930"))
 	(model "${GIGALIB_DIR}/parts/inductors/coilcraft/3dmodels/Coilcraft_Inductors.3dshapes/L_Coilcraft_XAL6030.step"
-		(offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+		(offset (xyz 0 0 0)) (scale (xyz 1 1 1.476)) (rotate (xyz 0 0 0)))
 	(model "${GIGALIB_DIR}/parts/inductors/coilcraft/3dmodels/Coilcraft_Inductors.3dshapes/L_Coilcraft_XAL6030_solder.step"
 		(offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )

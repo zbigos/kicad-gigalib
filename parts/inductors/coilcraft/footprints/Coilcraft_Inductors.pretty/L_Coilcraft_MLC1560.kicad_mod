@@ -123,7 +123,7 @@
 	(pad "2" smd roundrect (at 5.2 0) (size 5 3.4)
 		(layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.126471) (uuid "cb54bc08-57a5-5ac4-bf95-e66960a1364d"))
 	(model "${GIGALIB_DIR}/parts/inductors/coilcraft/3dmodels/Coilcraft_Inductors.3dshapes/L_Coilcraft_MLC1560.step"
-		(offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+		(offset (xyz 0 0 0)) (scale (xyz 1 1 0.868)) (rotate (xyz 0 0 0)))
 	(model "${GIGALIB_DIR}/parts/inductors/coilcraft/3dmodels/Coilcraft_Inductors.3dshapes/L_Coilcraft_MLC1560_solder.step"
 		(offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )
