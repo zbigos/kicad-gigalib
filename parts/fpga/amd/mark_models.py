@@ -17,6 +17,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[2]))
+sys.path.insert(0, str(HERE))
 from OCP.BRepAlgoAPI import BRepAlgoAPI_Fuse  # noqa: E402
 from OCP.ShapeUpgrade import ShapeUpgrade_UnifySameDomain  # noqa: E402
 
@@ -24,6 +25,7 @@ from common.face_models import read, write  # noqa: E402
 from common.marking import THICK, List_TopoDS_Shape, pixels, run, text_solid  # noqa: E402
 from common.step import box  # noqa: E402
 from common.vendor_step import bbox  # noqa: E402
+from generate import footprint_name  # noqa: E402
 
 INK = (0.86, 0.86, 0.84)
 LID_INK = (0.10, 0.10, 0.11)                       # on the metal lid
@@ -34,7 +36,7 @@ SYMBOLS = [block for path in sorted((HERE / "data" / "kicad").glob("*.kicad_sym"
 QR = (HERE / "data" / "qr.txt").read_text(encoding="utf-8").split()
 QUIET = 2                                          # light border round the code, in modules
 PINS = {s.split('"')[1]: re.findall(r'\(name "([^"]*)"', s) for s in SYMBOLS}
-PARTS = {name: f"Xilinx_{name.split('-')[1]}" for name in PINS}
+PARTS = {name: footprint_name(name) for name in PINS}
 
 
 def lines_of(mpn: str) -> list[str]:

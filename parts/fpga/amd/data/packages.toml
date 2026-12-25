@@ -1,146 +1,237 @@
-# 3D model dimensions, mm. AMD's drawings (UG475, UG385, PK081) give them in figures that could not be read
-# while this was made: body and pitch are the footprint's, every other number is an assumption.
-# kind: mould = wire bond with a moulded cap, die = bare die flip chip, lid = flip chip with a lid,
-# copy = the model in data/ as it is, qfp = leaded (tip = width over the leads). ball = diameter, standoff = A1, substrate and top = thickness.
+# Model dimensions in mm, nominal values from AMD UG475 v1.20 (March 2024). page = UG475 page.
+# a = overall height, a1 = ball height, b = ball diameter, die = [x, y], lid = width of a stamped lid,
+# mould = width of the mould cap at its foot. substrate is A2 where the drawing gives the bare substrate
+# (lidless packages); for the others it is assumed.
+# pads = KiCad footprint to copy, and dies = which devices use this entry, where it is not the plain package.
 
 [CPG236]
 kind = "mould"
+page = 261
 body = 10.0
-ball = 0.30
-standoff = 0.22
-substrate = 0.30
-top = 0.70
+a = 1.28
+a1 = 0.22
+b = 0.3
+substrate = 0.3
 
 [CSG324]
 kind = "mould"
+page = 263
 body = 15.0
-ball = 0.45
-standoff = 0.36
+a = 1.36
+a1 = 0.3
+b = 0.45
 substrate = 0.36
-top = 0.80
 
 [CSG325]
 kind = "mould"
+page = 263
 body = 15.0
-ball = 0.45
-standoff = 0.36
+a = 1.36
+a1 = 0.3
+b = 0.45
 substrate = 0.36
-top = 0.80
 
 [FTG256]
 kind = "mould"
+page = 264
 body = 17.0
-ball = 0.50
-standoff = 0.40
-substrate = 0.40
-top = 0.75
+a = 1.4
+a1 = 0.4
+b = 0.5
+substrate = 0.4
 
 [FGG484]
 kind = "mould"
+page = 270
 body = 23.0
-ball = 0.60
-standoff = 0.50
+a = 2.2
+a1 = 0.5
+b = 0.6
 substrate = 0.56
-top = 1.17
+mould = 22.75
 
 [FGG676]
 kind = "mould"
+page = 271
 body = 27.0
-ball = 0.60
-standoff = 0.50
+a = 2.23
+a1 = 0.5
+b = 0.6
 substrate = 0.56
-top = 1.17
-
-[FBG484]
-kind = "copy"
+mould = 26.05
 
 [SBG484]
 kind = "die"
+page = 265
 body = 19.0
-ball = 0.45
-standoff = 0.40
+a = 2.24
+a1 = 0.4
+b = 0.5
+substrate = 0.98
+die = [11.1, 12.05]
+
+[FBG484]
+kind = "die"
+page = 267
+body = 23.0
+a = 2.34
+a1 = 0.5
+b = 0.6
+substrate = 0.98
+die = [11.1, 12.05]
 
 [FBG676]
 kind = "die"
+page = 269
 body = 27.0
-ball = 0.60
-standoff = 0.50
+a = 2.34
+a1 = 0.5
+b = 0.6
+substrate = 0.98
+die = [11.1, 12.05]
 
-[FFG1156]
-kind = "lid"
-body = 35.0
-ball = 0.60
-standoff = 0.50
-substrate = 1.20
-top = 1.60
-
-[CPG196]
-kind = "mould"
-body = 8.0
-ball = 0.3
-standoff = 0.22
-substrate = 0.26
-top = 0.62
-
-[CSG225]
-kind = "mould"
-body = 13.0
-ball = 0.45
-standoff = 0.36
-substrate = 0.36
-top = 0.8
-
-[CSG484]
-kind = "mould"
-body = 19.0
-ball = 0.45
-standoff = 0.36
-substrate = 0.36
-top = 0.9
-
-[FGG900]
-kind = "mould"
-body = 31.0
-ball = 0.6
-standoff = 0.5
-substrate = 0.56
-top = 1.17
-
-[FBG900]
+[FBG484_XC7K70T]
 kind = "die"
+page = 277
+body = 23.0
+a = 2.34
+a1 = 0.5
+b = 0.6
+substrate = 0.98
+die = [5.99, 9.68]
+pads = "FBG484"
+dies = ["XC7K70T"]
+
+[FBG484_XC7K160T]
+kind = "die"
+page = 278
+body = 23.0
+a = 2.34
+a1 = 0.5
+b = 0.6
+substrate = 0.98
+die = [8.54, 12.05]
+pads = "FBG484"
+dies = ["XC7K160T"]
+
+[FBG676_XC7K70T]
+kind = "die"
+page = 280
+body = 27.0
+a = 2.34
+a1 = 0.5
+b = 0.6
+substrate = 0.98
+die = [5.99, 9.68]
+pads = "FBG676"
+dies = ["XC7K70T"]
+
+[FBG676_XC7K160T]
+kind = "die"
+page = 281
+body = 27.0
+a = 2.34
+a1 = 0.5
+b = 0.6
+substrate = 0.98
+die = [8.54, 12.05]
+pads = "FBG676"
+dies = ["XC7K160T"]
+
+[FBG676_XC7K325T]
+kind = "die"
+page = 282
+body = 27.0
+a = 2.34
+a1 = 0.5
+b = 0.6
+substrate = 0.98
+die = [9.87, 16.92]
+pads = "FBG676"
+dies = ["XC7K325T"]
+
+[FBG676_XC7K410T]
+kind = "die"
+page = 283
+body = 27.0
+a = 2.34
+a1 = 0.5
+b = 0.6
+substrate = 0.98
+die = [12.93, 16.92]
+pads = "FBG676"
+dies = ["XC7K410T"]
+
+[FBG900_XC7K325T]
+kind = "die"
+page = 285
 body = 31.0
-ball = 0.60
-standoff = 0.50
+a = 2.34
+a1 = 0.5
+b = 0.6
+substrate = 0.98
+die = [9.89, 16.92]
+pads = "FBG900"
+dies = ["XC7K325T"]
+
+[FBG900_XC7K410T]
+kind = "die"
+page = 286
+body = 31.0
+a = 2.34
+a1 = 0.5
+b = 0.6
+substrate = 0.98
+die = [12.93, 16.92]
+pads = "FBG900"
+dies = ["XC7K410T"]
 
 [FFG676]
 kind = "lid"
+page = 287
 body = 27.0
-ball = 0.60
-standoff = 0.50
-substrate = 1.20
-top = 1.60
+a = 3.17
+a1 = 0.5
+b = 0.6
+substrate = 0.98
 
 [FFG900]
 kind = "lid"
+page = 288
 body = 31.0
-ball = 0.60
-standoff = 0.50
-substrate = 1.20
-top = 1.60
+a = 3.15
+a1 = 0.5
+b = 0.6
+substrate = 0.98
+lid = 27.0
 
 [FFG901]
 kind = "lid"
+page = 289
 body = 31.0
-ball = 0.60
-standoff = 0.50
-substrate = 1.20
-top = 1.60
+a = 3.15
+a1 = 0.5
+b = 0.6
+substrate = 0.98
 
-[TQG144]
-kind = "qfp"
-body = 20.0
-tip = 22.0
-standoff = 0.10
-top = 1.40
-lead = 0.15
-width = 0.22
+[FFG1156]
+kind = "lid"
+page = 272
+body = 35.0
+a = 2.9
+a1 = 0.5
+b = 0.6
+substrate = 0.98
+lid = 30.7
+
+[FFG1156_K7]
+kind = "lid"
+page = 290
+body = 35.0
+a = 3.15
+a1 = 0.5
+b = 0.6
+substrate = 0.98
+lid = 31.0
+pads = "FFG1156"
+dies = ["XC7K420T", "XC7K480T"]
