@@ -433,7 +433,7 @@ def printing(solids: list, small: list[str], big: list[str]) -> list:
     apart = 0.85 if plain else 1.05
     options = []
     for turned in (False, True):
-        def place(part, rows):                                  # -> pixel size of the last row, and all it takes to draw
+        def place(part, rows):  # -> pixel size of the last row, and all it takes to draw
             rows, high = block(rows)
             w, x, y = fit(affinity.rotate(part, -90, origin=(0, 0)) if turned else part, 1 / high)
             return 0.86 * w * rows[-1][1], (0.86 * w, x, y, rows, high)
