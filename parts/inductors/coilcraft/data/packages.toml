@@ -10,6 +10,7 @@
 # pad_l     pad size along X
 # pad_w     pad size along Y
 # model_scale  stretches the 3D model
+# pad_poly  outline of the right pad, upper half, from the outside in, where it isn't a rectangle (LPS)
 # pads      explicit pad list instead (SER, AGP, VER). MP = terminal for mounting only, not connected inside.
 #           Through hole: drill = hole or slot width, slot_w / slot_h = size of a slot
 
@@ -1173,3 +1174,61 @@ model_scale = [0.6696, 0.6667, 1.047]   # the MLC1240's model
 pad_span = 8.5
 pad_l = 3.0
 pad_w = 2.0
+
+[packages.0805PS]
+body_l = 3.38
+body_w = 3.0
+height = 2.0
+# Doc 265-2: A, B, C max of the table; land H = 1.78, I = 1.02, J = 0.76 (gap)
+pad_span = 2.8   # J + 2 I
+pad_l = 1.02
+pad_w = 1.78
+
+[packages.1008PS]
+body_l = 3.81
+body_w = 3.78
+height = 2.74
+# Doc 219-2: A, B, C max of the table; land H = 2.54, I = 1.02, J = 1.27 (gap)
+pad_span = 3.31   # J + 2 I
+pad_l = 1.02
+pad_w = 2.54
+
+[packages.1812PS]
+body_l = 5.87
+body_w = 4.98
+height = 3.81
+# Doc 252-2: A, B, C max of the table; land H = 3.05, I = 1.14, J = 3.0 (gap)
+pads = [
+    {num = "1", x = -2.07, y = 0.0, w = 1.14, h = 3.05},   # (J + I) / 2
+    {num = "2", x = 2.07, y = 0.0, w = 1.14, h = 3.05},
+]
+
+[packages.LPS3015]
+body_l = 3.16
+body_w = 3.16
+height = 1.5
+# Doc 436-2: case 2.95 +-0.076, + 0.13 for the terminations
+pad_span = 3.3
+pad_l = 1.14
+pad_w = 3.05
+pad_poly = [[1.65, 1.27], [1.395, 1.525], [0.51, 1.525], [0.51, 0.825], [0.89, 0.51]]
+
+[packages.LPS4018]
+body_l = 4.11
+body_w = 4.11
+height = 1.8
+# Doc 435-2: case 3.90 +-0.076, + 0.13 for the terminations
+pad_span = 4.4
+pad_l = 1.45
+pad_w = 3.89
+pad_poly = [[2.2, 1.395], [1.64, 1.945], [0.75, 1.945], [0.75, 1.17], [1.33, 0.575]]
+
+[packages.LPS5030]
+body_l = 5.01
+body_w = 5.01
+height = 3.0
+# Doc 581-2: case 4.80 +-0.076, + 0.13 for the terminations
+pad_span = 5.51
+pad_l = 1.995
+pad_w = 5.51
+pad_poly = [[2.755, 1.7], [1.7, 2.755], [0.76, 2.755], [0.76, 1.7], [1.7, 0.8445]]
