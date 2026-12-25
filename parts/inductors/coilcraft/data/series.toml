@@ -1,0 +1,651 @@
+# Coilcraft inductor series. Electrical values are in parts/<series>.csv, copied from the tables of the
+# datasheet named here; the document number and revision are in each csv's first line.
+#
+# package     key into packages.toml, where the name differs from the series
+# packages    several of them, each with the highest inductance (uH) it is for
+# datasheet   what the symbols link to
+# isat_drop   % drop in inductance that isat_A stands for. 20 where the datasheet has that column,
+#             else the only one it has. Missing: the datasheet gives one Isat and doesn't say.
+# temp        lowest ambient to highest part temperature, including self-heating
+# Every datasheet claims AEC-Q200. iheat_A is Irms for a 40 C rise. Tolerance is in the part number:
+# J = 5 %, K = 10 %, M = 20 %, N = 30 %.
+#
+# CHECK: XGL4012-330 (0.033 uH): its row has three numbers and no Irms, and they don't fit the Isat columns;
+#        Isat and Iheat are left empty.
+# CHECK: XAL1350 can be had in 20 and 30 % (M and N); M is used.
+# CHECK: AGP4233 links to a Mouser copy of 03/15/22; its geometry is from Coilcraft's PDF of 07/28/26.
+# CHECK: SER1590 doesn't state the temperature rise of its Irms.
+# CHECK: SER8052-332 is printed as 3.2 uH.
+# CHECK: production status could not be read; no datasheet marks a part obsolete.
+
+[series.XAL1010]
+datasheet = "https://www.coilcraft.com/pdfs/xal1010.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XAL1030]
+datasheet = "https://www.coilcraft.com/pdfs/xal1030.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XAL1060]
+datasheet = "https://www.coilcraft.com/pdfs/xal1060.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XAL1080]
+datasheet = "https://www.coilcraft.com/pdfs/xal1080.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XAL1350]
+datasheet = "https://www.coilcraft.com/pdfs/xal1350.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XAL1510]
+datasheet = "https://www.coilcraft.com/pdfs/xal1510.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XAL1513]
+datasheet = "https://www.coilcraft.com/pdfs/xal1513.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XAL1580]
+datasheet = "https://www.coilcraft.com/pdfs/xal1580.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XAL4020]
+datasheet = "https://www.coilcraft.com/pdfs/xal4000.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XAL4030]
+datasheet = "https://www.coilcraft.com/pdfs/xal4000.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XAL4040]
+datasheet = "https://www.coilcraft.com/pdfs/xal4000.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XAL5020]
+datasheet = "https://www.coilcraft.com/pdfs/xal5020.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XAL5030]
+datasheet = "https://www.coilcraft.com/pdfs/xal50xx.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XAL5050]
+datasheet = "https://www.coilcraft.com/pdfs/xal50xx.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XAL6020]
+datasheet = "https://www.coilcraft.com/pdfs/xal6020.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XAL6030]
+datasheet = "https://www.coilcraft.com/pdfs/xal60xx.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XAL6060]
+datasheet = "https://www.coilcraft.com/pdfs/xal60xx.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XAL7020]
+datasheet = "https://www.coilcraft.com/pdfs/xal7020.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XAL7030]
+datasheet = "https://www.coilcraft.com/pdfs/xal7030.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XAL7050]
+datasheet = "https://www.coilcraft.com/pdfs/xal7050.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XAL7070]
+datasheet = "https://www.coilcraft.com/pdfs/xal7070.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XAL8050]
+datasheet = "https://www.coilcraft.com/pdfs/xal8050.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XAL8080]
+datasheet = "https://www.coilcraft.com/pdfs/xal8080.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XAR7030]
+datasheet = "https://www.coilcraft.com/pdfs/xar7030.pdf"
+isat_drop = 30
+
+[series.XEL3515]
+datasheet = "https://www.coilcraft.com/pdfs/xel3515.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XEL3520]
+datasheet = "https://www.coilcraft.com/pdfs/xel3520.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XEL3530]
+datasheet = "https://www.coilcraft.com/pdfs/xel3530.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XEL4012]
+datasheet = "https://www.coilcraft.com/pdfs/xel4012.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XEL4014]
+datasheet = "https://www.coilcraft.com/pdfs/xel4012.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XEL4012V]
+package = "XEL4012"
+datasheet = "https://www.coilcraft.com/pdfs/xel4012v.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XEL4014V]
+package = "XEL4014"
+datasheet = "https://www.coilcraft.com/pdfs/xel4012v.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XEL4020]
+datasheet = "https://www.coilcraft.com/pdfs/xel4020.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XEL4020V]
+package = "XEL4020"
+datasheet = "https://www.coilcraft.com/pdfs/xel4020v.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XEL4030]
+datasheet = "https://www.coilcraft.com/pdfs/xel4030.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XEL4030V]
+package = "XEL4030"
+datasheet = "https://www.coilcraft.com/pdfs/xel4030v.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XEL5020]
+datasheet = "https://www.coilcraft.com/pdfs/xel5020.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XEL5030]
+datasheet = "https://www.coilcraft.com/pdfs/xel5030.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XEL5050]
+datasheet = "https://www.coilcraft.com/pdfs/xel5050.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XEL6030]
+datasheet = "https://www.coilcraft.com/pdfs/xel6030.pdf"
+isat_drop = 30
+temp = "-40 to +165 C"
+
+[series.XEL6060]
+datasheet = "https://www.coilcraft.com/pdfs/xel6060.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL1010]
+datasheet = "https://www.coilcraft.com/pdfs/xgl1010.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL1060]
+datasheet = "https://www.coilcraft.com/pdfs/xgl1060.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL1313]
+datasheet = "https://www.coilcraft.com/pdfs/xgl1313.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL1712]
+datasheet = "https://www.coilcraft.com/pdfs/xgl1712.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL3014]
+datasheet = "https://www.coilcraft.com/pdfs/xgl3014.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL3020]
+datasheet = "https://www.coilcraft.com/pdfs/xgl3020.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL3510]
+datasheet = "https://www.coilcraft.com/pdfs/xgl3509_xgl3510.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL3509]
+datasheet = "https://www.coilcraft.com/pdfs/xgl3509_xgl3510.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL3512]
+datasheet = "https://www.coilcraft.com/pdfs/xgl3512.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL3515]
+datasheet = "https://www.coilcraft.com/pdfs/xgl3515.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL3520]
+datasheet = "https://www.coilcraft.com/pdfs/xgl3520.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL3530]
+datasheet = "https://www.coilcraft.com/pdfs/xgl3530.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL4012]
+datasheet = "https://www.coilcraft.com/pdfs/xgl4012.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL4015]
+datasheet = "https://www.coilcraft.com/pdfs/xgl4015.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL4018]
+datasheet = "https://www.coilcraft.com/pdfs/xgl4018.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL4020]
+datasheet = "https://www.coilcraft.com/pdfs/xgl4020.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL4025]
+datasheet = "https://www.coilcraft.com/pdfs/xgl4025.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL4030]
+datasheet = "https://www.coilcraft.com/pdfs/xgl4030.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL4031]
+datasheet = "https://www.coilcraft.com/pdfs/xgl4031.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL4040]
+datasheet = "https://www.coilcraft.com/pdfs/xgl4040.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL5020]
+datasheet = "https://www.coilcraft.com/pdfs/xgl5020.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL5030]
+datasheet = "https://www.coilcraft.com/pdfs/xgl5030.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL5050]
+datasheet = "https://www.coilcraft.com/pdfs/xgl5050.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL6020]
+datasheet = "https://www.coilcraft.com/pdfs/xgl6020.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL6030]
+datasheet = "https://www.coilcraft.com/pdfs/xgl6030.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL6060]
+datasheet = "https://www.coilcraft.com/pdfs/xgl6060.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL7015]
+datasheet = "https://www.coilcraft.com/pdfs/xgl7015.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XGL7030]
+datasheet = "https://www.coilcraft.com/pdfs/xgl7030.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XFL2005]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/XFL2005"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.XFL2006]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/XFL2006"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.XFL3010]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/XFL3010"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XFL3012]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/XFL3012"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.XFL4012]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/XFL4012"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XFL4015]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/XFL4015"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XFL4020]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/XFL4020"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XFL4030]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/XFL4030"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XFL5015]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/XFL501x"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XFL5018]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/XFL501x"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XFL5030]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/XFL5030"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XFL6012]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/XFL6012"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XFL6060]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/XFL6060"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.XFL7015]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/XFL7015"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.AGP2923]
+datasheet = "https://www.coilcraft.com/pdfs/agp2923.pdf"
+isat_drop = 20
+temp = "-40 to +180 C"
+
+[series.AGP4233]
+packages = {"5.6" = "AGP4233_3.3-5.6uH", "150" = "AGP4233_6.8-150uH", "470" = "AGP4233_220-470uH"}
+datasheet = "https://www.mouser.com/datasheet/2/597/agp4233-774569.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.VER2923]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/VER2923"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.SER1052]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/SER1052"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.SER1360]
+datasheet = "https://www.coilcraft.com/pdfs/ser1360.pdf"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.SER1390]
+datasheet = "https://www.coilcraft.com/pdfs/ser1390.pdf"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.SER1408]
+datasheet = "https://www.coilcraft.com/pdfs/ser1400.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.SER1410]
+datasheet = "https://www.coilcraft.com/pdfs/ser1400.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.SER1412]
+datasheet = "https://www.coilcraft.com/pdfs/ser1400.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.SER1512]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/SER1512"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.SER1590]
+datasheet = "https://www.coilcraft.com/pdfs/ser1590.pdf"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.SER2009]
+datasheet = "https://www.coilcraft.com/pdfs/ser2000.pdf"
+temp = "-40 to +125 C"
+
+[series.SER2010]
+datasheet = "https://www.coilcraft.com/pdfs/ser2000.pdf"
+temp = "-40 to +125 C"
+
+[series.SER2011]
+datasheet = "https://www.coilcraft.com/pdfs/ser2000.pdf"
+temp = "-40 to +125 C"
+
+[series.SER2012]
+datasheet = "https://www.coilcraft.com/pdfs/ser2000.pdf"
+temp = "-40 to +125 C"
+
+[series.SER2013]
+datasheet = "https://www.coilcraft.com/pdfs/ser2000.pdf"
+temp = "-40 to +125 C"
+
+[series.SER2014]
+datasheet = "https://www.coilcraft.com/pdfs/ser2000.pdf"
+temp = "-40 to +125 C"
+
+[series.SER2211]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/SER2211"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.SER2915L]
+datasheet = "https://www.coilcraft.com/pdfs/ser2900.pdf"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.SER2915H]
+datasheet = "https://www.coilcraft.com/pdfs/ser2900.pdf"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.SER2918H]
+datasheet = "https://www.coilcraft.com/pdfs/ser2900.pdf"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.SER3018H]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/SER3018H"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.SER8050]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/SER80xx"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.SER8052]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/SER80xx"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.MLC1240]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/MLC12xx"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.MLC1245]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/MLC12xx"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.MLC1250]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/MLC12xx"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.MLC1255]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/MLC12xx"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.MLC1260]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/MLC12xx"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.MLC1265]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/MLC12xx"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.MLC1538]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/MLC15xx"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.MLC1550]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/MLC15xx"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.MLC1555]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/MLC15xx"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.MLC1560]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/MLC15xx"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.MLC1565]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/MLC15xx"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.MLC1770]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/MLC1770"
+isat_drop = 20
+
+[series.MLC7532]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/MLC75xx"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.MLC7540]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/MLC75xx"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.MLC7542]
+datasheet = "https://www.coilcraft.com/en-us/files/datasheet/MLC75xx"
+isat_drop = 20
+temp = "-40 to +125 C"
+
+[series.0805PS]
+datasheet = "https://www.coilcraft.com/pdfs/0805ps.pdf"
+isat_drop = 10
+temp = "-40 to +125 C"
+
+[series.1008PS]
+datasheet = "https://www.coilcraft.com/pdfs/1008ps.pdf"
+isat_drop = 20
+temp = "-40 to +145 C"
+
+[series.1812PS]
+datasheet = "https://www.coilcraft.com/pdfs/1812ps.pdf"
+isat_drop = 10
+temp = "-40 to +145 C"
+
+[series.LPS3015]
+datasheet = "https://www.coilcraft.com/pdfs/lps3015.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.LPS4018]
+datasheet = "https://www.coilcraft.com/pdfs/lps4018.pdf"
+isat_drop = 20
+temp = "-40 to +165 C"
+
+[series.LPS5030]
+datasheet = "https://www.coilcraft.com/pdfs/lps5030.pdf"
+isat_drop = 20
+temp = "-40 to +125 C"

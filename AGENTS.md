@@ -23,6 +23,7 @@ python parts/resistors/panasonic/generate.py
 python parts/electrolytic/panasonic/generate.py
 python parts/polymer/panasonic/generate.py
 python parts/inductors/vishay/generate.py
+python parts/inductors/coilcraft/generate.py
 python parts/inductors/murata/generate.py
 python parts/ferrites/murata/generate.py
 python parts/common_mode_chokes/wurth/generate.py
@@ -39,9 +40,12 @@ python parts/mosfets/infineon/generate.py
 python parts/connectors/amphenol/generate.py
 python parts/connectors/te/generate.py
 python parts/connectors/samesky/generate.py
+python parts/connectors/hirose/generate.py
 python parts/memory_connectors/amphenol/generate.py
 python parts/usb/ti/generate.py
 python parts/usb/ftdi/generate.py
+python parts/buck/diodes/generate.py
+python parts/buck/vishay/generate.py
 python parts/eeprom/microchip/generate.py
 python parts/<type>/<vendor>/make_models.py [--force]
 python tools/check_footprints.py [path/to/lib.pretty]

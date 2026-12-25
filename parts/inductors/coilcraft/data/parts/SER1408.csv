@@ -1,0 +1,6 @@
+# SER1408 - Coilcraft https://www.coilcraft.com/pdfs/ser1400.pdf, Doc 609 rev 10/02/24 (4 values)
+mpn,inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+SER1408-301MED,0.3,0.48,0.55,42,49.6,140
+SER1408-501MED,0.5,0.48,0.55,42,29.6,83
+SER1408-681MED,0.68,0.48,0.55,42,21.6,63
+SER1408-102MED,1,0.48,0.55,42,14.2,48

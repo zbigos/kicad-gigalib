@@ -1,0 +1,5 @@
+# XGL4031 - Coilcraft https://www.coilcraft.com/pdfs/xgl4031.pdf, Document 1891-1 rev 02/19/26 (3 values); isat_A = Isat at 20 % inductance drop
+mpn,inductance_uH,dcr_typ_mOhm,dcr_max_mOhm,iheat_A,isat_A,srf_MHz
+XGL4031-241MEC,0.24,2.2,2.4,29.5,13.9,170
+XGL4031-331MEC,0.33,2.4,2.9,26.4,9.0,130
+XGL4031-561MEC,0.56,3.3,4.0,20.0,9.1,90

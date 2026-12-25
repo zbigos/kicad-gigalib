@@ -1,0 +1,1234 @@
+# Coilcraft inductor packages. All dimensions in millimetres, read from the "Dimensions" and "Recommended
+# land pattern" drawings of the datasheets in series.toml.
+# Frame: origin at the body centre, X along the terminal axis, pad 1 at -X. Drawings with the terminals
+# at top and bottom are turned by 90 degrees.
+#
+# body_l    body length along the terminal axis (X)
+# body_w    body width across it (Y)
+# height    maximum height
+# pad_span  outer edge to outer edge of the two pads. The drawings give the pitch between the pads' centre lines.
+# pad_l     pad size along X
+# pad_w     pad size along Y
+# model_scale  stretches the 3D model
+# pad_poly  outline of the right pad, upper half, from the outside in, where it isn't a rectangle (LPS)
+# pads      explicit pad list instead (SER, AGP, VER). MP = terminal for mounting only, not connected inside.
+#           Through hole: drill = hole or slot width, slot_w / slot_h = size of a slot
+
+[packages.XAL1010]
+body_l = 10.0
+body_w = 11.3
+height = 10.0
+pad_span = 9.03   # pitch 6.65 (centre-to-centre, dashed centrelines) + pad width 2.38
+pad_l = 2.38
+pad_w = 9.0   # land pattern length across the terminals
+
+[packages.XAL1030]
+body_l = 10.0
+body_w = 11.3
+height = 3.1
+pad_span = 9.03   # pitch 6.65 (centre-to-centre, dashed centrelines) + pad width 2.38
+pad_l = 2.38
+pad_w = 9.0   # land pattern length across the terminals
+
+[packages.XAL1060]
+body_l = 10.0
+body_w = 11.3
+height = 6.0
+pad_span = 9.03   # pitch 6.65 (centre-to-centre, dashed centrelines) + pad width 2.38
+pad_l = 2.38
+pad_w = 9.0   # land pattern length across the terminals
+
+[packages.XAL1080]
+body_l = 10.0
+body_w = 11.3
+height = 8.0
+pad_span = 9.03   # pitch 6.65 (centre-to-centre, dashed centrelines) + pad width 2.38
+pad_l = 2.38
+pad_w = 8.5   # land pattern length across the terminals
+
+[packages.XAL1350]
+body_l = 13.0
+body_w = 14.0
+height = 5.0
+pad_span = 11.58   # pitch 8.6 (centre-to-centre, dashed centrelines) + pad width 2.98
+pad_l = 2.98
+pad_w = 12.0   # land pattern length across the terminals
+
+[packages.XAL1510]
+body_l = 15.2
+body_w = 16.2
+height = 11.0
+pad_span = 13.78   # pitch 10.6 (centre-to-centre, dashed centrelines) + pad width 3.18
+pad_l = 3.18
+pad_w = 13.2   # land pattern length across the terminals
+# CHECK: height 10.0 for -472..-223, 11.0 for -333
+
+[packages.XAL1513]
+body_l = 15.2
+body_w = 16.2
+height = 13.0
+pad_span = 13.78   # pitch 10.6 (centre-to-centre, dashed centrelines) + pad width 3.18
+pad_l = 3.18
+pad_w = 13.2   # land pattern length across the terminals
+
+[packages.XAL1580]
+body_l = 15.2
+body_w = 16.2
+height = 8.2
+pad_span = 13.78   # pitch 10.6 (centre-to-centre, dashed centrelines) + pad width 3.18
+pad_l = 3.18
+pad_w = 13.2   # land pattern length across the terminals
+# CHECK: height 8.2 (-401,-741,-102) / 8.0 (rest)
+
+[packages.XAL4020]
+body_l = 4.0
+body_w = 4.0
+height = 2.1
+pad_span = 3.35   # pitch 2.37 (centre-to-centre, dashed centrelines) + pad width 0.98
+pad_l = 0.98
+pad_w = 3.4   # land pattern length across the terminals
+
+[packages.XAL4030]
+body_l = 4.0
+body_w = 4.0
+height = 3.1
+pad_span = 3.35   # pitch 2.37 (centre-to-centre, dashed centrelines) + pad width 0.98
+pad_l = 0.98
+pad_w = 3.4   # land pattern length across the terminals
+
+[packages.XAL4040]
+body_l = 4.0
+body_w = 4.0
+height = 4.1
+pad_span = 3.35   # pitch 2.37 (centre-to-centre, dashed centrelines) + pad width 0.98
+pad_l = 0.98
+pad_w = 3.4   # land pattern length across the terminals
+
+[packages.XAL5020]
+body_l = 5.28
+body_w = 5.48
+height = 2.0
+pad_span = 4.49   # pitch 3.31 (centre-to-centre, dashed centrelines) + pad width 1.18
+pad_l = 1.18
+pad_w = 4.7   # land pattern length across the terminals
+
+[packages.XAL5030]
+body_l = 5.28
+body_w = 5.48
+height = 3.1
+pad_span = 4.49   # pitch 3.31 (centre-to-centre, dashed centrelines) + pad width 1.18
+pad_l = 1.18
+pad_w = 4.7   # land pattern length across the terminals
+
+[packages.XAL5050]
+body_l = 5.28
+body_w = 5.48
+height = 5.1
+pad_span = 4.49   # pitch 3.31 (centre-to-centre, dashed centrelines) + pad width 1.18
+pad_l = 1.18
+pad_w = 4.7   # land pattern length across the terminals
+
+[packages.XAL6020]
+body_l = 6.36
+body_w = 6.56
+height = 2.1
+pad_span = 5.47   # pitch 4.04 (centre-to-centre, dashed centrelines) + pad width 1.43
+pad_l = 1.43
+pad_w = 5.5   # land pattern length across the terminals
+
+[packages.XAL6030]
+body_l = 6.36
+body_w = 6.56
+height = 3.1
+model_scale = [1, 1, 1.4762]   # Coilcraft's model is 2.1 mm high
+pad_span = 5.47   # pitch 4.04 (centre-to-centre, dashed centrelines) + pad width 1.43
+pad_l = 1.43
+pad_w = 5.5   # land pattern length across the terminals
+
+[packages.XAL6060]
+body_l = 6.36
+body_w = 6.56
+height = 6.1
+pad_span = 5.47   # pitch 4.04 (centre-to-centre, dashed centrelines) + pad width 1.43
+pad_l = 1.43
+pad_w = 5.5   # land pattern length across the terminals
+
+[packages.XAL7020]
+body_l = 7.5
+body_w = 7.5
+height = 2.05
+pad_span = 6.5   # pitch 4.72 (centre-to-centre, dashed centrelines) + pad width 1.78
+pad_l = 1.78
+pad_w = 6.5   # land pattern length across the terminals
+# CHECK: terminal-width table: pad 1.78 (0.070) for all dash numbers shown, land pattern width listed only once
+
+[packages.XAL7030]
+body_l = 7.5
+body_w = 7.5
+height = 3.1
+pad_span = 6.5   # inner gap 2.94 + 2 x pad width 1.78
+pad_l = 1.78
+pad_w = 6.5   # land pattern length across the terminals
+# CHECK: pad_l 1.78 for -161..-332, 1.58 for -472..-103 (gap 2.94 const)
+
+[packages.XAL7050]
+body_l = 7.2
+body_w = 7.5
+height = 5.0
+pad_span = 6.74   # pitch 4.82 (centre-to-centre, dashed centrelines) + pad width 1.92
+pad_l = 1.92
+pad_w = 6.5   # land pattern length across the terminals
+
+[packages.XAL7070]
+body_l = 7.2
+body_w = 7.5
+height = 7.0
+pad_span = 6.74   # pitch 4.82 (centre-to-centre, dashed centrelines) + pad width 1.92
+pad_l = 1.92
+pad_w = 6.5   # land pattern length across the terminals
+
+[packages.XAL8050]
+body_l = 8.1
+body_w = 8.6
+height = 5.0
+pad_span = 6.94   # pitch 5.16 (centre-to-centre, dashed centrelines) + pad width 1.78
+pad_l = 1.78
+pad_w = 7.0   # land pattern length across the terminals
+
+[packages.XAL8080]
+body_l = 8.1
+body_w = 8.6
+height = 8.0
+pad_span = 6.94   # pitch 5.16 (centre-to-centre, dashed centrelines) + pad width 1.78
+pad_l = 1.78
+pad_w = 7.0   # land pattern length across the terminals
+
+[packages.XAR7030]
+body_l = 8.5
+body_w = 8.5
+height = 5.0
+pad_span = 9.0   # pitch 8 (centre-to-centre, dashed centrelines) + pad width 1
+pad_l = 1.0
+pad_w = 7.5   # land pattern length across the terminals
+# CHECK: CHECK height 4.5 +-0.5 overall; raised part with 1.5 mm standoff; pads are narrow strips
+
+[packages.XEL3515]
+body_l = 3.2
+body_w = 3.5
+height = 1.5
+pad_span = 2.61   # pitch 1.8 (centre-to-centre, dashed centrelines) + pad width 0.81
+pad_l = 0.81
+pad_w = 3.2   # land pattern length across the terminals
+
+[packages.XEL3520]
+body_l = 3.2
+body_w = 3.5
+height = 2.0
+pad_span = 2.61   # pitch 1.8 (centre-to-centre, dashed centrelines) + pad width 0.81
+pad_l = 0.81
+pad_w = 3.2   # land pattern length across the terminals
+
+[packages.XEL3530]
+body_l = 3.2
+body_w = 3.5
+height = 3.0
+pad_span = 2.61   # pitch 1.8 (centre-to-centre, dashed centrelines) + pad width 0.81
+pad_l = 0.81
+pad_w = 3.2   # land pattern length across the terminals
+
+[packages.XEL4012]
+body_l = 4.0
+body_w = 4.0
+height = 1.2
+pad_span = 3.35   # pitch 2.37 (centre-to-centre, dashed centrelines) + pad width 0.98
+pad_l = 0.98
+pad_w = 3.4   # land pattern length across the terminals
+
+[packages.XEL4014]
+body_l = 4.0
+body_w = 4.0
+height = 1.4
+pad_span = 3.35   # pitch 2.37 (centre-to-centre, dashed centrelines) + pad width 0.98
+pad_l = 0.98
+pad_w = 3.4   # land pattern length across the terminals
+
+[packages.XEL4020]
+body_l = 4.0
+body_w = 4.0
+height = 2.2
+pad_span = 3.35   # pitch 2.37 (centre-to-centre, dashed centrelines) + pad width 0.98
+pad_l = 0.98
+pad_w = 3.4   # land pattern length across the terminals
+# CHECK: height 2.20 for -800, 2.10 for the rest
+
+[packages.XEL4030]
+body_l = 4.0
+body_w = 4.0
+height = 3.2
+pad_span = 3.35   # pitch 2.37 (centre-to-centre, dashed centrelines) + pad width 0.98
+pad_l = 0.98
+pad_w = 3.4   # land pattern length across the terminals
+# CHECK: height 3.20 for -101..-301, 3.10 for the rest
+
+[packages.XEL5020]
+body_l = 5.28
+body_w = 5.48
+height = 2.2
+pad_span = 4.49   # pitch 3.31 (centre-to-centre, dashed centrelines) + pad width 1.18
+pad_l = 1.18
+pad_w = 4.7   # land pattern length across the terminals
+
+[packages.XEL5030]
+body_l = 5.28
+body_w = 5.48
+height = 3.2
+pad_span = 4.49   # pitch 3.31 (centre-to-centre, dashed centrelines) + pad width 1.18
+pad_l = 1.18
+pad_w = 4.7   # land pattern length across the terminals
+
+[packages.XEL5050]
+body_l = 5.28
+body_w = 5.48
+height = 5.3
+pad_span = 4.49   # pitch 3.31 (centre-to-centre, dashed centrelines) + pad width 1.18
+pad_l = 1.18
+pad_w = 4.7   # land pattern length across the terminals
+
+[packages.XEL6030]
+body_l = 6.36
+body_w = 6.56
+height = 3.2
+pad_span = 5.47   # pitch 4.04 (centre-to-centre, dashed centrelines) + pad width 1.43
+pad_l = 1.43
+pad_w = 5.5   # land pattern length across the terminals
+
+[packages.XEL6060]
+body_l = 6.36
+body_w = 6.56
+height = 6.1
+pad_span = 5.47   # pitch 4.04 (centre-to-centre, dashed centrelines) + pad width 1.43
+pad_l = 1.43
+pad_w = 5.5   # land pattern length across the terminals
+
+[packages.XGL1010]
+body_l = 10.0
+body_w = 11.3
+height = 10.0
+pad_span = 9.03   # pitch 6.65 (centre-to-centre, dashed centrelines) + pad width 2.38
+pad_l = 2.38
+pad_w = 8.5   # land pattern length across the terminals
+
+[packages.XGL1060]
+body_l = 10.0
+body_w = 11.3
+height = 6.0
+pad_span = 9.03   # pitch 6.65 (centre-to-centre, dashed centrelines) + pad width 2.38
+pad_l = 2.38
+pad_w = 8.5   # land pattern length across the terminals
+
+[packages.XGL1313]
+body_l = 13.4
+body_w = 15.0
+height = 13.0
+pad_span = 11.58   # pitch 8.6 (centre-to-centre, dashed centrelines) + pad width 2.98
+pad_l = 2.98
+pad_w = 11.2   # land pattern length across the terminals
+
+[packages.XGL1712]
+body_l = 17.2
+body_w = 18.2
+height = 12.0
+pad_span = 15.66   # pitch 11.86 (centre-to-centre, dashed centrelines) + pad width 3.8
+pad_l = 3.8
+pad_w = 15.1   # land pattern length across the terminals
+
+[packages.XGL3014]
+body_l = 3.0
+body_w = 3.0
+height = 1.4
+pad_span = 2.49   # pitch 1.63 (centre-to-centre, dashed centrelines) + pad width 0.86
+pad_l = 0.86
+pad_w = 3.0   # land pattern length across the terminals
+
+[packages.XGL3020]
+body_l = 3.0
+body_w = 3.0
+height = 2.0
+pad_span = 2.49   # pitch 1.63 (centre-to-centre, dashed centrelines) + pad width 0.86
+pad_l = 0.86
+pad_w = 3.0   # land pattern length across the terminals
+
+[packages.XGL3510]
+body_l = 3.2
+body_w = 3.5
+height = 1.0
+pad_span = 2.61   # pitch 1.8 (centre-to-centre, dashed centrelines) + pad width 0.81
+pad_l = 0.81
+pad_w = 3.2   # land pattern length across the terminals
+
+[packages.XGL3509]
+body_l = 3.2
+body_w = 3.5
+height = 0.9
+pad_span = 2.61   # pitch 1.8 (centre-to-centre, dashed centrelines) + pad width 0.81
+pad_l = 0.81
+pad_w = 3.2   # land pattern length across the terminals
+
+[packages.XGL3512]
+body_l = 3.2
+body_w = 3.5
+height = 1.2
+pad_span = 2.61   # pitch 1.8 (centre-to-centre, dashed centrelines) + pad width 0.81
+pad_l = 0.81
+pad_w = 3.2   # land pattern length across the terminals
+
+[packages.XGL3515]
+body_l = 3.2
+body_w = 3.5
+height = 1.5
+pad_span = 2.61   # pitch 1.8 (centre-to-centre, dashed centrelines) + pad width 0.81
+pad_l = 0.81
+pad_w = 3.2   # land pattern length across the terminals
+
+[packages.XGL3520]
+body_l = 3.2
+body_w = 3.5
+height = 2.0
+pad_span = 2.61   # pitch 1.8 (centre-to-centre, dashed centrelines) + pad width 0.81
+pad_l = 0.81
+pad_w = 3.2   # land pattern length across the terminals
+
+[packages.XGL3530]
+body_l = 3.2
+body_w = 3.5
+height = 3.0
+pad_span = 2.61   # pitch 1.8 (centre-to-centre, dashed centrelines) + pad width 0.81
+pad_l = 0.81
+pad_w = 3.2   # land pattern length across the terminals
+
+[packages.XGL4012]
+body_l = 4.0
+body_w = 4.0
+height = 1.2
+pad_span = 3.35   # pitch 2.37 (centre-to-centre, dashed centrelines) + pad width 0.98
+pad_l = 0.98
+pad_w = 3.4   # land pattern length across the terminals
+
+[packages.XGL4015]
+body_l = 4.0
+body_w = 4.0
+height = 1.5
+pad_span = 3.35   # pitch 2.37 (centre-to-centre, dashed centrelines) + pad width 0.98
+pad_l = 0.98
+pad_w = 3.4   # land pattern length across the terminals
+
+[packages.XGL4018]
+body_l = 4.0
+body_w = 4.0
+height = 1.8
+pad_span = 3.35   # pitch 2.37 (centre-to-centre, dashed centrelines) + pad width 0.98
+pad_l = 0.98
+pad_w = 3.4   # land pattern length across the terminals
+
+[packages.XGL4020]
+body_l = 4.0
+body_w = 4.0
+height = 2.1
+pad_span = 3.35   # pitch 2.37 (centre-to-centre, dashed centrelines) + pad width 0.98
+pad_l = 0.98
+pad_w = 3.4   # land pattern length across the terminals
+
+[packages.XGL4025]
+body_l = 4.0
+body_w = 4.0
+height = 2.5
+pad_span = 3.35   # pitch 2.37 (centre-to-centre, dashed centrelines) + pad width 0.98
+pad_l = 0.98
+pad_w = 3.4   # land pattern length across the terminals
+
+[packages.XGL4030]
+body_l = 4.0
+body_w = 4.0
+height = 3.1
+pad_span = 3.35   # pitch 2.37 (centre-to-centre, dashed centrelines) + pad width 0.98
+pad_l = 0.98
+pad_w = 3.4   # land pattern length across the terminals
+
+[packages.XGL4031]
+body_l = 4.0
+body_w = 4.0
+height = 3.1
+pad_span = 3.35   # pitch 2.37 (centre-to-centre, dashed centrelines) + pad width 0.98
+pad_l = 0.98
+pad_w = 3.4   # land pattern length across the terminals
+
+[packages.XGL4040]
+body_l = 4.0
+body_w = 4.0
+height = 4.1
+pad_span = 3.35   # pitch 2.37 (centre-to-centre, dashed centrelines) + pad width 0.98
+pad_l = 0.98
+pad_w = 3.4   # land pattern length across the terminals
+
+[packages.XGL5020]
+body_l = 5.28
+body_w = 5.48
+height = 2.1
+pad_span = 4.49   # pitch 3.31 (centre-to-centre, dashed centrelines) + pad width 1.18
+pad_l = 1.18
+pad_w = 4.7   # land pattern length across the terminals
+
+[packages.XGL5030]
+body_l = 5.28
+body_w = 5.48
+height = 3.2
+pad_span = 4.49   # pitch 3.31 (centre-to-centre, dashed centrelines) + pad width 1.18
+pad_l = 1.18
+pad_w = 4.7   # land pattern length across the terminals
+
+[packages.XGL5050]
+body_l = 5.28
+body_w = 5.48
+height = 5.1
+pad_span = 4.49   # pitch 3.31 (centre-to-centre, dashed centrelines) + pad width 1.18
+pad_l = 1.18
+pad_w = 4.7   # land pattern length across the terminals
+
+[packages.XGL6020]
+body_l = 6.51
+body_w = 6.71
+height = 2.1
+pad_span = 5.47   # pitch 4.04 (centre-to-centre, dashed centrelines) + pad width 1.43
+pad_l = 1.43
+pad_w = 5.5   # land pattern length across the terminals
+
+[packages.XGL6030]
+body_l = 6.51
+body_w = 6.71
+height = 3.1
+pad_span = 5.47   # pitch 4.04 (centre-to-centre, dashed centrelines) + pad width 1.43
+pad_l = 1.43
+pad_w = 5.5   # land pattern length across the terminals
+
+[packages.XGL6060]
+body_l = 6.51
+body_w = 6.71
+height = 6.1
+pad_span = 5.47   # pitch 4.04 (centre-to-centre, dashed centrelines) + pad width 1.43
+pad_l = 1.43
+pad_w = 5.5   # land pattern length across the terminals
+
+[packages.XGL7015]
+body_l = 7.5
+body_w = 7.5
+height = 1.5
+pad_span = 6.5   # pitch 4.72 (centre-to-centre, dashed centrelines) + pad width 1.78
+pad_l = 1.78
+pad_w = 6.5   # land pattern length across the terminals
+
+[packages.XGL7030]
+body_l = 7.5
+body_w = 7.5
+height = 3.1
+pad_span = 6.5   # pitch 4.72 (centre-to-centre, dashed centrelines) + pad width 1.78
+pad_l = 1.78
+pad_w = 6.5   # land pattern length across the terminals
+
+[packages.XFL2005]
+body_l = 2.1
+body_w = 2.2
+height = 0.5
+# xfl2005.pdf Doc 779-3
+# land: pad pitch (centre-centre) 1.45 = span 1.45+1.04; pad_l 1.04 (X), pad_w 2.2 (Y); gap 0.41
+# drawing: pitch 1.45 (dashed centrelines), pad length 1.04, pad height 2.2; body 1.9+-0.2 (X) x 2.0+-0.2 (Y); old guess had body L/W swapped
+pad_span = 2.49
+pad_l = 1.04
+pad_w = 2.2
+
+[packages.XFL2006]
+body_l = 2.1
+body_w = 2.2
+height = 0.6
+# xfl2006.pdf Doc 763-3
+# land: pad pitch (centre-centre) 1.35 = span 1.35+0.6; pad_l 0.6 (X), pad_w 1.8 (Y); gap 0.75
+# drawing: pitch 1.35, pad length 0.60, pad height 1.80; body 1.9+-0.2 (X) x 2.0+-0.2 (Y)
+pad_span = 1.95
+pad_l = 0.6
+pad_w = 1.8
+
+[packages.XFL3010]
+body_l = 3.2
+body_w = 3.2
+height = 1.1
+# xfl3010.pdf Doc 727-1
+# land: pad pitch (centre-centre) 2.03 = span 2.03+1.0; pad_l 1.0 (X), pad_w 2.9 (Y); gap 1.03
+# body 3.0+-0.2 square; terminals 0.77 x 2.69 under the body ends
+pad_span = 3.03
+pad_l = 1.0
+pad_w = 2.9
+
+[packages.XFL3012]
+body_l = 3.2
+body_w = 3.2
+height = 1.3
+# xfl3012.pdf Doc 747-1 (same drawing as XFL3010)
+# land: pad pitch (centre-centre) 2.03 = span 2.03+1.0; pad_l 1.0 (X), pad_w 2.9 (Y); gap 1.03
+pad_span = 3.03
+pad_l = 1.0
+pad_w = 2.9
+
+[packages.XFL4012]
+body_l = 4.3
+body_w = 4.3
+height = 1.2
+# xfl4012.pdf Doc 935-2
+# land: pad pitch (centre-centre) 2.37 = span 2.37+0.98; pad_l 0.98 (X), pad_w 3.4 (Y); gap 1.39
+# body 4.0+-0.3 square; CORRECTION: earlier guess pad_span 4.33 treated 2.37 as the gap; drawing shows 2.37 = pad pitch (centre-centre, dashed lines), so span = 3.35
+pad_span = 3.35
+pad_l = 0.98
+pad_w = 3.4
+
+[packages.XFL4015]
+body_l = 4.3
+body_w = 4.3
+height = 1.6
+# xfl4015.pdf
+# land: pad pitch (centre-centre) 2.37 = span 2.37+0.98; pad_l 0.98 (X), pad_w 3.4 (Y); gap 1.39
+pad_span = 3.35
+pad_l = 0.98
+pad_w = 3.4
+
+[packages.XFL4020]
+body_l = 4.3
+body_w = 4.3
+height = 2.1
+# xfl4020.pdf Doc 745-3
+# land: pad pitch (centre-centre) 2.37 = span 2.37+0.98; pad_l 0.98 (X), pad_w 3.4 (Y); gap 1.39
+pad_span = 3.35
+pad_l = 0.98
+pad_w = 3.4
+
+[packages.XFL4030]
+body_l = 4.3
+body_w = 4.3
+height = 3.1
+# xfl4030.pdf
+# land: pad pitch (centre-centre) 2.37 = span 2.37+0.98; pad_l 0.98 (X), pad_w 3.4 (Y); gap 1.39
+pad_span = 3.35
+pad_l = 0.98
+pad_w = 3.4
+
+[packages.XFL5015]
+body_l = 5.48
+body_w = 5.68
+height = 1.5
+# xfl5015.pdf Doc 987-3
+# land: pad pitch (centre-centre) 3.31 = span 3.31+1.18; pad_l 1.18 (X), pad_w 4.7 (Y); gap 2.13
+# body 5.28+-0.2 (X) x 5.48+-0.2 (Y): CORRECTION earlier body_l/body_w were swapped; land pitch 3.31 (not a gap), CORRECTION span 4.49 not 5.67
+pad_span = 4.49
+pad_l = 1.18
+pad_w = 4.7
+
+[packages.XFL5018]
+body_l = 5.48
+body_w = 5.68
+height = 1.8
+# xfl5015.pdf Doc 987-3 (XFL501x)
+# land: pad pitch (centre-centre) 3.31 = span 3.31+1.18; pad_l 1.18 (X), pad_w 4.7 (Y); gap 2.13
+pad_span = 4.49
+pad_l = 1.18
+pad_w = 4.7
+
+[packages.XFL5030]
+body_l = 5.48
+body_w = 5.68
+height = 3.1
+# xfl5030.pdf
+# land: pad pitch (centre-centre) 3.31 = span 3.31+1.18; pad_l 1.18 (X), pad_w 4.7 (Y); gap 2.13
+pad_span = 4.49
+pad_l = 1.18
+pad_w = 4.7
+
+[packages.XFL6012]
+body_l = 6.56
+body_w = 6.76
+height = 1.2
+# xfl6012.pdf Doc 980-2
+# land: pad pitch (centre-centre) 4.04 = span 4.04+1.43; pad_l 1.43 (X), pad_w 5.5 (Y); gap 2.61
+# body 6.36+-0.2 (X) x 6.56+-0.2 (Y): CORRECTION body swapped and span 6.90 -> 5.47 (4.04 is pitch c-c)
+pad_span = 5.47
+pad_l = 1.43
+pad_w = 5.5
+
+[packages.XFL6060]
+body_l = 6.56
+body_w = 6.76
+height = 6.1
+# xfl6060-473.pdf Doc 796A-2
+# land: pad pitch (centre-centre) 4.04 = span 4.04+1.43; pad_l 1.43 (X), pad_w 5.5 (Y); gap 2.61
+# body 6.36+-0.2 (X) x 6.56+-0.2 (Y); same land as XFL6012
+pad_span = 5.47
+pad_l = 1.43
+pad_w = 5.5
+
+[packages.XFL7015]
+body_l = 8.0
+body_w = 8.0
+height = 1.5
+# xfl7015.pdf Doc 1039-2
+# land: pad pitch (centre-centre) 4.72 = span 4.72+1.78; pad_l 1.78 (X), pad_w 6.22 (Y); gap 2.94
+# body 7.5+-0.5 square; land pad_w = dim B of the table: 6.22 for -251/-471/-681, 6.16 for -102/-152 (6.22 used); pitch 4.72, pad_l 1.78
+pad_span = 6.5
+pad_l = 1.78
+pad_w = 6.22
+
+[packages.AGP2923]
+body_l = 27.43
+body_w = 16.97
+height = 23.75
+# agp2923.pdf Doc 932-2; body 26.92+-0.51 (X) x 16.97 max (Y) x 23.24+-0.51 (height max 23.75)
+# THT: terminals are flat tabs 3.81 x 0.76 (X x Y); recommended PCB slots 4.83 x 1.54 (X x Y) at x = +-16.51/2 = +-8.255, y = -+5.23/2 = -+2.615 (terminal 1 top-left, terminal 2 bottom-right, bottom view)
+# mounting pins: 4 round pins d 1.22 at +-15.90/2 = +-7.95, +-11.38/2 = +-5.69; recommended PCB holes d 2.24; not electrical -> num = MP
+tht = true
+pads = [
+    {num = "1", x = -8.255, y = -2.615, w = 5.43, h = 2.14, drill = 1.54, slot_w = 4.83, slot_h = 1.54},   # terminal tab, slot 4.83 x 1.54
+    {num = "2", x = 8.255, y = 2.615, w = 5.43, h = 2.14, drill = 1.54, slot_w = 4.83, slot_h = 1.54},   # terminal tab, slot 4.83 x 1.54
+    {num = "MP", x = -7.95, y = -5.69, w = 2.84, h = 2.84, drill = 2.24},   # mounting pin hole d 2.24
+    {num = "MP", x = 7.95, y = -5.69, w = 2.84, h = 2.84, drill = 2.24},
+    {num = "MP", x = -7.95, y = 5.69, w = 2.84, h = 2.84, drill = 2.24},
+    {num = "MP", x = 7.95, y = 5.69, w = 2.84, h = 2.84, drill = 2.24},
+]
+
+[packages.VER2923]
+body_l = 27.43
+body_w = 16.97
+height = 22.74
+# ver2923.pdf Doc 834-2; body 26.92+-0.51 (X) x 16.46+-0.51 (Y) -> max 27.43 x 16.97 (earlier 27.08 was not from the datasheet); height 22.23+-0.51 (max 22.74)
+# THT: two flat tab terminals 3.81 x 0.76; recommended PCB slots 4.83 x 1.54 at x = +-16.51/2 = +-8.255, y = -+5.23/2 = -+2.615 (same terminal layout as AGP2923, no mounting pins)
+tht = true
+pads = [
+    {num = "1", x = -8.255, y = -2.615, w = 5.43, h = 2.14, drill = 1.54, slot_w = 4.83, slot_h = 1.54},   # terminal tab, slot 4.83 x 1.54
+    {num = "2", x = 8.255, y = 2.615, w = 5.43, h = 2.14, drill = 1.54, slot_w = 4.83, slot_h = 1.54},   # terminal tab, slot 4.83 x 1.54
+]
+
+[packages."AGP4233_3.3-5.6uH"]
+body_l = 40.3
+body_w = 36.8
+height = 28.0
+# agp4233.pdf Doc 917-3 and -4, rev 07/28/26: body 39.3 +-1.0 x 35.8 +-1.0. The terminals and their slots depend on the
+# inductance. Its slot layout is drawn with the 39.3 mm axis upright: (x, y) here = (up-down, minus left-right) there.
+# MP = tabs of the cover, for mounting only.
+tht = true
+pads = [
+    {num = "1", x = -11.25, y = 9.25, w = 4.6, h = 4.9, drill = 4.0, slot_w = 4.0, slot_h = 4.3},
+    {num = "2", x = 11.25, y = -9.25, w = 4.6, h = 4.9, drill = 4.0, slot_w = 4.0, slot_h = 4.3},
+    {num = "MP", x = -17.78, y = 0.0, w = 1.6, h = 7.35, drill = 1.0, slot_w = 1.0, slot_h = 6.75},
+    {num = "MP", x = 17.78, y = 0.0, w = 1.6, h = 7.35, drill = 1.0, slot_w = 1.0, slot_h = 6.75},
+]
+
+[packages."AGP4233_6.8-150uH"]
+body_l = 40.3
+body_w = 36.8
+height = 28.0
+# as above, 6.8 to 150 uH
+tht = true
+pads = [
+    {num = "1", x = -11.25, y = 9.25, w = 2.6, h = 4.65, drill = 2.0, slot_w = 2.0, slot_h = 4.05},
+    {num = "2", x = 11.25, y = -9.25, w = 2.6, h = 4.65, drill = 2.0, slot_w = 2.0, slot_h = 4.05},
+    {num = "MP", x = -17.78, y = 0.0, w = 1.6, h = 7.35, drill = 1.0, slot_w = 1.0, slot_h = 6.75},
+    {num = "MP", x = 17.78, y = 0.0, w = 1.6, h = 7.35, drill = 1.0, slot_w = 1.0, slot_h = 6.75},
+]
+
+[packages."AGP4233_220-470uH"]
+body_l = 40.3
+body_w = 36.8
+height = 28.0
+# as above, 220 to 470 uH
+tht = true
+pads = [
+    {num = "1", x = -10.75, y = 9.25, w = 2.14, h = 4.65, drill = 1.54, slot_w = 1.54, slot_h = 4.05},
+    {num = "2", x = 10.75, y = -9.25, w = 2.14, h = 4.65, drill = 1.54, slot_w = 1.54, slot_h = 4.05},
+    {num = "MP", x = -17.78, y = 0.0, w = 1.6, h = 7.35, drill = 1.0, slot_w = 1.0, slot_h = 6.75},
+    {num = "MP", x = 17.78, y = 0.0, w = 1.6, h = 7.35, drill = 1.0, slot_w = 1.0, slot_h = 6.75},
+]
+
+[packages.SER1052]
+body_l = 11.2
+body_w = 10.4
+height = 5.2
+# ser1052.pdf Doc 535-2; body 10.9+-0.3 (X) x 10.2+-0.2 (Y); terminals 1, 2 on the left, terminal 3 on the right is for mounting stability only (num MP)
+# land: pads 1/2 2.30 (X) x 3.00 (Y), centres y = +-(3.00/2 + 3.00/2) = +-3.00 (gap 3.00); pad 3 3.40 x 3.18, gap 1/2->3 in X = 5.47; total span 2.30+5.47+3.40 = 11.17 centred on the body
+# CHECK: X placement of the land assumed centred on the body (drawing gives only widths and the 5.47 gap)
+pads = [
+    {num = "1", x = -4.435, y = -3.0, w = 2.3, h = 3.0},
+    {num = "2", x = -4.435, y = 3.0, w = 2.3, h = 3.0},
+    {num = "MP", x = 3.885, y = 0.0, w = 3.4, h = 3.18},   # terminal 3, mounting stability only
+]
+
+[packages.SER1360]
+body_l = 13.0
+body_w = 12.9
+height = 5.8
+# ser1360.pdf Doc 290-2; body 12.7+-0.3 (X) x 12.6+-0.3 (Y); terminal 3 (right) is for mounting stability only -> num MP
+# land: pads 1/2 2.26 (X) x 3.07 (Y), gap between them 4.14 -> y = +-(4.14/2 + 3.07/2) = +-3.605; X gap 1/2->3 8.38 -> x = +-(8.38/2 + 2.26/2) = +-5.32; pad 3 2.26 x 2.77 centred in Y
+pads = [
+    {num = "1", x = -5.32, y = -3.605, w = 2.26, h = 3.07},
+    {num = "2", x = -5.32, y = 3.605, w = 2.26, h = 3.07},
+    {num = "MP", x = 5.32, y = 0.0, w = 2.26, h = 2.77},   # terminal 3, mounting stability only
+]
+
+[packages.SER1390]
+body_l = 13.0
+body_w = 12.9
+height = 9.0
+model_scale = [1, 1, 1.552]   # the SER1360's model, which has the same drawing but is 5.8 mm high
+# ser1390.pdf Doc 1096-2 (same drawing); body 12.7+-0.3 (X) x 12.6+-0.3 (Y); terminal 3 (right) is for mounting stability only -> num MP
+# land: pads 1/2 2.26 (X) x 3.07 (Y), gap between them 4.14 -> y = +-(4.14/2 + 3.07/2) = +-3.605; X gap 1/2->3 8.38 -> x = +-(8.38/2 + 2.26/2) = +-5.32; pad 3 2.26 x 2.77 centred in Y
+pads = [
+    {num = "1", x = -5.32, y = -3.605, w = 2.26, h = 3.07},
+    {num = "2", x = -5.32, y = 3.605, w = 2.26, h = 3.07},
+    {num = "MP", x = 5.32, y = 0.0, w = 2.26, h = 2.77},   # terminal 3, mounting stability only
+]
+
+[packages.SER1408]
+body_l = 15.24
+body_w = 12.0
+height = 8.26
+# ser1400.pdf Doc 609-2; body 15.24 max (X) x 12.00 max (Y) (10.09 for the main body, 12.0 incl. winding turns)
+# land: 2 pads, 3.30 (X) x 9.02 (Y), pitch 8.83. It reaches 5.60 to the terminal side of the core's centre line and 3.42
+# to the other, so its centre is 1.09 off the core. The core is 0.83 off the centre of the whole part, windings included
+# (Coilcraft's 3D model), which leaves 0.26 here. The terminals come out at the top (-Y).
+pads = [
+    {num = "1", x = -4.415, y = -0.26, w = 3.3, h = 9.02},
+    {num = "2", x = 4.415, y = -0.26, w = 3.3, h = 9.02},
+]
+
+[packages.SER1410]
+body_l = 15.24
+body_w = 12.0
+height = 10.56
+# ser1400.pdf Doc 609-2; body 15.24 max (X) x 12.00 max (Y) (10.09 for the main body, 12.0 incl. winding turns)
+# land: 2 pads, 3.30 (X) x 9.02 (Y), pitch 8.83. It reaches 5.60 to the terminal side of the core's centre line and 3.42
+# to the other, so its centre is 1.09 off the core. The core is 0.83 off the centre of the whole part, windings included
+# (Coilcraft's 3D model), which leaves 0.26 here. The terminals come out at the top (-Y).
+pads = [
+    {num = "1", x = -4.415, y = -0.26, w = 3.3, h = 9.02},
+    {num = "2", x = 4.415, y = -0.26, w = 3.3, h = 9.02},
+]
+
+[packages.SER1412]
+body_l = 15.24
+body_w = 12.0
+height = 12.66
+# ser1400.pdf Doc 609-2; body 15.24 max (X) x 12.00 max (Y) (10.09 for the main body, 12.0 incl. winding turns)
+# land: 2 pads, 3.30 (X) x 9.02 (Y), pitch 8.83. It reaches 5.60 to the terminal side of the core's centre line and 3.42
+# to the other, so its centre is 1.09 off the core. The core is 0.83 off the centre of the whole part, windings included
+# (Coilcraft's 3D model), which leaves 0.26 here. The terminals come out at the top (-Y).
+pads = [
+    {num = "1", x = -4.415, y = -0.26, w = 3.3, h = 9.02},
+    {num = "2", x = 4.415, y = -0.26, w = 3.3, h = 9.02},
+]
+
+[packages.SER1512]
+body_l = 15.4
+body_w = 15.2
+height = 12.0
+# ser1512.pdf Doc 1465-2; body 15.4 max (X) x 15.2 max (Y); terminal 3 for mounting stability only -> num MP
+# land: pads 1/2 2.65 (X) x 3.40 (Y), gap 5.60 -> y = +-(5.60/2 + 3.40/2) = +-4.50; X gap 10.2 -> x = +-(10.2/2 + 2.65/2) = +-6.425; pad 3 2.65 x 2.77 centred in Y
+pads = [
+    {num = "1", x = -6.425, y = -4.5, w = 2.65, h = 3.4},
+    {num = "2", x = -6.425, y = 4.5, w = 2.65, h = 3.4},
+    {num = "MP", x = 6.425, y = 0.0, w = 2.65, h = 2.77},   # terminal 3, mounting stability only
+]
+
+[packages.SER1590]
+body_l = 16.26
+body_w = 15.75
+height = 10.16
+# ser1590.pdf Doc 289-2; A 15.75 max x B 16.26 max; drawing has terminals 1, 2 at the bottom and 3 at the top, so it is rotated 90 deg (pure rotation, (x, y) = (-v, u)) to put 1/2 at -X; body_l = B 16.26, body_w = A 15.75
+# land letters (mm): K 3.81, L 4.57, M 8.89, N 6.35, O 0.89, P 4.06, Q 3.81. pads 1/2: 3.81 wide, P 4.06 long, gap L 4.57 -> |u| = 4.57/2 + 3.81/2 = 4.19; pad 3: N 6.35 wide, K 3.81 long, centred in u (O 0.89 overlap check: -3.175 vs pad1 edge -2.285)
+# M 8.89 = gap between pad 3 and pads 1/2 along the terminal axis; origin = centre of the land bounding box (v: pad 3 top -7.62 .. pads 1/2 bottom +9.14, relative to the drawing centreline)
+# terminal 3 only for mounting stability: connected to the winding, do not connect (num MP)
+pads = [
+    {num = "1", x = -6.35, y = -4.19, w = 4.06, h = 3.81},
+    {num = "2", x = -6.35, y = 4.19, w = 4.06, h = 3.81},
+    {num = "MP", x = 6.475, y = 0.0, w = 3.81, h = 6.35},   # terminal 3, mounting stability only
+]
+
+[packages.SER2009]
+body_l = 19.56
+body_w = 19.69
+height = 8.64
+model_scale = [1, 1, 0.8862]   # the SER2010's model
+# ser2000.pdf Doc 349-1; A 19.18+-0.51 x B 18.70+-0.86 -> max 19.69 x 19.56; drawing has pads 1/2 at the bottom, 3 at the top -> rotated 90 deg (x, y) = (-v, u); body_l = B 19.56, body_w = A 19.69 (earlier body_l/body_w were swapped)
+# land: pads 1/2 3.81 wide x 4.70 long, gap 6.60 -> |u| = 6.60/2 + 3.81/2 = 5.205; pad 3 7.37 wide x 4.06 long; 5.33 = centreline to pad 3 edge, 11.94 = gap pad 3 -> pads 1/2 along the terminal axis
+# origin = centre of the land bounding box (drawing v from -9.39 to +11.31)
+# terminal 3 for mounting stability only (connected to the winding, do not connect to ground) -> num MP
+pads = [
+    {num = "1", x = -8.0, y = -5.205, w = 4.7, h = 3.81},
+    {num = "2", x = -8.0, y = 5.205, w = 4.7, h = 3.81},
+    {num = "MP", x = 8.32, y = 0.0, w = 4.06, h = 7.37},   # terminal 3, mounting stability only
+]
+
+[packages.SER2010]
+body_l = 19.56
+body_w = 19.69
+height = 9.4
+# ser2000.pdf Doc 349-1; A 19.18+-0.51 x B 18.70+-0.86 -> max 19.69 x 19.56; drawing has pads 1/2 at the bottom, 3 at the top -> rotated 90 deg (x, y) = (-v, u); body_l = B 19.56, body_w = A 19.69 (earlier body_l/body_w were swapped)
+# land: pads 1/2 3.81 wide x 4.70 long, gap 6.60 -> |u| = 6.60/2 + 3.81/2 = 5.205; pad 3 7.37 wide x 4.06 long; 5.33 = centreline to pad 3 edge, 11.94 = gap pad 3 -> pads 1/2 along the terminal axis
+# origin = centre of the land bounding box (drawing v from -9.39 to +11.31)
+# terminal 3 for mounting stability only (connected to the winding, do not connect to ground) -> num MP
+pads = [
+    {num = "1", x = -8.0, y = -5.205, w = 4.7, h = 3.81},
+    {num = "2", x = -8.0, y = 5.205, w = 4.7, h = 3.81},
+    {num = "MP", x = 8.32, y = 0.0, w = 4.06, h = 7.37},   # terminal 3, mounting stability only
+]
+
+[packages.SER2011]
+body_l = 19.56
+body_w = 19.69
+height = 10.67
+# ser2000.pdf Doc 349-1; A 19.18+-0.51 x B 18.70+-0.86 -> max 19.69 x 19.56; drawing has pads 1/2 at the bottom, 3 at the top -> rotated 90 deg (x, y) = (-v, u); body_l = B 19.56, body_w = A 19.69 (earlier body_l/body_w were swapped)
+# land: pads 1/2 3.81 wide x 4.70 long, gap 6.60 -> |u| = 6.60/2 + 3.81/2 = 5.205; pad 3 7.37 wide x 4.06 long; 5.33 = centreline to pad 3 edge, 11.94 = gap pad 3 -> pads 1/2 along the terminal axis
+# origin = centre of the land bounding box (drawing v from -9.39 to +11.31)
+# terminal 3 for mounting stability only (connected to the winding, do not connect to ground) -> num MP
+pads = [
+    {num = "1", x = -8.0, y = -5.205, w = 4.7, h = 3.81},
+    {num = "2", x = -8.0, y = 5.205, w = 4.7, h = 3.81},
+    {num = "MP", x = 8.32, y = 0.0, w = 4.06, h = 7.37},   # terminal 3, mounting stability only
+]
+
+[packages.SER2012]
+body_l = 19.56
+body_w = 19.69
+height = 11.94
+# ser2000.pdf Doc 349-1; A 19.18+-0.51 x B 18.70+-0.86 -> max 19.69 x 19.56; drawing has pads 1/2 at the bottom, 3 at the top -> rotated 90 deg (x, y) = (-v, u); body_l = B 19.56, body_w = A 19.69 (earlier body_l/body_w were swapped)
+# land: pads 1/2 3.81 wide x 4.70 long, gap 6.60 -> |u| = 6.60/2 + 3.81/2 = 5.205; pad 3 7.37 wide x 4.06 long; 5.33 = centreline to pad 3 edge, 11.94 = gap pad 3 -> pads 1/2 along the terminal axis
+# origin = centre of the land bounding box (drawing v from -9.39 to +11.31)
+# terminal 3 for mounting stability only (connected to the winding, do not connect to ground) -> num MP
+pads = [
+    {num = "1", x = -8.0, y = -5.205, w = 4.7, h = 3.81},
+    {num = "2", x = -8.0, y = 5.205, w = 4.7, h = 3.81},
+    {num = "MP", x = 8.32, y = 0.0, w = 4.06, h = 7.37},   # terminal 3, mounting stability only
+]
+
+[packages.SER2013]
+body_l = 19.56
+body_w = 19.69
+height = 12.95
+# ser2000.pdf Doc 349-1; A 19.18+-0.51 x B 18.70+-0.86 -> max 19.69 x 19.56; drawing has pads 1/2 at the bottom, 3 at the top -> rotated 90 deg (x, y) = (-v, u); body_l = B 19.56, body_w = A 19.69 (earlier body_l/body_w were swapped)
+# land: pads 1/2 3.81 wide x 4.70 long, gap 6.60 -> |u| = 6.60/2 + 3.81/2 = 5.205; pad 3 7.37 wide x 4.06 long; 5.33 = centreline to pad 3 edge, 11.94 = gap pad 3 -> pads 1/2 along the terminal axis
+# origin = centre of the land bounding box (drawing v from -9.39 to +11.31)
+# terminal 3 for mounting stability only (connected to the winding, do not connect to ground) -> num MP
+pads = [
+    {num = "1", x = -8.0, y = -5.205, w = 4.7, h = 3.81},
+    {num = "2", x = -8.0, y = 5.205, w = 4.7, h = 3.81},
+    {num = "MP", x = 8.32, y = 0.0, w = 4.06, h = 7.37},   # terminal 3, mounting stability only
+]
+
+[packages.SER2014]
+body_l = 19.56
+body_w = 19.69
+height = 13.97
+# ser2000.pdf Doc 349-1; A 19.18+-0.51 x B 18.70+-0.86 -> max 19.69 x 19.56; drawing has pads 1/2 at the bottom, 3 at the top -> rotated 90 deg (x, y) = (-v, u); body_l = B 19.56, body_w = A 19.69 (earlier body_l/body_w were swapped)
+# land: pads 1/2 3.81 wide x 4.70 long, gap 6.60 -> |u| = 6.60/2 + 3.81/2 = 5.205; pad 3 7.37 wide x 4.06 long; 5.33 = centreline to pad 3 edge, 11.94 = gap pad 3 -> pads 1/2 along the terminal axis
+# origin = centre of the land bounding box (drawing v from -9.39 to +11.31)
+# terminal 3 for mounting stability only (connected to the winding, do not connect to ground) -> num MP
+pads = [
+    {num = "1", x = -8.0, y = -5.205, w = 4.7, h = 3.81},
+    {num = "2", x = -8.0, y = 5.205, w = 4.7, h = 3.81},
+    {num = "MP", x = 8.32, y = 0.0, w = 4.06, h = 7.37},   # terminal 3, mounting stability only
+]
+
+[packages.SER2211]
+body_l = 19.2
+body_w = 22.5
+height = 10.5
+# ser2211.pdf Doc 1084-2; body 19.2 max (X) x 22.5 max (Y) (earlier body_l/body_w swapped: terminals are on the 19.2 sides); terminal 3 for mounting stability only -> num MP
+# land: pads 1/2 4.25 (X) x 5.50 (Y), gap 7.80 -> y = +-(7.80/2 + 5.50/2) = +-6.65; X gap 11.0 -> x = +-(11.0/2 + 4.25/2) = +-7.625; pad 3 4.25 x 5.50 centred in Y
+# preproduction note on the datasheet page: parts shown are preproduction evaluation parts
+pads = [
+    {num = "1", x = -7.625, y = -6.65, w = 4.25, h = 5.5},
+    {num = "2", x = -7.625, y = 6.65, w = 4.25, h = 5.5},
+    {num = "MP", x = 7.625, y = 0.0, w = 4.25, h = 5.5},   # terminal 3, mounting stability only
+]
+
+[packages.SER2915L]
+body_l = 27.94
+body_w = 27.9
+height = 15.36
+# ser2900.pdf Doc 644-2 (SER3018H shares the land); body 27.9 max wide x 27.94 max incl. legs; drawing has pads 1/2 at the bottom, 3 at the top -> rotated 90 deg (x, y) = (-v, u)
+# land: pads 1/2 5.33 wide x 5.59 long, 2.41 each side of the centreline (gap 4.82); pad 3 6.35 x 5.28; 11.56 = centreline -> pads 1/2 edge, 5.08 = centreline -> pad 3 edge; origin = centre of the land bounding box
+# pad 3 'is for mounting stability only' (do not connect) -> num MP
+pads = [
+    {num = "1", x = -10.96, y = -5.075, w = 5.59, h = 5.33},
+    {num = "2", x = -10.96, y = 5.075, w = 5.59, h = 5.33},
+    {num = "MP", x = 11.115, y = 0.0, w = 5.28, h = 6.35},   # terminal 3, mounting stability only
+]
+
+[packages.SER2915H]
+body_l = 27.94
+body_w = 27.9
+height = 15.36
+# ser2900.pdf Doc 644-2 (SER3018H shares the land); body 27.9 max wide x 27.94 max incl. legs; drawing has pads 1/2 at the bottom, 3 at the top -> rotated 90 deg (x, y) = (-v, u)
+# land: pads 1/2 5.33 wide x 5.59 long, 2.41 each side of the centreline (gap 4.82); pad 3 6.35 x 5.28; 11.56 = centreline -> pads 1/2 edge, 5.08 = centreline -> pad 3 edge; origin = centre of the land bounding box
+# pad 3 'is for mounting stability only' (do not connect) -> num MP
+pads = [
+    {num = "1", x = -10.96, y = -5.075, w = 5.59, h = 5.33},
+    {num = "2", x = -10.96, y = 5.075, w = 5.59, h = 5.33},
+    {num = "MP", x = 11.115, y = 0.0, w = 5.28, h = 6.35},   # terminal 3, mounting stability only
+]
+
+[packages.SER2918H]
+body_l = 27.94
+body_w = 27.9
+height = 17.78
+# ser2900.pdf Doc 644-2 (SER3018H shares the land); body 27.9 max wide x 27.94 max incl. legs; drawing has pads 1/2 at the bottom, 3 at the top -> rotated 90 deg (x, y) = (-v, u)
+# land: pads 1/2 5.33 wide x 5.59 long, 2.41 each side of the centreline (gap 4.82); pad 3 6.35 x 5.28; 11.56 = centreline -> pads 1/2 edge, 5.08 = centreline -> pad 3 edge; origin = centre of the land bounding box
+# pad 3 'is for mounting stability only' (do not connect) -> num MP
+pads = [
+    {num = "1", x = -10.96, y = -5.075, w = 5.59, h = 5.33},
+    {num = "2", x = -10.96, y = 5.075, w = 5.59, h = 5.33},
+    {num = "MP", x = 11.115, y = 0.0, w = 5.28, h = 6.35},   # terminal 3, mounting stability only
+]
+
+[packages.SER3018H]
+body_l = 27.94
+body_w = 27.94
+height = 17.78
+# ser3018h.pdf Doc 874-2; body 27.94 max square; drawing rotated 90 deg as SER2900 ((x, y) = (-v, u))
+# land: pads 1/2 5.33 wide x 5.59 long at u = +-5.08; pad 3 6.35 x 5.28; 16.64 = gap pad 3 -> pads 1/2 along the terminal axis; origin = centre of the land bounding box (27.51 long)
+# pad 3 'is for mounting stability only. Do not connect to ground or other circuits' -> num MP
+pads = [
+    {num = "1", x = -10.96, y = -5.08, w = 5.59, h = 5.33},
+    {num = "2", x = -10.96, y = 5.08, w = 5.59, h = 5.33},
+    {num = "MP", x = 11.115, y = 0.0, w = 5.28, h = 6.35},   # terminal 3, mounting stability only
+]
+
+[packages.SER8050]
+body_l = 8.8
+body_w = 8.5
+height = 5.0
+# ser80xx.pdf Doc 892-3; body 8.50 max x 8.80 max; drawing has pads 1/2 at the top, 3 at the bottom -> rotated 90 deg (x, y) = (v, -u), body_l = 8.80, body_w = 8.50
+# land: pads 1/2 2.55 wide x 2.50 long at +-2.30 from the centreline; pad 3 2.00 wide x 2.20 long; gap 4.30 between them along the terminal axis; origin = centre of the land (9.0 long)
+# terminal 3 'for mounting stability only' -> num MP
+pads = [
+    {num = "1", x = -3.25, y = 2.3, w = 2.5, h = 2.55},
+    {num = "2", x = -3.25, y = -2.3, w = 2.5, h = 2.55},
+    {num = "MP", x = 3.4, y = 0.0, w = 2.2, h = 2.0},   # terminal 3, mounting stability only
+]
+
+[packages.SER8052]
+body_l = 8.8
+body_w = 8.5
+height = 5.2
+# ser80xx.pdf Doc 892-3; body 8.50 max x 8.80 max; drawing has pads 1/2 at the top, 3 at the bottom -> rotated 90 deg (x, y) = (v, -u), body_l = 8.80, body_w = 8.50
+# land: pads 1/2 2.55 wide x 2.50 long at +-2.30 from the centreline; pad 3 2.00 wide x 2.20 long; gap 4.30 between them along the terminal axis; origin = centre of the land (9.0 long)
+# terminal 3 'for mounting stability only' -> num MP
+pads = [
+    {num = "1", x = -3.25, y = 2.3, w = 2.5, h = 2.55},
+    {num = "2", x = -3.25, y = -2.3, w = 2.5, h = 2.55},
+    {num = "MP", x = 3.4, y = 0.0, w = 2.2, h = 2.0},   # terminal 3, mounting stability only
+]
+
+[packages.MLC1240]
+body_l = 11.2
+body_w = 10.5
+height = 4.1
+# mlc.pdf Doc 327-2 table: A (terminal axis) 11.2/11.4 max, B 10.5 max; E 4.0 pad length, F 4.0 gap, G 2.7 pad width -> span 2*4.0 + 4.0 = 12.0 (terminals C 1.8 x D 2.3)
+pad_span = 12.0
+pad_l = 4.0
+pad_w = 2.7
+
+[packages.MLC1245]
+body_l = 11.2
+body_w = 10.5
+height = 4.8
+# mlc.pdf Doc 327-2 table: A (terminal axis) 11.2/11.4 max, B 10.5 max; E 4.0 pad length, F 4.0 gap, G 2.7 pad width -> span 2*4.0 + 4.0 = 12.0 (terminals C 1.8 x D 2.3)
+pad_span = 12.0
+pad_l = 4.0
+pad_w = 2.7
+
+[packages.MLC1250]
+body_l = 11.2
+body_w = 10.5
+height = 5.3
+# mlc.pdf Doc 327-2 table: A (terminal axis) 11.2/11.4 max, B 10.5 max; E 4.0 pad length, F 4.0 gap, G 2.7 pad width -> span 2*4.0 + 4.0 = 12.0 (terminals C 1.8 x D 2.3)
+pad_span = 12.0
+pad_l = 4.0
+pad_w = 2.7
+
+[packages.MLC1255]
+body_l = 11.4
+body_w = 10.5
+height = 5.6
+# mlc.pdf Doc 327-2 table: A (terminal axis) 11.2/11.4 max, B 10.5 max; E 4.0 pad length, F 4.0 gap, G 2.7 pad width -> span 2*4.0 + 4.0 = 12.0 (terminals C 1.8 x D 2.3)
+pad_span = 12.0
+pad_l = 4.0
+pad_w = 2.7
+
+[packages.MLC1260]
+body_l = 11.4
+body_w = 10.5
+height = 6.1
+# mlc.pdf Doc 327-2 table: A (terminal axis) 11.2/11.4 max, B 10.5 max; E 4.0 pad length, F 4.0 gap, G 2.7 pad width -> span 2*4.0 + 4.0 = 12.0 (terminals C 1.8 x D 2.3)
+pad_span = 12.0
+pad_l = 4.0
+pad_w = 2.7
+
+[packages.MLC1265]
+body_l = 11.4
+body_w = 10.5
+height = 6.5
+# mlc.pdf Doc 327-2 table: A (terminal axis) 11.2/11.4 max, B 10.5 max; E 4.0 pad length, F 4.0 gap, G 2.7 pad width -> span 2*4.0 + 4.0 = 12.0 (terminals C 1.8 x D 2.3)
+pad_span = 12.0
+pad_l = 4.0
+pad_w = 2.7
+
+[packages.MLC1538]
+body_l = 13.8
+body_w = 13.2
+height = 3.9
+# mlc.pdf Doc 327-2 table: A (terminal axis) 13.8/14.0 max, B 13.2 max; E 5.0 pad length, F 5.4 gap, G 3.4 pad width -> span 2*5.0 + 5.4 = 15.4 (terminals C 2.4 x D 3.0)
+pad_span = 15.4
+pad_l = 5.0
+pad_w = 3.4
+
+[packages.MLC1550]
+body_l = 13.8
+body_w = 13.2
+height = 5.2
+# mlc.pdf Doc 327-2 table: A (terminal axis) 13.8/14.0 max, B 13.2 max; E 5.0 pad length, F 5.4 gap, G 3.4 pad width -> span 2*5.0 + 5.4 = 15.4 (terminals C 2.4 x D 3.0)
+pad_span = 15.4
+pad_l = 5.0
+pad_w = 3.4
+
+[packages.MLC1555]
+body_l = 13.8
+body_w = 13.2
+height = 5.6
+# mlc.pdf Doc 327-2 table: A (terminal axis) 13.8/14.0 max, B 13.2 max; E 5.0 pad length, F 5.4 gap, G 3.4 pad width -> span 2*5.0 + 5.4 = 15.4 (terminals C 2.4 x D 3.0)
+pad_span = 15.4
+pad_l = 5.0
+pad_w = 3.4
+
+[packages.MLC1560]
+body_l = 13.8
+body_w = 13.2
+height = 6.0
+model_scale = [1, 1, 0.8683]   # Coilcraft's model is 6.91 mm high
+# mlc.pdf Doc 327-2 table: A (terminal axis) 13.8/14.0 max, B 13.2 max; E 5.0 pad length, F 5.4 gap, G 3.4 pad width -> span 2*5.0 + 5.4 = 15.4 (terminals C 2.4 x D 3.0)
+pad_span = 15.4
+pad_l = 5.0
+pad_w = 3.4
+
+[packages.MLC1565]
+body_l = 14.0
+body_w = 13.2
+height = 6.5
+model_scale = [1, 1, 1.1797]   # Coilcraft's model is 5.51 mm high
+# mlc.pdf Doc 327-2 table: A (terminal axis) 13.8/14.0 max, B 13.2 max; E 5.0 pad length, F 5.4 gap, G 3.4 pad width -> span 2*5.0 + 5.4 = 15.4 (terminals C 2.4 x D 3.0)
+pad_span = 15.4
+pad_l = 5.0
+pad_w = 3.4
+
+[packages.MLC1770]
+body_l = 16.8
+body_w = 16.3
+height = 7.0
+# mlc1770.pdf Doc 961-2; body 16.8 max (terminal axis, drawing vertical) x 16.3 max; drawing has terminals top/bottom -> rotated 90 deg for X = terminal axis
+# land: pads 6.3 long (along terminal axis) x 4.2 wide, gap 5.9 -> span 2*6.3 + 5.9 = 18.5
+pad_span = 18.5
+pad_l = 6.3
+pad_w = 4.2
+
+[packages.MLC7532]
+body_l = 7.5
+body_w = 7.0
+height = 3.2
+model_scale = [0.6696, 0.6667, 0.798]   # the MLC1240's model
+# mlc75xx.pdf Doc 920-2; body 7.5 max (terminal axis, drawing vertical) x 7.0 max; drawing has terminals top/bottom -> rotated 90 deg
+# land: pads 3.0 long (along terminal axis) x 2.0 wide, gap 2.5 -> span 2*3.0 + 2.5 = 8.5
+pad_span = 8.5
+pad_l = 3.0
+pad_w = 2.0
+
+[packages.MLC7540]
+body_l = 7.5
+body_w = 7.0
+height = 4.0
+model_scale = [0.6696, 0.6667, 0.9975]   # the MLC1240's model
+# mlc75xx.pdf Doc 920-2; body 7.5 max (terminal axis, drawing vertical) x 7.0 max; drawing has terminals top/bottom -> rotated 90 deg
+# land: pads 3.0 long (along terminal axis) x 2.0 wide, gap 2.5 -> span 2*3.0 + 2.5 = 8.5
+pad_span = 8.5
+pad_l = 3.0
+pad_w = 2.0
+
+[packages.MLC7542]
+body_l = 7.5
+body_w = 7.0
+height = 4.2
+model_scale = [0.6696, 0.6667, 1.047]   # the MLC1240's model
+# mlc75xx.pdf Doc 920-2; body 7.5 max (terminal axis, drawing vertical) x 7.0 max; drawing has terminals top/bottom -> rotated 90 deg
+# land: pads 3.0 long (along terminal axis) x 2.0 wide, gap 2.5 -> span 2*3.0 + 2.5 = 8.5
+pad_span = 8.5
+pad_l = 3.0
+pad_w = 2.0
+
+[packages.0805PS]
+body_l = 3.38
+body_w = 3.0
+height = 2.0
+# Doc 265-2: A, B, C max of the table; land H = 1.78, I = 1.02, J = 0.76 (gap)
+pad_span = 2.8   # J + 2 I
+pad_l = 1.02
+pad_w = 1.78
+
+[packages.1008PS]
+body_l = 3.81
+body_w = 3.78
+height = 2.74
+# Doc 219-2: A, B, C max of the table; land H = 2.54, I = 1.02, J = 1.27 (gap)
+pad_span = 3.31   # J + 2 I
+pad_l = 1.02
+pad_w = 2.54
+
+[packages.1812PS]
+body_l = 5.87
+body_w = 4.98
+height = 3.81
+# Doc 252-2: A, B, C max of the table; land H = 3.05, I = 1.14, J = 3.0 (gap)
+pads = [
+    {num = "1", x = -2.07, y = 0.0, w = 1.14, h = 3.05},   # (J + I) / 2
+    {num = "2", x = 2.07, y = 0.0, w = 1.14, h = 3.05},
+]
+
+[packages.LPS3015]
+body_l = 3.16
+body_w = 3.16
+height = 1.5
+# Doc 436-2: case 2.95 +-0.076, + 0.13 for the terminations
+pad_span = 3.3
+pad_l = 1.14
+pad_w = 3.05
+pad_poly = [[1.65, 1.27], [1.395, 1.525], [0.51, 1.525], [0.51, 0.825], [0.89, 0.51]]
+
+[packages.LPS4018]
+body_l = 4.11
+body_w = 4.11
+height = 1.8
+# Doc 435-2: case 3.90 +-0.076, + 0.13 for the terminations
+pad_span = 4.4
+pad_l = 1.45
+pad_w = 3.89
+pad_poly = [[2.2, 1.395], [1.64, 1.945], [0.75, 1.945], [0.75, 1.17], [1.33, 0.575]]
+
+[packages.LPS5030]
+body_l = 5.01
+body_w = 5.01
+height = 3.0
+# Doc 581-2: case 4.80 +-0.076, + 0.13 for the terminations
+pad_span = 5.51
+pad_l = 1.995
+pad_w = 5.51
+pad_poly = [[2.755, 1.7], [1.7, 2.755], [0.76, 2.755], [0.76, 1.7], [1.7, 0.8445]]

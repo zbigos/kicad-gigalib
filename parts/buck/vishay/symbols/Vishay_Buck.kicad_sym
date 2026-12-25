@@ -1,0 +1,3391 @@
+(kicad_symbol_lib
+	(version 20231120)
+	(generator "gigalib")
+	(generator_version "1.0")
+	(symbol "U_BUCK_SiC43x"
+		(pin_names (offset 1.016))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "U_BUCK_SiC43x"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "U_BUCK_SiC43x_0_1"
+			(rectangle (start -12.7 2.54) (end 12.7 -30.48)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "U_BUCK_SiC43x_1_1"
+			(pin power_in line (at -15.24 0 0) (length 2.54)
+				(name "VIN" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 0 0) (length 2.54) hide
+				(name "VIN" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 0 0) (length 2.54) hide
+				(name "VIN" (effects (font (size 1.27 1.27))))
+				(number "22" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 0 0) (length 2.54) hide
+				(name "VIN" (effects (font (size 1.27 1.27))))
+				(number "26" (effects (font (size 1.27 1.27)))))
+			(pin input line (at -15.24 -7.62 0) (length 2.54)
+				(name "EN" (effects (font (size 1.27 1.27))))
+				(number "19" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -12.7 0) (length 2.54)
+				(name "MODE1" (effects (font (size 1.27 1.27))))
+				(number "21" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -15.24 0) (length 2.54)
+				(name "MODE2" (effects (font (size 1.27 1.27))))
+				(number "20" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -20.32 0) (length 2.54)
+				(name "VDD" (effects (font (size 1.27 1.27))))
+				(number "15" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -22.86 0) (length 2.54)
+				(name "VDRV" (effects (font (size 1.27 1.27))))
+				(number "12" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 0 180) (length 2.54)
+				(name "BOOT" (effects (font (size 1.27 1.27))))
+				(number "23" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -2.54 180) (length 2.54)
+				(name "PHASE" (effects (font (size 1.27 1.27))))
+				(number "24" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 15.24 -7.62 180) (length 2.54)
+				(name "SW" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -7.62 180) (length 2.54) hide
+				(name "SW" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -7.62 180) (length 2.54) hide
+				(name "SW" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -7.62 180) (length 2.54) hide
+				(name "SW" (effects (font (size 1.27 1.27))))
+				(number "8" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -7.62 180) (length 2.54) hide
+				(name "SW" (effects (font (size 1.27 1.27))))
+				(number "9" (effects (font (size 1.27 1.27)))))
+			(pin input line (at 15.24 -12.7 180) (length 2.54)
+				(name "VOUT" (effects (font (size 1.27 1.27))))
+				(number "18" (effects (font (size 1.27 1.27)))))
+			(pin input line (at 15.24 -15.24 180) (length 2.54)
+				(name "FB" (effects (font (size 1.27 1.27))))
+				(number "17" (effects (font (size 1.27 1.27)))))
+			(pin open_collector line (at 15.24 -20.32 180) (length 2.54)
+				(name "PGOOD" (effects (font (size 1.27 1.27))))
+				(number "14" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -22.86 180) (length 2.54)
+				(name "GL" (effects (font (size 1.27 1.27))))
+				(number "10" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -22.86 180) (length 2.54) hide
+				(name "GL" (effects (font (size 1.27 1.27))))
+				(number "11" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -22.86 180) (length 2.54) hide
+				(name "GL" (effects (font (size 1.27 1.27))))
+				(number "28" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at -5.08 -33.02 90) (length 2.54)
+				(name "AGND" (effects (font (size 1.27 1.27))))
+				(number "16" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -5.08 -33.02 90) (length 2.54) hide
+				(name "AGND" (effects (font (size 1.27 1.27))))
+				(number "25" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 5.08 -33.02 90) (length 2.54)
+				(name "PGND" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 -33.02 90) (length 2.54) hide
+				(name "PGND" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 -33.02 90) (length 2.54) hide
+				(name "PGND" (effects (font (size 1.27 1.27))))
+				(number "13" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 -33.02 90) (length 2.54) hide
+				(name "PGND" (effects (font (size 1.27 1.27))))
+				(number "27" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "U_BUCK_SiC46x"
+		(pin_names (offset 1.016))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "U_BUCK_SiC46x"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "U_BUCK_SiC46x_0_1"
+			(rectangle (start -12.7 2.54) (end 12.7 -48.26)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "U_BUCK_SiC46x_1_1"
+			(pin power_in line (at -15.24 0 0) (length 2.54)
+				(name "VIN" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 0 0) (length 2.54) hide
+				(name "VIN" (effects (font (size 1.27 1.27))))
+				(number "8" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 0 0) (length 2.54) hide
+				(name "VIN" (effects (font (size 1.27 1.27))))
+				(number "29" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at -15.24 -2.54 0) (length 2.54)
+				(name "VCIN" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(pin input line (at -15.24 -7.62 0) (length 2.54)
+				(name "EN" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -12.7 0) (length 2.54)
+				(name "MODE" (effects (font (size 1.27 1.27))))
+				(number "27" (effects (font (size 1.27 1.27)))))
+			(pin input line (at -15.24 -15.24 0) (length 2.54)
+				(name "ULTRASONIC" (effects (font (size 1.27 1.27))))
+				(number "18" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -17.78 0) (length 2.54)
+				(name "FSW" (effects (font (size 1.27 1.27))))
+				(number "24" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -20.32 0) (length 2.54)
+				(name "ILIMIT" (effects (font (size 1.27 1.27))))
+				(number "25" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -22.86 0) (length 2.54)
+				(name "SS" (effects (font (size 1.27 1.27))))
+				(number "19" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -27.94 0) (length 2.54)
+				(name "VDD" (effects (font (size 1.27 1.27))))
+				(number "26" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -30.48 0) (length 2.54)
+				(name "VDRV" (effects (font (size 1.27 1.27))))
+				(number "16" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 0 180) (length 2.54)
+				(name "BOOT" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -2.54 180) (length 2.54)
+				(name "PHASE" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -2.54 180) (length 2.54) hide
+				(name "PHASE" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 15.24 -7.62 180) (length 2.54)
+				(name "SW" (effects (font (size 1.27 1.27))))
+				(number "12" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -7.62 180) (length 2.54) hide
+				(name "SW" (effects (font (size 1.27 1.27))))
+				(number "13" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -7.62 180) (length 2.54) hide
+				(name "SW" (effects (font (size 1.27 1.27))))
+				(number "14" (effects (font (size 1.27 1.27)))))
+			(pin input line (at 15.24 -25.4 180) (length 2.54)
+				(name "VSNS" (effects (font (size 1.27 1.27))))
+				(number "20" (effects (font (size 1.27 1.27)))))
+			(pin input line (at 15.24 -27.94 180) (length 2.54)
+				(name "VFB" (effects (font (size 1.27 1.27))))
+				(number "22" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -30.48 180) (length 2.54)
+				(name "COMP" (effects (font (size 1.27 1.27))))
+				(number "21" (effects (font (size 1.27 1.27)))))
+			(pin open_collector line (at 15.24 -40.64 180) (length 2.54)
+				(name "PGOOD" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -35.56 180) (length 2.54)
+				(name "GL" (effects (font (size 1.27 1.27))))
+				(number "15" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at -5.08 -50.8 90) (length 2.54)
+				(name "AGND" (effects (font (size 1.27 1.27))))
+				(number "23" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -5.08 -50.8 90) (length 2.54) hide
+				(name "AGND" (effects (font (size 1.27 1.27))))
+				(number "28" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 5.08 -50.8 90) (length 2.54)
+				(name "PGND" (effects (font (size 1.27 1.27))))
+				(number "9" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 -50.8 90) (length 2.54) hide
+				(name "PGND" (effects (font (size 1.27 1.27))))
+				(number "10" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 -50.8 90) (length 2.54) hide
+				(name "PGND" (effects (font (size 1.27 1.27))))
+				(number "11" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 -50.8 90) (length 2.54) hide
+				(name "PGND" (effects (font (size 1.27 1.27))))
+				(number "17" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 -50.8 90) (length 2.54) hide
+				(name "PGND" (effects (font (size 1.27 1.27))))
+				(number "30" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "U_BUCK_SiC466"
+		(pin_names (offset 1.016))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "U_BUCK_SiC466"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "U_BUCK_SiC466_0_1"
+			(rectangle (start -12.7 2.54) (end 12.7 -35.56)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "U_BUCK_SiC466_1_1"
+			(pin power_in line (at -15.24 0 0) (length 2.54)
+				(name "VIN" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 0 0) (length 2.54) hide
+				(name "VIN" (effects (font (size 1.27 1.27))))
+				(number "8" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 0 0) (length 2.54) hide
+				(name "VIN" (effects (font (size 1.27 1.27))))
+				(number "29" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at -15.24 -2.54 0) (length 2.54)
+				(name "VCIN" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(pin input line (at -15.24 -7.62 0) (length 2.54)
+				(name "EN" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -12.7 0) (length 2.54)
+				(name "MODE" (effects (font (size 1.27 1.27))))
+				(number "27" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -15.24 0) (length 2.54)
+				(name "FSW" (effects (font (size 1.27 1.27))))
+				(number "24" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -17.78 0) (length 2.54)
+				(name "ILIMIT" (effects (font (size 1.27 1.27))))
+				(number "25" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -20.32 0) (length 2.54)
+				(name "SS" (effects (font (size 1.27 1.27))))
+				(number "19" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -25.4 0) (length 2.54)
+				(name "VDD" (effects (font (size 1.27 1.27))))
+				(number "26" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -27.94 0) (length 2.54)
+				(name "VDRV" (effects (font (size 1.27 1.27))))
+				(number "16" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 0 180) (length 2.54)
+				(name "BOOT" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -2.54 180) (length 2.54)
+				(name "PHASE" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -2.54 180) (length 2.54) hide
+				(name "PHASE" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 15.24 -7.62 180) (length 2.54)
+				(name "SW" (effects (font (size 1.27 1.27))))
+				(number "12" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -7.62 180) (length 2.54) hide
+				(name "SW" (effects (font (size 1.27 1.27))))
+				(number "13" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -7.62 180) (length 2.54) hide
+				(name "SW" (effects (font (size 1.27 1.27))))
+				(number "14" (effects (font (size 1.27 1.27)))))
+			(pin input line (at 15.24 -12.7 180) (length 2.54)
+				(name "VOUT" (effects (font (size 1.27 1.27))))
+				(number "20" (effects (font (size 1.27 1.27)))))
+			(pin input line (at 15.24 -15.24 180) (length 2.54)
+				(name "VFB" (effects (font (size 1.27 1.27))))
+				(number "22" (effects (font (size 1.27 1.27)))))
+			(pin open_collector line (at 15.24 -20.32 180) (length 2.54)
+				(name "PGOOD" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -25.4 180) (length 2.54)
+				(name "GL" (effects (font (size 1.27 1.27))))
+				(number "15" (effects (font (size 1.27 1.27)))))
+			(pin no_connect line (at 15.24 -27.94 180) (length 2.54) hide
+				(name "NC" (effects (font (size 1.27 1.27))))
+				(number "18" (effects (font (size 1.27 1.27)))))
+			(pin no_connect line (at 15.24 -27.94 180) (length 2.54) hide
+				(name "NC" (effects (font (size 1.27 1.27))))
+				(number "21" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at -5.08 -38.1 90) (length 2.54)
+				(name "AGND" (effects (font (size 1.27 1.27))))
+				(number "23" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -5.08 -38.1 90) (length 2.54) hide
+				(name "AGND" (effects (font (size 1.27 1.27))))
+				(number "28" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 5.08 -38.1 90) (length 2.54)
+				(name "PGND" (effects (font (size 1.27 1.27))))
+				(number "9" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 -38.1 90) (length 2.54) hide
+				(name "PGND" (effects (font (size 1.27 1.27))))
+				(number "10" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 -38.1 90) (length 2.54) hide
+				(name "PGND" (effects (font (size 1.27 1.27))))
+				(number "11" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 -38.1 90) (length 2.54) hide
+				(name "PGND" (effects (font (size 1.27 1.27))))
+				(number "17" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 -38.1 90) (length 2.54) hide
+				(name "PGND" (effects (font (size 1.27 1.27))))
+				(number "30" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "U_BUCK_SiC45x"
+		(pin_names (offset 1.016))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "U_BUCK_SiC45x"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "U_BUCK_SiC45x_0_1"
+			(rectangle (start -12.7 2.54) (end 12.7 -40.64)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "U_BUCK_SiC45x_1_1"
+			(pin power_in line (at -15.24 0 0) (length 2.54)
+				(name "PVIN" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 0 0) (length 2.54) hide
+				(name "PVIN" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 0 0) (length 2.54) hide
+				(name "PVIN" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 0 0) (length 2.54) hide
+				(name "PVIN" (effects (font (size 1.27 1.27))))
+				(number "34" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at -15.24 -2.54 0) (length 2.54)
+				(name "VIN" (effects (font (size 1.27 1.27))))
+				(number "23" (effects (font (size 1.27 1.27)))))
+			(pin input line (at -15.24 -7.62 0) (length 2.54)
+				(name "EN" (effects (font (size 1.27 1.27))))
+				(number "21" (effects (font (size 1.27 1.27)))))
+			(pin input line (at -15.24 -12.7 0) (length 2.54)
+				(name "SCL" (effects (font (size 1.27 1.27))))
+				(number "20" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at -15.24 -15.24 0) (length 2.54)
+				(name "SDA" (effects (font (size 1.27 1.27))))
+				(number "19" (effects (font (size 1.27 1.27)))))
+			(pin open_collector line (at -15.24 -17.78 0) (length 2.54)
+				(name "SALRT" (effects (font (size 1.27 1.27))))
+				(number "18" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -20.32 0) (length 2.54)
+				(name "ADDR" (effects (font (size 1.27 1.27))))
+				(number "14" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -22.86 0) (length 2.54)
+				(name "VSET" (effects (font (size 1.27 1.27))))
+				(number "15" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at -15.24 -25.4 0) (length 2.54)
+				(name "RT/SYNC" (effects (font (size 1.27 1.27))))
+				(number "17" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -30.48 0) (length 2.54)
+				(name "VDD" (effects (font (size 1.27 1.27))))
+				(number "22" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -33.02 0) (length 2.54)
+				(name "PVCC" (effects (font (size 1.27 1.27))))
+				(number "24" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 0 180) (length 2.54)
+				(name "BOOT" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -2.54 180) (length 2.54)
+				(name "PHASE" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 15.24 -7.62 180) (length 2.54)
+				(name "SW" (effects (font (size 1.27 1.27))))
+				(number "26" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -7.62 180) (length 2.54) hide
+				(name "SW" (effects (font (size 1.27 1.27))))
+				(number "27" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -7.62 180) (length 2.54) hide
+				(name "SW" (effects (font (size 1.27 1.27))))
+				(number "28" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -7.62 180) (length 2.54) hide
+				(name "SW" (effects (font (size 1.27 1.27))))
+				(number "29" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -7.62 180) (length 2.54) hide
+				(name "SW" (effects (font (size 1.27 1.27))))
+				(number "30" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -7.62 180) (length 2.54) hide
+				(name "SW" (effects (font (size 1.27 1.27))))
+				(number "31" (effects (font (size 1.27 1.27)))))
+			(pin input line (at 15.24 -12.7 180) (length 2.54)
+				(name "VSEN+" (effects (font (size 1.27 1.27))))
+				(number "12" (effects (font (size 1.27 1.27)))))
+			(pin input line (at 15.24 -15.24 180) (length 2.54)
+				(name "VSEN-" (effects (font (size 1.27 1.27))))
+				(number "11" (effects (font (size 1.27 1.27)))))
+			(pin open_collector line (at 15.24 -20.32 180) (length 2.54)
+				(name "PGOOD" (effects (font (size 1.27 1.27))))
+				(number "13" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -25.4 180) (length 2.54)
+				(name "GH" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -27.94 180) (length 2.54)
+				(name "GL" (effects (font (size 1.27 1.27))))
+				(number "25" (effects (font (size 1.27 1.27)))))
+			(pin no_connect line (at 15.24 -33.02 180) (length 2.54) hide
+				(name "NC" (effects (font (size 1.27 1.27))))
+				(number "8" (effects (font (size 1.27 1.27)))))
+			(pin no_connect line (at 15.24 -33.02 180) (length 2.54) hide
+				(name "NC" (effects (font (size 1.27 1.27))))
+				(number "9" (effects (font (size 1.27 1.27)))))
+			(pin no_connect line (at 15.24 -33.02 180) (length 2.54) hide
+				(name "NC" (effects (font (size 1.27 1.27))))
+				(number "10" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at -5.08 -43.18 90) (length 2.54)
+				(name "AGND" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -5.08 -43.18 90) (length 2.54) hide
+				(name "AGND" (effects (font (size 1.27 1.27))))
+				(number "16" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 5.08 -43.18 90) (length 2.54)
+				(name "PGND" (effects (font (size 1.27 1.27))))
+				(number "32" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 -43.18 90) (length 2.54) hide
+				(name "PGND" (effects (font (size 1.27 1.27))))
+				(number "33" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "U_BUCK_SiC454"
+		(pin_names (offset 1.016))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "U_BUCK_SiC454"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "U_BUCK_SiC454_0_1"
+			(rectangle (start -12.7 2.54) (end 12.7 -40.64)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "U_BUCK_SiC454_1_1"
+			(pin power_in line (at -15.24 0 0) (length 2.54)
+				(name "PVIN" (effects (font (size 1.27 1.27))))
+				(number "12" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 0 0) (length 2.54) hide
+				(name "PVIN" (effects (font (size 1.27 1.27))))
+				(number "13" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 0 0) (length 2.54) hide
+				(name "PVIN" (effects (font (size 1.27 1.27))))
+				(number "14" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at -15.24 -2.54 0) (length 2.54)
+				(name "VIN" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27)))))
+			(pin input line (at -15.24 -7.62 0) (length 2.54)
+				(name "EN" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+			(pin input line (at -15.24 -12.7 0) (length 2.54)
+				(name "SCL" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at -15.24 -15.24 0) (length 2.54)
+				(name "SDA" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(pin open_collector line (at -15.24 -17.78 0) (length 2.54)
+				(name "SALRT" (effects (font (size 1.27 1.27))))
+				(number "29" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -20.32 0) (length 2.54)
+				(name "ADDR" (effects (font (size 1.27 1.27))))
+				(number "25" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -22.86 0) (length 2.54)
+				(name "VSET" (effects (font (size 1.27 1.27))))
+				(number "26" (effects (font (size 1.27 1.27)))))
+			(pin bidirectional line (at -15.24 -25.4 0) (length 2.54)
+				(name "RT/SYNC" (effects (font (size 1.27 1.27))))
+				(number "28" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -30.48 0) (length 2.54)
+				(name "VDD" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -15.24 -33.02 0) (length 2.54)
+				(name "PVCC" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 0 180) (length 2.54)
+				(name "BOOT" (effects (font (size 1.27 1.27))))
+				(number "17" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -2.54 180) (length 2.54)
+				(name "PHASE" (effects (font (size 1.27 1.27))))
+				(number "15" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 15.24 -7.62 180) (length 2.54)
+				(name "SW" (effects (font (size 1.27 1.27))))
+				(number "8" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -7.62 180) (length 2.54) hide
+				(name "SW" (effects (font (size 1.27 1.27))))
+				(number "9" (effects (font (size 1.27 1.27)))))
+			(pin input line (at 15.24 -12.7 180) (length 2.54)
+				(name "VSEN+" (effects (font (size 1.27 1.27))))
+				(number "23" (effects (font (size 1.27 1.27)))))
+			(pin input line (at 15.24 -15.24 180) (length 2.54)
+				(name "VSEN-" (effects (font (size 1.27 1.27))))
+				(number "22" (effects (font (size 1.27 1.27)))))
+			(pin open_collector line (at 15.24 -20.32 180) (length 2.54)
+				(name "PGOOD" (effects (font (size 1.27 1.27))))
+				(number "24" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -25.4 180) (length 2.54)
+				(name "GH" (effects (font (size 1.27 1.27))))
+				(number "16" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 15.24 -27.94 180) (length 2.54)
+				(name "GL" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27)))))
+			(pin no_connect line (at 15.24 -33.02 180) (length 2.54) hide
+				(name "NC" (effects (font (size 1.27 1.27))))
+				(number "19" (effects (font (size 1.27 1.27)))))
+			(pin no_connect line (at 15.24 -33.02 180) (length 2.54) hide
+				(name "NC" (effects (font (size 1.27 1.27))))
+				(number "20" (effects (font (size 1.27 1.27)))))
+			(pin no_connect line (at 15.24 -33.02 180) (length 2.54) hide
+				(name "NC" (effects (font (size 1.27 1.27))))
+				(number "21" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at -5.08 -43.18 90) (length 2.54)
+				(name "AGND" (effects (font (size 1.27 1.27))))
+				(number "18" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -5.08 -43.18 90) (length 2.54) hide
+				(name "AGND" (effects (font (size 1.27 1.27))))
+				(number "27" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 5.08 -43.18 90) (length 2.54)
+				(name "PGND" (effects (font (size 1.27 1.27))))
+				(number "10" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 5.08 -43.18 90) (length 2.54) hide
+				(name "PGND" (effects (font (size 1.27 1.27))))
+				(number "11" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "SiC431AED-T1-GE3"
+		(extends "U_BUCK_SiC43x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC431AED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP44-24L_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?74589"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 24 V in, 0.6 V up out, 24 A, 300 kHz to 1 MHz, ultrasonic, internal bias"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-24V 24A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC431AED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VIN 2:VIN 3:PGND 4:PGND 5:SW 6:SW 7:SW 8:SW 9:SW 10:GL 11:GL 12:VDRV 13:PGND 14:PGOOD 15:VDD 16:AGND 17:FB 18:VOUT 19:EN 20:MODE2 21:MODE1 22:VIN 23:BOOT 24:PHASE 25:AGND 26:VIN 27:PGND 28:GL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "24 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "24 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "300 kHz to 1 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP44-24L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC431A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC431"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC431"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC431BED-T1-GE3"
+		(extends "U_BUCK_SiC43x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC431BED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP44-24L_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?74589"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 24 V in, 0.6 V up out, 24 A, 300 kHz to 1 MHz, power save, internal bias"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-24V 24A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC431BED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VIN 2:VIN 3:PGND 4:PGND 5:SW 6:SW 7:SW 8:SW 9:SW 10:GL 11:GL 12:VDRV 13:PGND 14:PGOOD 15:VDD 16:AGND 17:FB 18:VOUT 19:EN 20:MODE2 21:MODE1 22:VIN 23:BOOT 24:PHASE 25:AGND 26:VIN 27:PGND 28:GL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "24 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "24 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "300 kHz to 1 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP44-24L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC431B"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC431"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC431"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC431CED-T1-GE3"
+		(extends "U_BUCK_SiC43x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC431CED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP44-24L_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?74589"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 3 to 24 V in, 0.6 V up out, 24 A, 300 kHz to 1 MHz, ultrasonic, external bias"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 3-24V 24A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC431CED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VIN 2:VIN 3:PGND 4:PGND 5:SW 6:SW 7:SW 8:SW 9:SW 10:GL 11:GL 12:VDRV 13:PGND 14:PGOOD 15:VDD 16:AGND 17:FB 18:VOUT 19:EN 20:MODE2 21:MODE1 22:VIN 23:BOOT 24:PHASE 25:AGND 26:VIN 27:PGND 28:GL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "24 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "24 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "300 kHz to 1 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP44-24L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC431C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC431"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC431"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC431DED-T1-GE3"
+		(extends "U_BUCK_SiC43x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC431DED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP44-24L_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?74589"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 3 to 24 V in, 0.6 V up out, 24 A, 300 kHz to 1 MHz, power save, external bias"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 3-24V 24A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC431DED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VIN 2:VIN 3:PGND 4:PGND 5:SW 6:SW 7:SW 8:SW 9:SW 10:GL 11:GL 12:VDRV 13:PGND 14:PGOOD 15:VDD 16:AGND 17:FB 18:VOUT 19:EN 20:MODE2 21:MODE1 22:VIN 23:BOOT 24:PHASE 25:AGND 26:VIN 27:PGND 28:GL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "24 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "24 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "300 kHz to 1 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP44-24L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC431D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC431"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC431"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC437AED-T1-GE3"
+		(extends "U_BUCK_SiC43x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC437AED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP44-24L_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?75921"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 28 V in, 0.6 V up out, 12 A, 300 kHz to 1 MHz, ultrasonic, internal bias"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-28V 12A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC437AED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VIN 2:VIN 3:PGND 4:PGND 5:SW 6:SW 7:SW 8:SW 9:SW 10:GL 11:GL 12:VDRV 13:PGND 14:PGOOD 15:VDD 16:AGND 17:FB 18:VOUT 19:EN 20:MODE2 21:MODE1 22:VIN 23:BOOT 24:PHASE 25:AGND 26:VIN 27:PGND 28:GL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "28 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "12 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "300 kHz to 1 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP44-24L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC437A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC437"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC437"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC437BED-T1-GE3"
+		(extends "U_BUCK_SiC43x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC437BED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP44-24L_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?75921"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 28 V in, 0.6 V up out, 12 A, 300 kHz to 1 MHz, power save, internal bias"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-28V 12A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC437BED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VIN 2:VIN 3:PGND 4:PGND 5:SW 6:SW 7:SW 8:SW 9:SW 10:GL 11:GL 12:VDRV 13:PGND 14:PGOOD 15:VDD 16:AGND 17:FB 18:VOUT 19:EN 20:MODE2 21:MODE1 22:VIN 23:BOOT 24:PHASE 25:AGND 26:VIN 27:PGND 28:GL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "28 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "12 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "300 kHz to 1 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP44-24L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC437B"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC437"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC437"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC437CED-T1-GE3"
+		(extends "U_BUCK_SiC43x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC437CED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP44-24L_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?75921"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 3 to 28 V in, 0.6 V up out, 12 A, 300 kHz to 1 MHz, ultrasonic, external bias"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 3-28V 12A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC437CED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VIN 2:VIN 3:PGND 4:PGND 5:SW 6:SW 7:SW 8:SW 9:SW 10:GL 11:GL 12:VDRV 13:PGND 14:PGOOD 15:VDD 16:AGND 17:FB 18:VOUT 19:EN 20:MODE2 21:MODE1 22:VIN 23:BOOT 24:PHASE 25:AGND 26:VIN 27:PGND 28:GL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "28 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "12 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "300 kHz to 1 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP44-24L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC437C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC437"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC437"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC437DED-T1-GE3"
+		(extends "U_BUCK_SiC43x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC437DED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP44-24L_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?75921"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 3 to 28 V in, 0.6 V up out, 12 A, 300 kHz to 1 MHz, power save, external bias"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 3-28V 12A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC437DED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VIN 2:VIN 3:PGND 4:PGND 5:SW 6:SW 7:SW 8:SW 9:SW 10:GL 11:GL 12:VDRV 13:PGND 14:PGOOD 15:VDD 16:AGND 17:FB 18:VOUT 19:EN 20:MODE2 21:MODE1 22:VIN 23:BOOT 24:PHASE 25:AGND 26:VIN 27:PGND 28:GL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "28 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "12 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "300 kHz to 1 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP44-24L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC437D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC437"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC437"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC438AED-T1-GE3"
+		(extends "U_BUCK_SiC43x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC438AED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP44-24L_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?75921"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 28 V in, 0.6 V up out, 8 A, 300 kHz to 1 MHz, ultrasonic, internal bias"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-28V 8A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC438AED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VIN 2:VIN 3:PGND 4:PGND 5:SW 6:SW 7:SW 8:SW 9:SW 10:GL 11:GL 12:VDRV 13:PGND 14:PGOOD 15:VDD 16:AGND 17:FB 18:VOUT 19:EN 20:MODE2 21:MODE1 22:VIN 23:BOOT 24:PHASE 25:AGND 26:VIN 27:PGND 28:GL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "28 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "8 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "300 kHz to 1 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP44-24L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC438A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC438"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC438"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC438BED-T1-GE3"
+		(extends "U_BUCK_SiC43x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC438BED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP44-24L_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?75921"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 28 V in, 0.6 V up out, 8 A, 300 kHz to 1 MHz, power save, internal bias"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-28V 8A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC438BED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VIN 2:VIN 3:PGND 4:PGND 5:SW 6:SW 7:SW 8:SW 9:SW 10:GL 11:GL 12:VDRV 13:PGND 14:PGOOD 15:VDD 16:AGND 17:FB 18:VOUT 19:EN 20:MODE2 21:MODE1 22:VIN 23:BOOT 24:PHASE 25:AGND 26:VIN 27:PGND 28:GL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "28 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "8 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "300 kHz to 1 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP44-24L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC438B"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC438"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC438"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC438CED-T1-GE3"
+		(extends "U_BUCK_SiC43x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC438CED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP44-24L_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?75921"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 3 to 28 V in, 0.6 V up out, 8 A, 300 kHz to 1 MHz, ultrasonic, external bias"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 3-28V 8A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC438CED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VIN 2:VIN 3:PGND 4:PGND 5:SW 6:SW 7:SW 8:SW 9:SW 10:GL 11:GL 12:VDRV 13:PGND 14:PGOOD 15:VDD 16:AGND 17:FB 18:VOUT 19:EN 20:MODE2 21:MODE1 22:VIN 23:BOOT 24:PHASE 25:AGND 26:VIN 27:PGND 28:GL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "28 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "8 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "300 kHz to 1 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP44-24L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC438C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC438"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC438"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC438DED-T1-GE3"
+		(extends "U_BUCK_SiC43x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC438DED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP44-24L_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?75921"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 3 to 28 V in, 0.6 V up out, 8 A, 300 kHz to 1 MHz, power save, external bias"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 3-28V 8A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC438DED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VIN 2:VIN 3:PGND 4:PGND 5:SW 6:SW 7:SW 8:SW 9:SW 10:GL 11:GL 12:VDRV 13:PGND 14:PGOOD 15:VDD 16:AGND 17:FB 18:VOUT 19:EN 20:MODE2 21:MODE1 22:VIN 23:BOOT 24:PHASE 25:AGND 26:VIN 27:PGND 28:GL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "3 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "28 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "8 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "300 kHz to 1 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.6 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP44-24L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC438D"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC438"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC438"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC448ED-T1-GE3"
+		(extends "U_BUCK_SiC46x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC448ED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP55-27L_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?77185"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 45 V in, 0.8 V to 0.92 x Vin out, 6 A, 100 kHz to 2 MHz, selectable mode"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-45V 6A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC448ED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VCIN 2:PGOOD 3:EN 4:BOOT 5:PHASE 6:PHASE 7:VIN 8:VIN 9:PGND 10:PGND 11:PGND 12:SW 13:SW 14:SW 15:GL 16:VDRV 17:PGND 18:ULTRASONIC 19:SS 20:VSNS 21:COMP 22:VFB 23:AGND 24:FSW 25:ILIMIT 26:VDD 27:MODE 28:AGND 29:VIN 30:PGND"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "45 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "100 kHz to 2 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP55-27L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC448"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC448"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC448"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC461ED-T1-GE3"
+		(extends "U_BUCK_SiC46x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC461ED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP55-27L_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?65124"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 60 V in, 0.8 V to 0.92 x Vin out, 10 A, 100 kHz to 2 MHz, selectable mode"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-60V 10A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC461ED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VCIN 2:PGOOD 3:EN 4:BOOT 5:PHASE 6:PHASE 7:VIN 8:VIN 9:PGND 10:PGND 11:PGND 12:SW 13:SW 14:SW 15:GL 16:VDRV 17:PGND 18:ULTRASONIC 19:SS 20:VSNS 21:COMP 22:VFB 23:AGND 24:FSW 25:ILIMIT 26:VDD 27:MODE 28:AGND 29:VIN 30:PGND"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "10 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "100 kHz to 2 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP55-27L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC461"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC461"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC461"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC462ED-T1-GE3"
+		(extends "U_BUCK_SiC46x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC462ED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP55-27L_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?65124"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 60 V in, 0.8 V to 0.92 x Vin out, 6 A, 100 kHz to 2 MHz, selectable mode"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-60V 6A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC462ED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VCIN 2:PGOOD 3:EN 4:BOOT 5:PHASE 6:PHASE 7:VIN 8:VIN 9:PGND 10:PGND 11:PGND 12:SW 13:SW 14:SW 15:GL 16:VDRV 17:PGND 18:ULTRASONIC 19:SS 20:VSNS 21:COMP 22:VFB 23:AGND 24:FSW 25:ILIMIT 26:VDD 27:MODE 28:AGND 29:VIN 30:PGND"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "100 kHz to 2 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP55-27L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC462"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC462"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC462"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC463ED-T1-GE3"
+		(extends "U_BUCK_SiC46x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC463ED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP55-27L_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?65124"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 60 V in, 0.8 V to 0.92 x Vin out, 4 A, 100 kHz to 2 MHz, selectable mode"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-60V 4A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC463ED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VCIN 2:PGOOD 3:EN 4:BOOT 5:PHASE 6:PHASE 7:VIN 8:VIN 9:PGND 10:PGND 11:PGND 12:SW 13:SW 14:SW 15:GL 16:VDRV 17:PGND 18:ULTRASONIC 19:SS 20:VSNS 21:COMP 22:VFB 23:AGND 24:FSW 25:ILIMIT 26:VDD 27:MODE 28:AGND 29:VIN 30:PGND"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "4 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "100 kHz to 2 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP55-27L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC463"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC463"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC463"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC464ED-T1-GE3"
+		(extends "U_BUCK_SiC46x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC464ED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP55-27L_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?65124"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 60 V in, 0.8 V to 0.92 x Vin out, 2 A, 100 kHz to 2 MHz, selectable mode"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-60V 2A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC464ED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VCIN 2:PGOOD 3:EN 4:BOOT 5:PHASE 6:PHASE 7:VIN 8:VIN 9:PGND 10:PGND 11:PGND 12:SW 13:SW 14:SW 15:GL 16:VDRV 17:PGND 18:ULTRASONIC 19:SS 20:VSNS 21:COMP 22:VFB 23:AGND 24:FSW 25:ILIMIT 26:VDD 27:MODE 28:AGND 29:VIN 30:PGND"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "2 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "100 kHz to 2 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP55-27L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC464"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC464"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC464"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC466ED-T1-GE3"
+		(extends "U_BUCK_SiC466")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC466ED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP55-27L-BWL_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?76044"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 60 V in, 0.8 to 15 V out, 10 A, 100 kHz to 2 MHz, internal ripple injection"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-60V 10A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC466ED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VCIN 2:PGOOD 3:EN 4:BOOT 5:PHASE 6:PHASE 7:VIN 8:VIN 9:PGND 10:PGND 11:PGND 12:SW 13:SW 14:SW 15:GL 16:VDRV 17:PGND 18:NC 19:SS 20:VOUT 21:NC 22:VFB 23:AGND 24:FSW 25:ILIMIT 26:VDD 27:MODE 28:AGND 29:VIN 30:PGND"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "10 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "100 kHz to 2 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP55-27L BWL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC466"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC466"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC466"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC467ED-T1-GE3"
+		(extends "U_BUCK_SiC466")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC467ED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP55-27L-BWL_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?76044"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 60 V in, 0.8 to 15 V out, 6 A, 100 kHz to 2 MHz, internal ripple injection"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-60V 6A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC467ED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VCIN 2:PGOOD 3:EN 4:BOOT 5:PHASE 6:PHASE 7:VIN 8:VIN 9:PGND 10:PGND 11:PGND 12:SW 13:SW 14:SW 15:GL 16:VDRV 17:PGND 18:NC 19:SS 20:VOUT 21:NC 22:VFB 23:AGND 24:FSW 25:ILIMIT 26:VDD 27:MODE 28:AGND 29:VIN 30:PGND"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "100 kHz to 2 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP55-27L BWL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC467"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC467"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC467"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC468ED-T1-GE3"
+		(extends "U_BUCK_SiC466")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC468ED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP55-27L-BWL_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?76044"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 60 V in, 0.8 to 15 V out, 4 A, 100 kHz to 2 MHz, internal ripple injection"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-60V 4A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC468ED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VCIN 2:PGOOD 3:EN 4:BOOT 5:PHASE 6:PHASE 7:VIN 8:VIN 9:PGND 10:PGND 11:PGND 12:SW 13:SW 14:SW 15:GL 16:VDRV 17:PGND 18:NC 19:SS 20:VOUT 21:NC 22:VFB 23:AGND 24:FSW 25:ILIMIT 26:VDD 27:MODE 28:AGND 29:VIN 30:PGND"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "4 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "100 kHz to 2 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP55-27L BWL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC468"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC468"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC468"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC469ED-T1-GE3"
+		(extends "U_BUCK_SiC466")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC469ED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP55-27L-BWL_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?76044"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 60 V in, 0.8 to 15 V out, 2 A, 100 kHz to 2 MHz, internal ripple injection"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-60V 2A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC469ED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VCIN 2:PGOOD 3:EN 4:BOOT 5:PHASE 6:PHASE 7:VIN 8:VIN 9:PGND 10:PGND 11:PGND 12:SW 13:SW 14:SW 15:GL 16:VDRV 17:PGND 18:NC 19:SS 20:VOUT 21:NC 22:VFB 23:AGND 24:FSW 25:ILIMIT 26:VDD 27:MODE 28:AGND 29:VIN 30:PGND"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "60 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "2 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "100 kHz to 2 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP55-27L BWL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC469"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC469"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC469"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC471ED-T1-GE3"
+		(extends "U_BUCK_SiC46x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC471ED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP55-27L-BWL_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?75786"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 55 V in, 0.8 V to 0.92 x Vin out, 12 A, 100 kHz to 2 MHz, selectable mode"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-55V 12A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC471ED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VCIN 2:PGOOD 3:EN 4:BOOT 5:PHASE 6:PHASE 7:VIN 8:VIN 9:PGND 10:PGND 11:PGND 12:SW 13:SW 14:SW 15:GL 16:VDRV 17:PGND 18:ULTRASONIC 19:SS 20:VSNS 21:COMP 22:VFB 23:AGND 24:FSW 25:ILIMIT 26:VDD 27:MODE 28:AGND 29:VIN 30:PGND"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "55 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "12 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "100 kHz to 2 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP55-27L BWL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC471"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC471"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC471"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC472ED-T1-GE3"
+		(extends "U_BUCK_SiC46x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC472ED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP55-27L-BWL_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?75786"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 55 V in, 0.8 V to 0.92 x Vin out, 8 A, 100 kHz to 2 MHz, selectable mode"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-55V 8A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC472ED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VCIN 2:PGOOD 3:EN 4:BOOT 5:PHASE 6:PHASE 7:VIN 8:VIN 9:PGND 10:PGND 11:PGND 12:SW 13:SW 14:SW 15:GL 16:VDRV 17:PGND 18:ULTRASONIC 19:SS 20:VSNS 21:COMP 22:VFB 23:AGND 24:FSW 25:ILIMIT 26:VDD 27:MODE 28:AGND 29:VIN 30:PGND"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "55 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "8 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "100 kHz to 2 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP55-27L BWL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC472"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC472"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC472"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC473ED-T1-GE3"
+		(extends "U_BUCK_SiC46x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC473ED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP55-27L-BWL_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?75786"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 55 V in, 0.8 V to 0.92 x Vin out, 5 A, 100 kHz to 2 MHz, selectable mode"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-55V 5A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC473ED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VCIN 2:PGOOD 3:EN 4:BOOT 5:PHASE 6:PHASE 7:VIN 8:VIN 9:PGND 10:PGND 11:PGND 12:SW 13:SW 14:SW 15:GL 16:VDRV 17:PGND 18:ULTRASONIC 19:SS 20:VSNS 21:COMP 22:VFB 23:AGND 24:FSW 25:ILIMIT 26:VDD 27:MODE 28:AGND 29:VIN 30:PGND"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "55 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "100 kHz to 2 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP55-27L BWL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC473"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC473"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC473"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC474ED-T1-GE3"
+		(extends "U_BUCK_SiC46x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC474ED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP55-27L-BWL_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?75786"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 55 V in, 0.8 V to 0.92 x Vin out, 3 A, 100 kHz to 2 MHz, selectable mode"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-55V 3A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC474ED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VCIN 2:PGOOD 3:EN 4:BOOT 5:PHASE 6:PHASE 7:VIN 8:VIN 9:PGND 10:PGND 11:PGND 12:SW 13:SW 14:SW 15:GL 16:VDRV 17:PGND 18:ULTRASONIC 19:SS 20:VSNS 21:COMP 22:VFB 23:AGND 24:FSW 25:ILIMIT 26:VDD 27:MODE 28:AGND 29:VIN 30:PGND"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "55 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "3 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "100 kHz to 2 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP55-27L BWL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC474"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC474"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC474"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC476ED-T1-GE3"
+		(extends "U_BUCK_SiC466")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC476ED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP55-27L-BWL_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?77113"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 55 V in, 0.8 to 15 V out, 12 A, 100 kHz to 2 MHz, internal ripple injection"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-55V 12A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC476ED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VCIN 2:PGOOD 3:EN 4:BOOT 5:PHASE 6:PHASE 7:VIN 8:VIN 9:PGND 10:PGND 11:PGND 12:SW 13:SW 14:SW 15:GL 16:VDRV 17:PGND 18:NC 19:SS 20:VOUT 21:NC 22:VFB 23:AGND 24:FSW 25:ILIMIT 26:VDD 27:MODE 28:AGND 29:VIN 30:PGND"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "55 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "12 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "100 kHz to 2 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP55-27L BWL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC476"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC476"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC476"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC477ED-T1-GE3"
+		(extends "U_BUCK_SiC466")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC477ED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP55-27L-BWL_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?77113"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 55 V in, 0.8 to 15 V out, 8 A, 100 kHz to 2 MHz, internal ripple injection"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-55V 8A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC477ED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VCIN 2:PGOOD 3:EN 4:BOOT 5:PHASE 6:PHASE 7:VIN 8:VIN 9:PGND 10:PGND 11:PGND 12:SW 13:SW 14:SW 15:GL 16:VDRV 17:PGND 18:NC 19:SS 20:VOUT 21:NC 22:VFB 23:AGND 24:FSW 25:ILIMIT 26:VDD 27:MODE 28:AGND 29:VIN 30:PGND"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "55 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "8 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "100 kHz to 2 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP55-27L BWL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC477"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC477"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC477"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC478ED-T1-GE3"
+		(extends "U_BUCK_SiC466")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC478ED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP55-27L-BWL_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?77113"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 55 V in, 0.8 to 15 V out, 5 A, 100 kHz to 2 MHz, internal ripple injection"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-55V 5A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC478ED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VCIN 2:PGOOD 3:EN 4:BOOT 5:PHASE 6:PHASE 7:VIN 8:VIN 9:PGND 10:PGND 11:PGND 12:SW 13:SW 14:SW 15:GL 16:VDRV 17:PGND 18:NC 19:SS 20:VOUT 21:NC 22:VFB 23:AGND 24:FSW 25:ILIMIT 26:VDD 27:MODE 28:AGND 29:VIN 30:PGND"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "55 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "100 kHz to 2 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP55-27L BWL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC478"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC478"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC478"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC479ED-T1-GE3"
+		(extends "U_BUCK_SiC466")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC479ED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP55-27L-BWL_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?77113"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 55 V in, 0.8 to 15 V out, 3 A, 100 kHz to 2 MHz, internal ripple injection"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-55V 3A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC479ED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:VCIN 2:PGOOD 3:EN 4:BOOT 5:PHASE 6:PHASE 7:VIN 8:VIN 9:PGND 10:PGND 11:PGND 12:SW 13:SW 14:SW 15:GL 16:VDRV 17:PGND 18:NC 19:SS 20:VOUT 21:NC 22:VFB 23:AGND 24:FSW 25:ILIMIT 26:VDD 27:MODE 28:AGND 29:VIN 30:PGND"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "55 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "3 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "100 kHz to 2 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vref" "0.8 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP55-27L BWL"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC479"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC479"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC479"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC450ED-T1-GE3"
+		(extends "U_BUCK_SiC45x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC450ED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP34-57_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?77863"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 20 V in, 0.3 to 12 V out, 40 A, 300 kHz to 1.5 MHz, PMBus"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-20V 40A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC450ED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:PVIN 2:PVIN 3:PVIN 4:PHASE 5:GH 6:BOOT 7:AGND 8:NC 9:NC 10:NC 11:VSEN- 12:VSEN+ 13:PGOOD 14:ADDR 15:VSET 16:AGND 17:RT/SYNC 18:SALRT 19:SDA 20:SCL 21:EN 22:VDD 23:VIN 24:PVCC 25:GL 26:SW 27:SW 28:SW 29:SW 30:SW 31:SW 32:PGND 33:PGND 34:PVIN"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "40 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "300 kHz to 1.5 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP34-57"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC450"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC450"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC450"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC451ED-T1-GE3"
+		(extends "U_BUCK_SiC45x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC451ED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP34-57_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?77863"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 20 V in, 0.3 to 12 V out, 25 A, 300 kHz to 1.5 MHz, PMBus"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-20V 25A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC451ED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:PVIN 2:PVIN 3:PVIN 4:PHASE 5:GH 6:BOOT 7:AGND 8:NC 9:NC 10:NC 11:VSEN- 12:VSEN+ 13:PGOOD 14:ADDR 15:VSET 16:AGND 17:RT/SYNC 18:SALRT 19:SDA 20:SCL 21:EN 22:VDD 23:VIN 24:PVCC 25:GL 26:SW 27:SW 28:SW 29:SW 30:SW 31:SW 32:PGND 33:PGND 34:PVIN"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "25 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "300 kHz to 1.5 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP34-57"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC451"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC451"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC451"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC453ED-T1-GE3"
+		(extends "U_BUCK_SiC45x")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC453ED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP34-57_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?77863"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 20 V in, 0.3 to 12 V out, 15 A, 300 kHz to 1.5 MHz, PMBus"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-20V 15A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC453ED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:PVIN 2:PVIN 3:PVIN 4:PHASE 5:GH 6:BOOT 7:AGND 8:NC 9:NC 10:NC 11:VSEN- 12:VSEN+ 13:PGOOD 14:ADDR 15:VSET 16:AGND 17:RT/SYNC 18:SALRT 19:SDA 20:SCL 21:EN 22:VDD 23:VIN 24:PVCC 25:GL 26:SW 27:SW 28:SW 29:SW 30:SW 31:SW 32:PGND 33:PGND 34:PVIN"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "15 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "300 kHz to 1.5 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP34-57"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC453"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC453"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC453"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "SiC454ED-T1-GE3"
+		(extends "U_BUCK_SiC454")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SiC454ED-T1-GE3"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Vishay_Buck_Packages:PowerPAK_MLP29-55_Vishay"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?63042"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Synchronous buck regulator, 4.5 to 20 V in, 0.3 to 12 V out, 12 A, 300 kHz to 1.5 MHz, PMBus"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Buck 4.5-20V 12A"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "SiC454ED-T1-GE3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "Synchronous buck regulator"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:SDA 2:SCL 3:EN 4:VDD 5:VIN 6:PVCC 7:GL 8:SW 9:SW 10:PGND 11:PGND 12:PVIN 13:PVIN 14:PVIN 15:PHASE 16:GH 17:BOOT 18:AGND 19:NC 20:NC 21:NC 22:VSEN- 23:VSEN+ 24:PGOOD 25:ADDR 26:VSET 27:AGND 28:RT/SYNC 29:SALRT"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "20 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "12 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Frequency" "300 kHz to 1.5 MHz"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "PowerPAK MLP29-55"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "SiC454"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "SiC454"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "buck step-down regulator microBUCK Vishay SiC454"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+)
