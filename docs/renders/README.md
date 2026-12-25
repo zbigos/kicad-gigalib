@@ -46,6 +46,10 @@
 
 ![Ferrite beads](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/ferrites.png)
 
+## Fuses
+
+![Fuses](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/fuses.png)
+
 ## Spacers
 
 ![Spacers](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/spacers.png)

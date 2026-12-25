@@ -601,3 +601,16 @@ rows = [
 gap = 1.5
 margin = 1.2
 rows = [["V-DFN3020-13_Diodes_TypeA"]]
+
+[fuses]
+gap = 1.2
+margin = 1
+rows = [
+  ["F_Littelfuse_0603L_T0.7_0.05A", "F_Littelfuse_0603L_T0.575_0.12A", "F_Littelfuse_0603L_T0.575_0.5A", "F_Littelfuse_0603L_T1.15_1A"],
+  ["F_Littelfuse_0805L_T1_0.06A", "F_Littelfuse_0805L_T0.6_0.5A", "F_Littelfuse_0805L_T1_1A", "F_Littelfuse_0805L_T1.1_2A"],
+  ["F_Littelfuse_1206L_T0.875_0.15A", "F_Littelfuse_1206L_T0.75_0.42A", "F_Littelfuse_1206L_T1_1A", "F_Littelfuse_1206L_T1.3_3.5A"],
+  ["F_Littelfuse_1210L_T1_0.15A", "F_Littelfuse_1210L_T1.125_0.7A", "F_Littelfuse_1210L_T0.505_2.2A", "F_Littelfuse_1210L_T1.2_4A"],
+  ["F_Littelfuse_1812L_T1_0.3A", "F_Littelfuse_1812L_T0.625_1.5A", "F_Littelfuse_1812L_4.72x3.33_T1.6_5A", "F_Littelfuse_1812L_T0.75_5.2A"],
+  ["F_Littelfuse_2016L_T1_0.6A", "F_Littelfuse_2016L_T0.625_2.2A", "F_Littelfuse_2016L_T1.2_3A", "F_Littelfuse_2016L_T1.2_10A"],
+  ["F_Littelfuse_2920L_T1_0.6A", "F_Littelfuse_2920L_T1.6_2.2A", "F_Littelfuse_2920L_T1.3_5A", "F_Littelfuse_2920L_T1.2_14A"],
+]
