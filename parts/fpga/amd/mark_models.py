@@ -51,7 +51,8 @@ def lines_of(mpn: str) -> list[str]:
 
 def qr_solid(x: float, y: float, z: float, size: float, light: bool):
     """The code, size wide with its border, centred on (x, y). light: print the light modules and the
-    border (on a dark top), else the dark modules (on the lid), so it is never an inverted code."""
+    border (on the black mould cap), else the dark modules: black on the lid, and white on bare silicon, which
+    makes an inverted code that not every scanner reads."""
     n = len(QR) + 2 * QUIET
     blank = "." * QUIET
     rows = ["." * n] * QUIET + [blank + row + blank for row in QR] + ["." * n] * QUIET
@@ -83,14 +84,15 @@ def mark(mpn: str, dst: Path) -> None:
     big = 0.11 * width
     small = min(0.055 * width, 0.8 * width * 7 / max(pixels(t)[1] for t in specs))
     heights, gap = [big] + [small] * len(specs), 0.5 * small
-    lid = PACKAGES[PARTS[mpn].removeprefix("Xilinx_")]["kind"] == "lid"
+    kind = PACKAGES[PARTS[mpn].removeprefix("Xilinx_")]["kind"]
+    lid = kind == "lid"
     code, inset = 0.24 * width, (0.09 if lid else 0.06) * width      # clear of the chamfers or round corners
     at = y1 - 0.17 * width                             # below the pin 1 mark, above the code
     ink = LID_INK if lid else INK
     for line, height in zip([name, *specs], heights):
         solids.append((text_solid(line, x, at - height / 2, top, height, 0.8 * width), ink, {}))
         at -= height + gap
-    solids.append((qr_solid(x0 + inset + code / 2, y0 + inset + code / 2, top, code, not lid), ink, {}))   # lower left
+    solids.append((qr_solid(x0 + inset + code / 2, y0 + inset + code / 2, top, code, kind == "mould"), ink, {}))   # lower left
     write(solids, dst, mpn)
 
 

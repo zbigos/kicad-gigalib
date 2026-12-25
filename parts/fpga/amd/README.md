@@ -49,5 +49,6 @@ model). The flat lids are drawn solid; the drawing shows a recess under them.
 
 The library models are blank. `mark_models.py` makes copies with the die name, logic cells, DSP slices, block RAM,
 transceivers, I/O and a QR code (`data/qr.txt`, a link to https://youtu.be/dQw4w9WgXcQ) on top, the code in the lower
-left corner. It is our own marking, not AMD's. Logic cells, DSP and block RAM are in `data/dies.toml`; transceivers and
+left corner. It is our own marking, not AMD's. On bare dies the code is inverted (white modules on the
+silicon), which not every scanner reads. Logic cells, DSP and block RAM are in `data/dies.toml`; transceivers and
 I/O are counted from the symbol.
