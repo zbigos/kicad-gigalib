@@ -20,7 +20,8 @@ INK = (0.86, 0.86, 0.84)                # as on the flash
 DOT = (0.32, 0.32, 0.32)                # the pin 1 dot of our IC models
 LENGTH, HEIGHT = 0.86, 0.72             # share of the top that the lettering may take
 SMALL = 0.62                            # second line, of the first one's letter height at most
-WHAT = {"TI_ADC": "EEG ADC", "TI_Mux": "MUX", "TI_Clock": "CLK BUF", "TI_Logic": "BUFFER", "Diodes_Buck": "BUCK", "Micron_DDR3": "DDR3L"}
+WHAT = {"TI_ADC": "EEG ADC", "TI_Mux": "MUX", "TI_Clock": "CLK BUF", "TI_Logic": "BUFFER", "TI_VTT": "DDR VTT", "Diodes_Buck": "BUCK",
+        "Micron_DDR3": "DDR3L"}
 FULL = re.compile(r"OPA\d+|TLV900\d|LMK1C\d{4}|REF\d{4}")      # the series alone doesn't say which one it is
 
 

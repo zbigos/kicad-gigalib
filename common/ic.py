@@ -5,6 +5,7 @@ A package is a table of data/*.toml: name, drawing, land (where its land pattern
 middle), pad1 the length of pin 1's pad if it differs,
 sides [n, m] the pins on the left/right and on the top/bottom if they differ, top_first how many pins on top are
 numbered before the left row, and for the model z, foot, lead_w and span, t, lead_z or side. ep [w, h] is the thermal pad, with vias and paste.
+tabs = [[x, y, w, h]] is copper of the thermal pad that sticks out of it, tab_paste its stencil openings.
 A symbol is a list of pins: [numbers, name, type, side "L" "R" "T" "B", place]. The first number is shown, the others are stacked
 behind it. The place is a row on the left and right, and a distance from the middle in 2.54 mm on top and at the bottom.
 The writers need the standard library only, build_model needs cadquery-ocp.
@@ -116,7 +117,8 @@ def footprint(p: dict, vendor: str, models: str) -> str:
     pads = pads_of(p)
     boxes = [g.RRect(q["x"], q["y"], q["w"] / 2, q["h"] / 2, q["h"] / 2 if dip and i else 0) if dip else ti.pad_box(q)
              for i, q in enumerate(pads)]
-    grown = [b.grow(ti.CLEAR + ti.SW / 2 + 0.005) for b in boxes]
+    tabs = p.get("tabs", [])
+    grown = [b.grow(ti.CLEAR + ti.SW / 2 + 0.005) for b in boxes + [g.RRect(x, y, w / 2, h / 2, 0) for x, y, w, h in tabs]]
     off = ti.SW / 2 + 0.05 if p["style"] == "nolead" else 0.0
     silk = g.draw(g.clip_path(g.RRect(0, 0, bx / 2 + off, by / 2 + off, 0).prims(),
                               lambda pt: min(b.sdf(pt) for b in grown), min_len=0.2), "F.SilkS", ti.SW)
@@ -124,6 +126,9 @@ def footprint(p: dict, vendor: str, models: str) -> str:
     pts = [(x0 + c, y0), (x1, y0), (x1, y1), (x0, y1), (x0, y0 + c)]
     fab = "".join(g.line(*pts[i], *pts[(i + 1) % 5], "F.Fab", g.FAB_W) for i in range(5))
     rects = ti.occupied((x0, x1, y0, y1), None, pads, boxes)
+    for side in (-1, 1):                             # one box per side, or the courtyard crosses itself between two tabs
+        if t := [(x - w / 2, y - h / 2, x + w / 2, y + h / 2) for x, y, w, h in tabs if y * side > 0]:
+            rects.append((min(r[0] for r in t), min(r[1] for r in t), max(r[2] for r in t), max(r[3] for r in t)))
     crt = g.draw(g.grown_outline(g.union_outline(rects), g.CRT_MARGIN, g.CRT_FILLET), "F.CrtYd", g.CRT_W)
     left = min(b.cx - b.hx for b in boxes) if p["style"] != "nolead" else min(r[0] for r in rects)
     cy0, cy1 = min(r[1] for r in rects) - g.CRT_MARGIN, max(r[3] for r in rects) + g.CRT_MARGIN
@@ -139,6 +144,12 @@ def footprint(p: dict, vendor: str, models: str) -> str:
         pad_text = "".join(ti.pad_text(q, {}) for q in pads)
     if "ep" in p:
         pad_text += thermal_text(p, str(p["pins"] + 1))
+    for x, y, w, h in tabs:
+        pad_text += (f"\t(pad {g.q(str(p['pins'] + 1))} smd rect (at {g.f(x)} {g.f(y)}) (size {g.f(w)} {g.f(h)})\n"
+                     f"\t\t(layers \"F.Cu\" \"F.Mask\") (uuid {g.q(g.uid())}))\n")
+    for x, y, w, h in p.get("tab_paste", []):
+        pad_text += (f"\t(pad \"\" smd roundrect (at {g.f(x)} {g.f(y)}) (size {g.f(w)} {g.f(h)})\n"
+                     f"\t\t(layers \"F.Paste\") (roundrect_rratio 0.2) (uuid {g.q(g.uid())}))\n")
     descr = f"{vendor} {p['title']}, drawing {p['drawing']}, {p['land']}"
     return (f"(footprint {g.q(name)}\n\t(version {g.FP_VERSION})\n\t(generator {g.q(g.GENERATOR)})\n"
             f"\t(generator_version \"1.0\")\n\t(layer \"F.Cu\")\n\t(descr {g.q(descr)})\n\t(tags {g.q(p['title'])})\n"

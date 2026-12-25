@@ -52,6 +52,7 @@ and 3D model filled in.
 | [TVS diodes](parts/tvs/nexperia/) | Nexperia | SMA, SMB, SMC and CFP from 3.3 to 220 V standoff, plus small DFN and DSN parts | 935 | 17 |
 | [USB bridge](parts/usb/ftdi/) | FTDI | FT232H, USB 2.0 Hi-Speed to FIFO, UART, JTAG; LQFP-48, VQFN-48 | 4 | 2 |
 | [USB PD controller](parts/usb/ti/) | Texas Instruments | TPS25730S, sink up to 20 V 5 A set by resistors | 1 | 1 |
+| [DDR VTT regulators](parts/vtt/ti/) | Texas Instruments | TPS51200, -Q1, A-Q1 and -EP; sink and source, DDR to DDR4 | 8 | 1 |
 | [Zener diodes](parts/zener/nexperia/) | Nexperia | Single and dual Zener diodes, 1.8 to 100 V, from DFN1006 to SOT223 | 3,505 | 16 |
 <!-- end of table -->
 

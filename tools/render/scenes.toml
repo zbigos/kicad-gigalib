@@ -713,3 +713,8 @@ margin = 1.2
 rows = [
   ["FBGA-78-8.0x10.5_Micron_DA_NSMD0.33"],
 ]
+
+[vtt]
+gap = 1
+margin = 1
+rows = [["VSON-10-3x3_TI_DRC0010J @ TPS51200DRCR"]]
