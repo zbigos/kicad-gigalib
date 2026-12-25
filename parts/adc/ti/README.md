@@ -23,6 +23,11 @@ python parts/adc/ti/make_models.py
 Power pins are not stacked: the datasheet asks for decoupling at them. The drawing is simplified from
 the block diagram (datasheet 9.2) and the input multiplexer (figure 18).
 
+## Lettering
+
+The library models are blank. `mark_models.py` makes copies with the chip's name and what it is on top, in Minecraft's font,
+for the parts on a board (`--pcb board.kicad_pcb`) or the ones you name (`--mpn`). It is our own lettering, not the real marking.
+
 ## Check before use
 
 - **Land pattern:** the datasheet has none for PAG. The pads are TI's example layout for

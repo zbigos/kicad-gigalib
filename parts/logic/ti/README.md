@@ -31,6 +31,11 @@ pins are numbered differently.
 - **Part numbers ending in E4, G3, G4, .A or .B**: the same chip and package with another finish or label.
 - **SN74LVC244A-Q1**, which has a datasheet of its own.
 
+## Lettering
+
+The library models are blank. `mark_models.py` makes copies with the chip's name and what it is on top, in Minecraft's font,
+for the parts on a board (`--pcb board.kicad_pcb`) or the ones you name (`--mpn`). It is our own lettering, not the real marking.
+
 ## Check before use
 
 - **Thermal pad (pin 21).** TI says to solder it, but not which net it belongs to. The pin is passive; GND is the usual choice.

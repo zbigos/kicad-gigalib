@@ -30,6 +30,11 @@ python parts/buck/diodes/make_models.py    # needs cadquery-ocp
 
 Shared with the USB parts and the EEPROMs: `common/ic.py`.
 
+## Lettering
+
+The library models are blank. `mark_models.py` makes copies with the chip's name and what it is on top, in Minecraft's font,
+for the parts on a board (`--pcb board.kicad_pcb`) or the ones you name (`--mpn`). It is our own lettering, not the real marking.
+
 ## Check before use
 
 - **The datasheet revision is from 2019.** Compare with the current one on diodes.com.
