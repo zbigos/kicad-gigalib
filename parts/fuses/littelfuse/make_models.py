@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the Littelfuse 1812L 3D models.
+"""Build the Littelfuse resettable fuse 3D models.
 
 Not vendor models: a grey body with a green top, tin end terminals and their half-round
 notches, at the datasheet's mid size, with the trip current printed on top (the
@@ -57,14 +57,14 @@ def build(L: float, W: float, T: float, D: float, E: float, text: str) -> list:
         wall = BRepAlgoAPI_Common(wall, box(-L / 2, -W / 2, 0, L / 2, W / 2, T)).Shape()
         body = cut(body, wall)
         tin.append(wall)
-    mark = text_solid(text, 0, 0, T, max_h=1.0, max_w=L - 2 * D - 0.3)
+    mark = text_solid(text, 0, 0, T, max_h=1.0, max_w=L - 2 * D - min(0.3, 0.1 * L))
     top = box(-L / 2, -W / 2, T - MASK, L / 2, W / 2, T)
     green = BRepAlgoAPI_Common(body, top).Shape()
     return [(cut(body, top), GRAY), (green, GREEN)] + [(t, TIN) for t in tin] + [(mark, INK)]
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Build the Littelfuse 1812L 3D models.")
+    ap = argparse.ArgumentParser(description="Build the Littelfuse fuse 3D models.")
     ap.add_argument("--force", action="store_true", help="rebuild models that already exist")
     ap.add_argument("--out", type=Path, default=HERE / "3dmodels")
     args = ap.parse_args()

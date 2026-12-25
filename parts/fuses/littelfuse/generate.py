@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Generate the KiCad library for Littelfuse 1812L resettable PTC fuses.
+"""Generate the KiCad library for Littelfuse surface-mount resettable PTC fuses.
 
-Reads data/parts/1812L.csv, data/series.toml and data/packages.toml (read off
-datasheets/1812L.pdf) and writes, next to this file:
+Reads data/parts/<series>.csv, data/series.toml and data/packages.toml (read off
+datasheets/<series>.pdf) and writes, next to this file:
 
     symbols/Littelfuse_Fuses.kicad_sym       one symbol per orderable part number
     footprints/Littelfuse_Fuses.pretty/      one footprint per trip current and thickness
@@ -19,6 +19,7 @@ import csv
 import json
 import sys
 import tomllib
+from collections import Counter
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -36,17 +37,23 @@ REF_Y, VALUE_Y, SPEC_Y = 5.08, 3.175, -3.175
 def load(data: Path) -> tuple[dict, list[dict]]:
     meta = tomllib.loads((data / "series.toml").read_text(encoding="utf-8"))
     parts = []
-    for r in csv.DictReader((data / "parts" / "1812L.csv").open(encoding="utf-8")):
-        if r["part"] in meta["leave_out"]:
-            continue
-        if not r["ordering"].startswith(r["part"]) or float(r["i_hold"]) >= float(r["i_trip"]):
-            raise SystemExit(f"bad row {r['part']}")
-        dim = {k: (float(r[k + "_min"]) + float(r[k + "_max"])) / 2 for k in "ABC"}
-        p = dict(r, L=round(dim["A"], 3), W=round(dim["B"], 3), T=round(dim["C"], 3))
-        size = "" if p["L"] == 4.55 else f"_{g.num(p['L'])}x{g.num(p['W'])}"
-        p["trip"] = g.num(float(r["i_trip"])) + "A"
-        p["fp"] = f"F_Littelfuse_1812L{size}_T{g.num(p['T'])}_{p['trip']}"
-        parts.append(p)
+    for series, info in meta["series"].items():
+        rows = []
+        for r in csv.DictReader((data / "parts" / f"{series}.csv").open(encoding="utf-8")):
+            if r["part"] in meta["leave_out"]:
+                continue
+            ordering_of = r["part"].replace("/060", "/60")
+            if not r["ordering"].startswith(ordering_of) or float(r["i_hold"]) >= float(r["i_trip"]):
+                raise SystemExit(f"bad row {r['part']}")
+            dim = {k: (float(r[k + "_min"]) + float(r[k + "_max"])) / 2 for k in "ABC"}
+            rows.append(dict(r, series=series, case=series.rstrip("L"),
+                             L=round(dim["A"], 3), W=round(dim["B"], 3), T=round(dim["C"], 3)))
+        usual = Counter((p["L"], p["W"]) for p in rows).most_common(1)[0][0]
+        for p in rows:
+            size = "" if (p["L"], p["W"]) == usual else f"_{g.num(p['L'])}x{g.num(p['W'])}"
+            p["trip"] = g.num(float(p["i_trip"])) + "A"
+            p["fp"] = f"F_Littelfuse_{series}{size}_T{g.num(p['T'])}_{p['trip']}"
+        parts += rows
     return meta, parts
 
 
@@ -82,7 +89,7 @@ def part_symbol(p: dict, meta: dict) -> str:
     P = g.symbol_property
     num = lambda key: g.num(float(p[key]))  # noqa: E731
     size = f"{g.num(p['L'])}x{g.num(p['W'])}x{g.num(p['T'])}"
-    aec = p["part"] in meta["aec_q200"]
+    aec = p["part"] in meta["series"][p["series"]]["aec_q200"]
     spec = f"{num('i_hold')}A/{num('i_trip')}A {num('v_max')}V"
     fields = [("Manufacturer", "Littelfuse"), ("MPN", p["ordering"]),
               ("Hold current", f"{num('i_hold')} A"), ("Trip current", f"{num('i_trip')} A"),
@@ -90,20 +97,20 @@ def part_symbol(p: dict, meta: dict) -> str:
               ("Power tripped", f"{num('p_d')} W"),
               ("Time to trip max", f"{num('trip_time')} s at {num('trip_at')} A"),
               ("Resistance min", f"{num('r_min')} Ohm"), ("Resistance max", f"{num('r1_max')} Ohm"),
-              ("Marking", p["marking"].replace("-", " ")), ("Size", f"1812 ({size} mm)"),
+              ("Marking", p["marking"].replace("-", " ")), ("Size", f"{p['case']} ({size} mm)"),
               ("Height max", f"{num('C_max')} mm"), ("Operating temperature", meta["temperature"]),
-              ("Series", "1812L"), ("AEC-Q200", "yes" if aec else "")]
+              ("Series", p["series"]), ("AEC-Q200", "yes" if aec else "")]
     return (
         f"\t(symbol {g.q(p['ordering'])}\n\t\t(extends {g.q(BASE)})\n"
         + P("Reference", "F", 0, REF_Y, hidden=False)
         + P("Value", p["ordering"], 0, VALUE_Y, hidden=False)
         + P("Footprint", f"{LIB}:{p['fp']}", 0, 0)
-        + P("Datasheet", meta["datasheet"], 0, 0)
+        + P("Datasheet", meta["series"][p["series"]]["datasheet"], 0, 0)
         + P("Description", f"Resettable PTC fuse, {num('i_hold')} A hold, {num('i_trip')} A trip, "
-                           f"{num('v_max')} V, 1812, Littelfuse {p['part']}", 0, 0)
+                           f"{num('v_max')} V, {p['case']}, Littelfuse {p['part']}", 0, 0)
         + P("Spec", spec, 0, SPEC_Y, hidden=False)
         + "".join(P(n, v, 0, 0) for n, v in fields if v)
-        + P("ki_keywords", f"resettable fuse PTC PPTC polyfuse PolySwitch Littelfuse 1812L {p['part']}"
+        + P("ki_keywords", f"resettable fuse PTC PPTC polyfuse PolySwitch Littelfuse {p['series']} {p['part']}"
             + (" AEC-Q200" if aec else ""), 0, 0)
         + "\t)\n"
     )
@@ -117,7 +124,6 @@ def main() -> None:
     args = ap.parse_args()
     meta, parts = load(HERE / "data")
     packs = tomllib.loads((HERE / "data" / "packages.toml").read_text(encoding="utf-8"))
-    land, term = packs["land"], packs["terminal"]
     gen, fpdir = args.out / "data" / "generated", args.out / "footprints" / f"{LIB}.pretty"
     for d in (args.out / "symbols", gen, fpdir):
         d.mkdir(parents=True, exist_ok=True)
@@ -130,22 +136,26 @@ def main() -> None:
     for old in fpdir.glob("*.kicad_mod"):
         old.unlink()
     mdir = f"{args.model_root.rstrip('/')}/{LIB}.3dshapes"
-    manifest = {}
+    manifest, series_of = {}, {}
     for p in parts:
-        name = p["fp"]
+        name, series = p["fp"], p["series"]
+        series_of[name] = series
+        term = packs[series]["terminal"]
         model = {"L": p["L"], "W": p["W"], "T": p["T"], "D": term["D"], "E": term["E"], "text": p["trip"]}
         if manifest.setdefault(name, model) != model:
             raise SystemExit(f"two different parts want footprint {name}")
     for name, m in manifest.items():
         same = [p["part"] for p in parts if p["fp"] == name]
+        series = series_of[name]
+        case, land = series.rstrip("L"), packs[series]["land"]
         pkg = ChipPackage(name=name, body_l=m["L"], body_w=m["W"], height=m["T"],
                           pad_span=round(land["gap"] + 2 * land["pad_l"], 4),
-                          pad_l=land["pad_l"], pad_w=land["pad_w"], case="1812", manufacturer="Littelfuse")
+                          pad_l=land["pad_l"], pad_w=land["pad_w"], case=case, manufacturer="Littelfuse")
         (fpdir / f"{name}.kicad_mod").write_text(chip_footprint(
             pkg, mdir, name=name,
-            descr=f"Littelfuse 1812L resettable PTC fuse, {m['text']} trip, {g.num(m['T'])} mm thick "
+            descr=f"Littelfuse {series} resettable PTC fuse, {m['text']} trip, {g.num(m['T'])} mm thick "
                   f"({', '.join(same)}), Littelfuse recommended land pattern",
-            tags=f"resettable fuse PTC polyfuse Littelfuse 1812 {m['text']}"))
+            tags=f"resettable fuse PTC polyfuse Littelfuse {case} {m['text']}"))
     (gen / "models.json").write_text(json.dumps(manifest, indent=1, sort_keys=True))
     print(f"{len(parts)} fuses, {len(manifest)} footprints")
 

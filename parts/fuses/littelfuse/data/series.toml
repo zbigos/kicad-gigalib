@@ -1,7 +1,37 @@
-# Littelfuse 1812L datasheet, datasheets/1812L.pdf, revised 06/10/24.
+# From datasheets/<series>.pdf.
+temperature = "-40 to 85 C"                       # environmental specifications of each datasheet
+
+# datasheet: the 1812L one is the PDF; for the others it is the series' product page.
+# CHECK: the product page links come from search results and have not been opened.
+# aec_q200: the parts the datasheet footnotes; none is footnoted where the list is empty.
+
+[series."0603L"]
+datasheet = "https://littelfuse.com/products/resettable-ptcs/surface-mount/0603l.aspx"
+aec_q200 = []
+
+[series."0805L"]
+datasheet = "https://www.littelfuse.com/products/polyswitch-resettable-pptcs/surface-mount/0805l.aspx"
+aec_q200 = ["0805L050"]   # CHECK: footnoted as the typical rating representing the whole series
+
+[series."1206L"]
+datasheet = "https://littelfuse.com/products/polyswitch-resettable-pptcs/surface-mount/1206l"
+aec_q200 = ["1206L020"]
+
+[series."1210L"]
+datasheet = "https://www.littelfuse.com/products/polyswitch-resettable-ptcs/surface-mount/1210l.aspx"
+aec_q200 = []
+
+[series."1812L"]
 datasheet = "https://www.littelfuse.com/assetdocs/resettable-ptcs-1812l-datasheet?assetguid=ca5c80cb-504e-4a8a-8e74-0107520a1717"
-temperature = "-40 to 85 C"                       # p. 4, environmental specifications
-aec_q200 = ["1812L075/24", "1812L150/24"]         # p. 2, footnote 2
+aec_q200 = ["1812L075/24", "1812L150/24"]
+
+[series."2016L"]
+datasheet = "https://littelfuse.com/products/resettable-ptcs/surface-mount/2016l.aspx"
+aec_q200 = []
+
+[series."2920L"]
+datasheet = "https://littelfuse.com/products/resettable-ptcs/surface-mount/2920l.aspx"
+aec_q200 = []
 
 [leave_out]
 # The part's own page says "Inactive Part", though the datasheet still lists it (checked 2026-12-25).

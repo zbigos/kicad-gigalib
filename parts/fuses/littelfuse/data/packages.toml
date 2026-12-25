@@ -1,9 +1,65 @@
-# Littelfuse 1812L datasheet, datasheets/1812L.pdf, page 6. Body A, B and C are per part, in data/parts.
-[land]
-gap = 3.45          # between the inner edges of the pads, as dimensioned
+# From the dimension page of datasheets/<series>.pdf. Body A, B and C are per part, in data/parts.
+# gap is between the inner edges of the pads, as dimensioned.
+
+[0603L.land]
+gap = 0.8
+pad_l = 1.0
+pad_w = 1.0
+
+[0603L.terminal]
+D = 0.33    # end terminal length, mid of 0.15 to 0.50
+E = 0.25    # depth of the half-round notch, mid of 0.10 to 0.40
+
+[0805L.land]
+gap = 1.2
+pad_l = 1.0
+pad_w = 1.5
+
+[0805L.terminal]
+D = 0.38    # end terminal length, mid of 0.20 to 0.55
+E = 0.25    # depth of the half-round notch, mid of 0.05 to 0.45
+
+[1206L.land]
+gap = 1.8
+pad_l = 1.0
+pad_w = 1.8
+
+[1206L.terminal]
+D = 0.5    # end terminal length, mid of 0.25 to 0.75
+E = 0.25    # depth of the half-round notch, mid of 0.05 to 0.45
+
+[1210L.land]
+gap = 2.0
+pad_l = 1.0
+pad_w = 2.5
+
+[1210L.terminal]
+D = 0.5    # end terminal length, mid of 0.25 to 0.75
+E = 0.3    # depth of the half-round notch, mid of 0.10 to 0.50
+
+[1812L.land]
+gap = 3.45
 pad_l = 1.78
 pad_w = 3.15
 
-[terminal]
-D = 0.75            # end terminal length, mid of 0.3 to 1.2
-E = 0.40            # depth of the half-round notch, mid of 0.15 to 0.65
+[1812L.terminal]
+D = 0.75    # end terminal length, mid of 0.3 to 1.2
+E = 0.4    # depth of the half-round notch, mid of 0.15 to 0.65
+
+[2016L.land]
+gap = 3.4
+pad_l = 1.5
+pad_w = 4.6
+
+[2016L.terminal]
+D = 0.9    # end terminal length, mid of 0.3 to 1.5
+E = 0.45    # depth of the half-round notch, mid of 0.25 to 0.65
+
+[2920L.land]
+gap = 4.6
+pad_l = 2.0
+pad_w = 5.3
+
+[2920L.terminal]
+D = 1.4    # end terminal length, mid of 0.3 to 2.5
+E = 0.6    # depth of the half-round notch, chosen within 0.25 to 2.0, for looks
