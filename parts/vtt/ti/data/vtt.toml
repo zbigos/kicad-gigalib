@@ -1,0 +1,128 @@
+# TI TPS51200 family. Orderable parts, status and marking: the package addendum at the end of each datasheet.
+#   TPS51200     datasheets/tps51200.pdf     SLUS812E, September 2025
+#   TPS51200-Q1  datasheets/tps51200-q1.pdf  SLUS984C, April 2018
+#   TPS51200A-Q1 datasheets/tps51200a-q1.pdf SLUSD58A, December 2018
+#   TPS51200-EP  datasheets/tps51200-ep.pdf  SLUSA48, June 2016
+
+manufacturer = "Texas Instruments"
+function = "DDR VTT termination regulator"
+# Recommended operating conditions and electrical characteristics, the same in all four
+vin_min = "2.375 V"
+vin_max = "3.5 V"
+vldoin = "1.1 to 3.5 V"
+refin = "0.5 to 1.8 V"
+current_limit = "3 A source, 3.5 A sink (minimum limits)"
+# Pin functions and layout guidelines: the thermal pad (11) connects to GND and PGND
+pins = [
+  [["10"], "VIN", "power_in", "L", 0],
+  [["2"], "VLDOIN", "power_in", "L", 2],
+  [["1"], "REFIN", "input", "L", 4],
+  [["7"], "EN", "input", "L", 6],
+  [["3"], "VO", "power_out", "R", 0],
+  [["5"], "VOSNS", "input", "R", 2],
+  [["6"], "REFOUT", "output", "R", 4],
+  [["9"], "PGOOD", "open_collector", "R", 6],
+  [["4"], "PGND", "power_in", "B", -1],
+  [["8", "11"], "GND", "power_in", "B", 1],
+]
+
+[[parts]]
+mpn = "TPS51200DRCR"
+series = "TPS51200"
+spec = "DDR VTT sink/source"
+description = "Sink and source DDR termination (VTT) regulator, VLDOIN 1.1 to 3.5 V, VTT follows REFIN, DDR to DDR4, VSON-10"
+temperature = "-40 to 85 C (ambient)"
+marking = "1200"
+packing = "Tape and reel, 3000"
+datasheet = "https://www.ti.com/lit/ds/symlink/tps51200.pdf"
+
+[[parts]]
+mpn = "TPS51200DRCRG4"
+series = "TPS51200"
+spec = "DDR VTT sink/source"
+description = "Sink and source DDR termination (VTT) regulator, VLDOIN 1.1 to 3.5 V, VTT follows REFIN, DDR to DDR4, VSON-10"
+temperature = "-40 to 85 C (ambient)"
+marking = "1200"
+packing = "Tape and reel, 3000"
+datasheet = "https://www.ti.com/lit/ds/symlink/tps51200.pdf"
+
+[[parts]]
+mpn = "TPS51200DRCT"
+series = "TPS51200"
+spec = "DDR VTT sink/source"
+description = "Sink and source DDR termination (VTT) regulator, VLDOIN 1.1 to 3.5 V, VTT follows REFIN, DDR to DDR4, VSON-10"
+temperature = "-40 to 85 C (ambient)"
+marking = "1200"
+packing = "Tape and reel, 250"
+datasheet = "https://www.ti.com/lit/ds/symlink/tps51200.pdf"
+
+[[parts]]
+mpn = "TPS51200DRCTG4"
+series = "TPS51200"
+spec = "DDR VTT sink/source"
+description = "Sink and source DDR termination (VTT) regulator, VLDOIN 1.1 to 3.5 V, VTT follows REFIN, DDR to DDR4, VSON-10"
+temperature = "-40 to 85 C (ambient)"
+marking = "1200"
+packing = "Tape and reel, 250"
+datasheet = "https://www.ti.com/lit/ds/symlink/tps51200.pdf"
+
+[[parts]]
+mpn = "TPS51200QDRCRQ1"
+series = "TPS51200-Q1"
+spec = "DDR VTT sink/source auto"
+description = "Sink and source DDR termination (VTT) regulator, VLDOIN 1.1 to 3.5 V, VTT follows REFIN, DDR to DDR4, VSON-10, automotive"
+temperature = "-40 to 125 C (ambient)"
+marking = "PSNQ"
+packing = "Tape and reel, 3000"
+datasheet = "https://www.ti.com/lit/ds/symlink/tps51200-q1.pdf"
+
+[[parts]]
+mpn = "TPS51200AQDRCRQ1"
+series = "TPS51200A-Q1"
+spec = "DDR VTT sink/source auto"
+description = "Sink and source DDR termination (VTT) regulator, VLDOIN 1.1 to 3.5 V, VTT follows REFIN, DDR to DDR4, VSON-10, AEC-Q100 automotive"
+temperature = "-40 to 125 C (ambient)"
+marking = "512AQ"
+packing = "Tape and reel, 3000"
+datasheet = "https://www.ti.com/lit/ds/symlink/tps51200a-q1.pdf"
+
+[[parts]]
+mpn = "TPS51200AQDRCTQ1"
+series = "TPS51200A-Q1"
+spec = "DDR VTT sink/source auto"
+description = "Sink and source DDR termination (VTT) regulator, VLDOIN 1.1 to 3.5 V, VTT follows REFIN, DDR to DDR4, VSON-10, AEC-Q100 automotive"
+temperature = "-40 to 125 C (ambient)"
+marking = "512AQ"
+packing = "Tape and reel, 250"
+datasheet = "https://www.ti.com/lit/ds/symlink/tps51200a-q1.pdf"
+
+[[parts]]
+mpn = "TPS51200MDRCTEP"
+series = "TPS51200-EP"
+spec = "DDR VTT sink/source EP"
+description = "Sink and source DDR termination (VTT) regulator, VLDOIN 1.1 to 3.5 V, VTT follows REFIN, DDR to DDR4, VSON-10, enhanced product"
+temperature = "-55 to 125 C (junction)"
+marking = "1200M"
+packing = "Tape and reel, 250"
+datasheet = "https://www.ti.com/lit/ds/symlink/tps51200-ep.pdf"
+
+[packages.DRC0010J]                     # outline, board layout and stencil: the DRC0010J pages of the datasheets
+name = "VSON-10-3x3_TI_DRC0010J"
+title = "VSON-10 (DRC) 3x3 mm"
+drawing = "DRC0010J 4218878/B"
+land = "TI example board layout"
+style = "nolead"
+body = [3.0, 3.0]
+pins = 10
+pitch = 0.5
+pad = [0.6, 0.24]
+row = [1.4]
+ep = [1.65, 2.4]
+tabs = [[-0.25, -1.45, 0.25, 0.5], [0.25, -1.45, 0.25, 0.5], [-0.25, 1.45, 0.25, 0.5], [0.25, 1.45, 0.25, 0.5]]   # 3.4 over all
+paste = [[0, -0.63, 1.5, 1.06], [0, 0.63, 1.5, 1.06]]
+tab_paste = [[-0.25, -1.53, 0.25, 0.34], [0.25, -1.53, 0.25, 0.34], [-0.25, 1.53, 0.25, 0.34], [0.25, 1.53, 0.25, 0.34]]
+vias = [[0, -0.95], [-0.575, 0], [0.575, 0], [0, 0.95]]
+z = [0.02, 0.9]                         # 0 to 0.05 standoff, 0.8 to 1.0 height
+side = 0.2
+foot = 0.4                              # 0.3 to 0.5
+lead_w = 0.24                           # 0.18 to 0.30

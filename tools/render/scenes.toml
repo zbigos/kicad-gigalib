@@ -706,3 +706,8 @@ rows = [
   ["BM28_Hirose_BM28B0.6-10DS-2-0.35V", "BM28_Hirose_BM28B0.6-10DP-2-0.35V"],
   ["DF40C_Hirose_DF40C-40DS-0.4V", "DF40C_Hirose_DF40C-40DP-0.4V"],
 ]
+
+[vtt]
+gap = 1
+margin = 1
+rows = [["VSON-10-3x3_TI_DRC0010J @ TPS51200DRCR"]]
