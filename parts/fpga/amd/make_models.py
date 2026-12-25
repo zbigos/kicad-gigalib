@@ -17,11 +17,15 @@ import sys
 import tomllib
 from pathlib import Path
 
-from OCP.BRepAlgoAPI import BRepAlgoAPI_Cut
+from OCP.BRepAlgoAPI import BRepAlgoAPI_Cut, BRepAlgoAPI_Fuse
 from OCP.BRepBuilderAPI import BRepBuilderAPI_MakeFace, BRepBuilderAPI_MakePolygon, BRepBuilderAPI_Transform
 from OCP.BRepPrimAPI import BRepPrimAPI_MakeCylinder, BRepPrimAPI_MakePrism
+from OCP.BRepFilletAPI import BRepFilletAPI_MakeFillet
 from OCP.gp import gp_Ax2, gp_Dir, gp_Pnt, gp_Trsf, gp_Vec
+from OCP.TopAbs import TopAbs_EDGE
+from OCP.TopExp import TopExp_Explorer
 from OCP.TopLoc import TopLoc_Location
+from OCP.TopoDS import TopoDS
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[2]))
@@ -79,24 +83,56 @@ def square(side: float, c: float) -> list:
             (side - c, side), (-side + c, side), (-side, side - c), (-side, -side + c)]
 
 
+def rounded_edges(shape, radius: float, pick):
+    """shape with the edges filleted whose bounding box (x0, y0, z0, x1, y1, z1) passes pick."""
+    fillet = BRepFilletAPI_MakeFillet(shape)
+    edges = TopExp_Explorer(shape, TopAbs_EDGE)
+    seen = []
+    while edges.More():
+        edge = TopoDS.Edge_s(edges.Current()) if hasattr(TopoDS, "Edge_s") else TopoDS.Edge(edges.Current())
+        if pick(bbox([edge])) and not any(edge.IsSame(other) for other in seen):
+            fillet.Add(radius, edge)
+            seen.append(edge)
+        edges.Next()
+    fillet.Build()
+    if not fillet.IsDone():
+        raise SystemExit("fillet failed")
+    return fillet.Shape()
+
+
+def stamped_lid(half: float, z0: float, height: float):
+    """A smooth stamped lid: a thin brim and a raised top, round corners and soft edges."""
+    def plate(side: float, low: float, high: float, corner: float):
+        upright = lambda b: b[5] - b[2] > (high - low) / 2
+        return rounded_edges(box(-side, -side, low, side, side, high), corner, upright)
+
+    brim = plate(half, z0, z0 + 0.3 * height, 2.5)
+    raised = plate(half - 1.5, z0, z0 + height, 2.5)
+    lid = BRepAlgoAPI_Fuse(brim, raised).Shape()
+    return rounded_edges(lid, 0.4, lambda b: b[5] - b[2] < 0.01 and b[2] > z0 + 0.1)
+
+
 def capped(name: str, p: dict, dst: Path) -> None:
-    """Substrate with a moulded cap or a lid, chamfered corners, pin 1 mark and gold corner triangle."""
+    """Substrate with a moulded cap (chamfered corners, pin 1 dimple) or a lid, and the gold corner triangle."""
     body, lid = p["body"], p["kind"] == "lid"
     half, z0 = body / 2, p["standoff"]
     z1 = z0 + p["substrate"]
     z2 = z1 + p["top"]
     side = half - 1.0 if lid else round(body * 10 / 23, 2)
     k = body / 23                                                 # the marks grow with the package
-    inset = (1.7 if lid else 2.4) * k                             # further into the lid's corner
+    inset = 2.4 * k
     dimple = (-side + inset, side - inset)                        # pin 1 is at -X, +Y
-    cap = BRepAlgoAPI_Cut(prism(square(side, body * 2.1 / 23), z1, z2),
-                          disc(*dimple, z2 - 0.08, z2 + 0.1, 0.6 * k)).Shape()
     edge = half - 0.25 * k
     triangle = prism([(-edge, edge), (-edge, edge - 1.5 * k), (-edge + 1.5 * k, edge)], z1, z1 + 0.01)
     ball, places = balls(name, p)
-    write([(box(-half, -half, z0, half, half, z1), SUBSTRATE), (cap, LID if lid else MOULD),
-           (disc(*dimple, z2 - 0.08, z2 - 0.07, 0.6 * k), DOT), (triangle, GOLD), (ball, SOLDER)],
-          dst, compact=True, places={4: places})
+    if lid:                                                       # no dimple in a stamped lid
+        top = [(stamped_lid(side, z1, p["top"]), LID)]
+    else:
+        cap = BRepAlgoAPI_Cut(prism(square(side, body * 2.1 / 23), z1, z2),
+                              disc(*dimple, z2 - 0.08, z2 + 0.1, 0.6 * k)).Shape()
+        top = [(cap, MOULD), (disc(*dimple, z2 - 0.08, z2 - 0.07, 0.6 * k), DOT)]
+    shapes = [(box(-half, -half, z0, half, half, z1), SUBSTRATE), *top, (triangle, GOLD), (ball, SOLDER)]
+    write(shapes, dst, compact=True, places={len(shapes) - 1: places})
 
 
 def bare_die(name: str, p: dict, dst: Path) -> None:
