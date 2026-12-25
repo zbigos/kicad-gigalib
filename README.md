@@ -35,7 +35,7 @@ and 3D model filled in.
 | [LDOs](parts/ldo/ti/) | Texas Instruments | TPS7A20, TLV767, TLV1117, LM1117, LM3480; negative: TPS7A30, TPS7A33, TPS723, LM2991 | 225 | 17 |
 | [LEDs](parts/leds/wurth/) | Würth Elektronik | WL-SMCC and WL-SMCW chip LEDs, 7 colours; 0402 to 1206 | 28 | 28 |
 | [MLCC](parts/mlcc/murata/) | Murata | GRM, GRT, GCM, GJM, GQM, GCJ, GRJ; 008004 to 2220 | 22,259 | 290 |
-| [MOSFETs](parts/mosfets/infineon/) | Infineon | OptiMOS, SIPMOS and small signal; P-channel 20 to 250 V, N-channel 15 to 75 V, industrial and automotive; SOT-323 to D2PAK | 442 | 42 |
+| [MOSFETs](parts/mosfets/infineon/) | Infineon | OptiMOS, SIPMOS and small signal; P-channel 20 to 250 V, N-channel 15 to 100 V, industrial and automotive; SOT-323 to D2PAK | 703 | 47 |
 | [MOSFETs](parts/mosfets/nexperia/) | Nexperia | Single and dual, DFN0603 to CCPAK1212; N-channel 12 to 200 V, P-channel 12 to 150 V | 496 | 27 |
 | [Analog multiplexers](parts/mux/ti/) | Texas Instruments | TMUX1109 differential 4:1, 5 V or ±2.5 V, 1.8 Ohm | 1 | 1 |
 | [Op amps](parts/opamp/ti/) | Texas Instruments | OPAx350, OPAx376, TLV900x | 53 | 12 |
