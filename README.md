@@ -49,6 +49,7 @@ and 3D model filled in.
 | [Resistors](parts/resistors/panasonic/) | Panasonic | ERJ thick film: general, precision, anti-sulfur, current sense, wide terminal; 01005 to 2512 | 18,213 | 26 |
 | [Schottky diodes](parts/schottky/nexperia/) | Nexperia | Single, dual and quad Schottky diodes and rectifiers from DSN0603 to CFP15B | 796 | 31 |
 | [DDR3 SDRAM](parts/sdram/micron/) | Micron | MT41K512M8DA-107:P, 4 Gbit DDR3L x8; FBGA-78 | 1 | 1 |
+| [RF shields](parts/shields/laird/) | Laird | BMI-S-201 to 207 two-piece board level shields: frames and covers, 13.7 to 44.4 mm | 15 | 7 |
 | [Spacers](parts/spacers/wurth/) | Wurth Elektronik | WA-SMST and WA-SMSA SMT spacers, through hole and M3 / M4 | 158 | 85 |
 | [Tactile switches](parts/switches/ck/) | C&K | PTS810: SPST-NO, 4.2 x 3.2 x 2.5 mm, J-lead SMT; 1.6 to 6 N | 4 | 1 |
 | [Switching diodes](parts/switching/nexperia/) | Nexperia | Single, dual, triple and quad switching diodes, from DFN1006 to SOT457 | 187 | 23 |
