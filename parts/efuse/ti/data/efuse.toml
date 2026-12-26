@@ -1,0 +1,47 @@
+# TI TPS25921L, datasheet SLVSCE1C (November 2015), package addendum of 10 November 2025 (datasheets/slvsce1c.pdf).
+manufacturer = "Texas Instruments"
+datasheet_url = "https://ti.com/lit/pdf/SLVSCE1"
+
+[[parts]]
+mpn = "TPS25921LD"
+package = "D0008A"
+series = "TPS25921"
+spec = "eFuse 18V 1.6A latch-off"
+description = "eFuse, 4.5 to 18 V, current limit 0.4 to 1.6 A, undervoltage and overvoltage lockout, latches off on thermal fault, SOIC-8"
+function = "eFuse, latch-off"
+vin_min = "4.5 V"                       # p. 4
+vin_max = "18 V"
+iout = "1.6 A"
+current_limit = "0.4 to 1.6 A"
+temperature = "-40 to 125 C (junction)"
+marking = "25921L"
+packing = "TUBE 75"
+# Pin functions, p. 3
+pins = [
+  [["4"], "IN", "power_in", "L", 0],
+  [["3"], "ENUV", "input", "L", 2],
+  [["8"], "OVP", "input", "L", 4],
+  [["5"], "OUT", "power_out", "R", 0],
+  [["6"], "~{FLT}", "open_collector", "R", 2],
+  [["7"], "ILIM", "passive", "R", 4],
+  [["2"], "SS", "passive", "R", 5],
+  [["1"], "GND", "power_in", "B", 0],
+]
+
+[packages.D0008A]                       # outline p. 37, land pattern p. 38
+name = "SOIC-8_TI_D0008A"
+title = "SOIC-8 (D)"
+drawing = "D0008A 4214825/C"
+land = "TI example board layout"
+style = "gullwing"
+body = [3.9, 4.9]
+pins = 8
+pitch = 1.27
+pad = [1.55, 0.6]
+row = [2.7]
+z = [0.18, 1.75]                        # 1.75 max
+foot = 0.84
+lead_w = 0.41
+span = 6.0
+t = 0.19
+lead_z = 0.7

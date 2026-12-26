@@ -70,6 +70,17 @@ The lettering reads with pin 1 at the lower left. It isn't what Infineon prints 
 - KiCad's command-line tool loads and draws every symbol and footprint. That was KiCad 7 with converted copies; the files
   themselves need KiCad 8.
 
+## TO-220: IRLZ44NPBF
+
+`generate_to220.py` and `make_models_to220.py` (`data/to220.toml`) write the logic-level `IRLZ44NPBF` to
+`Infineon_THT` and two footprints to `Infineon_TO-220`, from `datasheets/irlz44npbf.pdf`. Mouser listed 91,923 on a
+stored copy of 2026-11-27.
+
+- `TO-220-3_Vertical` (the symbol's default): standing, with room for a clip-on heatsink (`# CHECK:` the size).
+- `TO-220-3_Horizontal_Cutout_HeatsinkBelow`: lying in a rounded cut-out, metal face down, 5 mm under the underside
+  of a 1.6 mm board. Bend the leads 5.1 mm from the body and put them up through the holes from below. The tab is the
+  drain: insulate it from a shared heatsink.
+
 ## Check before use
 
 - **Rds(on) and Qg at 10 V are missing** on 21 and 44 parts, most of them not rated at 10 V, and Id on 3. Infineon's table

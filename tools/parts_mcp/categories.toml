@@ -463,3 +463,21 @@ params = [
   { name = "Resistance max", field = "Resistance max", unit = "Ohm", rule = "max", weight = 1 },
   { name = "AEC-Q200", field = "AEC-Q200", unit = "text", rule = "info" },
 ]
+
+[rectifier]
+bases = ["D_Rectifier_"]
+package = "Package"
+params = [
+  { name = "Reverse voltage", field = "Vr max", unit = "V", rule = "min", weight = 4, required = true },
+  { name = "Forward current", field = "If(AV) max", unit = "A", rule = "min", weight = 4 },
+  { name = "Recovery time", field = "trr max", unit = "s", rule = "max", weight = 3 },
+  { name = "Package", field = "Package", unit = "text", rule = "same", weight = 3 },
+]
+
+[transformer]
+bases = ["T_"]
+package = "Footprint"
+params = [
+  { name = "Turns ratio", field = "Turns ratio", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Power", field = "Power", unit = "W", rule = "min", weight = 3 },
+]

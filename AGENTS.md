@@ -40,6 +40,7 @@ python parts/reference/ti/generate.py
 python parts/crystals/abracon/generate.py
 python parts/oscillators/abracon/generate.py
 python parts/mosfets/infineon/generate.py
+python parts/mosfets/infineon/generate_to220.py
 python parts/switches/ck/generate.py
 python parts/shields/laird/generate.py
 python parts/connectors/amphenol/generate.py
@@ -53,6 +54,11 @@ python parts/usb/ftdi/generate.py
 python parts/buck/diodes/generate.py
 python parts/buck/vishay/generate.py
 python parts/eeprom/microchip/generate.py
+python parts/transformers/coilcraft/generate.py
+python parts/efuse/ti/generate.py
+python parts/resistors/vishay/generate.py
+python parts/film/tdk/generate.py
+python parts/rectifiers/vishay/generate.py
 python parts/<type>/<vendor>/make_models.py [--force]
 python tools/check_footprints.py [path/to/lib.pretty]
 python tools/make_db.py

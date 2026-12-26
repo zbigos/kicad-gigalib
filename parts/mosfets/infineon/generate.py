@@ -370,7 +370,7 @@ def main() -> None:
         raise SystemExit("a part number is listed twice")
     folder = HERE / "symbols"
     folder.mkdir(exist_ok=True)
-    for old in folder.glob("*.kicad_sym"):
+    for old in folder.glob(f"{LIB}_*.kicad_sym"):     # Infineon_THT is generate_to220.py's
         old.unlink()
     for lib in sorted({library(r) for r in parts}):
         bases, derived = {}, []

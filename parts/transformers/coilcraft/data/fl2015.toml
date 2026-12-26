@@ -1,0 +1,30 @@
+# Coilcraft FL series, document 293, revised 09/13/11 (datasheets/fl.pdf).
+[part]                                   # table and schematic A, p. 1
+mpn = "FL2015-7L"
+datasheet_url = "https://www.coilcraft.com/pdfs/fl.pdf"
+description = "CCFL transformer for Royer converters, 1:67, feedback 1:0.19, 6 W, 50 uH primary, secondary isolated, SMT package 1"
+spec = "CCFL 1:67 6W"
+keywords = "transformer CCFL royer high voltage Coilcraft FL2015"
+
+[part.fields]
+Manufacturer = "Coilcraft"
+MPN = "FL2015-7L"
+"Turns ratio" = "1:67"
+"Feedback ratio" = "1:0.19"
+Power = "6 W"
+Inductance = "50 uH"
+"Secondary current max" = "11 mA"
+"Secondary voltage" = "1600 Vrms, 2000 V at start-up"
+Isolation = "1500 Vrms"
+"DCR max" = "0.16 Ohm pri, 176 Ohm sec"
+"Operating temperature" = "-40 to 85 C"
+Package = "FL package 1"
+Pinout = "1:PRI 2:FB 3:PRI_CT 4:FB 5:PRI 6:NC 7:NC 8:SEC 9:SEC 10:NC"
+Ordering = "FL2015-7LD (13 in. reel code)"
+
+[package]                                # p. 2
+name = "Transformer_Coilcraft_FL_Package1"
+body = [21.1, 15.49]                     # x: CHECK: scaled from the drawing, only the 24.51 max over the leads is given
+pad = [1.905, 1.27]                      # (24.77 - 20.96) / 2 long, 1.27 wide
+pad_x = 11.4325                          # (24.77 + 20.96) / 4
+pitch = 2.5                              # CHECK: dimensioned once; taken as equal for all positions
