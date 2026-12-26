@@ -21,11 +21,11 @@ and 3D model filled in.
 | [SFP+ cages](parts/connectors/te/) | TE Connectivity | Press-fit with EMI springs; 1x1, 1x2, 1x4 | 3 | 3 |
 | [Crystals](parts/crystals/abracon/) | Abracon | ABM8, ABM81, ABM82 (3.2 x 2.5 mm) and ABM10 (2.5 x 2.0 mm); 12 to 114.285 MHz | 258 | 5 |
 | [EEPROM](parts/eeprom/microchip/) | Microchip | 93AA56, 93LC56 and 93C56, 2 kbit Microwire; 7 packages | 180 | 7 |
-| [eFuse](parts/efuse/ti/) | Texas Instruments | TPS25921L, 4.5 to 18 V, 0.4 to 1.6 A, latch-off | 1 | 1 |
+| [eFuse](parts/efuse/ti/) | Texas Instruments | TPS25921A and L, 4.5 to 18 V, 0.4 to 1.6 A | 4 | 1 |
 | [Can capacitors](parts/electrolytic/panasonic/) | Panasonic | Aluminium FK, FN, TG and polymer hybrid Z series, incl. anti-vibration; 4 to 18 mm | 1,176 | 31 |
 | [ESD protection diodes](parts/esd/nexperia/) | Nexperia | Two-pin parts from DSN0402 to SOD323, leadless arrays up to DFN2510, and SOT23 to SOT666 arrays | 590 | 53 |
 | [Ferrite beads](parts/ferrites/murata/) | Murata | High-current BLM15PX, BLM18S, BLM21S, BLM31K/S, BLM41PG, BLE32P/S; 12 to 1000 Ohm, up to 20 A; 0402 to 1806 | 140 | 10 |
-| [Film capacitors](parts/film/tdk/) | TDK | B32652 4.7 nF 2 kV polypropylene, 15 mm | 1 | 1 |
+| [Film capacitors](parts/film/tdk/) | TDK | B32652 polypropylene, 1 nF to 1 uF, 250 V to 2 kV | 118 | 6 |
 | [SPI NOR flash](parts/flash/gigadevice/) | GigaDevice | GD25Q..E (3.3 V) and GD25LQ..E (1.8 V); 16 to 128 Mbit, 8-pin | 106 | 9 |
 | [SPI NOR flash](parts/flash/issi/) | ISSI | IS25LP (3 V) and IS25WP (1.8 V); 16 to 128 Mbit, 8-pin | 80 | 9 |
 | [SPI NOR flash](parts/flash/macronix/) | Macronix | MX25L (3 V) and MX25U (1.8 V); 16 to 128 Mbit, 8-pin | 40 | 10 |
@@ -47,17 +47,17 @@ and 3D model filled in.
 | [Op amps](parts/opamp/ti/) | Texas Instruments | OPAx350, OPAx376, TLV900x | 53 | 12 |
 | [Oscillators](parts/oscillators/abracon/) | Abracon | CMOS: ASE, ASD, MEMS ASDMB, ASEMB, ASFLMB; ClearClock LVPECL / LVDS / HCSL: AK1B to AX7; 1.544 to 712.52 MHz | 663 | 13 |
 | [Polymer capacitors](parts/polymer/panasonic/) | Panasonic | POSCAP (tantalum) and SP-Cap (aluminium), 2- and 3-terminal | 426 | 20 |
-| [Rectifiers](parts/rectifiers/vishay/) | Vishay | US1M, 1000 V 1 A 75 ns, SMA | 1 | 1 |
+| [Rectifiers](parts/rectifiers/vishay/) | Vishay | US1A to US1M, 50 to 1000 V 1 A ultrafast, SMA | 7 | 1 |
 | [Voltage references](parts/reference/ti/) | Texas Instruments | REF30, REF34, REF50 | 100 | 4 |
 | [Resistors](parts/resistors/panasonic/) | Panasonic | ERJ thick film: general, precision, anti-sulfur, current sense, wide terminal; 01005 to 2512 | 18,213 | 26 |
-| [High voltage resistors](parts/resistors/vishay/) | Vishay | CRHV 100M 2512, HVR37 100k, VR37 330k, 3 to 3.5 kV | 3 | 2 |
+| [High voltage resistors](parts/resistors/vishay/) | Vishay | VR37, HVR37 and CRHV, 100k to 47G, 1.5 to 3.5 kV | 1,336 | 6 |
 | [Schottky diodes](parts/schottky/nexperia/) | Nexperia | Single, dual and quad Schottky diodes and rectifiers from DSN0603 to CFP15B | 796 | 31 |
 | [DDR3 SDRAM](parts/sdram/micron/) | Micron | MT41K512M8DA-107:P, 4 Gbit DDR3L x8; FBGA-78 | 1 | 1 |
 | [RF shields](parts/shields/laird/) | Laird | BMI-S-201 to 207 two-piece board level shields: frames and covers, 13.7 to 44.4 mm | 15 | 7 |
 | [Spacers](parts/spacers/wurth/) | Wurth Elektronik | WA-SMST and WA-SMSA SMT spacers, through hole and M3 / M4 | 158 | 85 |
 | [Tactile switches](parts/switches/ck/) | C&K | PTS810: SPST-NO, 4.2 x 3.2 x 2.5 mm, J-lead SMT; 1.6 to 6 N | 4 | 1 |
 | [Switching diodes](parts/switching/nexperia/) | Nexperia | Single, dual, triple and quad switching diodes, from DFN1006 to SOT457 | 187 | 23 |
-| [Transformers](parts/transformers/coilcraft/) | Coilcraft | FL2015-7L CCFL inverter transformer, 1:67, 6 W | 1 | 1 |
+| [Transformers](parts/transformers/coilcraft/) | Coilcraft | FL2015 CCFL inverter transformers, 1:50 to 1:125 | 10 | 1 |
 | [TVS diodes](parts/tvs/nexperia/) | Nexperia | SMA, SMB, SMC and CFP from 3.3 to 220 V standoff, plus small DFN and DSN parts | 935 | 17 |
 | [USB bridge](parts/usb/ftdi/) | FTDI | FT232H, USB 2.0 Hi-Speed to FIFO, UART, JTAG; LQFP-48, VQFN-48 | 4 | 2 |
 | [USB PD controller](parts/usb/ti/) | Texas Instruments | TPS25730S, sink up to 20 V 5 A set by resistors | 1 | 1 |
