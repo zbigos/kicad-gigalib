@@ -1,29 +1,24 @@
 # TDK (EPCOS) B32651 to B32656, December 2012 (datasheets/b3265x.pdf).
-[part]                                   # ordering code and size p. 11, K = 10 %, 000 = untaped
-mpn = "B32652A2472K000"
+# The parts are in b32652.csv: the ordering tables of pages 9 to 11 (lead spacing 15 mm).
 datasheet_url = "https://www.farnell.com/datasheets/1884925.pdf"
-description = "Metallized polypropylene film capacitor, 4.7 nF 10 %, 2000 V DC / 700 V AC, 15 mm lead spacing"
-spec = "4.7nF 2kV PP"
-keywords = "capacitor film MKP polypropylene high voltage TDK EPCOS B32652"
+temperature = "-55 to 110 C"
 
-[part.fields]
-Manufacturer = "TDK"
-MPN = "B32652A2472K000"
-Capacitance = "4.7nF"
-Tolerance = "10%"
-Voltage = "2000 V"
-"AC voltage" = "700 V"
-Dielectric = "PP"
-Size = "18 x 9 x 17.5 mm"
-"dV/dt max" = "8000 V/us"                # p. 20
-"Operating temperature" = "-55 to 110 C"
-Series = "B32652"
+[tolerances]                             # ordering code letter, p. 9
+K = "10%"
+J = "5%"
 
-[package]                                # p. 2 and 11
-name = "C_Film_TDK_B32652_L18.0mm_W9.0mm_P15.00mm"
+[dvdt]                                   # p. 20, 15 mm lead spacing, V/us, keyed "V DC / V AC"
+"250/160" = 200
+"400/200" = 300
+"630/250" = 400
+"1000/250" = 975
+"1250/500" = 1850
+"1600/500" = 4500
+"1600/700" = 5200
+"2000/700" = 8000
+
+[package]                                # p. 2 and 9; one footprint per box width
 length = 18.0                            # max
-width = 9.0
-height = 17.5
 pitch = 15.0
 lead_d = 0.8
 drill = 1.2

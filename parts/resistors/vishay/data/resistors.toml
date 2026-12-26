@@ -1,67 +1,67 @@
 # VR37: Vishay document 28907, 03-Jun-2025 (datasheets/vr25vr37vr68.pdf).
 # HVR37: document 30260, 14-Apr-2023 (datasheets/hvr2537.pdf).
 # CRHV: document 68002, 12-Nov-2024 (datasheets/crhv.pdf).
+# There is no part list: generate.py builds every value of the E-series inside each range.
 
-[[parts]]                                # VR37 ordering code p. 2, ratings p. 1
-mpn = "VR37000003303JA100"
-base = "R_Vishay_VR37"
-package = "axial"
+[series.VR37]                            # ranges and ordering code p. 2, ratings p. 1
 datasheet_url = "https://www.vishay.com/docs/28907/vr25vr37vr68.pdf"
-description = "High voltage metal glaze leaded resistor, 330k 5 %, 0.5 W, 3500 V, axial"
-spec = "330k 5% 3.5kV"
-keywords = "resistor high voltage axial THT Vishay VR37"
-[parts.fields]
-Manufacturer = "Vishay"
-MPN = "VR37000003303JA100"
-Resistance = "330k"
-Tolerance = "5%"
-Power = "0.5 W"
-Voltage = "3500 V"
-TCR = "200 ppm/K"
-Case = "0309 axial"
-"Operating temperature" = "-55 to 155 C"
-Series = "VR37"
+kind = "High voltage metal glaze leaded resistor"
+volts = "3500 V"
+packaging = "A1"                         # ammo box of 1000
+ranges = [
+  { tol = "1%", code = "F", e = ["E24", "E96"], min = 100e3, max = 33e6 },
+  { tol = "5%", code = "J", e = ["E24"], min = 100e3, max = 33e6 },
+]
 
-[[parts]]                                # HVR37 ordering code p. 2, ratings p. 1
-mpn = "HVR3700001003FR500"
-base = "R_Vishay_HVR37"
-package = "axial"
+[series.HVR37]                           # ranges p. 1, ordering code p. 2
 datasheet_url = "https://www.vishay.com/docs/30260/hvr2537.pdf"
-description = "High voltage metal film leaded resistor, 100k 1 %, 0.5 W, 3500 V DC, axial"
-spec = "100k 1% 3.5kV"
-keywords = "resistor high voltage axial THT Vishay HVR37"
-[parts.fields]
-Manufacturer = "Vishay"
-MPN = "HVR3700001003FR500"
-Resistance = "100k"
-Tolerance = "1%"
-Power = "0.5 W"
-Voltage = "3500 V"
-TCR = "200 ppm/K"
-Case = "0411 axial"
-"Operating temperature" = "-55 to 155 C"
-Series = "HVR37"
+kind = "High voltage metal film leaded resistor"
+volts = "3500 V"
+packaging = "R5"                         # reel of 5000
+ranges = [
+  { tol = "1%", code = "F", e = ["E24", "E96"], min = 100e3, max = 10e6 },
+  { tol = "5%", code = "J", e = ["E24"], min = 100e3, max = 10e6 },
+]
 
-[[parts]]                                # CRHV ordering code p. 2, ratings p. 1
-mpn = "CRHV2512AF100MFKE5"
-base = "R_Vishay_CRHV"
-package = "chip"
+# CRHV is made to any value: the table on p. 1 gives the ranges per tolerance. 1 % stops at 1G,
+# 5 % goes to the top of each size. K = 100 ppm/K (CHECK: p. 1 note 4, "not for all values").
+[series.CRHV]
 datasheet_url = "https://www.vishay.com/docs/68002/crhv.pdf"
-description = "High voltage thick film chip resistor, 100M 1 %, 1 W, 3000 V, 2512"
-spec = "100M 1% 3kV"
-keywords = "resistor high voltage chip SMD Vishay CRHV 2512"
-[parts.fields]
-Manufacturer = "Vishay"
-MPN = "CRHV2512AF100MFKE5"
-Resistance = "100M"
-Tolerance = "1%"
-Power = "1 W"
-Voltage = "3000 V"
-TCR = "100 ppm/K"
-Case = "2512"
-"Operating temperature" = "-55 to 155 C"
-Series = "CRHV"
-Packing = "T/R 500"
+
+[chips.1206]
+body = [3.18, 1.60]
+power = 0.3
+volts = 1500
+min = 2000000
+max = 8000000000
+
+[chips.1210]
+body = [3.18, 2.54]
+power = 0.45
+volts = 1750
+min = 4000000
+max = 10000000000
+
+[chips.2010]
+body = [5.08, 2.54]
+power = 0.5
+volts = 2000
+min = 6000000
+max = 35000000000
+
+[chips.2510]
+body = [6.35, 2.54]
+power = 0.6
+volts = 2500
+min = 10000000
+max = 40000000000
+
+[chips.2512]
+body = [6.35, 3.20]
+power = 1.0
+volts = 3000
+min = 10000000
+max = 50000000000
 
 [packages.axial]                         # VR37 p. 8 and HVR37 p. 5: D 4 max, L2 12 max, lead 0.7
 name = "R_Axial_Vishay_0309_P15.24mm"
@@ -73,10 +73,8 @@ pitch = 15.24
 drill = 1.0
 pad = 2.0
 
-[packages.chip]                          # CRHV p. 3
-name = "R_2512_Vishay_CRHV"
-body = [6.35, 3.20]
+[chip]                                   # p. 3, the same for every size
 height = 0.635
 terminal = 0.635                         # max
-pad = [1.5, 3.4]                         # CHECK: Vishay gives no land pattern
-gap = 5.1                                # body length less two longest terminals
+pad_length = 1.5                         # CHECK: Vishay gives no land pattern
+pad_extra = 0.2                          # CHECK: pad width over body width

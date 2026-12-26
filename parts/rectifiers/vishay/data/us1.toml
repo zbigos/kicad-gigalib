@@ -1,27 +1,48 @@
 # Vishay US1A to US1M, document 88768, revision 12-Aug-2022 (datasheets/us1.pdf).
-[part]                                   # ratings p. 1 and 2
-mpn = "US1M-E3/61T"
+# Ratings p. 1 and 2. One part per voltage: commercial grade, E3 finish, 7 in. reel (code 61T, p. 3).
 datasheet_url = "https://www.vishay.com/en/product/88768"
-description = "Ultrafast rectifier, 1000 V, 1 A, 75 ns, SMA"
-spec = "1000V 1A 75ns"
-keywords = "diode rectifier ultrafast SMA Vishay US1M"
 
-[part.fields]
-Manufacturer = "Vishay"
-MPN = "US1M-E3/61T"
-Configuration = "Single"
-"Vr max" = "1000 V"
-"If(AV) max" = "1 A"
-"Ifsm max" = "30 A"
-"Vf max" = "1.7 V"
-"Ir max" = "10 uA"
-"trr max" = "75 ns"
-Package = "SMA (DO-214AC)"
-Pinout = "1:K 2:A"
-"Operating temperature" = "-55 to 150 C"
-Marking = "UM"
-Packing = "7 in. reel 1800"
-Series = "US1"
+[[parts]]
+letter = "A"
+vr = 50
+vf = 1.0
+trr = 50
+
+[[parts]]
+letter = "B"
+vr = 100
+vf = 1.0
+trr = 50
+
+[[parts]]
+letter = "D"
+vr = 200
+vf = 1.0
+trr = 50
+
+[[parts]]
+letter = "G"
+vr = 400
+vf = 1.0
+trr = 50
+
+[[parts]]
+letter = "J"
+vr = 600
+vf = 1.7
+trr = 75
+
+[[parts]]
+letter = "K"
+vr = 800
+vf = 1.7
+trr = 75
+
+[[parts]]
+letter = "M"
+vr = 1000
+vf = 1.7
+trr = 75
 
 [package]                                # p. 4, middle of min and max
 name = "D_SMA_Vishay_DO-214AC"

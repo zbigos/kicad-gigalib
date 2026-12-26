@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Generate the symbol and footprint of TDK's B32652 film capacitor from data/b32652.toml."""
+"""Generate the symbols and footprints of TDK's B32652 film capacitors from data/b32652.{toml,csv}."""
+import csv
 import sys
 import tomllib
 from pathlib import Path
@@ -9,12 +10,19 @@ sys.path.insert(0, str(HERE.parents[2]))
 from common import ic, kicad as g, simple  # noqa: E402
 from common.sfp import _pin  # noqa: E402
 
-LIB, FPLIB = "TDK_Film_Capacitor", "TDK_Film_Capacitor_Packages"
+LIB, FPLIB, BASE = "TDK_Film_Capacitor", "TDK_Film_Capacitor_Packages", "C_Film_TDK_B32652"
 
 
 def load() -> dict:
-    """The part and package tables."""
-    return tomllib.loads((HERE / "data" / "b32652.toml").read_text(encoding="utf-8"))
+    """The series data, the rows of the ordering table and one package per box width."""
+    d = tomllib.loads((HERE / "data" / "b32652.toml").read_text(encoding="utf-8"))
+    with open(HERE / "data" / "b32652.csv", encoding="utf-8", newline="") as f:
+        d["rows"] = list(csv.DictReader(f))
+    sizes = sorted({(float(r["width"]), float(r["height"])) for r in d["rows"]})
+    d["packages"] = {w: dict(d["package"], width=w, height=h,
+                             name=f"C_Film_TDK_B32652_L18.0mm_W{w:.1f}mm_P15.00mm") for w, h in sizes}
+    assert len(d["packages"]) == len(sizes), "one width has two heights"
+    return d
 
 
 def footprint(p: dict) -> None:
@@ -41,14 +49,39 @@ def drawing() -> str:
     return plate.format(0.762) + plate.format(-0.762) + pins.replace("(length 2.54)", "(length 3.048)")
 
 
+def part(d: dict, row: dict, tol: str) -> dict:
+    """The fields of one orderable part: a table row in one tolerance, untaped (packaging code 000)."""
+    mpn = f"{row['code']}{tol}000"
+    pct, vdc, vac = d["tolerances"][tol], int(row["v_dc"]), int(row["v_ac"])
+    nf = f"{float(row['cap_nf']):g}"
+    cap = f"{nf}nF" if float(nf) < 1000 else f"{float(nf) / 1000:g}uF"
+    volts = f"{vdc / 1000:g}kV" if vdc >= 1000 else f"{vdc}V"
+    fields = {"Manufacturer": "TDK", "MPN": mpn, "Capacitance": cap, "Tolerance": pct, "Voltage": f"{vdc} V",
+              "AC voltage": f"{vac} V", "Dielectric": "PP",
+              "Size": f"18 x {float(row['width']):g} x {float(row['height']):g} mm",
+              "dV/dt max": f"{d['dvdt'][f'{vdc}/{vac}']} V/us", "Operating temperature": d["temperature"],
+              "Series": "B32652"}
+    return {"mpn": mpn, "datasheet_url": d["datasheet_url"], "spec": f"{cap} {volts} PP", "fields": fields,
+            "description": f"Metallized polypropylene film capacitor, {cap} {pct}, {vdc} V DC / {vac} V AC, "
+                           "15 mm lead spacing",
+            "keywords": "capacitor film MKP polypropylene high voltage TDK EPCOS B32652"}
+
+
 def main() -> None:
-    """Write the library and the footprint."""
+    """Write the library and the footprints."""
     d = load()
-    footprint(d["package"])
-    out = simple.symbols("C_Film_TDK_B32652", "C", d["part"], f"{FPLIB}:{d['package']['name']}", drawing(),
-                         (2.54, 2.54), "\t\t(pin_numbers hide)\n\t\t(pin_names (offset 0.254))\n")
+    for p in d["packages"].values():
+        footprint(p)
+    at = (2.54, 2.54)
+    out = simple.base_symbol(BASE, "C", drawing(), at, "\t\t(pin_numbers hide)\n\t\t(pin_names (offset 0.254))\n")
+    count = 0
+    for row in d["rows"]:
+        fp = f"{FPLIB}:{d['packages'][float(row['width'])]['name']}"
+        for tol in d["tolerances"]:
+            out += simple.part_symbol(BASE, "C", part(d, row, tol), fp, at)
+            count += 1
     ic.write_library(HERE / "symbols" / f"{LIB}.kicad_sym", out)
-    print("1 part, 1 footprint")
+    print(f"{count} parts, {len(d['packages'])} footprints")
 
 
 if __name__ == "__main__":

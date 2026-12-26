@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the symbol and footprint of Coilcraft's FL2015-7L CCFL transformer from data/fl2015.toml."""
+"""Generate the symbols and footprint of Coilcraft's FL2015 CCFL transformers from data/fl2015.toml."""
 import sys
 import tomllib
 from pathlib import Path
@@ -42,25 +42,34 @@ def wire(*pts: tuple[float, float]) -> str:
     return f"\t\t\t(polyline (pts {xy})\n\t\t\t\t(stroke (width 0.254) (type default)) (fill (type none)))\n"
 
 
-def drawing() -> str:
-    """Schematic A: primary 1-3-5 and feedback 2-4 on the left, secondary 8-9 on the right."""
+def drawing(schematic: str) -> str:
+    """Primary 1-3-5 and feedback 2-4 on the left, secondary on the right.
+
+    Schematic A: secondary 8-9. Schematic B: the top of the secondary is joined to pin 3 inside, 9 comes out.
+    """
     art = winding(-2.54, 10.16, 5.08, 1) + winding(-2.54, 5.08, 0, 1) + winding(-2.54, -5.08, -10.16, 1)
     art += winding(2.54, 10.16, -10.16, -1)
     art += wire((-0.508, 10.16), (-0.508, -10.16)) + wire((0.508, 10.16), (0.508, -10.16))
     art += wire((-2.54, 10.16), (-5.08, 10.16)) + wire((-2.54, 5.08), (-5.08, 5.08)) + wire((-2.54, 0), (-5.08, 0))
     art += wire((-2.54, -5.08), (-5.08, -5.08)) + wire((-2.54, -10.16), (-5.08, -10.16))
-    art += wire((2.54, 10.16), (5.08, 10.16)) + wire((2.54, -10.16), (5.08, -10.16))
+    art += wire((2.54, -10.16), (5.08, -10.16))
+    if schematic == "A":
+        art += wire((2.54, 10.16), (5.08, 10.16))
+    else:
+        art += wire((2.54, 10.16), (2.54, 12.7), (-4.064, 12.7), (-4.064, 5.08))
     left = [("1", "PRI", 10.16), ("3", "CT", 5.08), ("5", "PRI", 0), ("2", "FB", -5.08), ("4", "FB", -10.16)]
     art += "".join(_pin("passive", -7.62, y, 0, name, num) for num, name, y in left)
-    art += "".join(_pin("passive", 7.62, y, 180, "SEC", num) for num, y in (("8", 10.16), ("9", -10.16)))
-    art += "".join(_pin("no_connect", 0, -12.7, 90, "NC", num, True) for num in ("6", "7", "10"))
+    sec = (("8", 10.16), ("9", -10.16)) if schematic == "A" else (("9", -10.16),)
+    art += "".join(_pin("passive", 7.62, y, 180, "SEC", num) for num, y in sec)
+    nc = ("6", "7", "10") if schematic == "A" else ("6", "7", "8", "10")
+    art += "".join(_pin("no_connect", 0, -12.7, 90, "NC", num, True) for num in nc)
     for text, x, y in (("PRI", -5.08, 2.54), ("FB", -5.08, -7.62), ("SEC", 5.08, 0)):
         art += (f"\t\t\t(text {g.q(text)} (at {g.f(x)} {g.f(y)} 0)\n"
                 "\t\t\t\t(effects (font (size 1.27 1.27))))\n")
     return art
 
 
-def footprint(part: dict, p: dict) -> None:
+def footprint(p: dict) -> None:
     """Land pattern of p. 2, silkscreen round the body, pin-1 mark right of pad 1."""
     name = p["name"]
     g.uid_scope(name)
@@ -78,7 +87,7 @@ def footprint(part: dict, p: dict) -> None:
     edge = p["pad_x"] + w / 2
     crt = simple.courtyard([(-bx, -by, bx, by), (-edge, -6.25 - h / 2, edge, 6.25 + h / 2)])
     text = "".join(simple.smd_pad(n, x, y, w, h) for n, x, y in pads(p))
-    simple.footprint(HERE, FPLIB, name, f"Coilcraft FL series package 1, recommended land pattern, {part['mpn']}",
+    simple.footprint(HERE, FPLIB, name, f"Coilcraft FL series package 1, recommended land pattern, FL2015",
                      "smd", fab + silk + crt, text, (0, -by - 1.2), by + 1.2)
 
 
@@ -91,16 +100,39 @@ def solder(name: str) -> None:
     g.write_solder_manifest(HERE / "data" / "generated" / "solder.json", [name])
 
 
+def part(d: dict, r: dict) -> dict:
+    """The symbol fields of one row of the table."""
+    n, b = r["mpn"], r["schematic"] == "B"
+    ratio, fb = f"1:{r['ratio']}", f"1:{r['fb']}"
+    isolation = "none pri to sec (joined at pin 3)" if b else "1500 Vrms"
+    pinout = "1:PRI 2:FB 3:PRI_CT+SEC 4:FB 5:PRI 6:NC 7:NC 8:NC 9:SEC 10:NC" if b else \
+        "1:PRI 2:FB 3:PRI_CT 4:FB 5:PRI 6:NC 7:NC 8:SEC 9:SEC 10:NC"
+    fields = {"Manufacturer": "Coilcraft", "MPN": n, "Turns ratio": ratio, "Feedback ratio": fb,
+              "Power": f"{r['power']} W", "Inductance": f"{r['inductance']} uH",
+              "Secondary current max": f"{r['isec']} mA", "Primary voltage max":
+              f"{r['vrms_pri']} Vrms, {r['vinst_pri']} V at start-up",
+              "Secondary voltage": "1600 Vrms, 2000 V at start-up", "Isolation": isolation,
+              "DCR max": f"{r['dcr_pri']} Ohm pri, {r['dcr_sec']} Ohm sec", "Operating temperature": "-40 to 85 C",
+              "Package": "FL package 1", "Pinout": pinout, "Ordering": f"{n}D (13 in. reel code)"}
+    secondary = "secondary joined to primary" if b else "secondary isolated"
+    return {"mpn": n, "datasheet_url": d["datasheet_url"], "spec": f"CCFL {ratio} {r['power']}W", "fields": fields,
+            "description": f"CCFL transformer for Royer converters, {ratio}, feedback {fb}, {r['power']} W, "
+                           f"{r['inductance']} uH primary, {secondary}, SMT package 1",
+            "keywords": "transformer CCFL royer high voltage Coilcraft FL2015"}
+
+
 def main() -> None:
     """Write the library and the footprint."""
     d = load()
-    footprint(d["part"], d["package"])
+    footprint(d["package"])
     solder(d["package"]["name"])
-    body = drawing()
-    out = simple.symbols("T_Coilcraft_FL2015_A", "T", d["part"], f"{FPLIB}:{d['package']['name']}", body, (-5.08, 19.05),
-                         "\t\t(pin_names (offset 0.508) hide)\n")
+    at, flags = (-5.08, 19.05), "\t\t(pin_names (offset 0.508) hide)\n"
+    out = "".join(simple.base_symbol(f"T_Coilcraft_FL2015_{s}", "T", drawing(s), at, flags) for s in "AB")
+    for r in d["parts"]:
+        out += simple.part_symbol(f"T_Coilcraft_FL2015_{r['schematic']}", "T", part(d, r),
+                                  f"{FPLIB}:{d['package']['name']}", at)
     ic.write_library(HERE / "symbols" / f"{LIB}.kicad_sym", out)
-    print("1 part, 1 footprint")
+    print(f"{len(d['parts'])} parts, 1 footprint")
 
 
 if __name__ == "__main__":

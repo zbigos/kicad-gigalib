@@ -16,7 +16,12 @@ def field(key: str, value: str, x: float, y: float) -> str:
 
 def symbols(base: str, ref: str, part: dict, footprint: str, body: str, at: tuple[float, float],
             flags: str = "") -> str:
-    """The base symbol (drawing and pins in body) and the part symbol extending it. at: place of the reference."""
+    """The base symbol and the one part symbol extending it."""
+    return base_symbol(base, ref, body, at, flags) + part_symbol(base, ref, part, footprint, at)
+
+
+def base_symbol(base: str, ref: str, body: str, at: tuple[float, float], flags: str = "") -> str:
+    """The base symbol: drawing and pins in body. at: place of the reference."""
     x, y = at
     P = g.symbol_property
     g.uid_scope(base)
@@ -24,6 +29,13 @@ def symbols(base: str, ref: str, part: dict, footprint: str, body: str, at: tupl
             + field("Reference", ref, x, y) + field("Value", base, x, y - 2.54) + P("Footprint", "", 0, 0)
             + P("Datasheet", "~", 0, 0) + P("Description", "", 0, 0) + field("Spec", "", x, y - 5.08)
             + f"\t\t(symbol {g.q(base + '_1_1')}\n{body}\t\t)\n\t)\n")
+    return head
+
+
+def part_symbol(base: str, ref: str, part: dict, footprint: str, at: tuple[float, float]) -> str:
+    """The symbol of one orderable part, extending base."""
+    x, y = at
+    P = g.symbol_property
     mpn = part["mpn"]
     g.uid_scope(mpn)
     child = (f"\t(symbol {g.q(mpn)}\n\t\t(extends {g.q(base)})\n" + field("Reference", ref, x, y)
@@ -32,7 +44,7 @@ def symbols(base: str, ref: str, part: dict, footprint: str, body: str, at: tupl
              + field("Spec", part["spec"], x, y - 5.08)
              + "".join(P(k, v, 0, 0) for k, v in part["fields"].items())
              + P("ki_keywords", part["keywords"], 0, 0) + "\t)\n")
-    return head + child
+    return child
 
 
 def box_lines(x0: float, y0: float, x1: float, y1: float, layer: str, width: float) -> str:

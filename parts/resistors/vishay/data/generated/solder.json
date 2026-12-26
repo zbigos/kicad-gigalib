@@ -1,4 +1,100 @@
 {
+ "R_1206_Vishay_CRHV": {
+  "lib": "Vishay_HV_Resistor_Packages.3dshapes",
+  "pads": [
+   [
+    -1.7,
+    0.0,
+    1.5,
+    1.8
+   ],
+   [
+    1.7,
+    0.0,
+    1.5,
+    1.8
+   ]
+  ],
+  "body": [
+   -1.59,
+   -0.8,
+   1.59,
+   0.8
+  ],
+  "h": 0.3
+ },
+ "R_1210_Vishay_CRHV": {
+  "lib": "Vishay_HV_Resistor_Packages.3dshapes",
+  "pads": [
+   [
+    -1.7,
+    0.0,
+    1.5,
+    2.74
+   ],
+   [
+    1.7,
+    0.0,
+    1.5,
+    2.74
+   ]
+  ],
+  "body": [
+   -1.59,
+   -1.27,
+   1.59,
+   1.27
+  ],
+  "h": 0.3
+ },
+ "R_2010_Vishay_CRHV": {
+  "lib": "Vishay_HV_Resistor_Packages.3dshapes",
+  "pads": [
+   [
+    -2.65,
+    0.0,
+    1.5,
+    2.74
+   ],
+   [
+    2.65,
+    0.0,
+    1.5,
+    2.74
+   ]
+  ],
+  "body": [
+   -2.54,
+   -1.27,
+   2.54,
+   1.27
+  ],
+  "h": 0.3
+ },
+ "R_2510_Vishay_CRHV": {
+  "lib": "Vishay_HV_Resistor_Packages.3dshapes",
+  "pads": [
+   [
+    -3.3,
+    0.0,
+    1.5,
+    2.74
+   ],
+   [
+    3.3,
+    0.0,
+    1.5,
+    2.74
+   ]
+  ],
+  "body": [
+   -3.175,
+   -1.27,
+   3.175,
+   1.27
+  ],
+  "h": 0.3
+ },
  "R_2512_Vishay_CRHV": {
   "lib": "Vishay_HV_Resistor_Packages.3dshapes",
   "pads": [

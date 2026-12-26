@@ -100,9 +100,9 @@
 				(stroke (width 0.254) (type default)) (fill (type none)))
 			(polyline (pts (xy -2.54 -10.16) (xy -5.08 -10.16))
 				(stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy 2.54 10.16) (xy 5.08 10.16))
-				(stroke (width 0.254) (type default)) (fill (type none)))
 			(polyline (pts (xy 2.54 -10.16) (xy 5.08 -10.16))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 2.54 10.16) (xy 5.08 10.16))
 				(stroke (width 0.254) (type default)) (fill (type none)))
 			(pin passive line (at -7.62 10.16 0) (length 2.54)
 				(name "PRI" (effects (font (size 1.27 1.27))))
@@ -140,6 +140,692 @@
 				(effects (font (size 1.27 1.27))))
 			(text "SEC" (at 5.08 0 0)
 				(effects (font (size 1.27 1.27))))
+		)
+	)
+	(symbol "T_Coilcraft_FL2015_B"
+		(pin_names (offset 0.508) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "T"
+			(at -5.08 19.05 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "T_Coilcraft_FL2015_B"
+			(at -5.08 16.51 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at -5.08 13.97 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(symbol "T_Coilcraft_FL2015_B_1_1"
+			(arc (start -2.54 10.16) (mid -1.905 9.525) (end -2.54 8.89)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start -2.54 8.89) (mid -1.905 8.255) (end -2.54 7.62)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start -2.54 7.62) (mid -1.905 6.985) (end -2.54 6.35)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start -2.54 6.35) (mid -1.905 5.715) (end -2.54 5.08)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start -2.54 5.08) (mid -1.905 4.445) (end -2.54 3.81)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start -2.54 3.81) (mid -1.905 3.175) (end -2.54 2.54)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start -2.54 2.54) (mid -1.905 1.905) (end -2.54 1.27)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start -2.54 1.27) (mid -1.905 0.635) (end -2.54 0)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start -2.54 -5.08) (mid -1.905 -5.715) (end -2.54 -6.35)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start -2.54 -6.35) (mid -1.905 -6.985) (end -2.54 -7.62)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start -2.54 -7.62) (mid -1.905 -8.255) (end -2.54 -8.89)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start -2.54 -8.89) (mid -1.905 -9.525) (end -2.54 -10.16)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start 2.54 10.16) (mid 1.905 9.525) (end 2.54 8.89)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start 2.54 8.89) (mid 1.905 8.255) (end 2.54 7.62)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start 2.54 7.62) (mid 1.905 6.985) (end 2.54 6.35)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start 2.54 6.35) (mid 1.905 5.715) (end 2.54 5.08)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start 2.54 5.08) (mid 1.905 4.445) (end 2.54 3.81)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start 2.54 3.81) (mid 1.905 3.175) (end 2.54 2.54)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start 2.54 2.54) (mid 1.905 1.905) (end 2.54 1.27)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start 2.54 1.27) (mid 1.905 0.635) (end 2.54 0)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start 2.54 0) (mid 1.905 -0.635) (end 2.54 -1.27)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start 2.54 -1.27) (mid 1.905 -1.905) (end 2.54 -2.54)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start 2.54 -2.54) (mid 1.905 -3.175) (end 2.54 -3.81)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start 2.54 -3.81) (mid 1.905 -4.445) (end 2.54 -5.08)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start 2.54 -5.08) (mid 1.905 -5.715) (end 2.54 -6.35)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start 2.54 -6.35) (mid 1.905 -6.985) (end 2.54 -7.62)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start 2.54 -7.62) (mid 1.905 -8.255) (end 2.54 -8.89)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(arc (start 2.54 -8.89) (mid 1.905 -9.525) (end 2.54 -10.16)
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -0.508 10.16) (xy -0.508 -10.16))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.508 10.16) (xy 0.508 -10.16))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -2.54 10.16) (xy -5.08 10.16))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -2.54 5.08) (xy -5.08 5.08))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -2.54 0) (xy -5.08 0))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -2.54 -5.08) (xy -5.08 -5.08))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -2.54 -10.16) (xy -5.08 -10.16))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 2.54 -10.16) (xy 5.08 -10.16))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 2.54 10.16) (xy 2.54 12.7) (xy -4.064 12.7) (xy -4.064 5.08))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(pin passive line (at -7.62 10.16 0) (length 2.54)
+				(name "PRI" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -7.62 5.08 0) (length 2.54)
+				(name "CT" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -7.62 0 0) (length 2.54)
+				(name "PRI" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -7.62 -5.08 0) (length 2.54)
+				(name "FB" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at -7.62 -10.16 0) (length 2.54)
+				(name "FB" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 7.62 -10.16 180) (length 2.54)
+				(name "SEC" (effects (font (size 1.27 1.27))))
+				(number "9" (effects (font (size 1.27 1.27)))))
+			(pin no_connect line (at 0 -12.7 90) (length 2.54) hide
+				(name "NC" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27)))))
+			(pin no_connect line (at 0 -12.7 90) (length 2.54) hide
+				(name "NC" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27)))))
+			(pin no_connect line (at 0 -12.7 90) (length 2.54) hide
+				(name "NC" (effects (font (size 1.27 1.27))))
+				(number "8" (effects (font (size 1.27 1.27)))))
+			(pin no_connect line (at 0 -12.7 90) (length 2.54) hide
+				(name "NC" (effects (font (size 1.27 1.27))))
+				(number "10" (effects (font (size 1.27 1.27)))))
+			(text "PRI" (at -5.08 2.54 0)
+				(effects (font (size 1.27 1.27))))
+			(text "FB" (at -5.08 -7.62 0)
+				(effects (font (size 1.27 1.27))))
+			(text "SEC" (at 5.08 0 0)
+				(effects (font (size 1.27 1.27))))
+		)
+	)
+	(symbol "FL2015-1L"
+		(extends "T_Coilcraft_FL2015_B")
+		(property "Reference" "T"
+			(at -5.08 19.05 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "FL2015-1L"
+			(at -5.08 16.51 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Coilcraft_Transformer_Packages:Transformer_Coilcraft_FL_Package1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.coilcraft.com/pdfs/fl.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "CCFL transformer for Royer converters, 1:67, feedback 1:0.19, 6 W, 43 uH primary, secondary joined to primary, SMT package 1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "CCFL 1:67 6W"
+			(at -5.08 13.97 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "FL2015-1L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Turns ratio" "1:67"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Feedback ratio" "1:0.19"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Power" "6 W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "43 uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Secondary current max" "5 mA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Primary voltage max" "22 Vrms, 25 V at start-up"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Secondary voltage" "1600 Vrms, 2000 V at start-up"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Isolation" "none pri to sec (joined at pin 3)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "0.22 Ohm pri, 285 Ohm sec"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "FL package 1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:PRI 2:FB 3:PRI_CT+SEC 4:FB 5:PRI 6:NC 7:NC 8:NC 9:SEC 10:NC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ordering" "FL2015-1LD (13 in. reel code)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "transformer CCFL royer high voltage Coilcraft FL2015"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "FL2015-2L"
+		(extends "T_Coilcraft_FL2015_A")
+		(property "Reference" "T"
+			(at -5.08 19.05 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "FL2015-2L"
+			(at -5.08 16.51 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Coilcraft_Transformer_Packages:Transformer_Coilcraft_FL_Package1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.coilcraft.com/pdfs/fl.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "CCFL transformer for Royer converters, 1:67, feedback 1:0.19, 6 W, 43 uH primary, secondary isolated, SMT package 1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "CCFL 1:67 6W"
+			(at -5.08 13.97 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "FL2015-2L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Turns ratio" "1:67"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Feedback ratio" "1:0.19"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Power" "6 W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "43 uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Secondary current max" "5 mA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Primary voltage max" "23 Vrms, 29 V at start-up"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Secondary voltage" "1600 Vrms, 2000 V at start-up"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Isolation" "1500 Vrms"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "0.22 Ohm pri, 285 Ohm sec"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "FL package 1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:PRI 2:FB 3:PRI_CT 4:FB 5:PRI 6:NC 7:NC 8:SEC 9:SEC 10:NC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ordering" "FL2015-2LD (13 in. reel code)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "transformer CCFL royer high voltage Coilcraft FL2015"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "FL2015-3L"
+		(extends "T_Coilcraft_FL2015_A")
+		(property "Reference" "T"
+			(at -5.08 19.05 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "FL2015-3L"
+			(at -5.08 16.51 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Coilcraft_Transformer_Packages:Transformer_Coilcraft_FL_Package1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.coilcraft.com/pdfs/fl.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "CCFL transformer for Royer converters, 1:100, feedback 1:0.25, 6 W, 19 uH primary, secondary isolated, SMT package 1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "CCFL 1:100 6W"
+			(at -5.08 13.97 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "FL2015-3L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Turns ratio" "1:100"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Feedback ratio" "1:0.25"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Power" "6 W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "19 uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Secondary current max" "5 mA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Primary voltage max" "16 Vrms, 20 V at start-up"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Secondary voltage" "1600 Vrms, 2000 V at start-up"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Isolation" "1500 Vrms"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "0.19 Ohm pri, 285 Ohm sec"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "FL package 1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:PRI 2:FB 3:PRI_CT 4:FB 5:PRI 6:NC 7:NC 8:SEC 9:SEC 10:NC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ordering" "FL2015-3LD (13 in. reel code)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "transformer CCFL royer high voltage Coilcraft FL2015"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "FL2015-4L"
+		(extends "T_Coilcraft_FL2015_A")
+		(property "Reference" "T"
+			(at -5.08 19.05 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "FL2015-4L"
+			(at -5.08 16.51 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Coilcraft_Transformer_Packages:Transformer_Coilcraft_FL_Package1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.coilcraft.com/pdfs/fl.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "CCFL transformer for Royer converters, 1:50, feedback 1:0.14, 6 W, 44 uH primary, secondary isolated, SMT package 1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "CCFL 1:50 6W"
+			(at -5.08 13.97 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "FL2015-4L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Turns ratio" "1:50"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Feedback ratio" "1:0.14"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Power" "6 W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "44 uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Secondary current max" "7 mA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Primary voltage max" "32 Vrms, 40 V at start-up"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Secondary voltage" "1600 Vrms, 2000 V at start-up"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Isolation" "1500 Vrms"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "0.22 Ohm pri, 165 Ohm sec"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "FL package 1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:PRI 2:FB 3:PRI_CT 4:FB 5:PRI 6:NC 7:NC 8:SEC 9:SEC 10:NC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ordering" "FL2015-4LD (13 in. reel code)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "transformer CCFL royer high voltage Coilcraft FL2015"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "FL2015-5L"
+		(extends "T_Coilcraft_FL2015_A")
+		(property "Reference" "T"
+			(at -5.08 19.05 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "FL2015-5L"
+			(at -5.08 16.51 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Coilcraft_Transformer_Packages:Transformer_Coilcraft_FL_Package1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.coilcraft.com/pdfs/fl.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "CCFL transformer for Royer converters, 1:125, feedback 1:0.38, 6 W, 20 uH primary, secondary isolated, SMT package 1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "CCFL 1:125 6W"
+			(at -5.08 13.97 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "FL2015-5L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Turns ratio" "1:125"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Feedback ratio" "1:0.38"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Power" "6 W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "20 uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Secondary current max" "7 mA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Primary voltage max" "12 Vrms, 16 V at start-up"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Secondary voltage" "1600 Vrms, 2000 V at start-up"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Isolation" "1500 Vrms"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "0.16 Ohm pri, 330 Ohm sec"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "FL package 1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:PRI 2:FB 3:PRI_CT 4:FB 5:PRI 6:NC 7:NC 8:SEC 9:SEC 10:NC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ordering" "FL2015-5LD (13 in. reel code)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "transformer CCFL royer high voltage Coilcraft FL2015"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "FL2015-6L"
+		(extends "T_Coilcraft_FL2015_B")
+		(property "Reference" "T"
+			(at -5.08 19.05 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "FL2015-6L"
+			(at -5.08 16.51 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Coilcraft_Transformer_Packages:Transformer_Coilcraft_FL_Package1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.coilcraft.com/pdfs/fl.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "CCFL transformer for Royer converters, 1:67, feedback 1:0.19, 6 W, 48 uH primary, secondary joined to primary, SMT package 1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "CCFL 1:67 6W"
+			(at -5.08 13.97 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "FL2015-6L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Turns ratio" "1:67"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Feedback ratio" "1:0.19"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Power" "6 W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "48 uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Secondary current max" "11 mA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Primary voltage max" "23 Vrms, 29 V at start-up"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Secondary voltage" "1600 Vrms, 2000 V at start-up"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Isolation" "none pri to sec (joined at pin 3)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "0.16 Ohm pri, 176 Ohm sec"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "FL package 1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:PRI 2:FB 3:PRI_CT+SEC 4:FB 5:PRI 6:NC 7:NC 8:NC 9:SEC 10:NC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ordering" "FL2015-6LD (13 in. reel code)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "transformer CCFL royer high voltage Coilcraft FL2015"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
 		)
 	)
 	(symbol "FL2015-7L"
@@ -196,6 +882,10 @@
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)
+		(property "Primary voltage max" "23 Vrms, 29 V at start-up"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
 		(property "Secondary voltage" "1600 Vrms, 2000 V at start-up"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
@@ -221,6 +911,279 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Ordering" "FL2015-7LD (13 in. reel code)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "transformer CCFL royer high voltage Coilcraft FL2015"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "FL2015-8L"
+		(extends "T_Coilcraft_FL2015_A")
+		(property "Reference" "T"
+			(at -5.08 19.05 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "FL2015-8L"
+			(at -5.08 16.51 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Coilcraft_Transformer_Packages:Transformer_Coilcraft_FL_Package1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.coilcraft.com/pdfs/fl.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "CCFL transformer for Royer converters, 1:86, feedback 1:0.21, 6 W, 31 uH primary, secondary isolated, SMT package 1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "CCFL 1:86 6W"
+			(at -5.08 13.97 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "FL2015-8L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Turns ratio" "1:86"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Feedback ratio" "1:0.21"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Power" "6 W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "31 uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Secondary current max" "11 mA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Primary voltage max" "18 Vrms, 23 V at start-up"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Secondary voltage" "1600 Vrms, 2000 V at start-up"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Isolation" "1500 Vrms"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "0.132 Ohm pri, 176 Ohm sec"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "FL package 1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:PRI 2:FB 3:PRI_CT 4:FB 5:PRI 6:NC 7:NC 8:SEC 9:SEC 10:NC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ordering" "FL2015-8LD (13 in. reel code)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "transformer CCFL royer high voltage Coilcraft FL2015"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "FL2015-9L"
+		(extends "T_Coilcraft_FL2015_A")
+		(property "Reference" "T"
+			(at -5.08 19.05 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "FL2015-9L"
+			(at -5.08 16.51 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Coilcraft_Transformer_Packages:Transformer_Coilcraft_FL_Package1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.coilcraft.com/pdfs/fl.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "CCFL transformer for Royer converters, 1:100, feedback 1:0.25, 6 W, 22 uH primary, secondary isolated, SMT package 1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "CCFL 1:100 6W"
+			(at -5.08 13.97 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "FL2015-9L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Turns ratio" "1:100"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Feedback ratio" "1:0.25"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Power" "6 W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "22 uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Secondary current max" "11 mA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Primary voltage max" "16 Vrms, 20 V at start-up"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Secondary voltage" "1600 Vrms, 2000 V at start-up"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Isolation" "1500 Vrms"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "0.132 Ohm pri, 176 Ohm sec"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "FL package 1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:PRI 2:FB 3:PRI_CT 4:FB 5:PRI 6:NC 7:NC 8:SEC 9:SEC 10:NC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ordering" "FL2015-9LD (13 in. reel code)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "transformer CCFL royer high voltage Coilcraft FL2015"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "FL2015-10L"
+		(extends "T_Coilcraft_FL2015_A")
+		(property "Reference" "T"
+			(at -5.08 19.05 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "FL2015-10L"
+			(at -5.08 16.51 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Coilcraft_Transformer_Packages:Transformer_Coilcraft_FL_Package1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.coilcraft.com/pdfs/fl.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "CCFL transformer for Royer converters, 1:93, feedback 1:0.25, 4.5 W, 40 uH primary, secondary isolated, SMT package 1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "CCFL 1:93 4.5W"
+			(at -5.08 13.97 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "FL2015-10L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Turns ratio" "1:93"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Feedback ratio" "1:0.25"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Power" "4.5 W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Inductance" "40 uH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Secondary current max" "11 mA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Primary voltage max" "17 Vrms, 21 V at start-up"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Secondary voltage" "1600 Vrms, 2000 V at start-up"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Isolation" "1500 Vrms"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "DCR max" "0.175 Ohm pri, 675 Ohm sec"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "FL package 1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:PRI 2:FB 3:PRI_CT 4:FB 5:PRI 6:NC 7:NC 8:SEC 9:SEC 10:NC"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ordering" "FL2015-10LD (13 in. reel code)"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)

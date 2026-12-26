@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw the B32652 3D model from its dimensions (cadquery-ocp). Existing files are kept without --force."""
+"""Draw the B32652 3D models from its dimensions (cadquery-ocp). Existing files are kept without --force."""
 import sys
 
 from OCP.BRepPrimAPI import BRepPrimAPI_MakeCylinder
@@ -23,8 +23,8 @@ def build(p: dict) -> list:
 
 
 if __name__ == "__main__":
-    pkg = load()["package"]
-    dst = HERE / "3dmodels" / f"{FPLIB}.3dshapes" / f"{pkg['name']}.step"
-    if "--force" in sys.argv or not dst.exists():
-        write(build(pkg), dst)
-        print("1 model written")
+    for pkg in load()["packages"].values():
+        dst = HERE / "3dmodels" / f"{FPLIB}.3dshapes" / f"{pkg['name']}.step"
+        if "--force" in sys.argv or not dst.exists():
+            write(build(pkg), dst)
+            print(dst.name)
