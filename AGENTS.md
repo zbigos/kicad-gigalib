@@ -56,6 +56,7 @@ python parts/eeprom/microchip/generate.py
 python parts/transformers/coilcraft/generate.py
 python parts/efuse/ti/generate.py
 python parts/resistors/vishay/generate.py
+python parts/film/tdk/generate.py
 python parts/rectifiers/vishay/generate.py
 python parts/<type>/<vendor>/make_models.py [--force]
 python tools/check_footprints.py [path/to/lib.pretty]

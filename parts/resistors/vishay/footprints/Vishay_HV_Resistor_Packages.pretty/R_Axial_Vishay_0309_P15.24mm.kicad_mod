@@ -3,7 +3,7 @@
 	(generator "gigalib")
 	(generator_version "1.0")
 	(layer "F.Cu")
-	(descr "Axial resistor, Vishay 0309 size, horizontal, 15.24 mm pitch")
+	(descr "Axial resistor, Vishay VR37 and HVR37, horizontal, 15.24 mm pitch")
 	(attr through_hole)
 	(property "Reference" "REF**" (at -11.12 0 0) (layer "F.SilkS") (uuid "25fa36d9-08c1-5963-9077-9620847103d5")
 		(effects (font (size 1 1) (thickness 0.15))))
