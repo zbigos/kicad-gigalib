@@ -40,6 +40,7 @@ python parts/reference/ti/generate.py
 python parts/crystals/abracon/generate.py
 python parts/oscillators/abracon/generate.py
 python parts/mosfets/infineon/generate.py
+python parts/mosfets/infineon/generate_to220.py
 python parts/switches/ck/generate.py
 python parts/shields/laird/generate.py
 python parts/connectors/amphenol/generate.py
