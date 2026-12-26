@@ -34,7 +34,7 @@ def upright(d: dict) -> list:
 
 
 def cutout(d: dict) -> list:
-    """Flat, metal face at the heatsink depth below the board top (z = 0), leads bent into the holes."""
+    """Flat, metal face at the heatsink depth below the board top (z = 0), leads bent up through the holes from below."""
     o, v = d["outline"], d["cutout"]
     hx, z, near = o["E"] / 2, -v["heatsink"], v["bend"]            # model y is the footprint's -y
     far = near + o["D"]
@@ -42,11 +42,11 @@ def cutout(d: dict) -> list:
     tab = holed(tab, (0, far - o["Q"], z - 1), (0, 0, 1), o["P"] / 2, o["A1"] + 2)
     shapes = [(tab, TIN), (box(-hx, near, z + o["A1"], hx, near + o["D1"], z + o["A"]), PLASTIC)]
     lead, t = z + o["A2"], o["c"] / 2
-    low, high = min(lead - t, -3.2), lead + t
+    low, high = min(lead - t, -3.2), max(lead + t, 1.5)          # ends 1.5 above the board, or 3.2 below it
     for x in (-o["e"], 0, o["e"]):
         wide = near - o["L1"] + 0.4
-        shapes.append((box(x - o["b1"] / 2, wide, lead - t, x + o["b1"] / 2, near, high), TIN))
-        shapes.append((box(x - o["b"] / 2, -t, lead - t, x + o["b"] / 2, wide, high), TIN))
+        shapes.append((box(x - o["b1"] / 2, wide, lead - t, x + o["b1"] / 2, near, lead + t), TIN))
+        shapes.append((box(x - o["b"] / 2, -t, lead - t, x + o["b"] / 2, wide, lead + t), TIN))
         shapes.append((box(x - o["b"] / 2, -t, low, x + o["b"] / 2, t, high), TIN))
     return shapes
 

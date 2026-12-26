@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Generate the two TO-220 footprints (upright, and lying in a board cut-out) from data/to220.toml."""
+"""Generate the IRLZ44NPBF symbol and the two TO-220 footprints (upright, and in a board cut-out)."""
 import sys
 import tomllib
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[2]))
-from common import kicad as g, simple  # noqa: E402
+from common import ic, kicad as g, simple  # noqa: E402
+sys.path.insert(0, str(HERE))
+import generate as mos  # noqa: E402
 
 FPLIB = "Infineon_TO-220"
 
@@ -52,11 +54,13 @@ def cutout(d: dict) -> None:
     fab = simple.box_lines(-hx, far, hx, near, "F.Fab", g.FAB_W)
     fab += g.line(-hx, near - o["D1"], hx, near - o["D1"], "F.Fab", g.FAB_W)
     fab += "".join(g.line(x, near, x, 0, "F.Fab", g.FAB_W) for x in (-o["e"], 0, o["e"]))
-    edge = simple.box_lines(-cx, y0, cx, y1, "Edge.Cuts", 0.05)
-    s = 0.3
-    silk = "".join(g.line(*a, *b, "F.SilkS", 0.15) for a, b in
-                   (((-cx - s, y1), (-cx - s, y0 - s)), ((-cx - s, y0 - s), (cx + s, y0 - s)),
-                    ((cx + s, y0 - s), (cx + s, y1))))
+    r, s = v["radius"], 0.3
+    def rounded(grow: float, layer: str, width: float) -> str:
+        """The cut-out's outline, grown by grow, corners of radius r + grow."""
+        core = g.union_outline([(-cx + r, y0 + r, cx - r, y1 - r)])
+        return g.draw(g.grown_outline(core, r + grow, g.CRT_FILLET), layer, width)
+    edge = rounded(0, "Edge.Cuts", 0.05)
+    silk = rounded(s, "F.SilkS", 0.15)
     w, h = d["pads"]["size"]
     crt = simple.courtyard([(-cx - s, y0 - s, cx + s, y1), (-o["e"] - w / 2, y1 - 0.5, o["e"] + w / 2, h / 2)])
     simple.footprint(HERE, FPLIB, name,
@@ -64,12 +68,25 @@ def cutout(d: dict) -> None:
                      "through_hole", fab + edge + silk + crt, pads(d), (0, h / 2 + 1.2), h / 2 + 2.8)
 
 
+def symbol(d: dict) -> None:
+    """The IRLZ44NPBF symbol, drawn like the other Infineon MOSFETs; the upright footprint is its default."""
+    r = d["part"]
+    pins = dict(t.split(":") for t in r["pinout"].split())
+    base = mos.symbol_name(r["channel"], pins)
+    g.uid_scope(r["mpn"])
+    package = {"name": "TO-220", "package": "THT"}
+    text = mos.part_symbol(r, base, package).replace(f"{mos.LIB}:{mos.pk.footprint_name(package)}",
+                                                     f"{FPLIB}:{d['upright']['name']}")
+    ic.write_library(HERE / "symbols" / "Infineon_THT.kicad_sym", mos.base_symbol(base, r["channel"], pins) + text)
+
+
 def main() -> None:
-    """Write both footprints."""
+    """Write the symbol and both footprints."""
     d = load()
     upright(d)
     cutout(d)
-    print("2 footprints")
+    symbol(d)
+    print("1 part, 2 footprints")
 
 
 if __name__ == "__main__":
