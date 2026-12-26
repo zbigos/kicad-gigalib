@@ -41,6 +41,7 @@ python parts/crystals/abracon/generate.py
 python parts/oscillators/abracon/generate.py
 python parts/mosfets/infineon/generate.py
 python parts/switches/ck/generate.py
+python parts/shields/laird/generate.py
 python parts/connectors/amphenol/generate.py
 python parts/connectors/te/generate.py
 python parts/connectors/samesky/generate.py

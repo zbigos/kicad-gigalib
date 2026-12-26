@@ -443,6 +443,15 @@ params = [
   { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
 ]
 
+[shield]                                         # board level shield frames and covers
+bases = ["SH_"]
+package = "Footprint"
+params = [
+  { name = "Type", field = "Type", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Size", field = "Size", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Height", field = "Height", unit = "m", rule = "max", weight = 1 },
+]
+
 [fuse]                                           # resettable PTC
 bases = ["F_"]
 package = "Size"

@@ -1,0 +1,96 @@
+# Laird two-piece board level shields. All sizes in mm.
+#
+# xs / ys: the ordinates of the recommended footprint, copied from the drawing: the start and end
+#          of every pad run along that side, from one outer corner to the other.
+# frame:   frame size X, Y and height (catalogue page 8; X of 201 is from the drawing on page 7).
+# cover:   cover size X, Y, height (dimensioned cover drawings, catalogue pages 7 to 13).
+
+[common]
+pad = 1.0             # pad width, every drawing
+wall = 0.20           # frame material
+notch = 0.5           # height of the castellations
+catalogue = "https://www.mouser.com/datasheet/2/987/board_level_shields_catalog_download-3511972.pdf"
+
+[[shield]]
+number = 201
+source = "catalogue p. 7"
+# CHECK: the catalogue's tables give the width as .476 in (12.10 mm) but its drawing says 12.70,
+# and the footprint (13.50) agrees with the drawing.
+frame = [12.70, 13.66, 2.54]
+cover = [13.06, 14.02, 2.00]
+cover_t = 0.13        # CHECK: cover material, not given for this size
+rim = 1.0
+xs = [0, 2.65, 4.85, 8.65, 10.85, 13.50]
+ys = [0, 3.13, 5.33, 9.13, 11.33, 14.46]
+holes = {d = 1.60, px = 3.00, py = 3.25, edge = 2.0}
+
+[[shield]]
+number = 202
+source = "catalogue p. 8"
+frame = [16.50, 16.50, 3.60]
+cover = [16.96, 16.96, 2.00]
+cover_t = 0.13
+rim = 1.0
+xs = [0, 4.55, 6.75, 10.55, 12.75, 17.30]
+ys = [0, 4.55, 6.75, 10.55, 12.75, 17.30]
+holes = {d = 1.60, px = 3.00, py = 3.00, edge = 2.4}
+
+[[shield]]
+number = 203
+source = "drawing BMI-S-203-F rev D, sheet 2"   # the catalogue's corners are 0.16 longer
+frame = [26.21, 26.21, 5.08]
+cover = [26.67, 26.67, 2.00]
+cover_t = 0.13        # CHECK
+rim = 1.0
+xs = [0, 3.41, 5.61, 9.41, 11.61, 15.41, 17.61, 21.41, 23.61, 27.01]
+ys = [0, 3.41, 5.61, 9.41, 11.61, 15.41, 17.61, 21.41, 23.61, 27.01]
+holes = {d = 1.60, px = 3.50, py = 3.50, edge = 2.8}
+
+[[shield]]
+number = 204
+source = "catalogue p. 10"
+frame = [32.00, 32.00, 6.00]
+cover = [32.46, 32.46, 2.00]
+cover_t = 0.13        # CHECK
+rim = 1.5
+xs = [0, 3.30, 5.50, 9.30, 11.50, 15.30, 17.50, 21.30, 23.50, 27.30, 29.50, 32.80]
+ys = [0, 3.30, 5.50, 9.30, 11.50, 15.30, 17.50, 21.30, 23.50, 27.30, 29.50, 32.80]
+holes = {d = 1.60, px = 3.50, py = 3.50, edge = 2.2}
+
+[[shield]]
+number = 205
+source = "catalogue p. 11"
+frame = [25.40, 38.10, 6.00]
+cover = [25.86, 38.56, 2.00]
+cover_t = 0.13        # CHECK
+rim = 1.5
+# CHECK: as printed, the third run along X is 2.7 long, the other two are 3.3.
+xs = [0, 3.05, 5.75, 9.05, 11.75, 15.05, 17.75, 20.45, 23.15, 26.20]
+ys = [0, 3.05, 5.75, 9.05, 11.75, 15.05, 17.75, 21.05, 23.75, 27.05, 29.75, 33.05, 35.75, 38.90]
+holes = {d = 2.36, px = 5.00, py = 5.00, edge = 2.4}
+
+[[shield]]
+number = 206
+source = "catalogue p. 12, agrees with drawing BMI-S-206-SALES"
+frame = [33.68, 36.83, 5.08]
+cover = [34.14, 37.29, 2.00]
+cover_t = 0.13
+assembled = 5.21      # drawing BMI-S-206-SALES
+rim = 1.5
+xs = [0, 4.14, 6.34, 10.14, 12.34, 16.14, 18.34, 22.14, 24.34, 28.14, 30.34, 34.48]
+ys = [0, 5.72, 7.91, 11.71, 13.92, 17.72, 19.91, 23.71, 25.91, 29.71, 31.92, 37.63]
+holes = {d = 2.36, px = 4.50, py = 5.00, edge = 3.5}
+extra_cover = "CNH"   # the drawing's cover with no holes
+
+[[shield]]
+number = 207
+source = "drawing BMI-S-207-SALES (07/14/20)"   # newer than the catalogue's 3.47 corners, 3.8 runs
+frame = [44.37, 44.37, 9.75]
+cover = [44.83, 44.83, 2.00]
+cover_t = 0.20
+assembled = 9.95
+rim = 1.5
+# The drawing dimensions corners 3.59, runs 4.00, gaps 2.00; these are their running sums.
+xs = [0, 3.59, 5.59, 9.59, 11.59, 15.59, 17.59, 21.59, 23.59, 27.59, 29.59, 33.59, 35.59, 39.59, 41.59, 45.17]
+ys = [0, 3.59, 5.59, 9.59, 11.59, 15.59, 17.59, 21.59, 23.59, 27.59, 29.59, 33.59, 35.59, 39.59, 41.59, 45.17]
+holes = {d = 2.40, px = 5.00, py = 5.00, edge = 4.9}

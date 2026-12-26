@@ -1,0 +1,1052 @@
+(kicad_symbol_lib
+	(version 20231120)
+	(generator "gigalib")
+	(generator_version "1.0")
+	(symbol "SH_Laird_Frame"
+		(pin_numbers hide)
+		(pin_names (offset 1.016) hide)
+		(exclude_from_sim yes) (in_bom yes) (on_board yes)
+		(property "Reference" "SH"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SH_Laird_Frame"
+			(at 0 -8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Laird board level shield, generic"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 0 -10.795 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "RF EMI shield can Laird"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" "Laird_BMI*"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "SH_Laird_Frame_0_1"
+			(rectangle (start -3.81 3.81) (end 3.81 -3.81) (stroke (width 0.254) (type default)) (fill (type none)))
+		)
+		(symbol "SH_Laird_Frame_1_1"
+			(pin passive line (at 0 -6.35 90) (length 2.54)
+				(name "Shield" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "SH_Laird_Cover"
+		(pin_numbers hide)
+		(pin_names (offset 1.016) hide)
+		(exclude_from_sim yes) (in_bom yes) (on_board no)
+		(property "Reference" "SH"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SH_Laird_Cover"
+			(at 0 -8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Laird board level shield, generic"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 0 -10.795 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "RF EMI shield can Laird"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "SH_Laird_Cover_0_1"
+			(rectangle (start -3.81 3.81) (end 3.81 -3.81) (stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -3.81 3.81) (xy 3.81 -3.81)) (stroke (width 0.254) (type default)) (fill (type none)))
+		)
+	)
+	(symbol "BMI-S-201-F"
+		(extends "SH_Laird_Frame")
+		(property "Reference" "SH"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BMI-S-201-F"
+			(at 0 -8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Laird_Shields:Laird_BMI-S-201-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/987/board_level_shields_catalog_download-3511972.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Laird BMI-S-201 board level shield frame, 13.66x12.7x2.54 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "13.66x12.7x2.54 mm"
+			(at 0 -10.795 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Laird"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BMI-S-201-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "Two-piece shield frame"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BMI-S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "13.66x12.7x2.54 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Height" "2.54 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Material" "Cold rolled steel 1008/1010, matte tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "BMI-S-201-C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "RF EMI shield can frame Laird BMI-S BMI-S-201-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BMI-S-201-C"
+		(extends "SH_Laird_Cover")
+		(property "Reference" "SH"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BMI-S-201-C"
+			(at 0 -8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/987/board_level_shields_catalog_download-3511972.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Laird BMI-S-201 board level shield cover, 14.02x13.06x2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "14.02x13.06x2.00 mm"
+			(at 0 -10.795 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Laird"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BMI-S-201-C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "Two-piece shield cover"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BMI-S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "14.02x13.06x2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Height" "2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Material" "Cold rolled steel 1008/1010, matte tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "BMI-S-201-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "RF EMI shield can cover Laird BMI-S BMI-S-201-C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BMI-S-202-F"
+		(extends "SH_Laird_Frame")
+		(property "Reference" "SH"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BMI-S-202-F"
+			(at 0 -8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Laird_Shields:Laird_BMI-S-202-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/987/board_level_shields_catalog_download-3511972.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Laird BMI-S-202 board level shield frame, 16.5x16.5x3.6 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "16.5x16.5x3.6 mm"
+			(at 0 -10.795 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Laird"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BMI-S-202-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "Two-piece shield frame"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BMI-S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "16.5x16.5x3.6 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Height" "3.6 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Material" "Cold rolled steel 1008/1010, matte tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "BMI-S-202-C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "RF EMI shield can frame Laird BMI-S BMI-S-202-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BMI-S-202-C"
+		(extends "SH_Laird_Cover")
+		(property "Reference" "SH"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BMI-S-202-C"
+			(at 0 -8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/987/board_level_shields_catalog_download-3511972.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Laird BMI-S-202 board level shield cover, 16.96x16.96x2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "16.96x16.96x2.00 mm"
+			(at 0 -10.795 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Laird"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BMI-S-202-C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "Two-piece shield cover"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BMI-S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "16.96x16.96x2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Height" "2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Material" "Cold rolled steel 1008/1010, matte tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "BMI-S-202-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "RF EMI shield can cover Laird BMI-S BMI-S-202-C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BMI-S-203-F"
+		(extends "SH_Laird_Frame")
+		(property "Reference" "SH"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BMI-S-203-F"
+			(at 0 -8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Laird_Shields:Laird_BMI-S-203-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/987/board_level_shields_catalog_download-3511972.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Laird BMI-S-203 board level shield frame, 26.21x26.21x5.08 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "26.21x26.21x5.08 mm"
+			(at 0 -10.795 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Laird"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BMI-S-203-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "Two-piece shield frame"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BMI-S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "26.21x26.21x5.08 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Height" "5.08 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Material" "Cold rolled steel 1008/1010, matte tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "BMI-S-203-C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "RF EMI shield can frame Laird BMI-S BMI-S-203-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BMI-S-203-C"
+		(extends "SH_Laird_Cover")
+		(property "Reference" "SH"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BMI-S-203-C"
+			(at 0 -8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/987/board_level_shields_catalog_download-3511972.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Laird BMI-S-203 board level shield cover, 26.67x26.67x2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "26.67x26.67x2.00 mm"
+			(at 0 -10.795 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Laird"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BMI-S-203-C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "Two-piece shield cover"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BMI-S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "26.67x26.67x2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Height" "2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Material" "Cold rolled steel 1008/1010, matte tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "BMI-S-203-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "RF EMI shield can cover Laird BMI-S BMI-S-203-C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BMI-S-204-F"
+		(extends "SH_Laird_Frame")
+		(property "Reference" "SH"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BMI-S-204-F"
+			(at 0 -8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Laird_Shields:Laird_BMI-S-204-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/987/board_level_shields_catalog_download-3511972.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Laird BMI-S-204 board level shield frame, 32.00x32.00x6.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "32.00x32.00x6.00 mm"
+			(at 0 -10.795 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Laird"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BMI-S-204-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "Two-piece shield frame"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BMI-S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "32.00x32.00x6.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Height" "6.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Material" "Cold rolled steel 1008/1010, matte tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "BMI-S-204-C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "RF EMI shield can frame Laird BMI-S BMI-S-204-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BMI-S-204-C"
+		(extends "SH_Laird_Cover")
+		(property "Reference" "SH"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BMI-S-204-C"
+			(at 0 -8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/987/board_level_shields_catalog_download-3511972.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Laird BMI-S-204 board level shield cover, 32.46x32.46x2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "32.46x32.46x2.00 mm"
+			(at 0 -10.795 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Laird"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BMI-S-204-C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "Two-piece shield cover"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BMI-S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "32.46x32.46x2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Height" "2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Material" "Cold rolled steel 1008/1010, matte tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "BMI-S-204-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "RF EMI shield can cover Laird BMI-S BMI-S-204-C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BMI-S-205-F"
+		(extends "SH_Laird_Frame")
+		(property "Reference" "SH"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BMI-S-205-F"
+			(at 0 -8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Laird_Shields:Laird_BMI-S-205-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/987/board_level_shields_catalog_download-3511972.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Laird BMI-S-205 board level shield frame, 38.1x25.4x6.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "38.1x25.4x6.00 mm"
+			(at 0 -10.795 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Laird"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BMI-S-205-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "Two-piece shield frame"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BMI-S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "38.1x25.4x6.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Height" "6.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Material" "Cold rolled steel 1008/1010, matte tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "BMI-S-205-C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "RF EMI shield can frame Laird BMI-S BMI-S-205-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BMI-S-205-C"
+		(extends "SH_Laird_Cover")
+		(property "Reference" "SH"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BMI-S-205-C"
+			(at 0 -8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/987/board_level_shields_catalog_download-3511972.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Laird BMI-S-205 board level shield cover, 38.56x25.86x2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "38.56x25.86x2.00 mm"
+			(at 0 -10.795 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Laird"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BMI-S-205-C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "Two-piece shield cover"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BMI-S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "38.56x25.86x2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Height" "2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Material" "Cold rolled steel 1008/1010, matte tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "BMI-S-205-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "RF EMI shield can cover Laird BMI-S BMI-S-205-C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BMI-S-206-F"
+		(extends "SH_Laird_Frame")
+		(property "Reference" "SH"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BMI-S-206-F"
+			(at 0 -8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Laird_Shields:Laird_BMI-S-206-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/987/board_level_shields_catalog_download-3511972.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Laird BMI-S-206 board level shield frame, 36.83x33.68x5.08 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "36.83x33.68x5.08 mm"
+			(at 0 -10.795 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Laird"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BMI-S-206-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "Two-piece shield frame"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BMI-S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "36.83x33.68x5.08 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Height" "5.08 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Material" "Cold rolled steel 1008/1010, matte tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "BMI-S-206-C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Assembled height" "5.21 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "RF EMI shield can frame Laird BMI-S BMI-S-206-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BMI-S-206-C"
+		(extends "SH_Laird_Cover")
+		(property "Reference" "SH"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BMI-S-206-C"
+			(at 0 -8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/987/board_level_shields_catalog_download-3511972.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Laird BMI-S-206 board level shield cover, 37.29x34.14x2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "37.29x34.14x2.00 mm"
+			(at 0 -10.795 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Laird"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BMI-S-206-C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "Two-piece shield cover"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BMI-S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "37.29x34.14x2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Height" "2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Material" "Cold rolled steel 1008/1010, matte tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "BMI-S-206-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Assembled height" "5.21 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "RF EMI shield can cover Laird BMI-S BMI-S-206-C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BMI-S-206-CNH"
+		(extends "SH_Laird_Cover")
+		(property "Reference" "SH"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BMI-S-206-CNH"
+			(at 0 -8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/987/board_level_shields_catalog_download-3511972.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Laird BMI-S-206 board level shield cover without holes, 37.29x34.14x2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "37.29x34.14x2.00 mm"
+			(at 0 -10.795 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Laird"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BMI-S-206-CNH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "Two-piece shield cover without holes"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BMI-S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "37.29x34.14x2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Height" "2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Material" "Cold rolled steel 1008/1010, matte tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "BMI-S-206-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Assembled height" "5.21 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "RF EMI shield can cover without holes Laird BMI-S BMI-S-206-CNH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BMI-S-207-F"
+		(extends "SH_Laird_Frame")
+		(property "Reference" "SH"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BMI-S-207-F"
+			(at 0 -8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Laird_Shields:Laird_BMI-S-207-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/987/board_level_shields_catalog_download-3511972.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Laird BMI-S-207 board level shield frame, 44.37x44.37x9.75 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "44.37x44.37x9.75 mm"
+			(at 0 -10.795 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Laird"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BMI-S-207-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "Two-piece shield frame"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BMI-S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "44.37x44.37x9.75 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Height" "9.75 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Material" "Cold rolled steel 1008/1010, matte tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "BMI-S-207-C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Assembled height" "9.95 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "RF EMI shield can frame Laird BMI-S BMI-S-207-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "BMI-S-207-C"
+		(extends "SH_Laird_Cover")
+		(property "Reference" "SH"
+			(at 0 5.715 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BMI-S-207-C"
+			(at 0 -8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/987/board_level_shields_catalog_download-3511972.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Laird BMI-S-207 board level shield cover, 44.83x44.83x2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "44.83x44.83x2.00 mm"
+			(at 0 -10.795 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Laird"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "BMI-S-207-C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Type" "Two-piece shield cover"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "BMI-S"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "44.83x44.83x2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Height" "2.00 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Material" "Cold rolled steel 1008/1010, matte tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "BMI-S-207-F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Assembled height" "9.95 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "RF EMI shield can cover Laird BMI-S BMI-S-207-C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+)

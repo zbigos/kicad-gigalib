@@ -109,3 +109,7 @@
 ## Tactile switches
 
 ![Tactile switches](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/switches.png)
+
+## RF shields
+
+![RF shields](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/shields.png)
