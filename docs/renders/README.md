@@ -113,3 +113,7 @@
 ## RF shields
 
 ![RF shields](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/shields.png)
+
+## High voltage
+
+![High voltage parts](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/high-voltage.png)

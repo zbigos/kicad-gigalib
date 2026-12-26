@@ -140,6 +140,12 @@ TABLES = {
     "Switching": ("D_Switching_", ["Configuration", "Vr max", "If max", "Package"],
                   ["Configuration", "Vr max", "If max", "Ifsm max", "Ifrm max", "Vf max", "Ir max", "trr max", "Cd max",
                    "Package", "Pinout", "Qualification"]),
+    "Rectifiers": ("D_Rectifier_", ["Vr max", "If(AV) max", "trr max", "Package"],
+                   ["Vr max", "If(AV) max", "Ifsm max", "Vf max", "Ir max", "trr max", "Package", "Pinout"]),
+    "Transformers": ("T_", ["Turns ratio", "Power", "Package", "Manufacturer"],
+                     ["Turns ratio", "Feedback ratio", "Power", "Inductance", "Isolation", "Package", "Pinout"]),
+    "eFuses": ("U_eFuse_", ["Function", "Vin max", "Iout", "Package"],
+               ["Function", "Pinout", "Vin min", "Vin max", "Iout", "Current limit", "Package", "Operating temperature"]),
 }
 COMMON = ["MPN", "Symbol", "Footprint", "Value", "Spec", "Description", "Keywords",
           "Datasheet", "Manufacturer"]
@@ -234,7 +240,7 @@ def main() -> None:
             con.execute(f'INSERT INTO "{table}" ({", ".join(chr(34) + k + chr(34) for k in keys)}) '
                         f'VALUES ({", ".join("?" * len(keys))})', [rec[k] for k in keys])
         order = {"Inductors": "L_uH", "Resistors": "R_ohm", "Regulators": "MPN", "ADCs": "MPN", "Spacers": "MPN",
-                 "SfpCages": "MPN", "Shields": "MPN", "SfpConnectors": "MPN", "BoardConnectors": "MPN", "MemoryConnectors": "MPN",
+                 "SfpCages": "MPN", "Rectifiers": "MPN", "Transformers": "MPN", "eFuses": "MPN", "Shields": "MPN", "SfpConnectors": "MPN", "BoardConnectors": "MPN", "MemoryConnectors": "MPN",
                  "LEDs": "MPN", "OpAmps": "MPN", "References": "MPN", "FerriteBeads": "MPN", "Crystals": "F_Hz", "Oscillators": "F_Hz"}.get(table, "C_F")
         con.execute(f'CREATE INDEX "{table}_order" ON "{table}" ("{order}")')
 
