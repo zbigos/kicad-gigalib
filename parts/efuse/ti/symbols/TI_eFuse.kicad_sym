@@ -2,6 +2,304 @@
 	(version 20231120)
 	(generator "gigalib")
 	(generator_version "1.0")
+	(symbol "U_eFuse_TPS25921A"
+		(pin_names (offset 1.016))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "U_eFuse_TPS25921A"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "eFuse"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "U_eFuse_TPS25921A_0_1"
+			(rectangle (start -7.62 2.54) (end 7.62 -20.32)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "U_eFuse_TPS25921A_1_1"
+			(pin power_in line (at -10.16 0 0) (length 2.54)
+				(name "IN" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(pin input line (at -10.16 -5.08 0) (length 2.54)
+				(name "ENUV" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+			(pin input line (at -10.16 -10.16 0) (length 2.54)
+				(name "OVP" (effects (font (size 1.27 1.27))))
+				(number "8" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 10.16 0 180) (length 2.54)
+				(name "OUT" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27)))))
+			(pin open_collector line (at 10.16 -5.08 180) (length 2.54)
+				(name "~{FLT}" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 -10.16 180) (length 2.54)
+				(name "ILIM" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 -12.7 180) (length 2.54)
+				(name "SS" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -22.86 90) (length 2.54)
+				(name "GND" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "TPS25921AD"
+		(extends "U_eFuse_TPS25921A")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "TPS25921AD"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TI_eFuse_Packages:SOIC-8_TI_D0008A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://ti.com/lit/pdf/SLVSCE1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "eFuse, 4.5 to 18 V, current limit 0.4 to 1.6 A, undervoltage and overvoltage lockout, retries by itself after a thermal fault, SOIC-8"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "eFuse 18V 1.6A auto-retry"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "TPS25921AD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "eFuse, auto-retry"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:GND 2:SS 3:ENUV 4:IN 5:OUT 6:FLT 7:ILIM 8:OVP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "18 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "1.6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current limit" "0.4 to 1.6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 (D)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "25921A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "TUBE 75"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "TPS25921"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "eFuse auto-retry TI TPS25921"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "U_eFuse_TPS25921A"
+		(pin_names (offset 1.016))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "U_eFuse_TPS25921A"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "eFuse"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "U_eFuse_TPS25921A_0_1"
+			(rectangle (start -7.62 2.54) (end 7.62 -20.32)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "U_eFuse_TPS25921A_1_1"
+			(pin power_in line (at -10.16 0 0) (length 2.54)
+				(name "IN" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(pin input line (at -10.16 -5.08 0) (length 2.54)
+				(name "ENUV" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+			(pin input line (at -10.16 -10.16 0) (length 2.54)
+				(name "OVP" (effects (font (size 1.27 1.27))))
+				(number "8" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 10.16 0 180) (length 2.54)
+				(name "OUT" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27)))))
+			(pin open_collector line (at 10.16 -5.08 180) (length 2.54)
+				(name "~{FLT}" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 -10.16 180) (length 2.54)
+				(name "ILIM" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 -12.7 180) (length 2.54)
+				(name "SS" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -22.86 90) (length 2.54)
+				(name "GND" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "TPS25921ADR"
+		(extends "U_eFuse_TPS25921A")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "TPS25921ADR"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TI_eFuse_Packages:SOIC-8_TI_D0008A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://ti.com/lit/pdf/SLVSCE1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "eFuse, 4.5 to 18 V, current limit 0.4 to 1.6 A, undervoltage and overvoltage lockout, retries by itself after a thermal fault, SOIC-8"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "eFuse 18V 1.6A auto-retry"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "TPS25921ADR"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "eFuse, auto-retry"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:GND 2:SS 3:ENUV 4:IN 5:OUT 6:FLT 7:ILIM 8:OVP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "18 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "1.6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current limit" "0.4 to 1.6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 (D)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "25921A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "REEL 2500"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "TPS25921"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "eFuse auto-retry TI TPS25921"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
 	(symbol "U_eFuse_TPS25921L"
 		(pin_names (offset 1.016))
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
@@ -139,6 +437,155 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Packing" "TUBE 75"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "TPS25921"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "eFuse latch-off TI TPS25921"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "U_eFuse_TPS25921L"
+		(pin_names (offset 1.016))
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "U_eFuse_TPS25921L"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "eFuse"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "U_eFuse_TPS25921L_0_1"
+			(rectangle (start -7.62 2.54) (end 7.62 -20.32)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+		)
+		(symbol "U_eFuse_TPS25921L_1_1"
+			(pin power_in line (at -10.16 0 0) (length 2.54)
+				(name "IN" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(pin input line (at -10.16 -5.08 0) (length 2.54)
+				(name "ENUV" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+			(pin input line (at -10.16 -10.16 0) (length 2.54)
+				(name "OVP" (effects (font (size 1.27 1.27))))
+				(number "8" (effects (font (size 1.27 1.27)))))
+			(pin power_out line (at 10.16 0 180) (length 2.54)
+				(name "OUT" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27)))))
+			(pin open_collector line (at 10.16 -5.08 180) (length 2.54)
+				(name "~{FLT}" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 -10.16 180) (length 2.54)
+				(name "ILIM" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 10.16 -12.7 180) (length 2.54)
+				(name "SS" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(pin power_in line (at 0 -22.86 90) (length 2.54)
+				(name "GND" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "TPS25921LDR"
+		(extends "U_eFuse_TPS25921L")
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "TPS25921LDR"
+			(at 0 6.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TI_eFuse_Packages:SOIC-8_TI_D0008A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://ti.com/lit/pdf/SLVSCE1"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "eFuse, 4.5 to 18 V, current limit 0.4 to 1.6 A, undervoltage and overvoltage lockout, latches off on thermal fault, SOIC-8"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "eFuse 18V 1.6A latch-off"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "TPS25921LDR"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Function" "eFuse, latch-off"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:GND 2:SS 3:ENUV 4:IN 5:OUT 6:FLT 7:ILIM 8:OVP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin min" "4.5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vin max" "18 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Iout" "1.6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current limit" "0.4 to 1.6 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOIC-8 (D)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to 125 C (junction)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Marking" "25921L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "REEL 2500"
 			(at 0 0 0)
 			(effects (font (size 1.27 1.27)) hide)
 		)

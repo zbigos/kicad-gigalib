@@ -3,7 +3,7 @@
 	(generator "gigalib")
 	(generator_version "1.0")
 	(layer "F.Cu")
-	(descr "Coilcraft FL series package 1, recommended land pattern, FL2015-7L")
+	(descr "Coilcraft FL series package 1, recommended land pattern, FL2015")
 	(attr smd)
 	(property "Reference" "REF**" (at 0 -8.945 0) (layer "F.SilkS") (uuid "ff383275-ea92-5115-a671-833ff750e235")
 		(effects (font (size 1 1) (thickness 0.15))))

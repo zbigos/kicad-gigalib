@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the symbol and footprint of Vishay's US1M rectifier from data/us1.toml."""
+"""Generate the symbols and footprint of Vishay's US1 rectifiers from data/us1.toml."""
 import sys
 import tomllib
 from pathlib import Path
@@ -17,7 +17,7 @@ def load() -> dict:
     return tomllib.loads((HERE / "data" / "us1.toml").read_text(encoding="utf-8"))
 
 
-def footprint(part: dict, p: dict) -> None:
+def footprint(p: dict) -> None:
     """Pad 1 is the cathode; the silkscreen closes around it."""
     name = p["name"]
     g.uid_scope(name)
@@ -53,15 +53,30 @@ def solder(name: str) -> None:
     g.write_solder_manifest(HERE / "data" / "generated" / "solder.json", [name])
 
 
+def part(d: dict, r: dict) -> dict:
+    """The symbol fields of one voltage class."""
+    mpn, v = f"US1{r['letter']}-E3/61T", r["vr"]
+    fields = {"Manufacturer": "Vishay", "MPN": mpn, "Configuration": "Single", "Vr max": f"{v} V",
+              "If(AV) max": "1 A", "Ifsm max": "30 A", "Vf max": f"{r['vf']} V", "Ir max": "10 uA",
+              "trr max": f"{r['trr']} ns", "Package": "SMA (DO-214AC)", "Pinout": "1:K 2:A",
+              "Operating temperature": "-55 to 150 C", "Marking": f"U{r['letter']}",
+              "Packing": "7 in. reel 1800", "Series": "US1"}
+    return {"mpn": mpn, "datasheet_url": d["datasheet_url"], "spec": f"{v}V 1A {r['trr']}ns", "fields": fields,
+            "description": f"Ultrafast rectifier, {v} V, 1 A, {r['trr']} ns, SMA",
+            "keywords": f"diode rectifier ultrafast SMA Vishay US1{r['letter']}"}
+
+
 def main() -> None:
     """Write the library and the footprint."""
     d = load()
-    footprint(d["part"], d["package"])
+    footprint(d["package"])
     solder(d["package"]["name"])
-    out = simple.symbols("D_Rectifier_Vishay_US1", "D", d["part"], f"{FPLIB}:{d['package']['name']}", drawing(),
-                         (-2.54, 7.62), "\t\t(pin_numbers hide)\n\t\t(pin_names (offset 1.016) hide)\n")
+    base, at = "D_Rectifier_Vishay_US1", (-2.54, 7.62)
+    out = simple.base_symbol(base, "D", drawing(), at, "\t\t(pin_numbers hide)\n\t\t(pin_names (offset 1.016) hide)\n")
+    for r in d["parts"]:
+        out += simple.part_symbol(base, "D", part(d, r), f"{FPLIB}:{d['package']['name']}", at)
     ic.write_library(HERE / "symbols" / f"{LIB}.kicad_sym", out)
-    print("1 part, 1 footprint")
+    print(f"{len(d['parts'])} parts, 1 footprint")
 
 
 if __name__ == "__main__":

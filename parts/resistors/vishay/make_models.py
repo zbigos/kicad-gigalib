@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw the axial and 2512 3D models from their dimensions (cadquery-ocp). Existing files are kept without --force."""
+"""Draw the axial and chip 3D models from their dimensions (cadquery-ocp). Existing files are kept without --force."""
 import sys
 
 from OCP.BRepPrimAPI import BRepPrimAPI_MakeCylinder, BRepPrimAPI_MakeSphere
@@ -41,10 +41,10 @@ def build_chip(p: dict) -> list:
 
 
 if __name__ == "__main__":
-    packages = load()["packages"]
+    d = load()
     folder = HERE / "3dmodels" / f"{FPLIB}.3dshapes"
-    for key, maker in (("axial", build), ("chip", build_chip)):
-        dst = folder / f"{packages[key]['name']}.step"
+    for key, package in d["packages"].items():
+        dst = folder / f"{package['name']}.step"
         if "--force" in sys.argv or not dst.exists():
-            write(maker(packages[key]), dst)
+            write((build if key == "axial" else build_chip)(package), dst)
     build_all(HERE / "data" / "generated" / "solder.json", HERE / "3dmodels", "--force" in sys.argv)

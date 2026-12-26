@@ -1,26 +1,146 @@
 # Coilcraft FL series, document 293, revised 09/13/11 (datasheets/fl.pdf).
-[part]                                   # table and schematic A, p. 1
-mpn = "FL2015-7L"
+# Table and schematics on p. 1. FL3209 and FL2810, on the same sheet, are not included.
 datasheet_url = "https://www.coilcraft.com/pdfs/fl.pdf"
-description = "CCFL transformer for Royer converters, 1:67, feedback 1:0.19, 6 W, 50 uH primary, secondary isolated, SMT package 1"
-spec = "CCFL 1:67 6W"
-keywords = "transformer CCFL royer high voltage Coilcraft FL2015"
 
-[part.fields]
-Manufacturer = "Coilcraft"
-MPN = "FL2015-7L"
-"Turns ratio" = "1:67"
-"Feedback ratio" = "1:0.19"
-Power = "6 W"
-Inductance = "50 uH"
-"Secondary current max" = "11 mA"
-"Secondary voltage" = "1600 Vrms, 2000 V at start-up"
-Isolation = "1500 Vrms"
-"DCR max" = "0.16 Ohm pri, 176 Ohm sec"
-"Operating temperature" = "-40 to 85 C"
-Package = "FL package 1"
-Pinout = "1:PRI 2:FB 3:PRI_CT 4:FB 5:PRI 6:NC 7:NC 8:SEC 9:SEC 10:NC"
-Ordering = "FL2015-7LD (13 in. reel code)"
+[[parts]]
+mpn = "FL2015-1L"
+schematic = "B"
+ratio = 67
+fb = 0.19
+power = 6
+inductance = 43
+isec = 5
+vrms_pri = 22
+vinst_pri = 25
+dcr_pri = 0.22
+dcr_sec = 285
+dcr_fb = 0.1
+
+[[parts]]
+mpn = "FL2015-2L"
+schematic = "A"
+ratio = 67
+fb = 0.19
+power = 6
+inductance = 43
+isec = 5
+vrms_pri = 23
+vinst_pri = 29
+dcr_pri = 0.22
+dcr_sec = 285
+dcr_fb = 0.1
+
+[[parts]]
+mpn = "FL2015-3L"
+schematic = "A"
+ratio = 100
+fb = 0.25
+power = 6
+inductance = 19
+isec = 5
+vrms_pri = 16
+vinst_pri = 20
+dcr_pri = 0.19
+dcr_sec = 285
+dcr_fb = 0.1
+
+[[parts]]
+mpn = "FL2015-4L"
+schematic = "A"
+ratio = 50
+fb = 0.14
+power = 6
+inductance = 44
+isec = 7
+vrms_pri = 32
+vinst_pri = 40
+dcr_pri = 0.22
+dcr_sec = 165
+dcr_fb = 0.1
+
+[[parts]]
+mpn = "FL2015-5L"
+schematic = "A"
+ratio = 125
+fb = 0.38
+power = 6
+inductance = 20
+isec = 7
+vrms_pri = 12
+vinst_pri = 16
+dcr_pri = 0.16
+dcr_sec = 330
+dcr_fb = 0.1
+
+[[parts]]
+mpn = "FL2015-6L"
+schematic = "B"
+ratio = 67
+fb = 0.19
+power = 6
+inductance = 48
+isec = 11
+vrms_pri = 23
+vinst_pri = 29
+dcr_pri = 0.16
+dcr_sec = 176
+dcr_fb = 0.1
+
+[[parts]]
+mpn = "FL2015-7L"
+schematic = "A"
+ratio = 67
+fb = 0.19
+power = 6
+inductance = 50
+isec = 11
+vrms_pri = 23
+vinst_pri = 29
+dcr_pri = 0.16
+dcr_sec = 176
+dcr_fb = 0.1
+
+[[parts]]
+mpn = "FL2015-8L"
+schematic = "A"
+ratio = 86
+fb = 0.21
+power = 6
+inductance = 31
+isec = 11
+vrms_pri = 18
+vinst_pri = 23
+dcr_pri = 0.132
+dcr_sec = 176
+dcr_fb = 0.1
+
+[[parts]]
+mpn = "FL2015-9L"
+schematic = "A"
+ratio = 100
+fb = 0.25
+power = 6
+inductance = 22
+isec = 11
+vrms_pri = 16
+vinst_pri = 20
+dcr_pri = 0.132
+dcr_sec = 176
+dcr_fb = 0.1
+
+[[parts]]
+mpn = "FL2015-10L"
+schematic = "A"
+ratio = 93
+fb = 0.25
+power = 4.5
+inductance = 40
+isec = 11
+vrms_pri = 17
+vinst_pri = 21
+dcr_pri = 0.175
+dcr_sec = 675
+dcr_fb = 0.05
 
 [package]                                # p. 2
 name = "Transformer_Coilcraft_FL_Package1"

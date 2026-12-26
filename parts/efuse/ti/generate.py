@@ -30,7 +30,7 @@ def main() -> None:
                   ("Operating temperature", r["temperature"]), ("Marking", r["marking"]),
                   ("Packing", r["packing"]), ("Series", r["series"])]
         out += symbol + ic.part_symbol(base, places, r["mpn"], f"{FPLIB}:{p['name']}", d["datasheet_url"],
-                                       r["description"], r["spec"], fields, f"eFuse latch-off TI {r['series']}")
+                                       r["description"], r["spec"], fields, f"{r['function'].replace(',', '')} TI {r['series']}")
     ic.write_library(HERE / "symbols" / f"{LIB}.kicad_sym", out)
     print(f"{len(d['parts'])} parts, {len(d['packages'])} footprints")
 
