@@ -45,5 +45,5 @@
 	(pad "2" thru_hole circle (at 9.893 0) (size 3.6 3.6) (drill 3)
 		(layers "*.Cu" "*.Mask") (uuid "6b478117-3ca1-5be3-8535-aa59d9794ee6"))
 	(model "${GIGALIB_DIR}/parts/inductors/vishay/3dmodels/Vishay_Inductors.3dshapes/L_Vishay_IHTH-1125KZ_2.2uH.step"
-		(offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 90)))
+		(offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 -90)))
 )

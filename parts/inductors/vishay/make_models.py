@@ -117,7 +117,7 @@ def finish_leads(path: Path, pkg: g.Package) -> None:
     from common.vendor_step import bbox, read_coloured
     below = box(-50, -50, -20, 50, 50, -0.01)         # the 1500 bodies dip 5 um below the board plane
     # pad positions in the model's frame: undo the footprint's model rotation, Y up
-    a = math.radians(pkg.model_rotate)
+    a = math.radians(-pkg.model_rotate)            # KiCad turns models clockwise
     pads = [(p["x"] * math.cos(a) - p["y"] * math.sin(a), -p["x"] * math.sin(a) - p["y"] * math.cos(a))
             for p in g.pad_list(pkg)]
     out = []
