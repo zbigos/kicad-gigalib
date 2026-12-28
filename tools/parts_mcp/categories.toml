@@ -386,6 +386,18 @@ params = [
   { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
 ]
 
+[power_header]
+bases = ["J_Molex_MicroFit_"]
+package = "Footprint"
+params = [
+  { name = "Series", field = "Series", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Contacts", field = "Contacts", unit = "", rule = "equal", tol = 0.0, weight = 4, required = true },
+  { name = "Contact current", field = "Contact current", unit = "A", rule = "min", weight = 2 },
+  { name = "Voltage", field = "Voltage", unit = "V", rule = "min", weight = 2 },
+  { name = "Contact plating", field = "Contact plating", unit = "text", rule = "info" },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
+
 [usb_connector]
 # Current and voltage are shown only: the current is given per group of contacts.
 bases = ["J_USB_"]
