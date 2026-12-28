@@ -1,0 +1,3481 @@
+(kicad_symbol_lib
+	(version 20231120)
+	(generator "gigalib")
+	(generator_version "1.0")
+	(symbol "J_Molex_MicroFit_1x02"
+		(pin_names (offset 1.016) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "J"
+			(at 2.54 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "J_Molex_MicroFit_1x02"
+			(at 2.54 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 2.54 -3.81 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(symbol "J_Molex_MicroFit_1x02_1_1"
+			(rectangle (start -1.27 1.27) (end 1.27 -3.81)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+			(rectangle (start -1.27 0.127) (end 0 -0.127)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 0 0) (length 3.81)
+				(name "Pin_1" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -2.413) (end 0 -2.667)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -2.54 0) (length 3.81)
+				(name "Pin_2" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "J_Molex_MicroFit_1x03"
+		(pin_names (offset 1.016) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "J"
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "J_Molex_MicroFit_1x03"
+			(at 2.54 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 2.54 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(symbol "J_Molex_MicroFit_1x03_1_1"
+			(rectangle (start -1.27 3.81) (end 1.27 -3.81)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+			(rectangle (start -1.27 2.667) (end 0 2.413)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 2.54 0) (length 3.81)
+				(name "Pin_1" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 0.127) (end 0 -0.127)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 0 0) (length 3.81)
+				(name "Pin_2" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -2.413) (end 0 -2.667)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -2.54 0) (length 3.81)
+				(name "Pin_3" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "J_Molex_MicroFit_1x04"
+		(pin_names (offset 1.016) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "J"
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "J_Molex_MicroFit_1x04"
+			(at 2.54 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 2.54 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(symbol "J_Molex_MicroFit_1x04_1_1"
+			(rectangle (start -1.27 3.81) (end 1.27 -6.35)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+			(rectangle (start -1.27 2.667) (end 0 2.413)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 2.54 0) (length 3.81)
+				(name "Pin_1" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 0.127) (end 0 -0.127)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 0 0) (length 3.81)
+				(name "Pin_2" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -2.413) (end 0 -2.667)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -2.54 0) (length 3.81)
+				(name "Pin_3" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -4.953) (end 0 -5.207)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -5.08 0) (length 3.81)
+				(name "Pin_4" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "J_Molex_MicroFit_1x05"
+		(pin_names (offset 1.016) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "J"
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "J_Molex_MicroFit_1x05"
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 2.54 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(symbol "J_Molex_MicroFit_1x05_1_1"
+			(rectangle (start -1.27 6.35) (end 1.27 -6.35)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+			(rectangle (start -1.27 5.207) (end 0 4.953)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 5.08 0) (length 3.81)
+				(name "Pin_1" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 2.667) (end 0 2.413)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 2.54 0) (length 3.81)
+				(name "Pin_2" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 0.127) (end 0 -0.127)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 0 0) (length 3.81)
+				(name "Pin_3" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -2.413) (end 0 -2.667)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -2.54 0) (length 3.81)
+				(name "Pin_4" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -4.953) (end 0 -5.207)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -5.08 0) (length 3.81)
+				(name "Pin_5" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "J_Molex_MicroFit_1x06"
+		(pin_names (offset 1.016) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "J"
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "J_Molex_MicroFit_1x06"
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 2.54 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(symbol "J_Molex_MicroFit_1x06_1_1"
+			(rectangle (start -1.27 6.35) (end 1.27 -8.89)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+			(rectangle (start -1.27 5.207) (end 0 4.953)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 5.08 0) (length 3.81)
+				(name "Pin_1" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 2.667) (end 0 2.413)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 2.54 0) (length 3.81)
+				(name "Pin_2" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 0.127) (end 0 -0.127)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 0 0) (length 3.81)
+				(name "Pin_3" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -2.413) (end 0 -2.667)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -2.54 0) (length 3.81)
+				(name "Pin_4" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -4.953) (end 0 -5.207)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -5.08 0) (length 3.81)
+				(name "Pin_5" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -7.493) (end 0 -7.747)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -7.62 0) (length 3.81)
+				(name "Pin_6" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "J_Molex_MicroFit_1x07"
+		(pin_names (offset 1.016) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "J"
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "J_Molex_MicroFit_1x07"
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(symbol "J_Molex_MicroFit_1x07_1_1"
+			(rectangle (start -1.27 8.89) (end 1.27 -8.89)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+			(rectangle (start -1.27 7.747) (end 0 7.493)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 7.62 0) (length 3.81)
+				(name "Pin_1" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 5.207) (end 0 4.953)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 5.08 0) (length 3.81)
+				(name "Pin_2" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 2.667) (end 0 2.413)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 2.54 0) (length 3.81)
+				(name "Pin_3" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 0.127) (end 0 -0.127)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 0 0) (length 3.81)
+				(name "Pin_4" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -2.413) (end 0 -2.667)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -2.54 0) (length 3.81)
+				(name "Pin_5" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -4.953) (end 0 -5.207)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -5.08 0) (length 3.81)
+				(name "Pin_6" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -7.493) (end 0 -7.747)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -7.62 0) (length 3.81)
+				(name "Pin_7" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "J_Molex_MicroFit_1x08"
+		(pin_names (offset 1.016) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "J"
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "J_Molex_MicroFit_1x08"
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(symbol "J_Molex_MicroFit_1x08_1_1"
+			(rectangle (start -1.27 8.89) (end 1.27 -11.43)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+			(rectangle (start -1.27 7.747) (end 0 7.493)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 7.62 0) (length 3.81)
+				(name "Pin_1" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 5.207) (end 0 4.953)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 5.08 0) (length 3.81)
+				(name "Pin_2" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 2.667) (end 0 2.413)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 2.54 0) (length 3.81)
+				(name "Pin_3" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 0.127) (end 0 -0.127)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 0 0) (length 3.81)
+				(name "Pin_4" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -2.413) (end 0 -2.667)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -2.54 0) (length 3.81)
+				(name "Pin_5" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -4.953) (end 0 -5.207)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -5.08 0) (length 3.81)
+				(name "Pin_6" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -7.493) (end 0 -7.747)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -7.62 0) (length 3.81)
+				(name "Pin_7" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -10.033) (end 0 -10.287)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -10.16 0) (length 3.81)
+				(name "Pin_8" (effects (font (size 1.27 1.27))))
+				(number "8" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "J_Molex_MicroFit_1x09"
+		(pin_names (offset 1.016) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "J"
+			(at 2.54 10.16 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "J_Molex_MicroFit_1x09"
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(symbol "J_Molex_MicroFit_1x09_1_1"
+			(rectangle (start -1.27 11.43) (end 1.27 -11.43)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+			(rectangle (start -1.27 10.287) (end 0 10.033)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 10.16 0) (length 3.81)
+				(name "Pin_1" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 7.747) (end 0 7.493)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 7.62 0) (length 3.81)
+				(name "Pin_2" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 5.207) (end 0 4.953)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 5.08 0) (length 3.81)
+				(name "Pin_3" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 2.667) (end 0 2.413)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 2.54 0) (length 3.81)
+				(name "Pin_4" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 0.127) (end 0 -0.127)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 0 0) (length 3.81)
+				(name "Pin_5" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -2.413) (end 0 -2.667)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -2.54 0) (length 3.81)
+				(name "Pin_6" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -4.953) (end 0 -5.207)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -5.08 0) (length 3.81)
+				(name "Pin_7" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -7.493) (end 0 -7.747)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -7.62 0) (length 3.81)
+				(name "Pin_8" (effects (font (size 1.27 1.27))))
+				(number "8" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -10.033) (end 0 -10.287)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -10.16 0) (length 3.81)
+				(name "Pin_9" (effects (font (size 1.27 1.27))))
+				(number "9" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "J_Molex_MicroFit_1x10"
+		(pin_names (offset 1.016) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "J"
+			(at 2.54 10.16 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "J_Molex_MicroFit_1x10"
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(symbol "J_Molex_MicroFit_1x10_1_1"
+			(rectangle (start -1.27 11.43) (end 1.27 -13.97)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+			(rectangle (start -1.27 10.287) (end 0 10.033)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 10.16 0) (length 3.81)
+				(name "Pin_1" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 7.747) (end 0 7.493)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 7.62 0) (length 3.81)
+				(name "Pin_2" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 5.207) (end 0 4.953)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 5.08 0) (length 3.81)
+				(name "Pin_3" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 2.667) (end 0 2.413)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 2.54 0) (length 3.81)
+				(name "Pin_4" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 0.127) (end 0 -0.127)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 0 0) (length 3.81)
+				(name "Pin_5" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -2.413) (end 0 -2.667)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -2.54 0) (length 3.81)
+				(name "Pin_6" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -4.953) (end 0 -5.207)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -5.08 0) (length 3.81)
+				(name "Pin_7" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -7.493) (end 0 -7.747)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -7.62 0) (length 3.81)
+				(name "Pin_8" (effects (font (size 1.27 1.27))))
+				(number "8" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -10.033) (end 0 -10.287)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -10.16 0) (length 3.81)
+				(name "Pin_9" (effects (font (size 1.27 1.27))))
+				(number "9" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -12.573) (end 0 -12.827)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -12.7 0) (length 3.81)
+				(name "Pin_10" (effects (font (size 1.27 1.27))))
+				(number "10" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "J_Molex_MicroFit_1x11"
+		(pin_names (offset 1.016) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "J"
+			(at 2.54 12.7 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "J_Molex_MicroFit_1x11"
+			(at 2.54 10.16 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(symbol "J_Molex_MicroFit_1x11_1_1"
+			(rectangle (start -1.27 13.97) (end 1.27 -13.97)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+			(rectangle (start -1.27 12.827) (end 0 12.573)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 12.7 0) (length 3.81)
+				(name "Pin_1" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 10.287) (end 0 10.033)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 10.16 0) (length 3.81)
+				(name "Pin_2" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 7.747) (end 0 7.493)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 7.62 0) (length 3.81)
+				(name "Pin_3" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 5.207) (end 0 4.953)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 5.08 0) (length 3.81)
+				(name "Pin_4" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 2.667) (end 0 2.413)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 2.54 0) (length 3.81)
+				(name "Pin_5" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 0.127) (end 0 -0.127)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 0 0) (length 3.81)
+				(name "Pin_6" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -2.413) (end 0 -2.667)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -2.54 0) (length 3.81)
+				(name "Pin_7" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -4.953) (end 0 -5.207)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -5.08 0) (length 3.81)
+				(name "Pin_8" (effects (font (size 1.27 1.27))))
+				(number "8" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -7.493) (end 0 -7.747)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -7.62 0) (length 3.81)
+				(name "Pin_9" (effects (font (size 1.27 1.27))))
+				(number "9" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -10.033) (end 0 -10.287)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -10.16 0) (length 3.81)
+				(name "Pin_10" (effects (font (size 1.27 1.27))))
+				(number "10" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -12.573) (end 0 -12.827)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -12.7 0) (length 3.81)
+				(name "Pin_11" (effects (font (size 1.27 1.27))))
+				(number "11" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "J_Molex_MicroFit_1x12"
+		(pin_names (offset 1.016) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "J"
+			(at 2.54 12.7 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "J_Molex_MicroFit_1x12"
+			(at 2.54 10.16 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" ""
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(symbol "J_Molex_MicroFit_1x12_1_1"
+			(rectangle (start -1.27 13.97) (end 1.27 -16.51)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+			(rectangle (start -1.27 12.827) (end 0 12.573)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 12.7 0) (length 3.81)
+				(name "Pin_1" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 10.287) (end 0 10.033)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 10.16 0) (length 3.81)
+				(name "Pin_2" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 7.747) (end 0 7.493)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 7.62 0) (length 3.81)
+				(name "Pin_3" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 5.207) (end 0 4.953)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 5.08 0) (length 3.81)
+				(name "Pin_4" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 2.667) (end 0 2.413)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 2.54 0) (length 3.81)
+				(name "Pin_5" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 0.127) (end 0 -0.127)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 0 0) (length 3.81)
+				(name "Pin_6" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -2.413) (end 0 -2.667)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -2.54 0) (length 3.81)
+				(name "Pin_7" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -4.953) (end 0 -5.207)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -5.08 0) (length 3.81)
+				(name "Pin_8" (effects (font (size 1.27 1.27))))
+				(number "8" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -7.493) (end 0 -7.747)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -7.62 0) (length 3.81)
+				(name "Pin_9" (effects (font (size 1.27 1.27))))
+				(number "9" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -10.033) (end 0 -10.287)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -10.16 0) (length 3.81)
+				(name "Pin_10" (effects (font (size 1.27 1.27))))
+				(number "10" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -12.573) (end 0 -12.827)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -12.7 0) (length 3.81)
+				(name "Pin_11" (effects (font (size 1.27 1.27))))
+				(number "11" (effects (font (size 1.27 1.27)))))
+			(rectangle (start -1.27 -15.113) (end 0 -15.367)
+				(stroke (width 0.1524) (type default)) (fill (type none)))
+			(pin passive line (at -5.08 -15.24 0) (length 3.81)
+				(name "Pin_12" (effects (font (size 1.27 1.27))))
+				(number "12" (effects (font (size 1.27 1.27)))))
+		)
+	)
+	(symbol "43650-0224"
+		(extends "J_Molex_MicroFit_1x02")
+		(property "Reference" "J"
+			(at 2.54 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0224"
+			(at 2.54 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-02xx_1x02_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 2 circuits, vertical, surface mount, tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "2p 3mm 8.5A tin"
+			(at 2.54 -3.81 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0224"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "8.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "tin, 1.52 um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500224 0436500224"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0225"
+		(extends "J_Molex_MicroFit_1x02")
+		(property "Reference" "J"
+			(at 2.54 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0225"
+			(at 2.54 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-02xx_1x02_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 2 circuits, vertical, surface mount, gold 0.38um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "2p 3mm 8.5A gold 0.38um"
+			(at 2.54 -3.81 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0225"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "8.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold, 0.38 um on the contacts"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500225 0436500225"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0226"
+		(extends "J_Molex_MicroFit_1x02")
+		(property "Reference" "J"
+			(at 2.54 1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0226"
+			(at 2.54 -1.27 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-02xx_1x02_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 2 circuits, vertical, surface mount, gold 0.76um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "2p 3mm 8.5A gold 0.76um"
+			(at 2.54 -3.81 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0226"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "2"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "8.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold, 0.76 um on the contacts"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500226 0436500226"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0324"
+		(extends "J_Molex_MicroFit_1x03")
+		(property "Reference" "J"
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0324"
+			(at 2.54 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-03xx_1x03_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 3 circuits, vertical, surface mount, tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "3p 3mm 7A tin"
+			(at 2.54 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0324"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "7 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "tin, 1.52 um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500324 0436500324"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0325"
+		(extends "J_Molex_MicroFit_1x03")
+		(property "Reference" "J"
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0325"
+			(at 2.54 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-03xx_1x03_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 3 circuits, vertical, surface mount, gold 0.38um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "3p 3mm 7A gold 0.38um"
+			(at 2.54 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0325"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "7 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold, 0.38 um on the contacts"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500325 0436500325"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0326"
+		(extends "J_Molex_MicroFit_1x03")
+		(property "Reference" "J"
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0326"
+			(at 2.54 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-03xx_1x03_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 3 circuits, vertical, surface mount, gold 0.76um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "3p 3mm 7A gold 0.76um"
+			(at 2.54 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0326"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "7 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold, 0.76 um on the contacts"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500326 0436500326"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0424"
+		(extends "J_Molex_MicroFit_1x04")
+		(property "Reference" "J"
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0424"
+			(at 2.54 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-04xx_1x04_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 4 circuits, vertical, surface mount, tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "4p 3mm 7A tin"
+			(at 2.54 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0424"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "4"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "7 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "tin, 1.52 um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500424 0436500424"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0425"
+		(extends "J_Molex_MicroFit_1x04")
+		(property "Reference" "J"
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0425"
+			(at 2.54 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-04xx_1x04_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 4 circuits, vertical, surface mount, gold 0.38um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "4p 3mm 7A gold 0.38um"
+			(at 2.54 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0425"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "4"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "7 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold, 0.38 um on the contacts"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500425 0436500425"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0426"
+		(extends "J_Molex_MicroFit_1x04")
+		(property "Reference" "J"
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0426"
+			(at 2.54 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-04xx_1x04_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 4 circuits, vertical, surface mount, gold 0.76um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "4p 3mm 7A gold 0.76um"
+			(at 2.54 -2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0426"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "4"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "7 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold, 0.76 um on the contacts"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500426 0436500426"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0524"
+		(extends "J_Molex_MicroFit_1x05")
+		(property "Reference" "J"
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0524"
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-05xx_1x05_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 5 circuits, vertical, surface mount, tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "5p 3mm 7A tin"
+			(at 2.54 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0524"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "7 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "tin, 1.52 um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500524 0436500524"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0525"
+		(extends "J_Molex_MicroFit_1x05")
+		(property "Reference" "J"
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0525"
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-05xx_1x05_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 5 circuits, vertical, surface mount, gold 0.38um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "5p 3mm 7A gold 0.38um"
+			(at 2.54 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0525"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "7 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold, 0.38 um on the contacts"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500525 0436500525"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0526"
+		(extends "J_Molex_MicroFit_1x05")
+		(property "Reference" "J"
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0526"
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-05xx_1x05_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 5 circuits, vertical, surface mount, gold 0.76um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "5p 3mm 7A gold 0.76um"
+			(at 2.54 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0526"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "5"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "7 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold, 0.76 um on the contacts"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500526 0436500526"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0624"
+		(extends "J_Molex_MicroFit_1x06")
+		(property "Reference" "J"
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0624"
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-06xx_1x06_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 6 circuits, vertical, surface mount, tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "6p 3mm 7A tin"
+			(at 2.54 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0624"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "7 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "tin, 1.52 um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500624 0436500624"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0625"
+		(extends "J_Molex_MicroFit_1x06")
+		(property "Reference" "J"
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0625"
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-06xx_1x06_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 6 circuits, vertical, surface mount, gold 0.38um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "6p 3mm 7A gold 0.38um"
+			(at 2.54 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0625"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "7 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold, 0.38 um on the contacts"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500625 0436500625"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0626"
+		(extends "J_Molex_MicroFit_1x06")
+		(property "Reference" "J"
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0626"
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-06xx_1x06_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 6 circuits, vertical, surface mount, gold 0.76um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "6p 3mm 7A gold 0.76um"
+			(at 2.54 0 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0626"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "6"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "7 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold, 0.76 um on the contacts"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500626 0436500626"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0724"
+		(extends "J_Molex_MicroFit_1x07")
+		(property "Reference" "J"
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0724"
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-07xx_1x07_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 7 circuits, vertical, surface mount, tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "7p 3mm 6.5A tin"
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0724"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "7"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "6.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "tin, 1.52 um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500724 0436500724"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0725"
+		(extends "J_Molex_MicroFit_1x07")
+		(property "Reference" "J"
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0725"
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-07xx_1x07_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 7 circuits, vertical, surface mount, gold 0.38um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "7p 3mm 6.5A gold 0.38um"
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0725"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "7"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "6.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold, 0.38 um on the contacts"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500725 0436500725"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0726"
+		(extends "J_Molex_MicroFit_1x07")
+		(property "Reference" "J"
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0726"
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-07xx_1x07_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 7 circuits, vertical, surface mount, gold 0.76um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "7p 3mm 6.5A gold 0.76um"
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0726"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "7"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "6.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold, 0.76 um on the contacts"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500726 0436500726"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0824"
+		(extends "J_Molex_MicroFit_1x08")
+		(property "Reference" "J"
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0824"
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-08xx_1x08_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 8 circuits, vertical, surface mount, tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "8p 3mm 6.5A tin"
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0824"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "8"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "6.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "tin, 1.52 um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500824 0436500824"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0825"
+		(extends "J_Molex_MicroFit_1x08")
+		(property "Reference" "J"
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0825"
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-08xx_1x08_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 8 circuits, vertical, surface mount, gold 0.38um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "8p 3mm 6.5A gold 0.38um"
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0825"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "8"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "6.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold, 0.38 um on the contacts"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500825 0436500825"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0826"
+		(extends "J_Molex_MicroFit_1x08")
+		(property "Reference" "J"
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0826"
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-08xx_1x08_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 8 circuits, vertical, surface mount, gold 0.76um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "8p 3mm 6.5A gold 0.76um"
+			(at 2.54 2.54 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0826"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "8"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "6.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold, 0.76 um on the contacts"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500826 0436500826"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0924"
+		(extends "J_Molex_MicroFit_1x09")
+		(property "Reference" "J"
+			(at 2.54 10.16 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0924"
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-09xx_1x09_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 9 circuits, vertical, surface mount, tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "9p 3mm 6.5A tin"
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0924"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "9"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "6.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "tin, 1.52 um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500924 0436500924"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0925"
+		(extends "J_Molex_MicroFit_1x09")
+		(property "Reference" "J"
+			(at 2.54 10.16 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0925"
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-09xx_1x09_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 9 circuits, vertical, surface mount, gold 0.38um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "9p 3mm 6.5A gold 0.38um"
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0925"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "9"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "6.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold, 0.38 um on the contacts"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500925 0436500925"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-0926"
+		(extends "J_Molex_MicroFit_1x09")
+		(property "Reference" "J"
+			(at 2.54 10.16 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-0926"
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-09xx_1x09_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 9 circuits, vertical, surface mount, gold 0.76um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "9p 3mm 6.5A gold 0.76um"
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-0926"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "9"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "6.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold, 0.76 um on the contacts"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436500926 0436500926"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-1024"
+		(extends "J_Molex_MicroFit_1x10")
+		(property "Reference" "J"
+			(at 2.54 10.16 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-1024"
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-10xx_1x10_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 10 circuits, vertical, surface mount, tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "10p 3mm 6.5A tin"
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-1024"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "10"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "6.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "tin, 1.52 um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436501024 0436501024"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-1025"
+		(extends "J_Molex_MicroFit_1x10")
+		(property "Reference" "J"
+			(at 2.54 10.16 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-1025"
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-10xx_1x10_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 10 circuits, vertical, surface mount, gold 0.38um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "10p 3mm 6.5A gold 0.38um"
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-1025"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "10"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "6.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold, 0.38 um on the contacts"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436501025 0436501025"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-1026"
+		(extends "J_Molex_MicroFit_1x10")
+		(property "Reference" "J"
+			(at 2.54 10.16 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-1026"
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-10xx_1x10_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 10 circuits, vertical, surface mount, gold 0.76um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "10p 3mm 6.5A gold 0.76um"
+			(at 2.54 5.08 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-1026"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "10"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "6.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold, 0.76 um on the contacts"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436501026 0436501026"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-1124"
+		(extends "J_Molex_MicroFit_1x11")
+		(property "Reference" "J"
+			(at 2.54 12.7 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-1124"
+			(at 2.54 10.16 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-11xx_1x11_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 11 circuits, vertical, surface mount, tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "11p 3mm 6.5A tin"
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-1124"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "11"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "6.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "tin, 1.52 um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436501124 0436501124"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-1125"
+		(extends "J_Molex_MicroFit_1x11")
+		(property "Reference" "J"
+			(at 2.54 12.7 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-1125"
+			(at 2.54 10.16 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-11xx_1x11_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 11 circuits, vertical, surface mount, gold 0.38um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "11p 3mm 6.5A gold 0.38um"
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-1125"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "11"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "6.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold, 0.38 um on the contacts"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436501125 0436501125"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-1126"
+		(extends "J_Molex_MicroFit_1x11")
+		(property "Reference" "J"
+			(at 2.54 12.7 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-1126"
+			(at 2.54 10.16 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-11xx_1x11_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 11 circuits, vertical, surface mount, gold 0.76um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "11p 3mm 6.5A gold 0.76um"
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-1126"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "11"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "6.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold, 0.76 um on the contacts"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436501126 0436501126"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-1224"
+		(extends "J_Molex_MicroFit_1x12")
+		(property "Reference" "J"
+			(at 2.54 12.7 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-1224"
+			(at 2.54 10.16 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-12xx_1x12_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 12 circuits, vertical, surface mount, tin"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "12p 3mm 6.5A tin"
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-1224"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "12"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "6.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "tin, 1.52 um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +105 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436501224 0436501224"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-1225"
+		(extends "J_Molex_MicroFit_1x12")
+		(property "Reference" "J"
+			(at 2.54 12.7 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-1225"
+			(at 2.54 10.16 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-12xx_1x12_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 12 circuits, vertical, surface mount, gold 0.38um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "12p 3mm 6.5A gold 0.38um"
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-1225"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "12"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "6.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold, 0.38 um on the contacts"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436501225 0436501225"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+	(symbol "43650-1226"
+		(extends "J_Molex_MicroFit_1x12")
+		(property "Reference" "J"
+			(at 2.54 12.7 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "43650-1226"
+			(at 2.54 10.16 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Molex_MicroFit:Molex_MicroFit_43650-12xx_1x12_P3.00mm_SMD"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Molex Micro-Fit 3.0 header, 12 circuits, vertical, surface mount, gold 0.76um"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "12p 3mm 6.5A gold 0.76um"
+			(at 2.54 7.62 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "43650-1226"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "Micro-Fit 3.0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contacts" "12"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pitch" "3 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "600 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact current" "6.5 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Current note" "all contacts loaded, 18 AWG, 30 °C rise"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Contact plating" "gold, 0.76 um on the contacts"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +125 °C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mating cycles" "30"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Mates with" "43645 receptacle"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Packing" "tape and reel"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Molex Micro-Fit 3.0 power header connector SMT 436501226 0436501226"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+	)
+)

@@ -1,0 +1,50 @@
+# Molex Micro-Fit 3.0, single row, vertical, surface mount with solder nails. mm.
+# SD = drawing SD-43650-009 rev E4. STEP = Molex's 3D model of 43650-0224, measured 2026-12-28. PS = product specification PS-43650, 2020-08-10.
+# y is measured from the middle of the solder nails, positive towards the solder tails.
+circuits = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+datasheet = "https://www.molex.com/pdm_docs/sd/436500224_sd.pdf"
+
+[land]                      # SD, PCB layout
+pitch = 3.0
+pin_pad = [1.27, 2.54]
+pin_gap = 2.15              # middle of the nail pads to the near edge of the pin pads
+nail_pad = [3.43, 1.65]
+nail_out = 5.6              # end pin to the far edge of the nail pad
+nail_y = -0.285             # our choice: 0, 0 is then where KiCad's own footprint has it, so the two swap in place
+
+[body]
+end = 3.325                 # end pin to the end of the housing: (A - B) / 2, SD
+height = 9.9                # SD
+back = -1.9                 # STEP
+front = 1.96                # STEP
+rib = 0.51                  # feet and ribs behind the back; back to front with them is 4.37, SD
+latch = [2.6, 1.2]          # width (STEP), depth (SD)
+tail = 4.14                 # end of the solder tails, STEP. SD: 4.10 +-0.36
+nail = [2.0, 1.27, 0.45]    # length past the housing and width (SD), thickness (STEP)
+pin = 0.64                  # square, SD
+# Where the two ribs at the back sit: measured on 2 circuits (STEP) and 5 (SD), a straight line for the rest. 3D model only.
+rib_x = { 2 = 0.975, 5 = 4.86 }
+
+[ratings]                   # PS
+voltage = "600 V"
+cycles = "30"
+# One row, wire to board, 18 AWG, 30 °C rise: given for 2, 6 and 12 circuits. Counts between take the next larger one's.
+current = { 2 = 8.5, 6 = 7.0, 12 = 6.5 }
+
+[[finish]]                  # SD, finishes A, B and C: the last two digits of the part number
+code = 24
+short = "tin"
+plating = "tin, 1.52 um"
+temperature = "-40 to +105 °C"
+
+[[finish]]
+code = 25
+short = "gold 0.38um"
+plating = "gold, 0.38 um on the contacts"
+temperature = "-40 to +125 °C"
+
+[[finish]]
+code = 26
+short = "gold 0.76um"
+plating = "gold, 0.76 um on the contacts"
+temperature = "-40 to +125 °C"

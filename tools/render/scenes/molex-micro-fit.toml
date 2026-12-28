@@ -1,0 +1,6 @@
+gap = 2
+margin = 1.5
+rows = [
+  ["Molex_MicroFit_43650-12xx_1x12_P3.00mm_SMD"],
+  ["Molex_MicroFit_43650-05xx_1x05_P3.00mm_SMD", "Molex_MicroFit_43650-03xx_1x03_P3.00mm_SMD", "Molex_MicroFit_43650-02xx_1x02_P3.00mm_SMD"],
+]
