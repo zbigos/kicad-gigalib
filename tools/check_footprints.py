@@ -9,6 +9,8 @@ Per footprint:
   * silkscreen keeps >= 0.195 mm from copper (generators aim for 0.2)
   * the 3D model goes into the board only through drilled holes (or cutouts), and every
     plated hole has a lead in it (check_models.py)
+  * the model's metal terminals sit on the SMD pads, and no quarter turn fits clearly
+    better (check_terminals.py)
 Exit code 1 if anything fails.
 """
 from __future__ import annotations
@@ -23,6 +25,7 @@ from shapely.geometry import LineString, Point, Polygon, box
 from shapely.ops import unary_union
 
 from check_models import check_model, missing_models
+from check_terminals import check_terminals
 
 ROOT = Path(__file__).resolve().parent.parent
 SILK_MIN = 0.195
@@ -130,7 +133,7 @@ def check(path: Path) -> list[str]:
         probs.append("pads outside courtyard")
     if not silk.is_empty and silk.distance(pads) < SILK_MIN:
         probs.append(f"silk {silk.distance(pads):.3f} mm from copper")
-    return probs + check_model(text)
+    return probs + check_model(text) + (check_terminals(text, path.stem) or [])
 
 
 def main() -> None:

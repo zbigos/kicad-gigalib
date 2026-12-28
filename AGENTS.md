@@ -99,8 +99,9 @@ python tools/render/render.py <family>
 - **A drawing and a datasheet can number the pins differently.** Infineon's SOT-223 drawing calls the tab 3, its
   datasheets call it 2. Check that the biggest pad ends up with the function it should have.
 - **Leads go through holes.** `check_footprints.py` places each model as KiCad does and fails if it
-  enters the board outside a hole, or leaves a plated hole empty. It can't see a 180° turn of a symmetric
-  part, or anything about surface-mount terminals.
+  enters the board outside a hole, or leaves a plated hole empty. For surface mount it compares the
+  model's metal (told by colour, so paint terminals metal) with the pads. It can't see a 180° turn of
+  a symmetric part, or judge a model with no metal near the board.
 - **Compare the drawn outline with the 3D model.** A silkscreen can pass every clearance
   check and still miss the part's real corners.
 - **Solder models** are each footprint's second 3D model. Their faces are kept off
