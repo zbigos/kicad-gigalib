@@ -64,6 +64,7 @@ and 3D model filled in.
 | [USB bridge](parts/usb/ftdi/) | FTDI | FT232H, USB 2.0 Hi-Speed to FIFO, UART, JTAG; LQFP-48, VQFN-48 | 4 | 2 |
 | [USB PD controller](parts/usb/ti/) | Texas Instruments | TPS25730S, sink up to 20 V 5 A set by resistors | 1 | 1 |
 | [DDR VTT regulators](parts/vtt/ti/) | Texas Instruments | TPS51200, -Q1, A-Q1 and -EP; sink and source, DDR to DDR4 | 8 | 1 |
+| [Board-to-board wire](parts/wires/silver/) | any | Straight silver wire standing between two stacked boards, 0.5 to 2 mm thick, for gaps of 5 to 80 mm (footprints and 3D models) | 0 | 85 |
 | [Zener diodes](parts/zener/nexperia/) | Nexperia | Single and dual Zener diodes, 1.8 to 100 V, from DFN1006 to SOT223 | 3,505 | 16 |
 <!-- end of table -->
 
