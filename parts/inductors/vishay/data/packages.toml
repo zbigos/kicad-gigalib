@@ -603,7 +603,7 @@ model = "L_Vishay_IHLE-5050FH.step"
 
 [packages.IHTH-0750IZ]
 lead_tol = 0.127   # on the lead diameter
-model_rotate = 90   # Vishay model has its leads along model Y
+model_rotate = -90   # Vishay model has its leads along model Y; pad 1 at +Y, KiCad turns clockwise
 # Dim: dia 0.755 [19.177] x 0.344 [8.738] max; leads 0.165 [4.191] +-0.030 below a 0.050 [1.27] standoff.
 # Two power leads (lead pitch A depends on L, see the variants) and, for 33 uH and higher, a third 1.016 mm
 # support lead 'no connection' on the body centre line, 7.036 mm from the body edge = 2.55 mm off-centre (checked: matches the STEP model, at model -X).
@@ -746,7 +746,7 @@ pads = [
 
 [packages.IHTH-1125KZ]
 lead_tol = 0.254   # on the lead diameter
-model_rotate = 90   # Vishay model has its leads along model Y
+model_rotate = -90   # Vishay model has its leads along model Y; pad 1 at +Y, KiCad turns clockwise
 # Dim: dia 1.125 [28.575] x 0.423 [10.744] max; leads 0.165 [4.191] +-0.030 below a 0.050 [1.21 / 1.27] standoff.
 # Two power leads (pitch A depends on L) and, for 68 uH and higher, a third 1.016 mm 'no connection' support lead
 # on the centre line, 0.482 [12.243] from the body edge = 14.2875 - 12.243 = 2.04 mm off-centre.
@@ -888,7 +888,7 @@ pads = [
 
 [packages.IHTH-1500MZ]
 lead_tol = 0.254   # on the lead diameter
-model_rotate = 90   # Vishay model has its leads along model Y
+model_rotate = -90   # Vishay model has its leads along model Y; pad 1 at +Y, KiCad turns clockwise
 # Dim: dia 1.500 [38.100] x 0.502 [12.75] max; leads 0.375 [9.53] +-0.015 below a 0.050 [1.27] standoff.
 # FOUR leads: two power leads on the centre line (pitch A, B = body edge to pad 1, D = pad 2 to the other edge, C = lead diameter)
 # plus two vibration-support leads, 2.50 mm dia, at Y = +-7.62 (0.600 [15.24] apart) on the centre line, 'do not ground' = no connection.
@@ -934,7 +934,7 @@ pads = [
 
 [packages.IHTH-1500TZ]
 lead_tol = 0.254   # on the lead diameter
-model_rotate = 90   # Vishay model has its leads along model Y
+model_rotate = -90   # Vishay model has its leads along model Y; pad 1 at +Y, KiCad turns clockwise
 # Dim: dia 1.500 [38.10] x 0.780 [19.81] max; leads 0.375 [9.525] +-0.015 below a 0.050 [1.27] standoff.
 # FOUR leads: two power leads (A pitch, B / D = edge distances, C = lead dia) plus two vibration-support leads, 2.49 mm dia, at Y = +-7.62
 # (0.600 [15.24] apart), 'do not ground' = no connection.

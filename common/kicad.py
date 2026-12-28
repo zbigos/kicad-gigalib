@@ -44,7 +44,7 @@ class Package:
     outline: float | tuple[float, float] | None = None  # set: "wrap" footprint style
     outline_radius: float = 0.0
     terminal_w: float = 0.0          # terminals poking out of the body ends
-    model_rotate: float = 0.0        # model rotation about Z (degrees)
+    model_rotate: float = 0.0        # model rotation about Z (degrees, clockwise from above, as KiCad)
 
     @property
     def footprint(self) -> str:
