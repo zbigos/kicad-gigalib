@@ -1,0 +1,6 @@
+gap = 2
+margin = 1.5
+rows = [
+  ["JST_XH_Upright_1x16_P2.50mm_SMD"],
+  ["JST_XH_Upright_1x08_P2.50mm_SMD", "JST_XH_Upright_1x04_P2.50mm_SMD", "JST_XH_Upright_1x02_P2.50mm_SMD"],
+]

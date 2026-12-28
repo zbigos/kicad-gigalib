@@ -1,0 +1,24 @@
+# Right-angle XH headers stood on their backs, opening up, their solder pins flat on pads. mm.
+# Seen from above with the key slots at the top (-y) and the solder pins pointing down (+y); 0, 0 is the middle of the housing.
+circuits = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]     # exh.pdf p. 3: S2B-XH-A to S16B-XH-A
+
+pitch = 2.5              # exh.pdf p. 3
+pin = 0.64               # square, exh.pdf p. 3
+end = 2.5                # from the last pin to the end of the housing: 2.45 on exh.pdf p. 3, 2.50 on the wingless part
+depth = 5.9              # of the wingless part. JST's is (6.1), which reaches 0.2 further over the solder pins
+height = 7.0             # exh.pdf p. 3, without the pins under it
+wall = 0.5               # wingless part
+post_y = -0.6            # 2.35 from the slot side, exh.pdf p. 3
+post_top = 5.46          # top of the posts above the housing's back, wingless part
+tail_y = 6.67            # end of the solder pins, wingless part. JST's: 6.1 + 3.4 from the slot side = 6.55
+slot = 1.2               # width of the key slots, each around an end pin; on 2 circuits one slot around both
+slot_from = 3.46         # above the housing's back
+side_slot = [-2.25, -1.55]        # the slots in the end walls
+
+# Our own land: there is no recommended one for this use.
+pad_w = 1.5
+pad_y = [-1.2, 7.6]      # from under the posts, where a pull on the plug acts, to 0.9 past the pins
+via_drill = 0.3
+via_pad = 0.6
+via_x = 0.45             # beside the pin, so that it does not cover them
+via_y = [-0.7, 7.15]     # at both ends of the pad: they keep it from peeling off
