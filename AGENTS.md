@@ -43,6 +43,7 @@ python parts/mosfets/infineon/generate.py
 python parts/mosfets/infineon/generate_to220.py
 python parts/switches/ck/generate.py
 python parts/shields/laird/generate.py
+python parts/wires/silver/generate.py
 python parts/connectors/amphenol/generate.py
 python parts/connectors/te/generate.py
 python parts/connectors/samesky/generate.py

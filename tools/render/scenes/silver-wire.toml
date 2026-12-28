@@ -1,0 +1,6 @@
+gap = 4
+margin = 3
+rows = [
+  ["Wire_Silver_D2.0mm_L80mm", "Wire_Silver_D1.5mm_L60mm", "Wire_Silver_D1.0mm_L40mm", "Wire_Silver_D0.8mm_L20mm", "Wire_Silver_D0.5mm_L05mm"],
+  ["Wire_Silver_D2.0mm_FarEnd", "Wire_Silver_D1.5mm_FarEnd", "Wire_Silver_D1.0mm_FarEnd", "Wire_Silver_D0.8mm_FarEnd", "Wire_Silver_D0.5mm_FarEnd"],
+]
