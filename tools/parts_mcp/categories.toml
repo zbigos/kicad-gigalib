@@ -455,6 +455,17 @@ params = [
   { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
 ]
 
+[encoder]                                        # rotary encoders
+bases = ["ENC_"]
+package = "Footprint"
+params = [
+  { name = "Pulses per turn", field = "Pulses per turn", unit = "", rule = "equal", tol = 0.0, weight = 4, required = true },
+  { name = "Detents", field = "Detents", unit = "", rule = "equal", tol = 0.0, weight = 3 },
+  { name = "Shaft length", field = "Shaft length", unit = "m", rule = "equal", tol = 0.0, weight = 3 },
+  { name = "Switch", field = "Switch", unit = "text", rule = "same", weight = 3 },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
+
 [shield]                                         # board level shield frames and covers
 bases = ["SH_"]
 package = "Footprint"

@@ -1,0 +1,42 @@
+# Bourns PEC11R-4xxxF-Sxxxx: pins at the back, metal shaft with a flat, push switch. mm. Datasheet rev. 04/26, pages 1 to 3.
+datasheet = "https://www.bourns.com/docs/Product-Datasheets/PEC11R.pdf"
+
+# Detent digit: (detents per turn, pulses per turn it comes with), page 3
+[detents]
+0 = [0, [12, 18, 24]]
+1 = [18, [18]]
+2 = [24, [12, 24]]
+3 = [12, [12, 24]]
+
+[shafts]                    # length: [threaded part LB, flat F], page 3, from the front of the body
+15 = [5, 7]
+20 = [7, 10]
+25 = [7, 12]
+30 = [7, 12]
+
+[land]                      # page 2, seen from the shaft. x, y: from the shaft, x towards the switch pins
+signal_x = -7.5
+switch_x = 7.0
+pitch = 2.5                 # A, C, B in a row; the switch pins are 5.0 apart
+drill = 1.0
+pad = 2.0
+slot_out = 13.2             # over the outer edges of the two slots
+slot = [2.6, 1.8]           # rectangular
+# Our choice: a routed slot has round ends, so it is made longer and 0.1 wider for the 2.5 mm wide leg to fit.
+slot_drill = [3.4, 1.9]
+slot_pad = [4.8, 3.1]
+
+[body]                      # page 2
+size = [13.4, 12.5]
+height = 6.5
+bushing = 7.0
+shaft = 6.0
+flat = 4.5
+chamfer = 0.5
+pin_length = 3.7
+pin_width = 0.8
+leg = 2.5
+leg_spread = 14.0
+
+[ratings]                   # page 1
+fields = { "Contact rating" = "10 mA at 5 VDC", "Contact bounce max" = "2 ms at 15 rpm", "Speed max" = "60 rpm", "Rotational life" = "30,000 cycles", "Switch" = "SPST push, momentary", "Switch travel" = "0.5 mm", "Switch life" = "20,000 cycles", "Operating temperature" = "-30 to +70 °C" }
