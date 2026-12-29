@@ -25,6 +25,7 @@ and 3D model filled in.
 | [EEPROM](parts/eeprom/microchip/) | Microchip | 93AA56, 93LC56 and 93C56, 2 kbit Microwire; 7 packages | 180 | 7 |
 | [eFuse](parts/efuse/ti/) | Texas Instruments | TPS25921A and L, 4.5 to 18 V, 0.4 to 1.6 A | 4 | 1 |
 | [Can capacitors](parts/electrolytic/panasonic/) | Panasonic | Aluminium FK, FN, TG and polymer hybrid Z series, incl. anti-vibration; 4 to 18 mm | 1,176 | 31 |
+| [Rotary encoders](parts/encoders/bourns/) | Bourns | PEC11R-4xxxF-S: 12 mm, vertical shaft with a flat, push switch; 12, 18 or 24 pulses, 15 to 30 mm shaft | 32 | 4 |
 | [ESD protection diodes](parts/esd/nexperia/) | Nexperia | Two-pin parts from DSN0402 to SOD323, leadless arrays up to DFN2510, and SOT23 to SOT666 arrays | 590 | 53 |
 | [Ferrite beads](parts/ferrites/murata/) | Murata | High-current BLM15PX, BLM18S, BLM21S, BLM31K/S, BLM41PG, BLE32P/S; 12 to 1000 Ohm, up to 20 A; 0402 to 1806 | 140 | 10 |
 | [Film capacitors](parts/film/tdk/) | TDK | B32652 polypropylene, 1 nF to 1 uF, 250 V to 2 kV | 118 | 6 |
