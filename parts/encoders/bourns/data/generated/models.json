@@ -1,0 +1,166 @@
+{
+ "Encoder_Bourns_PEC11R-4x15F-Sxxxx": {
+  "length": 15,
+  "thread": 5,
+  "flat_length": 7,
+  "land": {
+   "signal_x": -7.5,
+   "switch_x": 7.0,
+   "pitch": 2.5,
+   "drill": 1.0,
+   "pad": 2.0,
+   "slot_out": 13.2,
+   "slot": [
+    2.6,
+    1.8
+   ],
+   "slot_drill": [
+    3.4,
+    1.9
+   ],
+   "slot_pad": [
+    4.8,
+    3.1
+   ]
+  },
+  "body": {
+   "size": [
+    13.4,
+    12.5
+   ],
+   "height": 6.5,
+   "bushing": 7.0,
+   "thread_pitch": 0.75,
+   "shaft": 6.0,
+   "flat": 4.5,
+   "chamfer": 0.5,
+   "pin_length": 3.7,
+   "pin_width": 0.8,
+   "leg": 2.5,
+   "leg_spread": 14.0
+  }
+ },
+ "Encoder_Bourns_PEC11R-4x20F-Sxxxx": {
+  "length": 20,
+  "thread": 7,
+  "flat_length": 10,
+  "land": {
+   "signal_x": -7.5,
+   "switch_x": 7.0,
+   "pitch": 2.5,
+   "drill": 1.0,
+   "pad": 2.0,
+   "slot_out": 13.2,
+   "slot": [
+    2.6,
+    1.8
+   ],
+   "slot_drill": [
+    3.4,
+    1.9
+   ],
+   "slot_pad": [
+    4.8,
+    3.1
+   ]
+  },
+  "body": {
+   "size": [
+    13.4,
+    12.5
+   ],
+   "height": 6.5,
+   "bushing": 7.0,
+   "thread_pitch": 0.75,
+   "shaft": 6.0,
+   "flat": 4.5,
+   "chamfer": 0.5,
+   "pin_length": 3.7,
+   "pin_width": 0.8,
+   "leg": 2.5,
+   "leg_spread": 14.0
+  }
+ },
+ "Encoder_Bourns_PEC11R-4x25F-Sxxxx": {
+  "length": 25,
+  "thread": 7,
+  "flat_length": 12,
+  "land": {
+   "signal_x": -7.5,
+   "switch_x": 7.0,
+   "pitch": 2.5,
+   "drill": 1.0,
+   "pad": 2.0,
+   "slot_out": 13.2,
+   "slot": [
+    2.6,
+    1.8
+   ],
+   "slot_drill": [
+    3.4,
+    1.9
+   ],
+   "slot_pad": [
+    4.8,
+    3.1
+   ]
+  },
+  "body": {
+   "size": [
+    13.4,
+    12.5
+   ],
+   "height": 6.5,
+   "bushing": 7.0,
+   "thread_pitch": 0.75,
+   "shaft": 6.0,
+   "flat": 4.5,
+   "chamfer": 0.5,
+   "pin_length": 3.7,
+   "pin_width": 0.8,
+   "leg": 2.5,
+   "leg_spread": 14.0
+  }
+ },
+ "Encoder_Bourns_PEC11R-4x30F-Sxxxx": {
+  "length": 30,
+  "thread": 7,
+  "flat_length": 12,
+  "land": {
+   "signal_x": -7.5,
+   "switch_x": 7.0,
+   "pitch": 2.5,
+   "drill": 1.0,
+   "pad": 2.0,
+   "slot_out": 13.2,
+   "slot": [
+    2.6,
+    1.8
+   ],
+   "slot_drill": [
+    3.4,
+    1.9
+   ],
+   "slot_pad": [
+    4.8,
+    3.1
+   ]
+  },
+  "body": {
+   "size": [
+    13.4,
+    12.5
+   ],
+   "height": 6.5,
+   "bushing": 7.0,
+   "thread_pitch": 0.75,
+   "shaft": 6.0,
+   "flat": 4.5,
+   "chamfer": 0.5,
+   "pin_length": 3.7,
+   "pin_width": 0.8,
+   "leg": 2.5,
+   "leg_spread": 14.0
+  }
+ }
+}
