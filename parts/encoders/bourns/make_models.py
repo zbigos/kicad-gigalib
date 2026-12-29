@@ -20,48 +20,81 @@ from OCP.gp import gp_Ax2, gp_Dir, gp_Pnt, gp_Vec  # noqa: E402
 
 from common.step import box, write  # noqa: E402
 
-METAL, SHAFT, PLASTIC, TIN = (0.62, 0.62, 0.64), (0.75, 0.75, 0.77), (0.08, 0.08, 0.08), (0.8, 0.8, 0.78)
-BASE = 1.2                                        # height of the plastic under the metal, read off the drawing
-SHEET = 0.3                                       # thickness of the pins, read off the drawing
+# Colours as in the photo on page 1 of the datasheet.
+NICKEL, ZINC, SHAFT, TIN = (0.72, 0.71, 0.67), (0.45, 0.49, 0.54), (0.90, 0.90, 0.92), (0.86, 0.85, 0.80)
+PLASTIC, WAFER = (0.05, 0.05, 0.08), (0.02, 0.38, 0.24)
+# Not dimensioned: read off the drawing.
+WAFER_H, PLATE, SIDE = 0.9, 0.7, 0.5              # contact wafer, front plate, side plates (thickness)
+SHEET, BEND = 0.3, {1: 2.9, -1: 1.5}              # pins: thickness, and height of the bend (signal side, switch side)
+NECK_R, NECK_H = 1.7, 0.9                         # narrow part of the shaft over the bushing
+RIVETS = (5.2, 4.3)
 
 
 def cylinder(x: float, y: float, z0: float, z1: float, r: float):
     return BRepPrimAPI_MakeCylinder(gp_Ax2(gp_Pnt(x, y, z0), gp_Dir(0, 0, 1)), r, z1 - z0).Shape()
 
 
+def cone(x: float, y: float, z0: float, z1: float, r0: float, r1: float):
+    return BRepPrimAPI_MakeCone(gp_Ax2(gp_Pnt(x, y, z0), gp_Dir(0, 0, 1)), r0, r1, z1 - z0).Shape()
+
+
+def fuse(first, *others):
+    for other in others:
+        first = BRepAlgoAPI_Fuse(first, other).Shape()
+    return first
+
+
 def pin(x: float, y: float, inward: int, edge: float, b: dict):
-    """A flat pin beside the body, bent into it 3 mm up."""
-    w, t = b["pin_width"] / 2, SHEET / 2
-    down = box(x - t, y - w, -b["pin_length"], x + t, y + w, 3.2)
-    x0, x1 = sorted((x - inward * t, edge + inward * 0.2))
-    return BRepAlgoAPI_Fuse(down, box(x0, y - w, 3.2 - SHEET, x1, y + w, 3.2)).Shape()
+    """A flat pin beside the body, bent into it."""
+    w, t, top = b["pin_width"] / 2, SHEET / 2, BEND[inward]
+    x0, x1 = sorted((x - inward * t, edge + inward * 0.4))
+    return fuse(box(x - t, y - w, -b["pin_length"], x + t, y + w, top), box(x0, y - w, top - SHEET, x1, y + w, top))
 
 
-def leg(x: float, y: float, side: int, b: dict):
-    """A mounting leg: straight through the slot, with its knee under the board."""
-    out = b["leg_spread"] / 2
-    pts = [(5.9, BASE + 0.5), (6.4, BASE + 0.5), (6.4, -1.65), (out, -2.3), (6.5, -3.2), (6.1, -3.0), (out - 0.6, -2.3), (5.9, -1.8)]
-    poly = BRepBuilderAPI_MakePolygon()
-    for v, z in pts:
-        poly.Add(gp_Pnt(x - b["leg"] / 2, y + side * v, z))
-    poly.Close()
-    return BRepPrimAPI_MakePrism(BRepBuilderAPI_MakeFace(poly.Wire()).Face(), gp_Vec(b["leg"], 0, 0)).Shape()
+def plate(cx: float, cy: float, b: dict):
+    """The front plate with its two sides folded down, and the mounting legs: through the slots, with the knee under the board."""
+    w, d, h, out = b["size"][0] / 2, b["size"][1] / 2, b["height"], b["leg_spread"] / 2
+    shape = fuse(box(cx - w, cy - d, h - PLATE, cx + w, cy + d, h), cylinder(cx, cy, h - 0.1, h + 0.25, 4.5))
+    for side in (-1, 1):
+        y0, y1 = sorted((cy + side * (d - SIDE), cy + side * d))
+        poly = BRepBuilderAPI_MakePolygon()
+        for v, z in ((d - SIDE, 2.8), (d, 2.8), (d, -1.65), (out, -2.3), (6.5, -3.2), (6.1, -3.0), (out - 0.6, -2.3), (d - SIDE, -1.8)):
+            poly.Add(gp_Pnt(cx - b["leg"] / 2, cy + side * v, z))
+        poly.Close()
+        leg = BRepPrimAPI_MakePrism(BRepBuilderAPI_MakeFace(poly.Wire()).Face(), gp_Vec(b["leg"], 0, 0)).Shape()
+        shape = fuse(shape, box(cx - 5.2, y0, 2.4, cx + 5.2, y1, h - 0.1), leg)
+    return shape
+
+
+def bushing(cx: float, cy: float, z: float, length: float, b: dict):
+    """The thread as a stack of rings, not a helix."""
+    r, pitch, core = b["bushing"] / 2, b["thread_pitch"], b["bushing"] / 2 - 0.4
+    rings, z0 = [], z + 0.7
+    while z0 + pitch <= z + length + 1e-6:
+        rings += [cone(cx, cy, z0, z0 + pitch / 2, core, r), cone(cx, cy, z0 + pitch / 2, z0 + pitch, r, core)]
+        z0 += pitch
+    return BRepAlgoAPI_Cut(fuse(cylinder(cx, cy, z, z + length, core), *rings), cylinder(cx, cy, z - 1, z + 50, b["shaft"] / 2 - 0.2)).Shape()
+
+
+def shaft(cx: float, cy: float, z: float, m: dict):
+    """The shaft with its chamfer, its flat towards the signal pins and the narrow part over the bushing."""
+    b, top, low = m["body"], z + m["length"], z + m["thread"] + NECK_H
+    r, c = b["shaft"] / 2, b["chamfer"]
+    body = fuse(cylinder(cx, cy, low, top - c, r), cone(cx, cy, top - c, top, r, r - c))
+    body = BRepAlgoAPI_Cut(body, box(cx - 5, cy - 5, top - m["flat_length"], cx - (b["flat"] - r), cy + 5, top + 1)).Shape()
+    return fuse(body, cylinder(cx, cy, z, low + 0.1, NECK_R))
 
 
 def encoder(m: dict) -> list:
     """Every solid of the encoder with its colour. y up, pin A at 0, 0."""
     b, land = m["body"], m["land"]
-    cx, cy, h, top = -land["signal_x"], -land["pitch"], b["height"], b["height"] + m["length"]
-    w, d = b["size"][0] / 2, b["size"][1] / 2
-    r, c = b["shaft"] / 2, b["chamfer"]
-    shaft = BRepAlgoAPI_Fuse(cylinder(cx, cy, h, top - c, r),
-                             BRepPrimAPI_MakeCone(gp_Ax2(gp_Pnt(cx, cy, top - c), gp_Dir(0, 0, 1)), r, r - c, c).Shape()).Shape()
-    shaft = BRepAlgoAPI_Cut(shaft, box(cx - 5, cy - 5, top - m["flat_length"], cx - (b["flat"] - r), cy + 5, top + 1)).Shape()
-    bushing = BRepAlgoAPI_Cut(cylinder(cx, cy, h, h + m["thread"], b["bushing"] / 2), cylinder(cx, cy, h - 1, h + 50, r)).Shape()
-    out = [(box(cx - w + 1.0, cy - d + 0.4, 0, cx + w - 1.0, cy + d - 0.4, BASE), PLASTIC), (box(cx - w, cy - d, BASE, cx + w, cy + d, h), METAL),
-           (bushing, METAL), (shaft, SHAFT)]
-    out += [(pin(0, -y, 1, cx - w, b), TIN) for y in (0, 2.5, 5)] + [(pin(cx + land["switch_x"], -y, -1, cx + w, b), TIN) for y in (0, 5)]
-    return out + [(leg(cx, cy, s, b), METAL) for s in (-1, 1)]
+    cx, cy, h = -land["signal_x"], -land["pitch"], b["height"]
+    w, d = b["size"][0] / 2 - 0.1, b["size"][1] / 2 - SIDE
+    out = [(box(cx - w + 0.4, cy - d, 0, cx + w - 0.4, cy + d, WAFER_H), WAFER), (box(cx - w, cy - d, WAFER_H, cx + w, cy + d, h - PLATE), PLASTIC),
+           (plate(cx, cy, b), NICKEL), (bushing(cx, cy, h, m["thread"], b), ZINC), (shaft(cx, cy, h, m), SHAFT)]
+    out += [(cylinder(cx + sx * RIVETS[0], cy + sy * RIVETS[1], h - 0.3, h + 0.03, 0.5), PLASTIC) for sx in (-1, 1) for sy in (-1, 1)]
+    out += [(pin(0, -y, 1, cx - w, b), TIN) for y in (0, 2.5, 5)]
+    return out + [(pin(cx + land["switch_x"], -y, -1, cx + w, b), TIN) for y in (0, 5)]
 
 
 def main() -> None:

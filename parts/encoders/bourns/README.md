@@ -37,6 +37,7 @@ python parts/encoders/bourns/make_models.py    # needs cadquery-ocp
 ## Check before use
 
 - **Part numbers** are every combination of the ordering table. The datasheet has no list of what is stocked, and gives no status.
-- **3D model:** drawn from the datasheet. The thickness of the pins and the shape of the legs are read off the drawing.
+- **3D model:** drawn from the datasheet, with the colours of its photo. The parts inside the overall size (plate, wafer, legs, thickness of
+  the pins) are read off the drawing, and the thread is a stack of rings. The loose nut and washer are not drawn.
 - **Hand soldering** is "not recommended" by Bourns: 260 °C for 3 s in a wave.
 - **Left out:** the versions without a switch, with a knurled shaft or with side-facing pins.
