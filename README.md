@@ -22,6 +22,7 @@ and 3D model filled in.
 | [USB-C receptacle](parts/connectors/samesky/) | Same Sky | UJ20-C-R-G-TH-P14, upright, through hole, USB 2.0 | 1 | 1 |
 | [SFP+ cages](parts/connectors/te/) | TE Connectivity | Press-fit with EMI springs; 1x1, 1x2, 1x4 | 3 | 3 |
 | [Crystals](parts/crystals/abracon/) | Abracon | ABM8, ABM81, ABM82 (3.2 x 2.5 mm) and ABM10 (2.5 x 2.0 mm); 12 to 114.285 MHz | 258 | 5 |
+| [LED displays](parts/displays/generic/) | Generic | 6-digit 14-segment alphanumeric, common cathode, 10 mm digits, through hole | 1 | 1 |
 | [EEPROM](parts/eeprom/microchip/) | Microchip | 93AA56, 93LC56 and 93C56, 2 kbit Microwire; 7 packages | 180 | 7 |
 | [eFuse](parts/efuse/ti/) | Texas Instruments | TPS25921A and L, 4.5 to 18 V, 0.4 to 1.6 A | 4 | 1 |
 | [Can capacitors](parts/electrolytic/panasonic/) | Panasonic | Aluminium FK, FN, TG and polymer hybrid Z series, incl. anti-vibration; 4 to 18 mm | 1,176 | 31 |
