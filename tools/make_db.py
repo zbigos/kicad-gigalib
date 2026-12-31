@@ -47,6 +47,8 @@ TABLES = {
     "PolarizedCapacitors": ("CP_", ["Capacitance", "Voltage", "Size", "ESR"],
                             ["Capacitance", "Tolerance", "Voltage", "Size", "Height", "ESR", "Impedance",
                              "Ripple current", "Endurance", "Leakage", "Anti-vibration", "Series", "AEC-Q200"]),
+    "Displays": ("DS_", ["Digits", "Segments", "Common", "Digit height"],
+                 ["Digits", "Segments", "Common", "Digit height", "Size"]),
     "Spacers": ("H_", ["Length", "Thread", "Hole", "Series"],
                 ["Length", "Thread", "Hole", "Outer diameter", "Material", "Packaging", "Series", "Status"]),
     "Regulators": ("U_LDO_", ["Vout", "Iout", "Vin max", "Package"],

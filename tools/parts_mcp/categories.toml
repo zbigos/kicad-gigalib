@@ -121,6 +121,16 @@ params = [
   { name = "Leakage", field = "Leakage", unit = "A", rule = "max", weight = 0.3 },
 ]
 
+[display]
+bases = ["DS_"]
+package = "Footprint"
+params = [
+  { name = "Digits", field = "Digits", unit = "", rule = "equal", tol = 0.0, weight = 4, required = true },
+  { name = "Segments", field = "Segments", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Common", field = "Common", unit = "text", rule = "same", weight = 4, required = true },
+  { name = "Digit height", field = "Digit height", unit = "text", rule = "info" },
+]
+
 [led]
 bases = ["D_Wurth_LED"]
 package = "Case"

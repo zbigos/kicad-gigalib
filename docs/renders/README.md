@@ -14,6 +14,10 @@
 
 ![LEDs](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/leds.png)
 
+## LED displays
+
+![LED displays](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/displays.png)
+
 ## MLCCs
 
 ![MLCCs](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/mlcc.png)
