@@ -1,0 +1,85 @@
+# Dailywell 1M series, datasheets/1m_series.pdf. mm unless a unit is written.
+datasheet = "https://www.mouser.com/catalog/specsheets/Dailywell_10082019_1M%20Series.pdf"
+
+# Page 2. 1MD7 and 1MD8 are left out: "check the availability in advance".
+[functions]
+1MS1 = "ON-NONE-ON"
+1MS2 = "ON-NONE-(ON)"
+1MS3 = "ON-OFF-ON"
+1MS4 = "(ON)-OFF-(ON)"
+1MS5 = "ON-OFF-(ON)"
+1MD1 = "ON-NONE-ON"
+1MD2 = "ON-NONE-(ON)"
+1MD3 = "ON-OFF-ON"
+1MD4 = "(ON)-OFF-(ON)"
+1MD5 = "ON-OFF-(ON)"
+1MD6 = "ON-ON-ON"
+
+# Terminations (page 8) and their bushings (page 6). B1 is the standard one. For M6 and M7 the standard is B4,
+# which has no thread; B3 is the same with a thread. The first bushing names the plain footprint.
+[terminations.M2]
+bushings = ["B1"]
+mounting = "vertical"
+text = "straight PC pins, vertical"
+[terminations.M6]
+bushings = ["B4", "B3"]
+mounting = "right angle"
+text = "right angle PC pins"
+[terminations.M7]
+bushings = ["B4", "B3"]
+mounting = "vertical right angle"
+text = "vertical right angle PC pins"
+
+# Page 11.
+[platings.Q]
+text = "silver"
+spec = "5A"
+[platings.Q.fields]
+Current = "5 A"
+Voltage = "120 VAC / 28 VDC (2 A at 250 VAC)"
+[platings.R]
+text = "gold"
+spec = "0.4VA"
+[platings.R.fields]
+"Power" = "0.4 VA max"
+Voltage = "20 V"
+
+[common.fields]
+"Contact resistance max" = "10 mOhm"
+"Insulation resistance min" = "1000 MOhm"
+"Dielectric strength" = "1000 Vrms"
+"Operating life" = "40000 operations"
+"Operating temperature" = "-40C to +85C"
+
+[body]
+length = 12.7          # along the terminals of one pole (page 3)
+depth = 8.89           # bushing face to terminal face (page 3)
+width = { SPDT = 6.86, DPDT = 11.43 }
+pitch = 4.7            # terminal to terminal (page 3)
+pole_pitch = 4.83      # pole to pole (page 3)
+
+[land]
+# Page 8 and 9 for M6 and M7.
+# CHECK: no hole pattern is drawn for M2; its pins (1.27 x 0.76) get the hole of the M6/M7 pins.
+drill = 1.85
+pad = 2.8
+bracket_offset = 12.7  # pin 1 to the bracket legs
+bracket_pitch = 5.08
+row_pitch = 3.81       # M6 DPDT rows, M7 pins of one pole
+
+[lever]
+# T1 is 10.41 above the B1 bushing; on B3 and B4 add 1.78 and, for M6/M7, subtract 0.40 (page 4).
+height = { B1 = 10.41, B3 = 11.79, B4 = 11.79 }
+dia = 2.92
+bushing_length = { B1 = 8.89, B3 = 7.1, B4 = 7.1 }
+bushing_dia = 6.35
+bushing_face = 7.31    # M6/M7: bracket legs to bushing end (page 8)
+
+# Footprints without pads: the board is the panel, the straight terminals are left free for wires.
+[panel]
+# The bushing is 6.35 (page 7 gives a 6.35 hole for metal panels); 0.15 added for drill tolerance.
+hole = 6.5
+ring_dia = 11.89       # standard locking ring, the widest thing on the front (page 11)
+cutout_gap = 0.5       # our choice: room round the body on each side
+cutout_radius = 1.0    # corners of the cutout; up to 1.7 clears the square body corners
+board = 1.6            # board thickness assumed for the 3D position

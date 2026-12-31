@@ -59,6 +59,7 @@ and 3D model filled in.
 | [RF shields](parts/shields/laird/) | Laird | BMI-S-201 to 207 two-piece board level shields: frames and covers, 13.7 to 44.4 mm | 15 | 7 |
 | [Spacers](parts/spacers/wurth/) | Wurth Elektronik | WA-SMST and WA-SMSA SMT spacers, through hole and M3 / M4 | 158 | 85 |
 | [Tactile switches](parts/switches/ck/) | C&K | PTS810: SPST-NO, 4.2 x 3.2 x 2.5 mm, J-lead SMT; 1.6 to 6 N | 4 | 1 |
+| [Toggle switches](parts/switches/dailywell/) | Dailywell | 1M miniature toggles: SPDT and DPDT, standard T1 lever; vertical, right angle and vertical right angle PCB pins, panel hole and cutout | 110 | 14 |
 | [Switching diodes](parts/switching/nexperia/) | Nexperia | Single, dual, triple and quad switching diodes, from DFN1006 to SOT457 | 187 | 23 |
 | [Transformers](parts/transformers/coilcraft/) | Coilcraft | FL2015 CCFL inverter transformers, 1:50 to 1:125 | 10 | 1 |
 | [TVS diodes](parts/tvs/nexperia/) | Nexperia | SMA, SMB, SMC and CFP from 3.3 to 220 V standoff, plus small DFN and DSN parts | 935 | 17 |

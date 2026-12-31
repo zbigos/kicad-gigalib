@@ -121,3 +121,7 @@
 ## High voltage
 
 ![High voltage parts](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/high-voltage.png)
+
+## Toggle switches
+
+![Dailywell 1M toggle switches](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/toggle_switches.png)
