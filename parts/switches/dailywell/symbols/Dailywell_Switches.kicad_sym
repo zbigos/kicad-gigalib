@@ -6,11 +6,11 @@
 		(pin_names (offset 0) hide)
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "SW_Dailywell_1M_SPDT"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" ""
@@ -26,7 +26,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" ""
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(symbol "SW_Dailywell_1M_SPDT_1_1"
@@ -49,11 +49,11 @@
 		(pin_names (offset 0) hide)
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "SW_Dailywell_1M_DPDT"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" ""
@@ -69,7 +69,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" ""
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(symbol "SW_Dailywell_1M_DPDT_1_1"
@@ -105,11 +105,11 @@
 	(symbol "1MS1T1B1M2QES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS1T1B1M2QES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M2"
@@ -125,7 +125,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-ON 5A"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -200,11 +200,11 @@
 	(symbol "1MS1T1B1M2RES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS1T1B1M2RES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M2"
@@ -220,7 +220,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-ON 0.4VA"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -295,11 +295,11 @@
 	(symbol "1MS2T1B1M2QES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS2T1B1M2QES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M2"
@@ -315,7 +315,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-(ON) 5A"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -390,11 +390,11 @@
 	(symbol "1MS2T1B1M2RES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS2T1B1M2RES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M2"
@@ -410,7 +410,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-(ON) 0.4VA"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -485,11 +485,11 @@
 	(symbol "1MS3T1B1M2QES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS3T1B1M2QES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M2"
@@ -505,7 +505,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-ON 5A"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -580,11 +580,11 @@
 	(symbol "1MS3T1B1M2RES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS3T1B1M2RES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M2"
@@ -600,7 +600,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-ON 0.4VA"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -675,11 +675,11 @@
 	(symbol "1MS4T1B1M2QES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS4T1B1M2QES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M2"
@@ -695,7 +695,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "(ON)-OFF-(ON) 5A"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -770,11 +770,11 @@
 	(symbol "1MS4T1B1M2RES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS4T1B1M2RES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M2"
@@ -790,7 +790,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "(ON)-OFF-(ON) 0.4VA"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -865,11 +865,11 @@
 	(symbol "1MS5T1B1M2QES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS5T1B1M2QES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M2"
@@ -885,7 +885,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-(ON) 5A"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -960,11 +960,11 @@
 	(symbol "1MS5T1B1M2RES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS5T1B1M2RES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M2"
@@ -980,7 +980,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-(ON) 0.4VA"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -1055,11 +1055,11 @@
 	(symbol "1MS1T1B4M6QES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS1T1B4M6QES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M6"
@@ -1075,7 +1075,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-ON 5A"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -1150,11 +1150,11 @@
 	(symbol "1MS1T1B4M6RES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS1T1B4M6RES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M6"
@@ -1170,7 +1170,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-ON 0.4VA"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -1245,11 +1245,11 @@
 	(symbol "1MS2T1B4M6QES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS2T1B4M6QES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M6"
@@ -1265,7 +1265,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-(ON) 5A"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -1340,11 +1340,11 @@
 	(symbol "1MS2T1B4M6RES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS2T1B4M6RES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M6"
@@ -1360,7 +1360,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-(ON) 0.4VA"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -1435,11 +1435,11 @@
 	(symbol "1MS3T1B4M6QES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS3T1B4M6QES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M6"
@@ -1455,7 +1455,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-ON 5A"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -1530,11 +1530,11 @@
 	(symbol "1MS3T1B4M6RES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS3T1B4M6RES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M6"
@@ -1550,7 +1550,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-ON 0.4VA"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -1625,11 +1625,11 @@
 	(symbol "1MS4T1B4M6QES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS4T1B4M6QES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M6"
@@ -1645,7 +1645,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "(ON)-OFF-(ON) 5A"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -1720,11 +1720,11 @@
 	(symbol "1MS4T1B4M6RES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS4T1B4M6RES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M6"
@@ -1740,7 +1740,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "(ON)-OFF-(ON) 0.4VA"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -1815,11 +1815,11 @@
 	(symbol "1MS5T1B4M6QES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS5T1B4M6QES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M6"
@@ -1835,7 +1835,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-(ON) 5A"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -1910,11 +1910,11 @@
 	(symbol "1MS5T1B4M6RES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS5T1B4M6RES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M6"
@@ -1930,7 +1930,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-(ON) 0.4VA"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -2005,11 +2005,11 @@
 	(symbol "1MS1T1B4M7QES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS1T1B4M7QES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M7"
@@ -2025,7 +2025,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-ON 5A"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -2100,11 +2100,11 @@
 	(symbol "1MS1T1B4M7RES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS1T1B4M7RES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M7"
@@ -2120,7 +2120,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-ON 0.4VA"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -2195,11 +2195,11 @@
 	(symbol "1MS2T1B4M7QES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS2T1B4M7QES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M7"
@@ -2215,7 +2215,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-(ON) 5A"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -2290,11 +2290,11 @@
 	(symbol "1MS2T1B4M7RES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS2T1B4M7RES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M7"
@@ -2310,7 +2310,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-(ON) 0.4VA"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -2385,11 +2385,11 @@
 	(symbol "1MS3T1B4M7QES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS3T1B4M7QES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M7"
@@ -2405,7 +2405,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-ON 5A"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -2480,11 +2480,11 @@
 	(symbol "1MS3T1B4M7RES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS3T1B4M7RES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M7"
@@ -2500,7 +2500,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-ON 0.4VA"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -2575,11 +2575,11 @@
 	(symbol "1MS4T1B4M7QES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS4T1B4M7QES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M7"
@@ -2595,7 +2595,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "(ON)-OFF-(ON) 5A"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -2670,11 +2670,11 @@
 	(symbol "1MS4T1B4M7RES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS4T1B4M7RES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M7"
@@ -2690,7 +2690,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "(ON)-OFF-(ON) 0.4VA"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -2765,11 +2765,11 @@
 	(symbol "1MS5T1B4M7QES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS5T1B4M7QES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M7"
@@ -2785,7 +2785,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-(ON) 5A"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -2860,11 +2860,11 @@
 	(symbol "1MS5T1B4M7RES"
 		(extends "SW_Dailywell_1M_SPDT")
 		(property "Reference" "SW"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MS5T1B4M7RES"
-			(at -5.08 5.08 0)
+			(at -5.08 7.62 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_SPDT_M7"
@@ -2880,7 +2880,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-(ON) 0.4VA"
-			(at -5.08 2.54 0)
+			(at -5.08 5.08 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -2955,11 +2955,11 @@
 	(symbol "1MD1T1B1M2QES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD1T1B1M2QES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M2"
@@ -2975,7 +2975,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-ON 5A"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -3050,11 +3050,11 @@
 	(symbol "1MD1T1B1M2RES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD1T1B1M2RES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M2"
@@ -3070,7 +3070,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-ON 0.4VA"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -3145,11 +3145,11 @@
 	(symbol "1MD2T1B1M2QES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD2T1B1M2QES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M2"
@@ -3165,7 +3165,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-(ON) 5A"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -3240,11 +3240,11 @@
 	(symbol "1MD2T1B1M2RES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD2T1B1M2RES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M2"
@@ -3260,7 +3260,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-(ON) 0.4VA"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -3335,11 +3335,11 @@
 	(symbol "1MD3T1B1M2QES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD3T1B1M2QES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M2"
@@ -3355,7 +3355,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-ON 5A"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -3430,11 +3430,11 @@
 	(symbol "1MD3T1B1M2RES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD3T1B1M2RES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M2"
@@ -3450,7 +3450,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-ON 0.4VA"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -3525,11 +3525,11 @@
 	(symbol "1MD4T1B1M2QES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD4T1B1M2QES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M2"
@@ -3545,7 +3545,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "(ON)-OFF-(ON) 5A"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -3620,11 +3620,11 @@
 	(symbol "1MD4T1B1M2RES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD4T1B1M2RES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M2"
@@ -3640,7 +3640,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "(ON)-OFF-(ON) 0.4VA"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -3715,11 +3715,11 @@
 	(symbol "1MD5T1B1M2QES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD5T1B1M2QES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M2"
@@ -3735,7 +3735,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-(ON) 5A"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -3810,11 +3810,11 @@
 	(symbol "1MD5T1B1M2RES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD5T1B1M2RES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M2"
@@ -3830,7 +3830,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-(ON) 0.4VA"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -3905,11 +3905,11 @@
 	(symbol "1MD6T1B1M2QES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD6T1B1M2QES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M2"
@@ -3925,7 +3925,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-ON-ON 5A"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -4000,11 +4000,11 @@
 	(symbol "1MD6T1B1M2RES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD6T1B1M2RES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M2"
@@ -4020,7 +4020,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-ON-ON 0.4VA"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -4095,11 +4095,11 @@
 	(symbol "1MD1T1B4M6QES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD1T1B4M6QES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M6"
@@ -4115,7 +4115,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-ON 5A"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -4190,11 +4190,11 @@
 	(symbol "1MD1T1B4M6RES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD1T1B4M6RES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M6"
@@ -4210,7 +4210,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-ON 0.4VA"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -4285,11 +4285,11 @@
 	(symbol "1MD2T1B4M6QES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD2T1B4M6QES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M6"
@@ -4305,7 +4305,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-(ON) 5A"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -4380,11 +4380,11 @@
 	(symbol "1MD2T1B4M6RES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD2T1B4M6RES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M6"
@@ -4400,7 +4400,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-(ON) 0.4VA"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -4475,11 +4475,11 @@
 	(symbol "1MD3T1B4M6QES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD3T1B4M6QES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M6"
@@ -4495,7 +4495,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-ON 5A"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -4570,11 +4570,11 @@
 	(symbol "1MD3T1B4M6RES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD3T1B4M6RES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M6"
@@ -4590,7 +4590,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-ON 0.4VA"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -4665,11 +4665,11 @@
 	(symbol "1MD4T1B4M6QES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD4T1B4M6QES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M6"
@@ -4685,7 +4685,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "(ON)-OFF-(ON) 5A"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -4760,11 +4760,11 @@
 	(symbol "1MD4T1B4M6RES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD4T1B4M6RES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M6"
@@ -4780,7 +4780,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "(ON)-OFF-(ON) 0.4VA"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -4855,11 +4855,11 @@
 	(symbol "1MD5T1B4M6QES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD5T1B4M6QES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M6"
@@ -4875,7 +4875,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-(ON) 5A"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -4950,11 +4950,11 @@
 	(symbol "1MD5T1B4M6RES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD5T1B4M6RES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M6"
@@ -4970,7 +4970,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-(ON) 0.4VA"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -5045,11 +5045,11 @@
 	(symbol "1MD6T1B4M6QES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD6T1B4M6QES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M6"
@@ -5065,7 +5065,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-ON-ON 5A"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -5140,11 +5140,11 @@
 	(symbol "1MD6T1B4M6RES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD6T1B4M6RES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M6"
@@ -5160,7 +5160,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-ON-ON 0.4VA"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -5235,11 +5235,11 @@
 	(symbol "1MD1T1B4M7QES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD1T1B4M7QES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M7"
@@ -5255,7 +5255,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-ON 5A"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -5330,11 +5330,11 @@
 	(symbol "1MD1T1B4M7RES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD1T1B4M7RES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M7"
@@ -5350,7 +5350,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-ON 0.4VA"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -5425,11 +5425,11 @@
 	(symbol "1MD2T1B4M7QES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD2T1B4M7QES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M7"
@@ -5445,7 +5445,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-(ON) 5A"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -5520,11 +5520,11 @@
 	(symbol "1MD2T1B4M7RES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD2T1B4M7RES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M7"
@@ -5540,7 +5540,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-NONE-(ON) 0.4VA"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -5615,11 +5615,11 @@
 	(symbol "1MD3T1B4M7QES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD3T1B4M7QES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M7"
@@ -5635,7 +5635,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-ON 5A"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -5710,11 +5710,11 @@
 	(symbol "1MD3T1B4M7RES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD3T1B4M7RES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M7"
@@ -5730,7 +5730,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-ON 0.4VA"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -5805,11 +5805,11 @@
 	(symbol "1MD4T1B4M7QES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD4T1B4M7QES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M7"
@@ -5825,7 +5825,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "(ON)-OFF-(ON) 5A"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -5900,11 +5900,11 @@
 	(symbol "1MD4T1B4M7RES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD4T1B4M7RES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M7"
@@ -5920,7 +5920,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "(ON)-OFF-(ON) 0.4VA"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -5995,11 +5995,11 @@
 	(symbol "1MD5T1B4M7QES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD5T1B4M7QES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M7"
@@ -6015,7 +6015,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-(ON) 5A"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -6090,11 +6090,11 @@
 	(symbol "1MD5T1B4M7RES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD5T1B4M7RES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M7"
@@ -6110,7 +6110,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-OFF-(ON) 0.4VA"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -6185,11 +6185,11 @@
 	(symbol "1MD6T1B4M7QES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD6T1B4M7QES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M7"
@@ -6205,7 +6205,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-ON-ON 5A"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"
@@ -6280,11 +6280,11 @@
 	(symbol "1MD6T1B4M7RES"
 		(extends "SW_Dailywell_1M_DPDT")
 		(property "Reference" "SW"
-			(at -5.08 12.7 0)
+			(at -5.08 15.24 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Value" "1MD6T1B4M7RES"
-			(at -5.08 10.16 0)
+			(at -5.08 12.7 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Footprint" "Dailywell_Switches:SW_Dailywell_1M_DPDT_M7"
@@ -6300,7 +6300,7 @@
 			(effects (font (size 1.27 1.27)) hide)
 		)
 		(property "Spec" "ON-ON-ON 0.4VA"
-			(at -5.08 7.62 0)
+			(at -5.08 10.16 0)
 			(effects (font (size 1.27 1.27)) (justify left))
 		)
 		(property "Manufacturer" "Dailywell"

@@ -41,9 +41,9 @@ def pole(dy: float, first: int) -> str:
 def symbol(poles: int) -> str:
     """Base symbol of the SPDT or DPDT switch; a dashed line couples the two levers."""
     if poles == 1:
-        body, top = pole(0, 1), 7.62
+        body, top = pole(0, 1), 10.16
     else:
-        body, top = pole(5.08, 1) + pole(-5.08, 4), 12.7
+        body, top = pole(5.08, 1) + pole(-5.08, 4), 15.24
         body += f"\t\t\t(polyline (pts (xy 0 6.35) (xy 0 -3.81)) {DASH})\n"
     name = f"SW_Dailywell_1M_{'SPDT' if poles == 1 else 'DPDT'}"
     return base_symbol(name, "SW", body, (-5.08, top), "\t\t(pin_names (offset 0) hide)\n")
@@ -169,7 +169,7 @@ def main() -> None:
             for model in (m for m in c["functions"] if (m[2] == "S") == (poles == 1)):
                 for plating in c["platings"]:
                     base = f"SW_Dailywell_1M_{kind}"
-                    at = (-5.08, 7.62 if poles == 1 else 12.7)
+                    at = (-5.08, 10.16 if poles == 1 else 15.24)
                     parts.append(part_symbol(base, "SW", part(c, model, term, plating), f"{LIB}:{name}", at))
     (HERE / "symbols").mkdir(exist_ok=True)
     write_library(HERE / "symbols" / f"{LIB}.kicad_sym", symbol(1) + symbol(2) + "".join(parts))
