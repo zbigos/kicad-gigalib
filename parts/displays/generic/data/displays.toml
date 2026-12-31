@@ -1,0 +1,48 @@
+# Everything here is read off datasheets/6digit-14segment.png (a seller's drawing:
+# no maker, no part number, no electrical ratings). Lengths in mm.
+
+[part]
+name = "DS_6Digit_14Seg_CC_10mm"
+footprint = "Display_6Digit_14Seg_49x15mm"
+spec = "6x14-seg CC 10mm"
+
+[body]
+length = 49.0
+width = 15.0
+height = 8.0          # including the feet
+recess = 1.0          # CHECK: scaled off the side view, the long walls stop this far above the board
+foot = 2.0            # CHECK: scaled, length of the foot at each end
+pin_length = 5.1      # CHECK: scaled, below the feet; only the 3D model uses it
+
+# The look comes from a photo of the part (3692AS / 3692BS printed on it). Sizes not
+# on the drawing are estimates and only the 3D model uses them.
+[shell]
+wall = 1.0            # CHECK: estimate
+face = 0.3            # CHECK: estimate, the black layer on the front
+cavity_top = 6.0      # CHECK: estimate, ceiling of the open back
+board = [4.0, 5.0]    # CHECK: estimate, the circuit board in it (z from, to)
+epoxy_bottom = 2.6    # CHECK: estimate
+epoxy_opacity = 0.8
+marking = "3692AS"    # AS is taken to be the common cathode one
+
+[pins]
+count = 22
+pitch = 2.54
+row_spacing = 12.0    # not a multiple of 2.54
+diameter = 0.51
+drill = 0.9
+pad = 1.6
+
+[digits]
+count = 6
+pitch = 8.0
+height = 10.0
+width = 6.3
+slant = 5.0           # degrees
+stroke = 1.0
+
+# Common cathode: each digit pin is the cathode of its 15 LEDs.
+[pinout]
+nc = [1]
+digits = { DIG1 = 2, DIG2 = 20, DIG3 = 17, DIG4 = 15, DIG5 = 14, DIG6 = 12 }
+segments = { A = 18, B = 16, C = 3, D = 4, E = 6, F = 19, G1 = 11, G2 = 10, H = 22, J = 21, K = 13, L = 9, M = 8, N = 7, DP = 5 }
