@@ -1,0 +1,75 @@
+# Dailywell 1M series, datasheets/1m_series.pdf. mm unless a unit is written.
+datasheet = "https://www.mouser.com/catalog/specsheets/Dailywell_10082019_1M%20Series.pdf"
+
+# Page 2. 1MD7 and 1MD8 are left out: "check the availability in advance".
+[functions]
+1MS1 = "ON-NONE-ON"
+1MS2 = "ON-NONE-(ON)"
+1MS3 = "ON-OFF-ON"
+1MS4 = "(ON)-OFF-(ON)"
+1MS5 = "ON-OFF-(ON)"
+1MD1 = "ON-NONE-ON"
+1MD2 = "ON-NONE-(ON)"
+1MD3 = "ON-OFF-ON"
+1MD4 = "(ON)-OFF-(ON)"
+1MD5 = "ON-OFF-(ON)"
+1MD6 = "ON-ON-ON"
+
+# Terminations (page 8). B1 is the standard bushing; B4 is standard for M6 and M7 (page 6).
+[terminations.M2]
+bushing = "B1"
+mounting = "vertical"
+text = "straight PC pins, vertical"
+[terminations.M6]
+bushing = "B4"
+mounting = "right angle"
+text = "right angle PC pins"
+[terminations.M7]
+bushing = "B4"
+mounting = "vertical right angle"
+text = "vertical right angle PC pins"
+
+# Page 11.
+[platings.Q]
+text = "silver"
+spec = "5A"
+[platings.Q.fields]
+Current = "5 A"
+Voltage = "120 VAC / 28 VDC (2 A at 250 VAC)"
+[platings.R]
+text = "gold"
+spec = "0.4VA"
+[platings.R.fields]
+"Power" = "0.4 VA max"
+Voltage = "20 V"
+
+[common.fields]
+"Contact resistance max" = "10 mOhm"
+"Insulation resistance min" = "1000 MOhm"
+"Dielectric strength" = "1000 Vrms"
+"Operating life" = "40000 operations"
+"Operating temperature" = "-40C to +85C"
+
+[body]
+length = 12.7          # along the terminals of one pole (page 3)
+depth = 8.89           # bushing face to terminal face (page 3)
+width = { SPDT = 6.86, DPDT = 11.43 }
+pitch = 4.7            # terminal to terminal (page 3)
+pole_pitch = 4.83      # pole to pole (page 3)
+
+[land]
+# Page 8 and 9 for M6 and M7.
+# CHECK: no hole pattern is drawn for M2; its pins (1.27 x 0.76) get the hole of the M6/M7 pins.
+drill = 1.85
+pad = 2.8
+bracket_offset = 12.7  # pin 1 to the bracket legs
+bracket_pitch = 5.08
+row_pitch = 3.81       # M6 DPDT rows, M7 pins of one pole
+
+[lever]
+# T1 is 10.41 above the B1 bushing; on B4 add 1.78 and, for M6/M7, subtract 0.40 (page 4).
+height = { B1 = 10.41, B4 = 11.79 }
+dia = 2.92
+bushing_length = { B1 = 8.89, B4 = 7.1 }
+bushing_dia = 6.35
+bushing_face = 7.31    # M6/M7: bracket legs to bushing end (page 8)
