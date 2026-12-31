@@ -15,6 +15,7 @@ sys.path.insert(0, str(HERE.parents[2]))
 from common import kicad as g  # noqa: E402
 from common.ic import write_library  # noqa: E402
 from common.simple import base_symbol, box_lines, courtyard, footprint, part_symbol  # noqa: E402
+import panel  # noqa: E402
 
 LIB, SW = "Dailywell_Switches", 0.12
 FONT = "(effects (font (size 1.27 1.27)))"
@@ -157,7 +158,7 @@ def part(c: dict, model: str, term: str, plating: str) -> dict:
 
 
 def main() -> None:
-    """Write the symbol library, the six footprints and the list of 3D models."""
+    """Write the symbol library, the ten footprints and the list of 3D models."""
     c = tomllib.loads((HERE / "data" / "1m.toml").read_text(encoding="utf-8"))
     models, parts = {}, []
     for poles, kind in ((1, "SPDT"), (2, "DPDT")):
@@ -171,12 +172,15 @@ def main() -> None:
                     base = f"SW_Dailywell_1M_{kind}"
                     at = (-5.08, 10.16 if poles == 1 else 15.24)
                     parts.append(part_symbol(base, "SW", part(c, model, term, plating), f"{LIB}:{name}", at))
+    for kind in ("SPDT", "DPDT"):
+        for style in ("Hole", "Cutout"):
+            panel.write(c, kind, style)
     (HERE / "symbols").mkdir(exist_ok=True)
     write_library(HERE / "symbols" / f"{LIB}.kicad_sym", symbol(1) + symbol(2) + "".join(parts))
     gen = HERE / "data" / "generated"
     gen.mkdir(exist_ok=True)
     (gen / "models.json").write_text(json.dumps(models, indent=1) + "\n", encoding="utf-8")
-    print(f"{len(parts)} parts, {len(models)} footprints")
+    print(f"{len(parts)} parts, {len(models) + 4} footprints")
 
 
 if __name__ == "__main__":

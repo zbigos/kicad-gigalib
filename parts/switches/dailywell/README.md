@@ -1,6 +1,6 @@
 # Dailywell toggle switches
 
-1M miniature toggles, SPDT and DPDT, with the standard T1 lever: 66 part numbers, 6 footprints.
+1M miniature toggles, SPDT and DPDT, with the standard T1 lever: 66 part numbers, 10 footprints.
 
 | Model | Poles | Function, `( )` = momentary |
 |---|---|---|
@@ -18,6 +18,19 @@ gold (`R`, 0.4 VA) contacts, epoxy sealed, RoHS (`ES`). Example: `1MS1T1B1M2QES`
 
 `1MS1T1B1M2QES` from `Dailywell_Switches`, footprint `SW_Dailywell_1M_SPDT_M2`. The lever towards pin 1 connects 2 to 3, the
 other way 2 to 1; the keyway is on pin 3's side.
+
+## Panel footprints
+
+For a straight-terminal (`M2`) switch on a board used as its panel. They have **no pads**: wire the terminals. Pick one in
+place of the symbol's footprint; KiCad then reports the pins as having no pad. The origin is the middle of the body.
+
+| Footprint (`SPDT` and `DPDT`) | Board |
+|---|---|
+| `SW_Dailywell_1M_*_Panel_Hole` | 6.5 mm hole for the bushing; the switch is behind the board, bolted with its nut |
+| `SW_Dailywell_1M_*_Panel_Cutout` | cutout 0.5 mm larger than the body on each side, 1 mm corners; the body goes through |
+
+Nothing but the nut stops the switch turning in the round hole. The cutout one holds nothing: the switch needs its own
+support. Its 3D model has the terminal face level with the back of a 1.6 mm board.
 
 ## Where the data comes from
 

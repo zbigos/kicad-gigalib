@@ -73,3 +73,12 @@ dia = 2.92
 bushing_length = { B1 = 8.89, B4 = 7.1 }
 bushing_dia = 6.35
 bushing_face = 7.31    # M6/M7: bracket legs to bushing end (page 8)
+
+# Footprints without pads: the board is the panel, the straight terminals are left free for wires.
+[panel]
+# The bushing is 6.35 (page 7 gives a 6.35 hole for metal panels); 0.15 added for drill tolerance.
+hole = 6.5
+ring_dia = 11.89       # standard locking ring, the widest thing on the front (page 11)
+cutout_gap = 0.5       # our choice: room round the body on each side
+cutout_radius = 1.0    # corners of the cutout; up to 1.7 clears the square body corners
+board = 1.6            # board thickness assumed for the 3D position
