@@ -22,9 +22,11 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[2]))
 sys.path.insert(0, str(HERE))
 from common.step import box, write  # noqa: E402
+from back import back, marking  # noqa: E402
 from generate import LIB, pin_positions  # noqa: E402
 
-BLACK, SEGMENT, TIN = (0.03, 0.03, 0.03), (0.78, 0.78, 0.76), (0.72, 0.73, 0.75)
+BLACK, CREAM = (0.03, 0.03, 0.03), (0.90, 0.87, 0.80)
+SEGMENT, TIN = (0.74, 0.70, 0.68), (0.72, 0.73, 0.75)
 FILM = 0.02           # segments stand this far proud of the face
 GAP = 0.12            # between neighbouring segments
 
@@ -71,8 +73,15 @@ def display(meta: dict) -> list:
     """[(shape, colour), ...] for the whole part."""
     body, pins, dig = meta["body"], meta["pins"], meta["digits"]
     hx, hy, top = body["length"] / 2, body["width"] / 2, body["height"]
-    recess = box(-hx + body["foot"], -hy - 1, -1, hx - body["foot"], hy + 1, body["recess"])
-    shapes = [(BRepAlgoAPI_Cut(box(-hx, -hy, 0, hx, hy, top), recess).Shape(), BLACK)]
+    shell, wall = meta["shell"], meta["shell"]["wall"]
+    face = top - shell["face"]
+    case = box(-hx, -hy, 0, hx, hy, face)
+    cavity = box(-hx + wall, -hy + wall, -1, hx - wall, hy - wall, shell["cavity_top"])
+    step = box(-hx + body["foot"], -hy - 1, -1, hx - body["foot"], hy + 1, body["recess"])
+    for hole in (cavity, step):
+        case = BRepAlgoAPI_Cut(case, hole).Shape()
+    shapes = [(case, CREAM), (box(-hx, -hy, face, hx, hy, top), BLACK)]
+    shapes += back(meta, pin_positions(pins)) + [(marking(shell["marking"], hy, top / 2), BLACK)]
     shear = math.tan(math.radians(dig["slant"]))
     upright = dig["width"] - dig["height"] * shear       # 6.3 is the slanted digit's width
     for i in range(dig["count"]):
@@ -85,7 +94,7 @@ def display(meta: dict) -> list:
         shapes.append((BRepPrimAPI_MakeCylinder(dot, dig["stroke"] / 2, FILM).Shape(), SEGMENT))
     for x, y in pin_positions(pins).values():            # footprint y is down, model y is up
         axis = gp_Ax2(gp_Pnt(x, -y, -body["pin_length"]), gp_Dir(0, 0, 1))
-        length = body["pin_length"] + body["recess"]
+        length = body["pin_length"] + meta["shell"]["board"][1]
         shapes.append((BRepPrimAPI_MakeCylinder(axis, pins["diameter"] / 2, length).Shape(), TIN))
     return shapes
 
@@ -100,7 +109,7 @@ def main() -> None:
     if dst.exists() and not args.force:
         print("0 display models written")
         return
-    write(display(meta), dst)
+    write(display(meta), dst, compact=True)
     print("1 display models written")
 
 

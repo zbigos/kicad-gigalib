@@ -10,9 +10,20 @@ spec = "6x14-seg CC 10mm"
 length = 49.0
 width = 15.0
 height = 8.0          # including the feet
-recess = 1.0          # CHECK: scaled off the side view, the gap under the body
+recess = 1.0          # CHECK: scaled off the side view, the long walls stop this far above the board
 foot = 2.0            # CHECK: scaled, length of the foot at each end
 pin_length = 5.1      # CHECK: scaled, below the feet; only the 3D model uses it
+
+# The look comes from a photo of the part (3692AS / 3692BS printed on it). Sizes not
+# on the drawing are estimates and only the 3D model uses them.
+[shell]
+wall = 1.0            # CHECK: estimate
+face = 0.3            # CHECK: estimate, the black layer on the front
+cavity_top = 6.0      # CHECK: estimate, ceiling of the open back
+board = [4.0, 5.0]    # CHECK: estimate, the circuit board in it (z from, to)
+epoxy_bottom = 2.6    # CHECK: estimate
+epoxy_opacity = 0.8
+marking = "3692AS"    # AS is taken to be the common cathode one
 
 [pins]
 count = 22
