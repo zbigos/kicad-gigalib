@@ -23,8 +23,8 @@ from OCP.gp import gp_Ax2, gp_Dir, gp_Pnt, gp_Trsf  # noqa: E402
 from common.step import box, write  # noqa: E402
 
 # Colours as in the photos of the datasheet.
-RED, STEEL = (0.72, 0.03, 0.06), (0.70, 0.70, 0.68)
-NICKEL, CHROME, SILVER = (0.66, 0.64, 0.58), (0.86, 0.87, 0.90), (0.84, 0.84, 0.82)
+RED, STEEL = (0.62, 0.03, 0.05), (0.47, 0.48, 0.50)
+NICKEL, CHROME, SILVER = (0.56, 0.54, 0.48), (0.61, 0.63, 0.67), (0.64, 0.63, 0.59)
 # Not dimensioned: read off the drawings.
 TILT = math.radians(12)            # lever throw from the middle
 SHELL = 0.35                       # steel housing over the case
