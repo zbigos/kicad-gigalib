@@ -51,12 +51,12 @@ def head(c: dict, bushing: str, width: float) -> list:
                  box(-w, -length, depth - SHELL, w, length, depth)), STEEL)]
     core = BRepPrimAPI_MakeCylinder(gp_Ax2(gp_Pnt(0, 0, depth), gp_Dir(0, 0, 1)), r - 0.35, front - depth).Shape()
     rings, z, pitch = [], depth + 0.6, 0.635           # 40 threads per inch
-    while bushing == "B1" and z + pitch <= front:
+    while bushing != "B4" and z + pitch <= front:
         for z0, r0, r1 in ((z, r - 0.35, r), (z + pitch / 2, r, r - 0.35)):
             axis = gp_Ax2(gp_Pnt(0, 0, z0), gp_Dir(0, 0, 1))
             rings.append(BRepPrimAPI_MakeCone(axis, r0, r1, pitch / 2).Shape())
         z += pitch
-    if bushing != "B1":                                # B4 is plain
+    if bushing == "B4":                                # no thread
         core = BRepPrimAPI_MakeCylinder(gp_Ax2(gp_Pnt(0, 0, depth), gp_Dir(0, 0, 1)), r, front - depth).Shape()
     out.append((fuse(core, *rings) if rings else core, NICKEL))
     radius, height = lever["dia"] / 2, lever["height"][bushing]

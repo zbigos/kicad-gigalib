@@ -15,17 +15,18 @@ datasheet = "https://www.mouser.com/catalog/specsheets/Dailywell_10082019_1M%20S
 1MD5 = "ON-OFF-(ON)"
 1MD6 = "ON-ON-ON"
 
-# Terminations (page 8). B1 is the standard bushing; B4 is standard for M6 and M7 (page 6).
+# Terminations (page 8) and their bushings (page 6). B1 is the standard one. For M6 and M7 the standard is B4,
+# which has no thread; B3 is the same with a thread. The first bushing names the plain footprint.
 [terminations.M2]
-bushing = "B1"
+bushings = ["B1"]
 mounting = "vertical"
 text = "straight PC pins, vertical"
 [terminations.M6]
-bushing = "B4"
+bushings = ["B4", "B3"]
 mounting = "right angle"
 text = "right angle PC pins"
 [terminations.M7]
-bushing = "B4"
+bushings = ["B4", "B3"]
 mounting = "vertical right angle"
 text = "vertical right angle PC pins"
 
@@ -67,10 +68,10 @@ bracket_pitch = 5.08
 row_pitch = 3.81       # M6 DPDT rows, M7 pins of one pole
 
 [lever]
-# T1 is 10.41 above the B1 bushing; on B4 add 1.78 and, for M6/M7, subtract 0.40 (page 4).
-height = { B1 = 10.41, B4 = 11.79 }
+# T1 is 10.41 above the B1 bushing; on B3 and B4 add 1.78 and, for M6/M7, subtract 0.40 (page 4).
+height = { B1 = 10.41, B3 = 11.79, B4 = 11.79 }
 dia = 2.92
-bushing_length = { B1 = 8.89, B4 = 7.1 }
+bushing_length = { B1 = 8.89, B3 = 7.1, B4 = 7.1 }
 bushing_dia = 6.35
 bushing_face = 7.31    # M6/M7: bracket legs to bushing end (page 8)
 

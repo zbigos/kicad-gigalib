@@ -127,9 +127,11 @@ def merged(pads: list[tuple], body: tuple, extra: list[tuple]) -> list[tuple]:
     return [*boxes, hull]
 
 
-def draw_footprint(c: dict, kind: str, term: str) -> str:
+def draw_footprint(c: dict, kind: str, term: str, bushing: str) -> str:
     """Write one footprint and return its name."""
     name = f"SW_Dailywell_1M_{kind}_{term}"
+    if bushing != c["terminations"][term]["bushings"][0]:
+        name += f"_{bushing}"                          # same copper, another 3D model
     g.uid_scope(name)
     pads, body, extra = layout(c, kind, term)
     land = c["land"]
@@ -139,39 +141,41 @@ def draw_footprint(c: dict, kind: str, term: str) -> str:
     bottom = max([body[3], *(e[3] for e in extra), max(y for _, _, y in pads) + land["pad"] / 2])
     cx = (body[0] + body[2]) / 2
     text = c["terminations"][term]["text"]
-    footprint(HERE, LIB, name, f"Dailywell 1M miniature toggle switch, {kind}, {text}", "through_hole",
+    footprint(HERE, LIB, name, f"Dailywell 1M miniature toggle switch, {kind}, {text}, {bushing} bushing", "through_hole",
               art, copper, (cx, top - 1.3), bottom + 1.3)
     return name
 
 
-def part(c: dict, model: str, term: str, plating: str) -> dict:
+def part(c: dict, model: str, term: str, bushing: str, plating: str) -> dict:
     """Fields of one orderable part: model, T1 lever, bushing, termination, plating, epoxy, RoHS."""
     t, p, function = c["terminations"][term], c["platings"][plating], c["functions"][model]
     kind = "SPDT" if model[2] == "S" else "DPDT"
-    mpn = f"{model}T1{t['bushing']}{term}{plating}ES"
+    mpn = f"{model}T1{bushing}{term}{plating}ES"
     return {"mpn": mpn, "datasheet_url": c["datasheet"], "spec": f"{function} {p['spec']}",
             "description": f"Toggle switch, {kind}, {function}, {p['text']} contacts, {t['text']}",
             "keywords": f"toggle switch miniature {kind} Dailywell 1M {mpn}",
             "fields": {"Manufacturer": "Dailywell", "MPN": mpn, "Series": "1M", "Contacts": kind,
                        "Function": function, "Contact plating": p["text"], "Mounting": t["mounting"],
-                       "Lever": "T1", "Bushing": t["bushing"], **p["fields"], **c["common"]["fields"]}}
+                       "Lever": "T1", "Bushing": bushing, **p["fields"], **c["common"]["fields"]}}
 
 
 def main() -> None:
-    """Write the symbol library, the ten footprints and the list of 3D models."""
+    """Write the symbol library, the fourteen footprints and the list of 3D models."""
     c = tomllib.loads((HERE / "data" / "1m.toml").read_text(encoding="utf-8"))
     models, parts = {}, []
     for poles, kind in ((1, "SPDT"), (2, "DPDT")):
-        for term, t in c["terminations"].items():
-            name = draw_footprint(c, kind, term)
+        mounts = [(term, b) for term, t in c["terminations"].items() for b in t["bushings"]]
+        for term, bushing in mounts:
+            name = draw_footprint(c, kind, term, bushing)
             pads, body, _ = layout(c, kind, term)
-            models[name] = {"term": term, "poles": poles, "kind": kind, "bushing": t["bushing"],
+            models[name] = {"term": term, "poles": poles, "kind": kind, "bushing": bushing,
                             "pads": pads, "box": body}
             for model in (m for m in c["functions"] if (m[2] == "S") == (poles == 1)):
                 for plating in c["platings"]:
                     base = f"SW_Dailywell_1M_{kind}"
                     at = (-5.08, 10.16 if poles == 1 else 15.24)
-                    parts.append(part_symbol(base, "SW", part(c, model, term, plating), f"{LIB}:{name}", at))
+                    fields = part(c, model, term, bushing, plating)
+                    parts.append(part_symbol(base, "SW", fields, f"{LIB}:{name}", at))
     for kind in ("SPDT", "DPDT"):
         for style in ("Hole", "Cutout"):
             panel.write(c, kind, style)

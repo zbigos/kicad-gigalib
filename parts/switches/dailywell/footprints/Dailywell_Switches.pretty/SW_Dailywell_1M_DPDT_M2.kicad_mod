@@ -3,7 +3,7 @@
 	(generator "gigalib")
 	(generator_version "1.0")
 	(layer "F.Cu")
-	(descr "Dailywell 1M miniature toggle switch, DPDT, straight PC pins, vertical")
+	(descr "Dailywell 1M miniature toggle switch, DPDT, straight PC pins, vertical, B1 bushing")
 	(attr through_hole)
 	(property "Reference" "REF**" (at 2.415 -12.35 0) (layer "F.SilkS") (uuid "cf4dd577-12ba-57b7-b800-d6ddf949ec91")
 		(effects (font (size 1 1) (thickness 0.15))))

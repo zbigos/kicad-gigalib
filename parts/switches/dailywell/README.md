@@ -1,6 +1,6 @@
 # Dailywell toggle switches
 
-1M miniature toggles, SPDT and DPDT, with the standard T1 lever: 66 part numbers, 10 footprints.
+1M miniature toggles, SPDT and DPDT, with the standard T1 lever: 110 part numbers, 14 footprints.
 
 | Model | Poles | Function, `( )` = momentary |
 |---|---|---|
@@ -11,7 +11,8 @@
 | 1MS5 / 1MD5 | SP / DP | ON-OFF-(ON) |
 | 1MD6 | DP | ON-ON-ON |
 
-Each comes as `T1B1M2` (vertical), `T1B4M6` (right angle) or `T1B4M7` (vertical right angle), with silver (`Q`, 5 A) or
+Each comes as `T1B1M2` (vertical), `T1B4M6` (right angle) or `T1B4M7` (vertical right angle). The right angle ones also come with a
+threaded bushing, `T1B3M6` and `T1B3M7`; B4 has no thread and is Dailywell's standard. All have silver (`Q`, 5 A) or
 gold (`R`, 0.4 VA) contacts, epoxy sealed, RoHS (`ES`). Example: `1MS1T1B1M2QES`.
 
 ## What a part looks like

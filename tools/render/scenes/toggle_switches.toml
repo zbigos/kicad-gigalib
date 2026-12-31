@@ -1,6 +1,7 @@
 gap = 2.0
 margin = 1.5
 rows = [
+  ["SW_Dailywell_1M_DPDT_M6_B3", "SW_Dailywell_1M_DPDT_M7_B3", "SW_Dailywell_1M_SPDT_M6_B3", "SW_Dailywell_1M_SPDT_M7_B3"],
   ["SW_Dailywell_1M_DPDT_M6", "SW_Dailywell_1M_DPDT_M7", "SW_Dailywell_1M_DPDT_M2"],
   ["SW_Dailywell_1M_SPDT_M6", "SW_Dailywell_1M_SPDT_M7", "SW_Dailywell_1M_SPDT_M2"],
 ]
