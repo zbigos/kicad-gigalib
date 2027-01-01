@@ -114,8 +114,9 @@ KiCad 8 or newer.
 
 ### Keeping KiCad in step after a pull
 
-`python tools/sync_kicad.py` rebuilds `database/` and adds every footprint library your KiCad doesn't know yet
-(nickname = folder name, path under `${GIGALIB_DIR}`); restart KiCad afterwards. To run it after every `git pull`:
+`python tools/sync_kicad.py` rebuilds `database/` and adds every symbol and footprint library your KiCad doesn't
+know yet, the database library included (nickname = file or folder name, path under `${GIGALIB_DIR}`). It never
+changes or removes an entry that is already there. Close KiCad before running it and start it afterwards. To run it after every `git pull`:
 
 ```sh
 git config core.hooksPath .githooks
