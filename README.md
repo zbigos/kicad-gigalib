@@ -36,6 +36,7 @@ and 3D model filled in.
 | [SPI NOR flash](parts/flash/winbond/) | Winbond | W25Q..JV (3.3 V) and W25Q..JW (1.8 V); 16 to 128 Mbit, 8-pin | 61 | 9 |
 | [FPGAs](parts/fpga/amd/) | AMD | Artix-7 and Kintex-7, CPG236 to FFG1156; KiCad's symbols and footprints | 45 | 22 |
 | [Resettable fuses](parts/fuses/littelfuse/) | Littelfuse | 0603L to 2920L PTC: 0.01 to 7 A hold, 6 to 90 V | 136 | 117 |
+| [Gas discharge tubes](parts/gdt/bourns/) | Bourns | GDT21 (1206 chip), GDT25 and GDT25H (2 electrodes), GDT35 (3 electrodes); 75 to 750 V, 500 A to 20 kA | 50 | 28 |
 | [Power inductors](parts/inductors/abracon/) | Abracon | AOTA-B201610S3R3-101-T, polarized, 3.3 uH; 0806 | 1 | 1 |
 | [Power inductors](parts/inductors/coilcraft/) | Coilcraft | Moulded XAL, XEL, XGL, XFL, XAR; flat wire SER, MLC; through hole AGP, VER; for filters PS, LPS; 0.033 to 4700 uH | 1,226 | 125 |
 | [Signal and power inductors](parts/inductors/murata/) | Murata | LQH wire wound, shielded and unshielded; 0.12 uH to 10 mH, up to 6 A; 0806 to 2525 | 1,038 | 23 |
