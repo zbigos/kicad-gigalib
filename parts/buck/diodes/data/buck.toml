@@ -56,7 +56,7 @@ pins = [
   [["3"], "FB", "input", "R", 6],
   [["5"], "PG", "open_collector", "R", 8],
   [["8"], "GND", "power_in", "B", 0],
-  [["7"], "NC", "no_connect", "L", 8],
+  [["7"], "NC", "passive", "R", 4],        # visible beside SW: the suggested layout ties it to the SW copper
 ]
 
 # Package outline and suggested pad layout, p. 28. Seen from the top with pin 1 at the upper left:
