@@ -125,3 +125,7 @@
 ## Toggle switches
 
 ![Dailywell 1M toggle switches](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/toggle_switches.png)
+
+## Gas discharge tubes
+
+![Bourns gas discharge tubes](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/gdts.png)

@@ -516,3 +516,14 @@ params = [
   { name = "Turns ratio", field = "Turns ratio", unit = "text", rule = "same", weight = 4, required = true },
   { name = "Power", field = "Power", unit = "W", rule = "min", weight = 3 },
 ]
+
+[gdt]
+bases = ["GDT_"]
+package = "Footprint"
+params = [
+  { name = "Electrodes", field = "Electrodes", unit = "", rule = "equal", tol = 0.0, weight = 4, required = true },
+  { name = "DC sparkover", field = "DC sparkover", unit = "V", rule = "equal", tol = 0.05, weight = 4, required = true },
+  { name = "Nominal surge", field = "Nominal surge 8/20us", unit = "A", rule = "min", weight = 2 },
+  { name = "Impulse sparkover", field = "Impulse sparkover 1kV/us", unit = "V", rule = "max", weight = 1 },
+  { name = "Temperature", field = "Operating temperature", unit = "text", rule = "info" },
+]
