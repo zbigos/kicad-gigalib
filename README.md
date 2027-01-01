@@ -18,6 +18,7 @@ and 3D model filled in.
 | [SFP connectors](parts/connectors/amphenol/) | Amphenol | SFP and SFP+: UE75 and UE76 host connectors, U77 cages 1x1, 1x2, 1x4 | 9 | 8 |
 | [Board-to-board connectors](parts/connectors/hirose/) | Hirose | BM28 (0.35 mm, 0.6 mm high, 6 to 60 contacts) and DF40C (0.4 mm, 1.5 mm high, 10 to 120), receptacles and plugs | 112 | 57 |
 | [Wire-to-board header](parts/connectors/jst/) | JST | XH right-angle headers stood up and soldered as SMD, 2 to 16 circuits (footprints and 3D models) | 0 | 15 |
+| [Thermocouple socket](parts/connectors/labfacility/) | Labfacility | XE-1139-001, miniature type K, PCB mount, through hole | 1 | 1 |
 | [Wire-to-board power header](parts/connectors/molex/) | Molex | Micro-Fit 3.0 vertical SMT headers with solder nails, 2 to 12 circuits, tin or gold | 33 | 11 |
 | [USB-C receptacle](parts/connectors/samesky/) | Same Sky | UJ20-C-R-G-TH-P14, upright, through hole, USB 2.0 | 1 | 1 |
 | [SFP+ cages](parts/connectors/te/) | TE Connectivity | Press-fit with EMI springs; 1x1, 1x2, 1x4 | 3 | 3 |
@@ -41,6 +42,7 @@ and 3D model filled in.
 | [Power inductors](parts/inductors/coilcraft/) | Coilcraft | Moulded XAL, XEL, XGL, XFL, XAR; flat wire SER, MLC; through hole AGP, VER; for filters PS, LPS; 0.033 to 4700 uH | 1,226 | 125 |
 | [Signal and power inductors](parts/inductors/murata/) | Murata | LQH wire wound, shielded and unshielded; 0.12 uH to 10 mH, up to 6 A; 0806 to 2525 | 1,038 | 23 |
 | [Power inductors](parts/inductors/vishay/) | Vishay | IHLP, IHLE (shielded) and IHTH (through hole); 0.047 to 100 uH | 1,480 | 81 |
+| [Isolation barrier parts](parts/isolation/printed/) | 3D printed | IR LED/phototransistor tube link and ferrite rod transformer, 208 mm tubes, rounded-A holders | 2 | 2 |
 | [LDOs](parts/ldo/ti/) | Texas Instruments | TPS7A20, TLV767, TLV1117, LM1117, LM3480; negative: TPS7A30, TPS7A33, TPS723, LM2991 | 225 | 17 |
 | [LEDs](parts/leds/wurth/) | Würth Elektronik | WL-SMCC and WL-SMCW chip LEDs, 7 colours; 0402 to 1206 | 28 | 28 |
 | [Logic](parts/logic/ti/) | Texas Instruments | SN74LVC244A octal buffer, 1.65 to 3.6 V, 5.5 V tolerant inputs | 9 | 6 |
