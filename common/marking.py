@@ -94,9 +94,11 @@ def pixels(txt: str):
     return rects, x - 1, 7
 
 
-def text_solid(txt: str, x: float, y: float, z: float, max_h: float, max_w: float, rot90: int = 0):
+def text_solid(txt: str, x: float, y: float, z: float, max_h: float, max_w: float, rot90: int = 0,
+               thick: float = THICK):
     """txt centred on (x, y) at height z, as large as max_h x max_w allows.
-    rot90: 1 reads along +Y instead of +X, -1 along -Y. Starts just below z so it isn't floating."""
+    rot90: 1 reads along +Y instead of +X, -1 along -Y. Starts just below z so it isn't floating.
+    thick: how far it stands above z (more than usual to cut lettering for a curved face out of it)."""
     rects, width, height = pixels(txt)
     k = min(max_h / height, max_w / width)
     prisms = []
@@ -107,7 +109,7 @@ def text_solid(txt: str, x: float, y: float, z: float, max_h: float, max_w: floa
             outline.Add(gp_Pnt(x - rot90 * v if rot90 else x + u, y + rot90 * u if rot90 else y + v, z - 0.002))
         outline.Close()
         face = BRepBuilderAPI_MakeFace(outline.Wire()).Face()
-        prisms.append(BRepPrimAPI_MakePrism(face, gp_Vec(0, 0, 0.002 + THICK)).Shape())
+        prisms.append(BRepPrimAPI_MakePrism(face, gp_Vec(0, 0, 0.002 + thick)).Shape())
     first, rest = List_TopoDS_Shape(), List_TopoDS_Shape()
     first.Append(prisms[0])
     for prism in prisms[1:]:

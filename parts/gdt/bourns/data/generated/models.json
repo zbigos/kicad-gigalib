@@ -1,0 +1,280 @@
+{
+ "GDT_Bourns_GDT21-15": {
+  "H": 1.6,
+  "L": 3.2,
+  "W": 1.6,
+  "code": "15",
+  "series": "GDT21",
+  "terminal": 0.3,
+  "volts": 150
+ },
+ "GDT_Bourns_GDT21-20": {
+  "H": 1.6,
+  "L": 3.2,
+  "W": 1.6,
+  "code": "20",
+  "series": "GDT21",
+  "terminal": 0.3,
+  "volts": 200
+ },
+ "GDT_Bourns_GDT21-40": {
+  "H": 1.6,
+  "L": 3.2,
+  "W": 1.6,
+  "code": "40",
+  "series": "GDT21",
+  "terminal": 0.3,
+  "volts": 400
+ },
+ "GDT_Bourns_GDT21-42": {
+  "H": 1.6,
+  "L": 3.2,
+  "W": 1.6,
+  "code": "42",
+  "series": "GDT21",
+  "terminal": 0.3,
+  "volts": 420
+ },
+ "GDT_Bourns_GDT21-50": {
+  "H": 1.6,
+  "L": 3.2,
+  "W": 1.6,
+  "code": "50",
+  "series": "GDT21",
+  "terminal": 0.3,
+  "volts": 500
+ },
+ "GDT_Bourns_GDT21-60": {
+  "H": 1.6,
+  "L": 3.2,
+  "W": 1.6,
+  "code": "60",
+  "series": "GDT21",
+  "terminal": 0.3,
+  "volts": 600
+ },
+ "GDT_Bourns_GDT25-07": {
+  "L": 4.19,
+  "ceramic_d": 4.83,
+  "code": "07",
+  "plate": 5.4,
+  "plate_t": 0.5,
+  "series": "GDT25",
+  "volts": 75
+ },
+ "GDT_Bourns_GDT25-09": {
+  "L": 4.19,
+  "ceramic_d": 4.83,
+  "code": "09",
+  "plate": 5.4,
+  "plate_t": 0.5,
+  "series": "GDT25",
+  "volts": 90
+ },
+ "GDT_Bourns_GDT25-15": {
+  "L": 4.19,
+  "ceramic_d": 4.83,
+  "code": "15",
+  "plate": 5.4,
+  "plate_t": 0.5,
+  "series": "GDT25",
+  "volts": 150
+ },
+ "GDT_Bourns_GDT25-23": {
+  "L": 4.19,
+  "ceramic_d": 4.83,
+  "code": "23",
+  "plate": 5.4,
+  "plate_t": 0.5,
+  "series": "GDT25",
+  "volts": 230
+ },
+ "GDT_Bourns_GDT25-35": {
+  "L": 4.19,
+  "ceramic_d": 4.83,
+  "code": "35",
+  "plate": 5.4,
+  "plate_t": 0.5,
+  "series": "GDT25",
+  "volts": 350
+ },
+ "GDT_Bourns_GDT25-42": {
+  "L": 4.19,
+  "ceramic_d": 4.83,
+  "code": "42",
+  "plate": 5.4,
+  "plate_t": 0.5,
+  "series": "GDT25",
+  "volts": 420
+ },
+ "GDT_Bourns_GDT25-47": {
+  "L": 4.19,
+  "ceramic_d": 4.83,
+  "code": "47",
+  "plate": 5.4,
+  "plate_t": 0.5,
+  "series": "GDT25",
+  "volts": 470
+ },
+ "GDT_Bourns_GDT25-60": {
+  "L": 4.19,
+  "ceramic_d": 4.83,
+  "code": "60",
+  "plate": 5.4,
+  "plate_t": 0.5,
+  "series": "GDT25",
+  "volts": 600
+ },
+ "GDT_Bourns_GDT25H-75": {
+  "L": 4.19,
+  "ceramic_d": 4.83,
+  "code": "75",
+  "plate": 5.4,
+  "plate_t": 0.5,
+  "series": "GDT25H",
+  "volts": 750
+ },
+ "GDT_Bourns_GDT35-07": {
+  "L": 7.2,
+  "ceramic_d": 4.7,
+  "code": "07",
+  "middle_t": 1.16,
+  "plate": 5.1,
+  "plate_d": 6.0,
+  "plate_t": 0.5,
+  "series": "GDT35",
+  "volts": 75
+ },
+ "GDT_Bourns_GDT35-09": {
+  "L": 7.2,
+  "ceramic_d": 4.7,
+  "code": "09",
+  "middle_t": 1.16,
+  "plate": 5.1,
+  "plate_d": 6.0,
+  "plate_t": 0.5,
+  "series": "GDT35",
+  "volts": 90
+ },
+ "GDT_Bourns_GDT35-11": {
+  "L": 7.2,
+  "ceramic_d": 4.7,
+  "code": "11",
+  "middle_t": 1.16,
+  "plate": 5.1,
+  "plate_d": 6.0,
+  "plate_t": 0.5,
+  "series": "GDT35",
+  "volts": 110
+ },
+ "GDT_Bourns_GDT35-15": {
+  "L": 7.2,
+  "ceramic_d": 4.7,
+  "code": "15",
+  "middle_t": 1.16,
+  "plate": 5.1,
+  "plate_d": 6.0,
+  "plate_t": 0.5,
+  "series": "GDT35",
+  "volts": 150
+ },
+ "GDT_Bourns_GDT35-20": {
+  "L": 7.2,
+  "ceramic_d": 4.7,
+  "code": "20",
+  "middle_t": 1.16,
+  "plate": 5.1,
+  "plate_d": 6.0,
+  "plate_t": 0.5,
+  "series": "GDT35",
+  "volts": 200
+ },
+ "GDT_Bourns_GDT35-23": {
+  "L": 7.2,
+  "ceramic_d": 4.7,
+  "code": "23",
+  "middle_t": 1.16,
+  "plate": 5.1,
+  "plate_d": 6.0,
+  "plate_t": 0.5,
+  "series": "GDT35",
+  "volts": 230
+ },
+ "GDT_Bourns_GDT35-25": {
+  "L": 7.2,
+  "ceramic_d": 4.7,
+  "code": "25",
+  "middle_t": 1.16,
+  "plate": 5.1,
+  "plate_d": 6.0,
+  "plate_t": 0.5,
+  "series": "GDT35",
+  "volts": 250
+ },
+ "GDT_Bourns_GDT35-30": {
+  "L": 7.2,
+  "ceramic_d": 4.7,
+  "code": "30",
+  "middle_t": 1.16,
+  "plate": 5.1,
+  "plate_d": 6.0,
+  "plate_t": 0.5,
+  "series": "GDT35",
+  "volts": 300
+ },
+ "GDT_Bourns_GDT35-35": {
+  "L": 7.2,
+  "ceramic_d": 4.7,
+  "code": "35",
+  "middle_t": 1.16,
+  "plate": 5.1,
+  "plate_d": 6.0,
+  "plate_t": 0.5,
+  "series": "GDT35",
+  "volts": 350
+ },
+ "GDT_Bourns_GDT35-40": {
+  "L": 7.2,
+  "ceramic_d": 4.7,
+  "code": "40",
+  "middle_t": 1.16,
+  "plate": 5.1,
+  "plate_d": 6.0,
+  "plate_t": 0.5,
+  "series": "GDT35",
+  "volts": 400
+ },
+ "GDT_Bourns_GDT35-42": {
+  "L": 7.2,
+  "ceramic_d": 4.7,
+  "code": "42",
+  "middle_t": 1.16,
+  "plate": 5.1,
+  "plate_d": 6.0,
+  "plate_t": 0.5,
+  "series": "GDT35",
+  "volts": 420
+ },
+ "GDT_Bourns_GDT35-47": {
+  "L": 7.2,
+  "ceramic_d": 4.7,
+  "code": "47",
+  "middle_t": 1.16,
+  "plate": 5.1,
+  "plate_d": 6.0,
+  "plate_t": 0.5,
+  "series": "GDT35",
+  "volts": 470
+ },
+ "GDT_Bourns_GDT35-60": {
+  "L": 7.2,
+  "ceramic_d": 4.7,
+  "code": "60",
+  "middle_t": 1.16,
+  "plate": 5.1,
+  "plate_d": 6.0,
+  "plate_t": 0.5,
+  "series": "GDT35",
+  "volts": 600
+ }
+}

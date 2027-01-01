@@ -155,6 +155,11 @@ TABLES = {
                      ["Turns ratio", "Feedback ratio", "Power", "Inductance", "Isolation", "Package", "Pinout"]),
     "eFuses": ("U_eFuse_", ["Function", "Vin max", "Iout", "Package"],
                ["Function", "Pinout", "Vin min", "Vin max", "Iout", "Current limit", "Package", "Operating temperature"]),
+    "GasDischargeTubes": ("GDT_", ["DC sparkover", "Electrodes", "Nominal surge 8/20us", "Series"],
+                          ["DC sparkover", "Tolerance", "Impulse sparkover 100V/us", "Impulse sparkover 1kV/us",
+                           "Surge current max", "Nominal surge 8/20us", "Surge 10/350us", "Surge 10/1000us", "AC current",
+                           "Capacitance", "Insulation resistance", "DC holdover", "Electrodes", "Packing",
+                           "Operating temperature", "Series"]),
 }
 COMMON = ["MPN", "Symbol", "Footprint", "Value", "Spec", "Description", "Keywords",
           "Datasheet", "Manufacturer"]
@@ -249,7 +254,7 @@ def main() -> None:
             con.execute(f'INSERT INTO "{table}" ({", ".join(chr(34) + k + chr(34) for k in keys)}) '
                         f'VALUES ({", ".join("?" * len(keys))})', [rec[k] for k in keys])
         order = {"Inductors": "L_uH", "Resistors": "R_ohm", "Regulators": "MPN", "ADCs": "MPN", "Spacers": "MPN",
-                 "SfpCages": "MPN", "Rectifiers": "MPN", "Transformers": "MPN", "eFuses": "MPN", "Shields": "MPN", "SfpConnectors": "MPN", "Encoders": "MPN", "BoardConnectors": "MPN", "PowerHeaders": "MPN", "MemoryConnectors": "MPN",
+                 "SfpCages": "MPN", "Rectifiers": "MPN", "GasDischargeTubes": "MPN", "Transformers": "MPN", "eFuses": "MPN", "Shields": "MPN", "SfpConnectors": "MPN", "Encoders": "MPN", "BoardConnectors": "MPN", "PowerHeaders": "MPN", "MemoryConnectors": "MPN",
                  "LEDs": "MPN", "OpAmps": "MPN", "References": "MPN", "FerriteBeads": "MPN", "Crystals": "F_Hz", "Oscillators": "F_Hz"}.get(table, "C_F")
         con.execute(f'CREATE INDEX "{table}_order" ON "{table}" ("{order}")')
 
