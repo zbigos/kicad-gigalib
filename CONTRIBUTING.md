@@ -28,7 +28,7 @@ the standard library. The rest needs:
 | For | Install |
 |---|---|
 | `make_models.py` | `pip install cadquery-ocp` |
-| `tools/check_footprints.py` | `pip install shapely` |
+| `tools/check_footprints.py` | `pip install shapely numpy cadquery-ocp` |
 | `tools/parts_mcp/server.py` | `pip install mcp` (2.x) |
 | `tools/render/` | `pip install -r tools/render/requirements.txt` |
 

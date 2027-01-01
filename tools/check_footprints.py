@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Geometry checks on generated footprints (needs shapely).
+"""Geometry checks on generated footprints (needs shapely, numpy and cadquery-ocp).
 
     python tools/check_footprints.py                 # every parts/*/*/footprints/*.pretty
     python tools/check_footprints.py parts/mlcc/murata/footprints/Murata_MLCC.pretty
@@ -7,17 +7,25 @@
 Per footprint:
   * courtyard is one closed outline, which may have holes, and holds every copper pad and the Fab body
   * silkscreen keeps >= 0.195 mm from copper (generators aim for 0.2)
+  * the 3D model goes into the board only through drilled holes (or cutouts), and every
+    plated hole has a lead in it (check_models.py)
+  * the model's metal terminals sit on the SMD pads, and no quarter turn fits clearly
+    better (check_terminals.py)
 Exit code 1 if anything fails.
 """
 from __future__ import annotations
 
 import math
+import multiprocessing
 import re
 import sys
 from pathlib import Path
 
 from shapely.geometry import LineString, Point, Polygon, box
 from shapely.ops import unary_union
+
+from check_models import check_model, missing_models
+from check_terminals import check_terminals
 
 ROOT = Path(__file__).resolve().parent.parent
 SILK_MIN = 0.195
@@ -125,23 +133,26 @@ def check(path: Path) -> list[str]:
         probs.append("pads outside courtyard")
     if not silk.is_empty and silk.distance(pads) < SILK_MIN:
         probs.append(f"silk {silk.distance(pads):.3f} mm from copper")
-    return probs
+    return probs + check_model(text) + (check_terminals(text, path.stem) or [])
 
 
 def main() -> None:
     dirs = [Path(a) for a in sys.argv[1:]] or sorted(ROOT.glob("parts/*/*/footprints/*.pretty"))
-    total = bad = 0
-    for d in dirs:
-        n = b = 0
-        for f in sorted(d.glob("*.kicad_mod")):
-            n += 1
-            probs = check(f)
-            if probs:
-                b += 1
-                print(f"{d.name}/{f.name}: {'; '.join(probs)}")
-        print(f"{d.name}: {n} footprints, {b} with problems")
-        total += n
-        bad += b
+    total = bad = unseen = 0
+    with multiprocessing.Pool() as pool:
+        for d in dirs:
+            files = sorted(d.glob("*.kicad_mod"))
+            results = pool.map(check, files)
+            for f, probs in zip(files, results):
+                if probs:
+                    print(f"{d.name}/{f.name}: {'; '.join(probs)}")
+            b = sum(map(bool, results))
+            print(f"{d.name}: {len(files)} footprints, {b} with problems")
+            total += len(files)
+            bad += b
+            unseen += sum(bool(missing_models(f.read_text())) for f in files)
+    if unseen:
+        print(f"{unseen} footprints have a model that is not on disk: not checked against it")
     print(f"{total} footprints, {bad} with problems")
     sys.exit(1 if bad else 0)
 
