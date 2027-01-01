@@ -50,6 +50,8 @@ python parts/wires/silver/generate.py
 python parts/connectors/amphenol/generate.py
 python parts/connectors/te/generate.py
 python parts/connectors/samesky/generate.py
+python parts/connectors/labfacility/generate.py
+python parts/isolation/printed/generate.py
 python parts/connectors/molex/generate.py
 python parts/connectors/hirose/generate.py
 python parts/connectors/jst/generate.py

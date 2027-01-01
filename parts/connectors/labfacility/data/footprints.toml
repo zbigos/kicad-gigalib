@@ -1,0 +1,12 @@
+# Measured on Labfacility's 3D model (vendor_step/), which carries the file name
+# "11438-212-Yellow-Miniature PCB socket old dwg see 20403". No drawing was available.
+[TC_Socket_Miniature_Labfacility_XE-1139-001]
+model = "Labfacility_XE-1139-001.step"
+descr = "Labfacility XE-1139-001 miniature type K thermocouple socket, PCB mount, through hole"
+pitch = 7.9          # between the two pins
+pin = 1.3            # pin diameter
+drill = 1.6
+pad = 2.6
+width = 16.6         # body across the pins
+length = 20.5        # body along the plug
+pin_from_face = 16.25  # plug face to the pins

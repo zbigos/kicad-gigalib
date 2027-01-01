@@ -86,6 +86,14 @@
 
 ![USB-C receptacle, FT232H and TPS25730S](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/usb.png)
 
+## Thermocouple socket
+
+![Labfacility miniature type K socket](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/thermocouple.png)
+
+## Isolation barrier parts
+
+![Optical tube link and ferrite rod transformer](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/isolation.png)
+
 ## EEPROM
 
 ![EEPROM](https://raw.githubusercontent.com/zbigos/kicad-gigalib/renders/eeprom.png)

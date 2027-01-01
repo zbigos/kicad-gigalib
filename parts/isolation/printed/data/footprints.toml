@@ -1,0 +1,28 @@
+# From zbigos/isotherm hw/mech (optical_link.py, transformer.py, holders.py); the models in vendor_step/ are
+# exported by those scripts in footprint axes (x along the tube, board at z = 0). Pads are (number, x, y).
+
+[OptoLink_TSAL6200_BPW85C_Tube208mm]
+model = "IsoTherm_optical_link_assembly.step"
+descr = "IR LED TSAL6200 and phototransistor BPW85C in a 10/8 mm acrylic tube, 208 mm, 3D-printed rounded-A holders with M3 inserts"
+tube_od = 10.0
+face = 92.0           # inner face of each holder
+thick = 24.0          # holder along the tube
+foot_y = 15.0         # middle of each foot, one M3 insert each
+foot_w = 10.0
+pads = [["1", -119.0, -2.54], ["2", -119.0, 2.54], ["3", 119.0, -2.54], ["4", 119.0, 2.54]]
+pad = 2.5
+drill = 1.0
+
+[Transformer_Rod_ROD10-200_Tube208mm]
+model = "IsoTherm_rod_transformer_assembly.step"
+descr = "Ferroxcube ROD10/200-4B1 potted in a 20/16 mm acrylic tube, 208 mm, two 3D-printed bobbins 100 mm apart, 40 turns each, rounded-A holders with M3 inserts"
+tube_od = 20.0
+face = 92.0
+thick = 18.0
+foot_y = 19.0
+foot_w = 10.0
+coils = [[50.0, 68.0]]   # each bobbin from |x| = 50 to 68, flanges 30 mm
+flange_d = 30.0
+pads = [["1", -67.25, -6.0], ["2", -67.25, 6.0], ["3", 67.25, -6.0], ["4", 67.25, 6.0]]
+pad = 2.5
+drill = 1.0
