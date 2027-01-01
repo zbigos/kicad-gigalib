@@ -222,7 +222,7 @@
 			(pin power_in line (at 0 -30.48 90) (length 2.54)
 				(name "GND" (effects (font (size 1.27 1.27))))
 				(number "8" (effects (font (size 1.27 1.27)))))
-			(pin no_connect line (at -12.7 -20.32 0) (length 2.54) hide
+			(pin passive line (at 12.7 -10.16 180) (length 2.54)
 				(name "NC" (effects (font (size 1.27 1.27))))
 				(number "7" (effects (font (size 1.27 1.27)))))
 		)
