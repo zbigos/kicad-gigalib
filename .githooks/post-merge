@@ -1,0 +1,5 @@
+#!/bin/sh
+# After git pull (merge): rebuild the database library and register new footprint libraries.
+# Enable once per clone with: git config core.hooksPath .githooks
+python tools/sync_kicad.py || python3 tools/sync_kicad.py || echo "gigalib: tools/sync_kicad.py failed, run it by hand"
+exit 0

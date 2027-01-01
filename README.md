@@ -112,6 +112,15 @@ KiCad 8 or newer.
 4. **Preferences → Manage Symbol Libraries**: add the `.kicad_sym` files you
    want, or use the database library below to get everything at once.
 
+### Keeping KiCad in step after a pull
+
+`python tools/sync_kicad.py` rebuilds `database/` and adds every footprint library your KiCad doesn't know yet
+(nickname = folder name, path under `${GIGALIB_DIR}`); restart KiCad afterwards. To run it after every `git pull`:
+
+```sh
+git config core.hooksPath .githooks
+```
+
 ### Database library
 
 Instead of 85 symbol libraries, you can have one searchable table per part type:
