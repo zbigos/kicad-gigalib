@@ -70,6 +70,7 @@ python parts/rectifiers/vishay/generate.py
 python parts/<type>/<vendor>/make_models.py [--force]
 python tools/check_footprints.py [path/to/lib.pretty]
 python tools/make_db.py
+python tools/sync_kicad.py [--dry-run]
 python tools/render/render.py <family>
 ```
 
