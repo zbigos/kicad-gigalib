@@ -1,5 +1,12 @@
 #!/bin/sh
-# After git pull (merge): rebuild the database library and register new footprint libraries.
+# After git pull (merge): rebuild the database library and register new KiCad libraries.
 # Enable once per clone with: git config core.hooksPath .githooks
-python tools/sync_kicad.py || python3 tools/sync_kicad.py || echo "gigalib: tools/sync_kicad.py failed, run it by hand"
+# Use the first Python that actually runs (WSL has only python3; on Windows python3 may be a Store stub).
+for py in python3 python; do
+  if "$py" -c "import sys; sys.exit(sys.version_info < (3, 11))" >/dev/null 2>&1; then
+    "$py" tools/sync_kicad.py || echo "gigalib: tools/sync_kicad.py failed, run it by hand"
+    exit 0
+  fi
+done
+echo "gigalib: no Python 3.11+ found, run tools/sync_kicad.py by hand"
 exit 0
